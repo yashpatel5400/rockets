@@ -35,3 +35,4 @@
 - 2026-12-12 23:22 UTC tick 6240: 4-X7 expired without approval
 - 2026-12-12 23:22 UTC tick 6240: 4-X8 PROPOSED: pad fee $1,500 -> $900, dish $15.0 -> $9.0
 - 2026-12-12 23:23 UTC tick 6264: reminded Claude of ['4-IMM2', '4-V2']
+- 2026-12-12 23:25 UTC tick 6313: reminded Claude of ['4-V1']

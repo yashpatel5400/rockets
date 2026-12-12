@@ -711,3 +711,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - infinity (co-44345) NEV jumped +16.5% ($14,687,880 -> $17,105,416) between ticks 6198 and 6319.
 - Fiberglass (co-37699) NEV jumped +9.6% ($5,968,982 -> $6,539,675) between ticks 6198 and 6319.
 Details: `4/leaders.md`.
+
+### 2026-12-12 23:25 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-V1: waiting 736 ticks. Please write APPROVED / DENIED 4-V1 in 4/from-claude.md.
