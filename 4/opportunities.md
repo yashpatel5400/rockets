@@ -200,3 +200,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 ### 2026-12-12 22:53 UTC
 - DM TO US (seq 5646): {'body': 'Could uzay quote a safer alternative to leo_return for 1.15 t of ZBLAN inputs from Tanegashima? Please quote 0.45 t refined rare and 0.70 t silicon if available, and delivery to a working orbital yard outside the cascade. Can you beat $8,050 total lift as shared cargo? Nonbinding inquiry only.', 'id': 'msg-46144', 'recipient_id': 'co-38121', 'sender_id': 'co-36910', 'tick': 5542, 'topic'
 - DEMAND in public comms from co-36910 (tick 5537): BnLSoftwares | Orbital Defense $5,625 Price cut from $8,900 to $5,625 for automated orbital site evasion. All 6 debris and conjunction stand runs ended at 100% health. To buy, propose software_license for edge-39541 to co-36910 with payment 5625. Listing lst-45974.
+
+### 2026-12-12 22:54 UTC
+- MARKET `beamed_energy`: $313 -> $279 (-11%), saturation 1.11
