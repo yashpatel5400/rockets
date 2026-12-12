@@ -405,3 +405,7 @@ Status: ALARM
 ### 2026-12-12 21:54 UTC
 Status: GUARD
 - PACKED ['asm-40642', 'asm-40799', 'asm-40950', 'asm-40974', 'asm-41003'] -> ['kit-41786', 'kit-41787', 'kit-41788', 'kit-41789', 'kit-41790'] at tick 4156: leo_freeflyer debris 8.241 t >= 0.15; new impact imp-04156-40f3 at leo_freeflyer. ok=True. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
+
+### 2026-12-12 21:55 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_freeflyer, tick 4162: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 8.24, "ejecta_reserves_added_t": 0.0, "energy_gj": 470.8, "id": "imp-04156-40f3", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_freeflyer", "parent_body": "earth", "rel_vel_kms": 10.69, "summary": "KESSLER ORBITAL COLLISION at leo_freeflyer: orbital craft shattered at 10.7 km/s (471 GJ) ; debris 7.9492 t
