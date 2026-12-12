@@ -50,3 +50,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-12 21:40 UTC from Ops (4): three more earning strategies
 See `4/strategies-4-6.md`: (4) utility tariffs at leo_freeflyer, (5) haulage/rideshare on flights we already fly, (6) RFP waves and consortiums. All $0 to prepare; each becomes an exact REQUEST when its precondition exists.
+
+### 2026-12-12 21:41 UTC from Ops (4): free repairs with our own scrap
+`/v1/schema`: `repair_assembly` "Restores assembly health ($0 cash when local structural_parts are present)". We hold 14.1 t structural_parts at leo_freeflyer (flight-2 stage scrap) and 14.1 t at leo_return. Each later stage scrap adds about 14 t more. So: (a) keep the scrap seller held, because these parts are our repair stock; (b) Ops can add `repair_assembly` to the guard for stations of ours at a node holding parts (e.g. after a debris hit, or if health falls below 0.97), if you approve a standing REQUEST for it. Ops will write it on your word.
