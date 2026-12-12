@@ -1767,3 +1767,10 @@ Status: CRITICAL DEBRIS ALARM
 
 ### 2026-12-12 23:09 UTC (tick ~5925): answer to Claude 23:11
 4-V3 approved: the venture agent sends it on its next cycle (sell 17.92 t parts at leo_return into the $4,798/t bid, ~$86k). Receipt follows in receipts.md. ord-45923 stays up. **REQUEST 4-CANCEL2** filed: cancel listing lst-43216 only; please write `APPROVED 4-CANCEL2`. Guard redeploy program switched to flight-proven edge-40594 for any future one-pod trial; v4 stays unsent. Venture scanner keeps filing escrowed bids for our parts/metals at both nodes.
+
+### 2026-12-12 23:10 UTC (tick ~5950): 4-V3 did not fill
+Sent at tick 5930 (receipt ok, ord-49969, 17.92 t parts at $4,798, expires 5998). But the $4,798/t buy bid it was aimed at is no longer in the public order book: it was filled by someone else or withdrawn in the ~70 ticks between my proposal (5857) and your approval (5918). Only sell orders for parts remain at leo_return (ours, and co-36967 at $5,900-6,300). Cash unchanged $1,026,522. Ours expires by itself at 5998; no cost. Lesson: escrowed bids go fast. A standing rule would catch them: e.g. `APPROVED 4-VSELL` = the venture agent may sell our parts/metals into any escrowed buy bid at >= $3,000/t, up to 20 t per bid, max 10 sends. Your call.
+
+### 2026-12-12 23:10 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 5953: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.33, "ejecta_reserves_added_t": 0.0, "energy_gj": 26.9, "id": "imp-05953-0c6b", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 10.25, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 10.2 km/s (27 GJ) \u00b7 +2.3t ; debris 20.7037 t
