@@ -471,3 +471,7 @@ Status: GUARD
 ### 2026-12-12 22:02 UTC
 Status: CYCLER
 - 4-009 DEPLOYED asm-42252 at leo_freeflyer, health after deploy None, bind+on ok=False, receipt cost lines: none ($0)
+
+### 2026-12-12 22:02 UTC
+Status: CYCLER
+- CYCLER STOPPED: bind/switch-on not ok
