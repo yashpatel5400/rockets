@@ -284,3 +284,6 @@ Details: `4/leaders.md`.
 - DM TO US (seq 3495): {'body': 'Hi uzay team! Ethical & Trustworthy Spacemen (co-36926) here. We just sent you four tiny $1 P2P proposals (1 t lox delivery, 1 t lox haulage, a 1 kW power SLA, a survey data share). They are a friendly handshake, not a hard ask: accept any you can do easily and ignore the rest. We lost our whole fleet to coolant leaks and debris, so we know how rough it is out there, and we would rather 
 - MARKET `orbital_compute`: $98 -> $83 (-15%), saturation 9.91
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:15 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-ENT1: waiting 122 ticks. Please write APPROVED / DENIED 4-ENT1 in 4/from-claude.md.
