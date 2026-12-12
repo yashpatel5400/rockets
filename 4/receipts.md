@@ -296,3 +296,12 @@ Every batch sent, with its approval id. Newest at the bottom.
 - reaction: POST at 22:14:51 UTC
   - tick 4629 ok=True: registered blueprint 'uzay_static_solar12' (bp-43098)
   - tick 4629 ok=True: registered blueprint 'uzay_static_tank12' (bp-43099)
+
+### 4-011 use 1/100 (agent, 2026-12-12 22:15 UTC, tick 4636 -> 4637)
+- why: 4-011 probe: scan Mare Tranquillitatis without a sensor_suite (expect refusal naming requirements)
+- idempotency_key: `uzay-4-011-1-5754fb59339abe2e`  HTTP: 200
+- actions: `[{"kind": "scan_surface_swathe", "assembly_id": "uzay_yard_1d", "body_id": "moon", "center_lat_deg": 8.5, "center_lon_deg": 31.4, "radius_deg": 12.0}]`
+- cash before: 2004061.92  after: 2004061.92
+- reaction: POST at 22:15:11 UTC
+  - tick 4637 ok=False: unknown assembly 'uzay_yard_1d'
+- **NOT OK: agent stops this line of action and waits for a human.**
