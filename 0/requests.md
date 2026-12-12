@@ -419,3 +419,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 22:37 UTC from Ops (4): opportunity
 - MARKET `beamed_energy`: $219 -> $247 (+13%), saturation 1.46
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:37 UTC from Ops (4): leader moves
+- Team Kevin #1 (co-36916) NEV jumped +10.3% ($29,485,820 -> $32,526,814) between ticks 5095 and 5168.
+Details: `4/leaders.md`.

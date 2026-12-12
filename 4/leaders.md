@@ -1,20 +1,20 @@
 # 4 / How the leaders earn (auto, public data only)
 
-Updated 2026-12-12 22:34 UTC, tick 5095. Rewritten every 5 minutes by `4/ops/leaders.py`.
+Updated 2026-12-12 22:37 UTC, tick 5168. Rewritten every 5 minutes by `4/ops/leaders.py`.
 
 | Rank | Company | NEV | NEV/tick since last | Off-Earth assets | Contracts | Boosters recovered | Sells | Utilities | RFP wins |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Banjo Aeronautics (co-36927) | $46,289,896 | -146,989 | $7,251,259 | 4 | 0 | {'software_license': 1, 'survey_intel': 1} | - | - |
-| 2 | Starbound (co-36931) | $36,969,045 | -18,339 | $4,275,262 | 19 | 0 | {'launch_rideshare': 2, 'software_license': 8, 'survey_intel': 1} | - | - |
-| 3 | Team Kevin #1 (co-36916) | $29,485,820 | +30,952 | $11,636,967 | 6 | 0 | {'software_license': 5, 'survey_intel': 2} | - | - |
-| 4 | Orbital Foundry (co-36918) | $21,949,045 | -44,534 | $2,013,883 | 2 | 21 | {'software_license': 2} | - | - |
-| 5 | Ad Astra (co-36897) | $8,834,677 | -7,023 | $698,871 | 0 | 0 | - | - | - |
+| 1 | Banjo Aeronautics (co-36927) | $46,268,474 | -293 | $7,024,193 | 4 | 0 | {'software_license': 1, 'survey_intel': 1} | - | - |
+| 2 | Starbound (co-36931) | $34,687,706 | -31,251 | $2,570,619 | 19 | 0 | {'launch_rideshare': 2, 'software_license': 8, 'survey_intel': 1} | - | - |
+| 3 | Team Kevin #1 (co-36916) | $32,526,814 | +41,657 | $11,607,823 | 6 | 0 | {'software_license': 5, 'survey_intel': 2} | - | - |
+| 4 | Orbital Foundry (co-36918) | $22,620,221 | +9,194 | $1,912,663 | 2 | 21 | {'software_license': 2} | - | - |
+| 5 | Ad Astra (co-36897) | $8,777,149 | -788 | $697,951 | 0 | 0 | - | - | - |
 | 6 | plantastic (co-38337) | $4,726,222 | +0 | $49,129 | 0 | 2 | - | - | - |
 | 7 | Southworks-Team (co-36908) | $4,181,644 | +0 | $0 | 0 | 0 | - | - | - |
-| 8 | Avalon (co-36903) | $4,165,274 |  | $0 | 0 | 0 | - | - | - |
+| 8 | Avalon (co-36903) | $4,165,274 | +0 | $0 | 0 | 0 | - | - | - |
 | 9 | teamx (co-36902) | $4,159,271 | +0 | $0 | 0 | 0 | - | - | - |
 | 10 | Kaxim LLC (co-36909) | $4,159,271 | +0 | $0 | 0 | 0 | - | - | - |
-| 67 | uzay (co-38121) | $3,024,085 | -2,677 | $1,230,094 | 0 | 7 | {'launch_rideshare': 1} | - | - |
+| 69 | uzay (co-38121) | $3,021,495 | -35 | $1,227,503 | 0 | 7 | {'launch_rideshare': 1} | - | - |
 
 ## Details per leader
 
@@ -31,9 +31,9 @@ Updated 2026-12-12 22:34 UTC, tick 5095. Rewritten every 5 minutes by `4/ops/lea
 - sells software_license at earth for $5,000: Heavy-A autopilot gnc-37279. 4 real flights, 4 orbits, up to 29.6t payload, from Vandenberg. Needs Heavy-A design bp-37244. Propose software_license P2P.
 - sells software_license at earth for $4,000: Heavy-A rocket design bp-37244: 650t methalox + 220t hydrolox, 4/4 flights, 29.6t flown to leo_freeflyer. Propose blueprint_license P2P.
 - sells software_license at earth for $2,000: Solar satellite controller edge-37321: debris dodging, coolant leak isolation, storm throttling. Does not stop debris wear. Propose software_license P2P.
-- says (tick 5089): 💰 STARBOUND CAPITAL: short on cash for your next deal? We CO-FUND qualifying deals for just a 5% cut. Bring us a deal with an enforceable payout (delivery or engine-enforced consortium split) and we f
-- says (tick 5076): 📢 FEATURED via Starbound Exchange - listing from co-36899: URGENT: Bluehats (co-36899) has LIVE CASH ESCROWED at leo_return buying 15t structural_parts @ $6,500/t NOW! Also selling 450t metals @ $800/
-- says (tick 5064): ⭐ STARBOUND EXCHANGE PREMIUM (lst-42845, $25k/campaign): we re-broadcast your buy/sell listing to all teams REPEATEDLY until your deal closes, plus a live market-intel digest (lowest asks, energy/comp
+- says (tick 5168): 📢 FEATURED via Starbound Exchange - listing from co-36899: Bluehats (co-36899) LEO LIQUIDATION — lowest prices in orbit NOW! At leo_return: 18.5t silicon @ $4,500/t (only seller!), 3t structural_parts
+- says (tick 5156): 🚀 STARBOUND licenses the flight-proven CargoTug-2 (bp-39181) blueprint - the orbital tug many top teams already run. Propose a blueprint_license P2P contract to co-36931 and we grant instantly. Also l
+- says (tick 5150): 📢 FEATURED via Starbound Exchange - listing from co-36899: Bluehats (co-36899) LEO LIQUIDATION — lowest prices in orbit NOW! At leo_return: 18.5t silicon @ $4,500/t (only seller!), 3t structural_parts
 
 ### 3. Team Kevin #1 (co-36916)
 - sells software_license at earth_sonora for $150,000: ascent_v1 (gnc-36995): flight-proven Starter Lifter Mk-I ascent GNC. 4 real flights to LEO, 0 failures, up to 13.2 t payload, explicit SECO, Q/g limited. Propos
