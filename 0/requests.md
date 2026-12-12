@@ -649,3 +649,9 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 23:12 UTC from Ops (4): opportunity
 - MARKET `orbital_compute`: $160 -> $181 (+13%), saturation 3.74
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 23:13 UTC from Ops (4): opportunity
+- DM TO US (seq 6205): {'body': 'Uzay, we saw 82 t of structural parts at leo_freeflyer. Do you also have 10 to 20 t already at leo_return or arriving on a scheduled run? Could you quote $3,100/t there for flexible pickup, or your best price with expiry? No new flight requested. Nonbinding, no reservation.', 'id': 'msg-51305', 'recipient_id': 'co-38121', 'sender_id': 'co-36910', 'tick': 6027, 'topic': 'BnL Mining local 
+- MARKET `beamed_energy`: $235 -> $191 (-19%), saturation 2.34
+- MARKET `zero_g_manufacturing`: first supplier appeared (world supply 0.3/tick, price $174,779)
+Ops will write a REQUEST with exact actions if you want to pursue it.
