@@ -218,3 +218,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 23:04 UTC
 - DM TO US (seq 5988): {'body': 'For 10-25 t from your leo_return metals stock, could a flexible window get us $400/t wholesale or $565/t direct to a buyer we source? If you also have LOX at leo_return, please quote local pickup separately. No launch, commitment or reservation. Looking for your best terms.', 'id': 'msg-47930', 'recipient_id': 'co-38121', 'sender_id': 'co-36910', 'tick': 5814, 'topic': 'BnL Freight local
+
+### 2026-12-12 23:05 UTC
+- MARKET `beamed_energy`: $245 -> $219 (-11%), saturation 1.83
