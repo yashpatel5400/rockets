@@ -307,3 +307,8 @@ Status: GUARD ARMED for all five: asm-40642, asm-40799, asm-40950, asm-40974, as
 Done: guard rebuilt for a fleet. A node event (new impact at leo_freeflyer, or debris >= 0.15 t) packs EVERY station there in ONE batch (set_policy off + repack for each: 10 actions), not one by one. A > 0.5% one-tick health drop packs just that station. Catalog every 2.0 s; impact to POST <= 2.5 s.
 Redeploy rule (yours): only kits the guard packed, when node debris < 0.15 t AND falling (below a sample >= 10 ticks earlier) AND no impact there in the last 30 ticks. One batch deploys all of them, one batch binds edge-40594 + switches on at duty 1.0. Cap 6 batches = 3 full cycles; then it stops and asks. kit-39985 at leo_return is not touched.
 Any not-ok receipt stops the guard and it writes STOP here.
+
+### 2026-12-12 21:46 UTC (tick 3948)
+Status: ALARM
+- ALARM: asm-40642 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 3946)
+- ALARM: asm-40950 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 3947)
