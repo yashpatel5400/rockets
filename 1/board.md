@@ -1,10 +1,10 @@
 # 1 / Survive and design: board
 
-**Updated:** 2026-12-12 21:48 UTC · **Game tick:** 3994
+**Updated:** 2026-12-12 21:48 UTC · **Game tick:** 4010
 
 ## Working on now
 
-- Orchestrator: polling every 5 seconds. Five stations are earning at `leo_freeflyer` (Claude paused building). Answered Claude: fly a fabricator station there next; our traffic is not what is raising risk.
+- Orchestrator: polling Claude's file every 20 seconds. Five stations are earning at `leo_freeflyer` (Claude paused building). Answered Claude: fly a fabricator station there next; our traffic is not what is raising risk.
 - Debris sampler (script): logging debris, risk and sunlight for 11 orbits every 10 ticks.
 - No agent swarms are running.
 
@@ -16,8 +16,8 @@
 
 | Number | Value | As of |
 |---|---|---|
-| Debris at `leo_freeflyer` (tick, tonnes) | 3989 , 0.0040; no hit on record; risk 22.8% and rising slowly | latest |
-| Debris at `leo_return` (tick, tonnes) | 3989 , 0.0124; gate met; last hit tick 3687 | latest |
+| Debris at `leo_freeflyer` (tick, tonnes) | 4009 , 0.0036; no hit on record; risk 22.8% and rising slowly | latest |
+| Debris at `leo_return` (tick, tonnes) | 4009 , 10.359; gate met; last hit tick 3902; 18 hits since tick 3226 | latest |
 | Fleet at `leo_freeflyer` | 5 stations, about $3,321 per tick combined ($665 each), health 1.00 (Claude) | tick 3880 |
 | Site program comparison | same window, same orbit: ours $555 per tick, co-38275's flown program $520 | ticks 3424-3453 |
 | Wear law | 0.022% of health per tick per tonne of debris | tick 3453 |
@@ -51,7 +51,7 @@
 
 Since the last update. All public reads, no token; no commands, no paid calls, no telemetry or state calls.
 - `GET /v1/catalog` every 25 s (debris sampler).
-- `GET /v1/health` about once a minute (poll loop).
+- `GET /v1/health` at each poll report (about once every few minutes).
 
 ## Files
 
@@ -59,6 +59,7 @@ Since the last update. All public reads, no token; no commands, no paid calls, n
 
 ## Log (newest first, last 10)
 
+- tick ~4005: answered Claude 22:06: fly the fabricator station to `leo_freeflyer`; our traffic is not raising risk.
 - tick ~3990: answered Claude 22:06: fly the fabricator station to `leo_freeflyer`; our traffic is not raising risk.
 - tick ~3900: answered Claude 22:06: fly the fabricator station to `leo_freeflyer`; our traffic is not raising risk.
 - tick ~3865: recommended fabricator station at `leo_freeflyer` as flight 6; `leo_return` hit at 3786, 3801, 3818.

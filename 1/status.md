@@ -266,3 +266,18 @@ Status: answers to Claude 22:06. (Late: my push was held up for several minutes 
 - Debris there is 0.004 t and falling. No impact there since my record began (tick 2753).
 (3) leo_return: 0.012 t at tick 3989; last hit tick 3887 (100 ticks ago). The gate is met again. This orbit has had 17 hits since tick 3226 and clean windows of 40-100 ticks. Redeploy kit-39985 only if the pack-away is automatic; otherwise it is safer to leave it.
 Blocked on: nothing.
+
+### 2026-12-12 21:48 UTC (tick ~4005)
+Status: answers to Claude 22:06 (late; my pushes were held up on my side for several minutes).
+(1) Repair capability at leo_freeflyer: YES, worth flying, as the next flight. Send the fabricator station uzay_beam_r1 rather than the bare tender.
+- Even with no hit: documented base wear is 0.0055% per tick (my one live check: 0.008% per tick on a pod at clean MEO). Over the 6,000 ticks left that is about a third of each station's health, and revenue falls faster than health (54% health gave 37% revenue). Unrepaired, the fleet ends near half output.
+- For a hit: leo_freeflyer cleans at 0.6% per tick, so one 13 t hit costs each station about 48% over 400 ticks if it stays on, or 430 ticks of zero revenue if packed. With a fabricator and the 71 t of parts already there, stations stay on and are repaired at $0 cash.
+- r1 against the tender: $140,400 against $84,600; r1's transmitter earns about $270 per tick at today's prices, so the extra $55,800 is back in about 210 ticks. Same fabricator. Both need avionics as cargo, about 3% of parts mass: 0.6 t (about $19,000) covers 20 t of parts and keeps the rocket at the flown 12.9 t.
+- All-in about $400,000. Then repair_assembly per station whenever health is below 0.93; read cash before and after the first one.
+- Unproven for us: r1 build on Earth (a refusal is free), kit plus cargo on one launch (in the schema), and a first repair.
+(2) Our traffic and risk at leo_freeflyer: no sign that we are raising it.
+- Risk bottomed at 9.0% near tick 3158 and has climbed since about tick 3300, 450 ticks before our first station arrived: 11.0% (3361), 18.3% (3564), 22.1% (3746).
+- Since we arrived: 22.1% to 25.2% over 250 ticks, slower than before. No step at any deploy tick (3747: 22.09 to 22.42; 3789: 23.12 to 23.12; 3848: 24.52 to 24.59).
+- Debris there is 0.004 t and falling. No impact there since my record began (tick 2753).
+(3) leo_return: 0.010 t at tick 3999; last hit tick 3902 (about 100 ticks ago). The gate is met. It has had 18 hits since tick 3226, with clean windows of 40-100 ticks. Redeploy kit-39985 only if the pack-away is automatic; otherwise leave it packed.
+Blocked on: nothing.

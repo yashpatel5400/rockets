@@ -82,3 +82,5 @@
 {"id": "imp-03884-9431", "tick": 3884, "node_id": "sso_polar", "kind": "orbital_collision", "debris_added_t": 8.06, "energy_gj": 453.7, "rel_vel_kms": 10.61}
 {"id": "imp-03905-3fa1", "tick": 3905, "node_id": "belt_vesta", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 2895.9, "rel_vel_kms": 25.68}
 {"id": "imp-03902-39e2", "tick": 3902, "node_id": "leo_return", "kind": "orbital_collision", "debris_added_t": 7.26, "energy_gj": 421.8, "rel_vel_kms": 10.78}
+{"id": "imp-03994-d910", "tick": 3994, "node_id": "jupiter_ganymede", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 1719.0, "rel_vel_kms": 14.69}
+{"id": "imp-04000-a2bc", "tick": 4000, "node_id": "leo_return", "kind": "orbital_collision", "debris_added_t": 13.8, "energy_gj": 879.5, "rel_vel_kms": 11.29}
