@@ -235,3 +235,12 @@ Every batch sent, with its approval id. Newest at the bottom.
 - cash before: 2159464.58  after: 2159136.92
 - reaction: POST at 22:07:03 UTC
   - tick 4449 ok=True: bought 0.01t avionics at earth_tanegashima for $328 ($32766/t)
+
+### RISK-3-001 use 1/60 (agent, 2026-12-12 22:07 UTC, tick 4450 -> 4451)
+- why: RISK 3-001 batch A: orbital hub spot probe (<= $60)
+- idempotency_key: `uzay-RISK-3-001-1-f0df2992e68e9705`  HTTP: 200
+- actions: `[{"kind": "spot_trade", "node_id": "leo_return", "commodity": "refined_rare", "delta_tonnes": 0.01}]`
+- cash before: 2159136.92  after: 2159125.91
+- reaction: POST at 22:07:08 UTC
+  - tick 4451 ok=False: NPC spot market operates strictly on Earth surface spaceports — at off-Earth node 'leo_return', trade peer-to-peer via post_market_order, buy_depot_fuel, or propose_p2p_contract!
+- **NOT OK: agent stops this line of action and waits for a human.**
