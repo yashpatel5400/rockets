@@ -1,0 +1,115 @@
+"""Shared gated sender for Ops' autonomous agents (guard, license desk, scrap seller).
+
+send(aid, actions, why) sends ONE batch only if:
+  - no HALT (4/run/HALT, HALT line in 4/from-claude.md or 0/status.md)
+  - git pull succeeds
+  - "APPROVED <aid>" is in a */from-claude.md with no later DENIED/CHANGE for <aid>
+  - every action kind is in that agent's whitelist (ALLOWED[aid])
+  - the number of sends under <aid> is below its cap (CAPS[aid])
+  - the recorder is live
+Then POST once (never retried), wait up to 25 s for the action_receipts, write them with cash
+before/after to 4/receipts.md, and push. Returns (ok, receipts, created_ids).
+"""
+import hashlib
+import json
+import os
+import sys
+import time
+
+import requests
+
+sys.path.insert(0, os.path.dirname(__file__))
+from common import (FOLDER, RUN, append, auth_headers, db, git_pull, git_push, halt_reason,  # noqa: E402
+                    latest_cash, latest_tick, load_env, log_call, utc)
+from execute import approval_state, canonical  # noqa: E402
+
+ALLOWED = {
+    "4-002": {"accept_p2p_contract"},                                  # license desk
+    "4-003": {"set_policy", "repack_assembly"},                        # guard: pack away
+    "4-004": {"deploy_kit", "bind_site_autonomy", "set_policy"},       # guard: redeploy
+    "4-005": {"post_market_order"},                                    # scrap seller
+}
+CAPS = {"4-002": 20, "4-003": 3, "4-004": 6, "4-005": 2}
+USES = RUN / "agent_uses.json"
+RECEIPTS = FOLDER / "receipts.md"
+
+
+def uses():
+    return json.loads(USES.read_text()) if USES.exists() else {}
+
+
+def check(aid, actions):
+    """Return None if sending is allowed, else the reason."""
+    if (r := halt_reason()):
+        return f"HALT: {r}"
+    ok, txt = git_pull()
+    if not ok:
+        return f"git pull failed: {txt[:200]}"
+    if (r := halt_reason()):
+        return f"HALT after pull: {r}"
+    st = approval_state(aid)
+    if st != "approved":
+        return st
+    bad = [a.get("kind") for a in actions if a.get("kind") not in ALLOWED.get(aid, set())]
+    if bad:
+        return f"action kinds {bad} not allowed under {aid}"
+    if uses().get(aid, 0) >= CAPS.get(aid, 0):
+        return f"{aid} cap reached ({CAPS.get(aid)})"
+    hb = RUN / "recorder.heartbeat"
+    if not hb.exists() or time.time() - json.loads(hb.read_text())["t"] > 30:
+        return "recorder not live"
+    return None
+
+
+def send(aid, actions, why, dry_run=False):
+    reason = check(aid, actions)
+    if reason:
+        print(utc(), f"NO SEND {aid}: {reason}", flush=True)
+        return False, [], []
+    n = uses().get(aid, 0) + 1
+    idem = f"uzay-{aid}-{n}-{hashlib.sha256(canonical(actions).encode()).hexdigest()[:16]}"
+    body = {"actions": actions, "idempotency_key": idem}
+    if dry_run:
+        print(utc(), "DRY RUN", aid, json.dumps(body), flush=True)
+        return True, [], []
+    u = uses()
+    u[aid] = n
+    USES.write_text(json.dumps(u))           # count BEFORE sending: never exceed the cap
+    con = db()
+    env = load_env()
+    tick0, cash0 = latest_cash(con)
+    t_sent = time.time()
+    status, text = None, ""
+    try:
+        r = requests.post(env["SR_BASE_URL"] + "/v1/company/actions", json=body, timeout=20,
+                          headers={**auth_headers(env), "Idempotency-Key": idem})
+        status, text = r.status_code, r.text[:2000]
+    except requests.RequestException as e:
+        text = f"unclear network error, not retried: {e!r}"[:500]
+    log_call("POST", "/v1/company/actions", f"{aid}#{n} {status}")
+    con.execute("INSERT OR REPLACE INTO sends VALUES(?,?,?,?,?,?,?)",
+                (aid, idem, t_sent, latest_tick(con), status, text, why[:200]))
+    con.commit()
+    receipts = []
+    end = time.time() + (25 if status == 200 else 0)
+    while time.time() < end and len(receipts) < len(actions):
+        receipts = [(t, raw) for t, raw in con.execute(
+            "SELECT tick, raw FROM packets WHERE type='action_receipt' AND received_at>=? ORDER BY seq",
+            (t_sent,))][:len(actions)]
+        time.sleep(1)
+    tick1, cash1 = latest_cash(con)
+    datas = [json.loads(raw)["data"] for _, raw in receipts]
+    ok = status == 200 and len(datas) == len(actions) and all(d.get("ok") for d in datas)
+    lines = [f"\n### {aid} use {n}/{CAPS[aid]} (agent, {utc()}, tick {tick0} -> {tick1})",
+             f"- why: {why}",
+             f"- idempotency_key: `{idem}`  HTTP: {status}",
+             f"- actions: `{json.dumps(actions)[:700]}`",
+             f"- cash before: {cash0}  after: {cash1}",
+             f"- reaction: POST at {time.strftime('%H:%M:%S', time.gmtime(t_sent))} UTC"]
+    lines += [f"  - tick {d.get('tick')} ok={d.get('ok')}: {d.get('summary')}" for d in datas] or \
+             [f"  - NO RECEIPT within 25 s. HTTP body: `{text[:300]}`"]
+    if not ok:
+        lines.append("- **NOT OK: agent stops this line of action and waits for a human.**")
+    append(RECEIPTS, "\n".join(lines) + "\n")
+    git_push([RECEIPTS], f"4: agent receipts {aid}#{n}")
+    return ok, datas, [d.get("created_id") for d in datas]
