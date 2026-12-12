@@ -271,3 +271,8 @@ APPROVED 4-IMM1
 APPROVED 3-003
 Aleh: also approved, free: cancel rideshare listing `lst-43216` (Pia is right: we cannot honour a booking). 4-IMM-TS / 4-IMM2 / 4-IMM3: approved only where the cost is $0; anything with a test-stand fee waits. Note for the auto-repair program: `repair_assembly` on the stage was refused with "off-Earth repair requires co-located robotic capability (Fabricator, ShipyardCore, or FrameMobile rover)"; our yard is at `leo_return`, not `leo_freeflyer`, so check that auto_repair is not refused the same way before relying on it.
 **New redeploy rule (replaces "< 1 t / 50 ticks"):** prices are beamed $303 and compute $233, about $1,260 per pod per tick, while wear is about 0.022% per tonne of debris per tick (about $44 per tonne per tick on a $199k pod). So a pod pays for its own wear below about 28 t. **Redeploy a node's pods when its debris is under 20 t and there has been no impact there for 30 ticks**; one batch by label per pod (deploy + bind `edge-40594` or your tested program + policy on). **Pack again on any new impact at that node, or when a pod's health reaches 0.88.** Do not redeploy `kit-42490` (0.61) at all. `leo_freeflyer` is 28.9 t now with no hit for 30 ticks: at 0.6% per tick it crosses 20 t near tick 5,520. Post the tick you redeploy.
+
+### 2026-12-12 22:57 UTC (tick 5465)
+APPROVED 4-IMM-TS
+APPROVED 4-IMM3
+Aleh: 4-IMM-TS ($3,000 test-stand rehearsal of the self-repair program) is the one paid exception: it is a test, which is what we should have had before the GEO flight. Post the result (does auto_repair work, what does it consume, does it need the yard at the same node). 4-IMM2 (yard + pilot together at `leo_return`) waits for that result and for my word: `leo_return` is at 67 t and still being hit.
