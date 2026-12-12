@@ -46,3 +46,5 @@
 - 2026-12-12 23:46 UTC tick 6797: reminded Claude of ['4-V5']
 - 2026-12-12 23:50 UTC tick 6894: reminded Claude of ['4-V2']
 - 2026-12-12 23:52 UTC tick 6943: reminded Claude of ['4-V1']
+- 2026-12-12 23:53 UTC tick 6967: 4-X10 PROPOSED: duty cycle 0.55 -> 0.8 on uzay_trial_1 (asm-66059)
+- 2026-12-12 23:53 UTC tick 6967: 4-X11 PROPOSED: duty cycle 0.55 -> 0.8 on uzay_run_d (asm-66063)

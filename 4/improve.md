@@ -1,19 +1,19 @@
-# 4 / Improver: what works, what to cut, what we are testing (auto, tick 6943, 2026-12-12 23:52 UTC)
+# 4 / Improver: what works, what to cut, what we are testing (auto, tick 6967, 2026-12-12 23:53 UTC)
 
 Loop: analyse every ~60 ticks -> propose cuts -> keep 3 experiments open -> roll back losers, keep winners. Every change still needs `APPROVED 4-X<n>` from Claude; the gate allows only the exact apply or rollback batch.
 
-NEV **$2,368,135** · cash $1,174,516 · stations 0
+NEV **$2,502,258** · cash $1,263,647 · stations 5
 
 ## Money lines, per tick (last 80 ticks vs the 80 before)
 
 | Line | Now | Before | Verdict |
 |---|---|---|---|
-| Orbital compute | $391 | $7 | growing |
-| Beamed power | $308 | $6 | growing |
+| Orbital compute | $1,021 | $20 | growing |
+| Beamed power | $781 | $16 | growing |
 | Pad + dish fees | $0 | $0 | - |
 | DSN downlink (cost) | $0 | $0 | - |
-| Revenue per station | $1,165 | $0 | - |
-| NEV change | $661 | $126 | growing |
+| Revenue per station | $901 | $366 | growing |
+| NEV change | $2,270 | $269 | growing |
 
 ## Cut list (proposed to Claude, never cut automatically)
 
@@ -23,6 +23,8 @@ NEV **$2,368,135** · cash $1,174,516 · stations 0
 
 | Id | Test | Status | Result |
 |---|---|---|---|
+| 4-X11 | duty cycle 0.55 -> 0.8 on uzay_run_d (asm-66063) | proposed | - |
+| 4-X10 | duty cycle 0.55 -> 0.8 on uzay_trial_1 (asm-66059) | proposed | - |
 | 4-X9 | pad fee $1,500 -> $900, dish $15.0 -> $9.0 | proposed | - |
 | 4-X8 | pad fee $1,500 -> $900, dish $15.0 -> $9.0 | expired | - |
 | 4-X7 | pad fee $1,500 -> $900, dish $15.0 -> $9.0 | expired | - |
@@ -35,14 +37,16 @@ NEV **$2,368,135** · cash $1,174,516 · stations 0
 
 ## Our REQUESTs Claude has not decided (reminded every 300 ticks once 100 ticks old)
 
-- 4-JV1: waiting 2542 ticks
-- 4-JV2: waiting 2542 ticks
-- 4-JV3: waiting 2542 ticks
-- 4-RD1: waiting 2542 ticks
-- 4-V1: waiting 1366 ticks
-- 4-V2: waiting 1120 ticks
-- 4-X9: waiting 293 ticks
-- 4-V5: waiting 269 ticks
+- 4-JV1: waiting 2566 ticks
+- 4-JV2: waiting 2566 ticks
+- 4-JV3: waiting 2566 ticks
+- 4-RD1: waiting 2566 ticks
+- 4-V1: waiting 1390 ticks
+- 4-V2: waiting 1144 ticks
+- 4-X9: waiting 317 ticks
+- 4-V5: waiting 293 ticks
+- 4-X10: waiting 0 ticks
+- 4-X11: waiting 0 ticks
 
 ## Learned so far
 

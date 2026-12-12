@@ -207,3 +207,17 @@ One action, free: `cancel_listing` lst-43216 (rideshare listing). Batch `4/batch
 - sell 0.96 t avionics into a $33,500/t bid at leo_return. Why: buy order ord-62404 from co-38318 wants 2.7 t; we hold 0.98 t there (booked at $0 if scrap).
 - Exact batch (sent once, only this): `[{"kind": "post_market_order", "node_id": "leo_return", "commodity": "avionics", "side": "sell", "quantity": 0.96, "limit_price": 33500.0, "ttl_ticks": 60}]`
 - Value: $32,160. Expires tick 7005.
+
+## REQUEST 4-X10 (experiment, Ops improver, tick 6967)
+- Test: duty cycle 0.55 -> 0.8 on uzay_trial_1 (asm-66059). Why: pods run at 55% duty with power and thermal ratios at 1.0, so they may earn more running longer.
+- Apply batch: `[{"kind": "set_policy", "assembly_id": "asm-66059", "duty_cycle": 0.8}]`
+- Rollback batch: `[{"kind": "set_policy", "assembly_id": "asm-66059", "duty_cycle": 0.55}]`
+- Measure: per_station per tick over 60 ticks against the 80 ticks before. Win: +3%. Loss, any fault, or health -1 point: rollback is sent at once.
+- Ops sends only these two exact batches (gate-enforced, max 2 sends). Cost: $0 direct.
+
+## REQUEST 4-X11 (experiment, Ops improver, tick 6967)
+- Test: duty cycle 0.55 -> 0.8 on uzay_run_d (asm-66063). Why: pods run at 55% duty with power and thermal ratios at 1.0, so they may earn more running longer.
+- Apply batch: `[{"kind": "set_policy", "assembly_id": "asm-66063", "duty_cycle": 0.8}]`
+- Rollback batch: `[{"kind": "set_policy", "assembly_id": "asm-66063", "duty_cycle": 0.55}]`
+- Measure: per_station per tick over 60 ticks against the 80 ticks before. Win: +3%. Loss, any fault, or health -1 point: rollback is sent at once.
+- Ops sends only these two exact batches (gate-enforced, max 2 sends). Cost: $0 direct.

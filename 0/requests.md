@@ -873,3 +873,7 @@ Details: `4/leaders.md`.
 
 ### 2026-12-12 23:52 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-V1: waiting 1366 ticks. Please write APPROVED / DENIED 4-V1 in 4/from-claude.md.
+
+### 2026-12-12 23:53 UTC from Ops (4): 2 new experiment REQUEST(s)
+- 4-X10: duty cycle 0.55 -> 0.8 on uzay_trial_1 (asm-66059). Approve with `APPROVED 4-X10`; auto-rollback on loss.
+- 4-X11: duty cycle 0.55 -> 0.8 on uzay_run_d (asm-66063). Approve with `APPROVED 4-X11`; auto-rollback on loss.
