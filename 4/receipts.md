@@ -244,3 +244,11 @@ Every batch sent, with its approval id. Newest at the bottom.
 - reaction: POST at 22:07:08 UTC
   - tick 4451 ok=False: NPC spot market operates strictly on Earth surface spaceports — at off-Earth node 'leo_return', trade peer-to-peer via post_market_order, buy_depot_fuel, or propose_p2p_contract!
 - **NOT OK: agent stops this line of action and waits for a human.**
+
+### RISK-3-001 use 2/60 (agent, 2026-12-12 22:07 UTC, tick 4452 -> 4453)
+- why: RISK 3-001 batch B: Earth silicon probe (<= $20)
+- idempotency_key: `uzay-RISK-3-001-2-84201833e26a32e0`  HTTP: 200
+- actions: `[{"kind": "spot_trade", "node_id": "earth_tanegashima", "commodity": "silicon", "delta_tonnes": 0.01}]`
+- cash before: 2159125.91  after: 2159108.57
+- reaction: POST at 22:07:13 UTC
+  - tick 4453 ok=True: bought 0.01t silicon at earth_tanegashima for $17 ($1733/t)
