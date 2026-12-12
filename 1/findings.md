@@ -1,6 +1,6 @@
 # 1 / Findings: what removes health in orbit
 
-Version 2, tick ~2850 (adds live MEO evidence). Rows are marked **measured** (seen in live data), **documented** (stated by the game), **stand** (seen only on the autonomy test stand), or **unconfirmed**.
+Version 3, tick ~2865 (MEO rate measured). Rows are marked **measured** (seen in live data), **documented** (stated by the game), **stand** (seen only on the autonomy test stand), or **unconfirmed**.
 
 ## The answer to the top question
 
@@ -36,7 +36,7 @@ It is not the same thing as conjunction passes. Site autonomy handles passes ("e
 
 4. **Pod at `meo_ring`** (co-38275's `uav_kit_9`, ticks 2749-2796, debris 0.29 t): health 1.00 throughout, bus 319 K. The rocket that carried it: 0.98 throughout. So a tonne of debris at MEO does at least 20 times less damage than a tonne at 400 km. The game appears to scale by the size of the orbit shell.
 
-**Fit for the 400 km orbits: health lost per tick = min(about 1%, 1.35% x debris tonnes), and nothing measurable below about 0.03 t. At MEO: under 0.02% per tick at 0.29 t.**
+**Fit for the 400 km orbits: health lost per tick = min(about 1%, 1.35% x debris tonnes), and nothing measurable below about 0.03 t. At MEO: about 0.008% per tick at 0.27-0.29 t (update, tick 2863: the pod's displayed health stepped from 1.00 to 0.99 at tick 2813, 64 ticks after deploy, and has not stepped again in the 50 ticks since). That is the documented base wear (0.0055%) plus at most 0.003%. At that rate a MEO station deployed now would still hold about 45% health at match end.**
 
 ## Every mechanism
 
