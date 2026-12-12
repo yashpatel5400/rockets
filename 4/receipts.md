@@ -209,3 +209,12 @@ Every batch sent, with its approval id. Newest at the bottom.
 - reaction: POST at 22:04:33 UTC
   - tick 4389 ok=True: updated policy on asm-42475
   - tick 4389 ok=True: repacked 'uzay_pod_2' (asm-42475) into kit kit-42490 (12.9t) at leo_freeflyer
+
+### RISK-1-1 use 1/60 (agent, 2026-12-12 22:06 UTC, tick 4438 -> 4440)
+- why: RISK 1-1 step 1 (=1-034): register yard + solar8 blueprints, free
+- idempotency_key: `uzay-RISK-1-1-1-d21e002caf3396be`  HTTP: 200
+- actions: `[{"kind": "register_blueprint", "name": "uzay_yard_v1", "frame": "frame_orbital", "modules": ["shipyard_core", "solar_array", "radiator"]}, {"kind": "register_blueprint", "name": "uzay_solar8_v1", "frame": "frame_orbital", "modules": ["solar_array", "solar_array", "solar_array", "solar_array", "solar_array", "solar_array", "solar_array", "solar_array"]}]`
+- cash before: 2159464.58  after: 2159464.58
+- reaction: POST at 22:06:39 UTC
+  - tick 4440 ok=True: registered blueprint 'uzay_yard_v1' (bp-42588)
+  - tick 4440 ok=True: registered blueprint 'uzay_solar8_v1' (bp-42589)
