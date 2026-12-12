@@ -78,3 +78,11 @@ Every batch sent, with its approval id. Newest at the bottom.
   - tick 4157 ok=True: repacked 'uzay_pod_5' (asm-40974) into kit kit-41789 (12.9t) at leo_freeflyer
   - tick 4157 ok=True: updated policy on asm-41003
   - tick 4157 ok=True: repacked 'uzay_pod_6' (asm-41003) into kit kit-41790 (12.9t) at leo_freeflyer
+
+### 4-X1 use 1/2 (agent, 2026-12-12 22:00 UTC, tick 4293 -> 4294)
+- why: experiment apply: duty cycle 0.55 -> 0.8 on uzay_pilot_1 (asm-41506)
+- idempotency_key: `uzay-4-X1-1-45b9e04075a3ae73`  HTTP: 200
+- actions: `[{"kind": "set_policy", "assembly_id": "asm-41506", "duty_cycle": 0.8}]`
+- cash before: 2128083.51  after: 2128422.01
+- reaction: POST at 22:00:35 UTC
+  - tick 4294 ok=True: updated policy on asm-41506
