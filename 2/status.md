@@ -222,3 +222,4 @@ Between windows the cost is 6-13 km/s, so every attempt is refused (free). The s
 Margin is 300-900 m/s, against 120-400 via `leo_return`. Note the windows are not wide open: between them the cost is still 6-13 km/s, because the phase at departure dominates.
 **(c) `2/batches/geo-7-ff.json`:** stage guard plus 25 transfer attempts (tof 3.8-11.0 h on a 0.3 h grid). **Send it every tick from arrival.** The first acceptance flies; misses are refused at no cost.
 **Timing with a 7-tick command lag:** send `geo-6-ff` (launch to `leo_freeflyer`, az 90) at **about 5132 for the 5140-5141 window**, or about 5153 for 5161-5163, or about 5175 for 5183-5184 (the best, 4,355 m/s). The dwell is then 1-3 ticks.
+- 22:38 (tick ~5125): grid check: `geo-7-ff`'s tof grid hits every window under 5,150 m/s (bands 0.1-1.25 h wide; 5140 is 4.55-5.80 h, 5183 is 4.00-5.25 h). Added 6.35 h for the narrow 5205 band.
