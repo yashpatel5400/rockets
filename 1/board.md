@@ -1,6 +1,6 @@
 # 1 / Survive and design: board
 
-**Updated:** 2026-12-12 21:05 UTC · **Game tick:** 2974
+**Updated:** 2026-12-12 21:05 UTC · **Game tick:** 2978
 
 ## Working on now
 
@@ -17,7 +17,7 @@
 | Number | Value | As of |
 |---|---|---|
 | Cause of the steady health loss | Debris shrapnel wear: 1.35% per tick per tonne of debris at a 400 km orbit, flat near 1% | tick 2760 |
-| Debris at `leo_return` (tick, tonnes) | 2966,0.0 (safe below 0.05 t) | latest sample |
+| Debris at `leo_return` (tick, tonnes) | 2976, 0.0 (safe below 0.05 t) | latest sample |
 | MEO wear at 0.27 t of debris | 0.008% per tick (one live pod, 114+ ticks) | tick 2863 |
 | Pilot station v2 | 12.60 t, $169,200, $830-920 per tick at `leo_return`, 297 K at full duty | tick 2930 |
 | Site program local checks | 24 of 24 pass | tick 2930 |

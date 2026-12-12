@@ -7,3 +7,6 @@
 {"id": "imp-02937-7b56", "tick": 2937, "node_id": "meo_ring", "kind": "orbital_collision", "debris_added_t": 8.65, "energy_gj": 593.1, "rel_vel_kms": 11.71}
 {"id": "imp-02950-31af", "tick": 2950, "node_id": "meo_ring", "kind": "orbital_collision", "debris_added_t": 7.79, "energy_gj": 398.9, "rel_vel_kms": 10.12}
 {"id": "imp-02949-3282", "tick": 2949, "node_id": "meo_ring", "kind": "orbital_collision", "debris_added_t": 7.68, "energy_gj": 443.8, "rel_vel_kms": 10.75}
+{"id": "imp-02975-2f03", "tick": 2975, "node_id": "nea_kamooalewa", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 2922.4, "rel_vel_kms": 18.49}
+{"id": "imp-03024-6002", "tick": 3024, "node_id": "nea_apophis", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 1841.7, "rel_vel_kms": 17.14}
+{"id": "imp-03039-30f5", "tick": 3039, "node_id": "leo_return", "kind": "debris_strike", "debris_added_t": 1.92, "energy_gj": 20.7, "rel_vel_kms": 9.89}
