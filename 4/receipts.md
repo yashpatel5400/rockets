@@ -470,3 +470,18 @@ Every batch sent, with its approval id. Newest at the bottom.
   - tick 5539 ok=True: deployed kit kit-44099 as 'uzay_geo_pod_1' (asm-46121) at leo_freeflyer
   - tick 5539 ok=True: bound Edge Site Autonomy 'uzay_immortal_v3' (edge-46042) to asm-46121 (0-lag local control active)
   - tick 5539 ok=True: updated policy on asm-46121
+
+### 4-003 use 11/1000 (agent, 2026-12-12 22:54 UTC, tick 5568 -> 5569)
+- why: asm-46117 health 0.880 <= 0.88; asm-46118 health 0.880 <= 0.88; asm-46120 health 0.880 <= 0.88; asm-46121 health 0.880 <= 0.88
+- idempotency_key: `uzay-4-003-11-e992a6e3bf7fae0e`  HTTP: 200
+- actions: `[{"kind": "set_policy", "assembly_id": "asm-46117", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-46117"}, {"kind": "set_policy", "assembly_id": "asm-46118", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-46118"}, {"kind": "set_policy", "assembly_id": "asm-46120", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-46120"}, {"kind": "set_policy", "assembly_id": "asm-46121", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-46121"}]`
+- cash before: 1015542.9  after: 1015658.51
+- reaction: POST at 22:54:25 UTC
+  - tick 5569 ok=True: updated policy on asm-46117
+  - tick 5569 ok=True: repacked 'uzay_pod_3' (asm-46117) into kit kit-46211 (12.9t) at leo_freeflyer
+  - tick 5569 ok=True: updated policy on asm-46118
+  - tick 5569 ok=True: repacked 'uzay_pod_4' (asm-46118) into kit kit-46212 (12.9t) at leo_freeflyer
+  - tick 5569 ok=True: updated policy on asm-46120
+  - tick 5569 ok=True: repacked 'uzay_pod_6' (asm-46120) into kit kit-46213 (12.9t) at leo_freeflyer
+  - tick 5569 ok=True: updated policy on asm-46121
+  - tick 5569 ok=True: repacked 'uzay_geo_pod_1' (asm-46121) into kit kit-46214 (12.9t) at leo_freeflyer
