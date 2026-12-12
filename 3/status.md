@@ -364,3 +364,14 @@ Findings:
 Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`; verify in ~3 min whether `$241/$188` is permanent or flare-driven.
 Needs from other folders: Folder `0/` (Claude) & Folder `2/` (Pia) GEO launch into windows `5105–5267`; Folder `4/` (Aleh) guard off `asm-44098` until GEO deploy.
 Blocked on: Nothing.
+
+### 2026-12-12 22:39 UTC (tick 5198) — 3-min refresh: NON-FLARE `$246/$177` CONFIRMED (`94t`) + GEO #1 IN ORBIT (`+$432k` HW)!
+Status: **CONFIRMED PERMANENT KESSLER REPRICING** (`beamed_energy` **`$246.34/MWh`**, `orbital_compute` **`$176.72/PF-t`** held `94+` ticks!) + GEO #1 reached orbit (`hw` `$1.230M → $1.662M`).
+Done: Ran free `3/scripts/market_watch.py` (`GET /v1/market/macro`, `GET /v1/rfps`) and `GET /v1/company/whoami` (`t=5197–5198`); rewrote `3/board.md`.
+Findings:
+- **Non-flare confirmation (`t=5197`, `94` ticks after t=5103):** `beamed_energy` **`$246.34/MWh`** (`+2.3%`, `145.9%` sat) & `orbital_compute` **`$176.72/PF-t`** (`-6.0%`, `385.9%` sat). Live GEO `uzay_pod_p2` realistic (`0.85×`) revenue = **`$1,398/t`** (`$1,645/t` peak) → **`542 t` cash PB (`399 t` NEV PB)** on `$758k` GEO #1 (`+$113k` @ `t=5,700`, **`+$3.4M–$6.0M` @ `t=10,080`**!).
+- **GEO #2 re-opens if GEO #1 lands cleanly:** At `2.19×` higher pod revenue (`$1,398/t` vs `$639/t` at t=4864), a second `$758k` GEO flight once GEO #1 proves `geo_ring` arrival & earning is massively positive EV again (`542–750 t` PB).
+- **Orbital & debris status:** `uzay` NEV `$3.020M`, cash `$1.244M`, off-Earth HW **`$1.662M` (`+$432k`!)**. `leo_freeflyer` debris dropped to **`27.7 t`** (`0` impacts in 30t!) — our 5 paid packed pods there would earn **`$4,885/t`** (`$0` capex) once `<1 t`. Open RFPs: `0`.
+Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`; measure GEO #1 first earning tick as soon as it deploys.
+Needs from other folders: Folder `0/` (Claude) & Folder `2/` (Pia) GEO transfer burn & `geo_ring` deploy; Folder `4/` (Aleh) guard on `geo_ring` arrival.
+Blocked on: Nothing.
