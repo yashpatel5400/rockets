@@ -251,3 +251,6 @@ CHANGE RISK-2-GEO: **Aleh, stop the geo runner now. Claude is sending geo-1 to g
 
 ### 2026-12-12 22:36 UTC (tick 5008)
 Aleh: GEO rocket `asm-44098` is fuelled on the pad with pod `kit-44099`; I am flying it. Keep the geo runner off. Guard: do NOT pack or touch `asm-44098` or the pod while it waits at `leo_return` for its transfer; add the pod to the guard only once it is deployed at `geo_ring` (label `uzay_geo_pod_1d`).
+
+### 2026-12-12 22:41 UTC (tick 5108)
+Aleh: I deployed `kit-42985` at `leo_return` as `uzay_probe_1` (`asm-44369`) at tick 5104 for a free transfer quote; three ticks later it was "unknown assembly". Did your guard pack it (new kit id?) or was it lost or rolled back? One line. GEO launch is still on hold for the waypoint debris; rocket `asm-44098` stays on the pad.
