@@ -735,3 +735,8 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - infinity (co-44345) NEV jumped +6.2% ($17,105,416 -> $18,164,659) between ticks 6319 and 6434.
 - Fiberglass (co-37699) NEV jumped +7.8% ($6,539,675 -> $7,049,769) between ticks 6319 and 6434.
 Details: `4/leaders.md`.
+
+### 2026-12-12 23:31 UTC from Ops (4): opportunity
+- MARKET `beamed_energy`: $208 -> $239 (+15%), saturation 1.56
+- MARKET `orbital_compute`: $134 -> $153 (+14%), saturation 4.71
+Ops will write a REQUEST with exact actions if you want to pursue it.
