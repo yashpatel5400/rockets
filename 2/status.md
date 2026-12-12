@@ -161,3 +161,5 @@ File: `2/batches/flight-shipyard.json` (exact actions; placeholders only for the
 
 **3. Booster v2: no, keep v1 (`gnc-39536`).** It has 7 of 7 live landings and lands 20/20 down to 10% thrust loss. v2 only helps beyond 12% loss, which nothing shows.
 **One real risk I cannot rule out:** if the fault is a **stage-2 engine** (one of its 2 engines out), stage 2 would have half its thrust and the ascent could fail. If folder 4's stream shows the fault message, check that it is not an engine. A thermal or ullage fault does not matter for the ascent. The rocket is losing about 1% per 40 ticks on the pad (4.5 times the base wear, the documented overheat multiplier), so **fly it soon rather than later.**
+
+### 22:09 UTC: mining route, launch half written: `2/mining-route-launch.md`. The 3-stage lands about 9.5 t on the Moon (8 t mine recommended); no descent program exists yet; first tonne near tick 6,500 if nothing slips; the reentry capsule is easy in the twin.
