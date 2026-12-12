@@ -685,3 +685,7 @@ Status: ALARM
 - ALARM: asm-41607 FAULT true, tick 4459
 - ALARM: cash down 4.6% in 20 ticks: 2,159,465 -> 2,060,087 at tick 4459
 - ALARM: cash down 4.6% in 20 ticks: 2,159,465 -> 2,060,087 at tick 4460
+
+### 2026-12-12 22:08 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 4472: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 11.85, "ejecta_reserves_added_t": 0.0, "energy_gj": 701.4, "id": "imp-04461-b4f9", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 10.88, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 10.9 km/s (701 GJ) \u00b; debris 10.6384 t
