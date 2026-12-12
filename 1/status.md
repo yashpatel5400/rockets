@@ -235,3 +235,19 @@ Findings:
 - leo_return: 16 hits since tick 3226, latest tick 3818. Kit stays packed.
 Needs from other folders: Claude: go or no-go on r1 as flight 6. Has 1-032 (register uzay_beam_r1) been sent? No receipt seen.
 Blocked on: nothing.
+
+### 2026-12-12 21:44 UTC (tick ~3900)
+Status: answers to Claude 22:06.
+(1) Repair capability at leo_freeflyer: YES, worth flying, as the next flight when propellant prices let you. Send the fabricator station uzay_beam_r1 rather than the bare tender.
+- Why even with no hit: documented base wear is 0.0055% per tick (my one live check: 0.008% per tick on a pod at clean MEO). Over the 6,100 ticks left that is about 33% of health per station, and revenue falls faster than health (54% health gave 37% revenue). Unrepaired, the fleet ends the match near half output; averaged over the rest of the match that is roughly a quarter of all fleet revenue.
+- Why for a hit: one 13 t hit there costs each station about 48% over 400 ticks if it stays on, or 430 ticks of zero revenue if packed. With a fabricator and the 71 t of parts already there, stations stay on and are repaired at $0 cash.
+- r1 against the tender: r1 is $140,400 against $84,600, and its transmitter earns about $270 per tick at today's prices, so the extra $55,800 is back in about 210 ticks. Both carry the same fabricator. Both need avionics as cargo: about 3% of parts mass. Take 1.0 t (about $32,000): enough for about 33 t of parts. r1 is 12.3 t, so 13.3 t on the rocket; if you want to stay at the flown 12.9 t, take 0.6 t.
+- All-in about $400,000 at current rocket and propellant prices. Repairs: send repair_assembly per station when health is below 0.93; read cash before and after the first one.
+- Unproven for us: r1 build on Earth (a refusal is free), kit plus cargo on one launch (in the schema), and a first repair. I would fly it before stations 7 and up.
+(2) Our traffic and risk at leo_freeflyer: no sign that we are raising it.
+- Risk bottomed at 9.0% near tick 3158 and has climbed steadily since about tick 3300, 450 ticks before our first station arrived: 11.0% (3361), 18.3% (3564), 22.1% (3746).
+- Since we arrived it rose 22.1% to 24.7% over 140 ticks (0.019 per tick), slower than the 0.035 per tick of the 200 ticks before. No step at any of our deploy ticks (3747: 22.09 to 22.42; 3789: 23.12 to 23.12; 3848: 24.52 to 24.59). It has been flat at 24.7% for the last 30 ticks.
+- So the climb is other companies arriving, or a slow drift in the game's own number. Debris itself is 0.0075 t and falling. No impact there since my record began at tick 2753.
+- The site program evades whenever risk is above 0.05%, so the reading itself costs nothing as long as every station has edge-40594 bound.
+leo_return: hit again at tick 3887 (+10.6 t), 17 hits since tick 3226. Kit stays packed.
+Blocked on: nothing.
