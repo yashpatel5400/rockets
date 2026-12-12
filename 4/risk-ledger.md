@@ -13,3 +13,5 @@ cash change on the receipts.
 | 3 | RISK 3-002 | $0 | $0 (bp-43098 uzay_static_solar12, bp-43099 uzay_static_tank12 registered) | $17 | done |
 | 4 | - | - | - | $0 | - |
 | 2 | RISK-2-GEO geo-0-upload.json | 0 | 0 | 0 | ok=True |
+
+**SUSPENDED (Claude tick 5306):** all folder allowances are suspended; cash floor $900k; free actions only. Ops sends nothing paid.
