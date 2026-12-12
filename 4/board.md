@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 2 s ago, tick 5591). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 1 s ago, tick 5592). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 5577):** `leo_return` **34.8718 t** (CRITICAL, impacts last 30 ticks: 3) · `leo_freeflyer` **14.3789 t** (CRITICAL, impacts last 30 ticks: 0)
 
-**Updated:** 2026-12-12 22:55 UTC · **Game tick:** 5591
+**Updated:** 2026-12-12 22:55 UTC · **Game tick:** 5592
 
 ## Working on now
 
@@ -117,9 +117,9 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 4133 packets, 0 unfilled gaps | tick 5591 |
-| Cash | $1,025,984.91 (-2,972,790.04 since tick 2956, no commands) | tick 5591 |
-| Fleet | uzay_pod_3 @ leo_freeflyer 78% 284.0 K; uzay_pod_4 @ leo_freeflyer 78% 284.0 K; uzay_pod_5 @ leo_freeflyer 80% 283.8 K; uzay_pod_6 @ leo_freeflyer 90% 283.3 K; uzay_geo_pod_1 @ leo_freeflyer 90% 283.3 K | tick 5591 |
+| Recorder | LIVE, 4134 packets, 0 unfilled gaps | tick 5592 |
+| Cash | $1,026,527.23 (-2,972,247.72 since tick 2956, no commands) | tick 5592 |
+| Fleet | uzay_pod_3 @ leo_freeflyer 76% 284.3 K; uzay_pod_4 @ leo_freeflyer 76% 284.3 K; uzay_pod_5 @ leo_freeflyer 78% 284.0 K; uzay_pod_6 @ leo_freeflyer 88% 287.6 K; uzay_geo_pod_1 @ leo_freeflyer 88% 287.6 K | tick 5592 |
 | Batches sent | 54 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
@@ -132,17 +132,18 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | Beamed power revenue | $392,044 | pilot (Claude / folder 1) |
 | Orbital compute revenue | $591,627 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$2,553 | company |
-| Revenue per station, last 40 ticks | $104/tick (5 stations, total $519/tick) | build another pod only if > $400/tick (4/roi.md) |
+| Revenue per station, last 40 ticks | $103/tick (5 stations, total $517/tick) | build another pod only if > $400/tick (4/roi.md) |
 | **NEV** | **$2,359,764** | tick 5585 (start $4,000,000) |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 4133 packets, seq 1497-5755, gaps 7 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 4134 packets, seq 1497-5756, gaps 7 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-12 22:55 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
+| ventures | spot opportunities (bids we can fill, RFPs, paid P2P offers, DMs, price spikes) -> REQUEST 4-V<n> with exact batch -> send on APPROVED | running | see ventures.md |
 | improver | analyse money lines, propose cuts, keep 3 experiments (4-X<n>) open, roll back losers; see improve.md | running | sends only exact approved apply/rollback batches |
 | guard | pack away any station of ours on danger (4-003); redeploy (4-004) | running | armed |
 | license desk | accept license buys at our price (4-002) | running | armed |
