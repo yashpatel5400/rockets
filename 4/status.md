@@ -780,3 +780,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:12 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-41607 health fell 1.00% in one tick (0.9100 -> 0.9000) at tick 4569
+
+### 2026-12-12 22:13 UTC
+Status: WARN DEBRIS ALARM
+- WARN: leo_return debris 0.1122 t at tick 4591 (warn 0.05, critical 0.15)
