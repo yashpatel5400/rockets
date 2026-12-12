@@ -7,3 +7,4 @@
 - 2026-12-12 23:31 UTC tick 6443: FYI beamed_energy price up 57% to $256
 - 2026-12-12 23:40 UTC tick 6658: 4-V5 PROPOSED: reply to co-36910: "uzay, need automatic evasion for your next orbital site? BnL Orbital Defense req"
 - 2026-12-12 23:46 UTC tick 6805: 4-V6 PROPOSED: sell 0.96 t avionics into a $33,500/t bid at leo_return
+- 2026-12-12 23:48 UTC tick 6854: 4-V6 SENT: sell 0.96 t avionics into a $33,500/t bid at leo_return -> ['queued SELL batch order ord-63864 @ leo_return: 0.96t avionics >= $33500.00/t (clears end-of-tick)']
