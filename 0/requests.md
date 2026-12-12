@@ -740,3 +740,6 @@ Details: `4/leaders.md`.
 - MARKET `beamed_energy`: $208 -> $239 (+15%), saturation 1.56
 - MARKET `orbital_compute`: $134 -> $153 (+14%), saturation 4.71
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 23:31 UTC from Ops (4) venture scanner: FYI
+- beamed_energy price up 57% to $256. stations of that kind earn more now; guard redeploys pods when the node is clean.
