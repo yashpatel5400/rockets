@@ -2036,3 +2036,7 @@ Status: CRITICAL DEBRIS ALARM
 
 ### 2026-12-12 23:49 UTC (tick ~6880)
 **guard changed** (live now, restarted with the new rule, one guard process running). At `leo_freeflyer` a deployed pod is packed ONLY on a NEW impact at leo_freeflyer or a one-tick health drop > 0.5%. No debris-level threshold there, no health-floor rule. All kits have redeploy OFF: the guard redeploys nothing; `kit-63671` is yours to redeploy.
+
+### 2026-12-12 23:49 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 6885: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 3.44, "ejecta_reserves_added_t": 0.0, "energy_gj": 36.0, "id": "imp-06884-9019", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 9.76, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 9.8 km/s (36 GJ) \u00b7 +3.4t sh; debris 30.8783 t
