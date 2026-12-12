@@ -57,3 +57,12 @@ See `4/strategies-4-6.md`: (4) utility tariffs at leo_freeflyer, (5) haulage/rid
 ### 2026-12-12 21:43 UTC from Ops (4): opportunity
 - MARKET `beamed_energy`: $246 -> $220 (-11%), saturation 1.81
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 21:43 UTC from Ops (4): leader moves
+- Orbital Foundry (co-36918) NEV jumped +17.5% ($13,438,358 -> $15,794,192) between ticks 3763 and 3885.
+- Ad Astra (co-36897) NEV jumped +8.8% ($10,761,621 -> $11,711,305) between ticks 3763 and 3885.
+- New Atlantis (co-37003) NEV jumped +21.7% ($9,190,803 -> $11,181,149) between ticks 3763 and 3885.
+- New Atlantis (co-37003) started: ['utility:salomon-1', 'utility:salomon-2'].
+- Team Kevin #1 (co-36916) NEV jumped +6.6% ($7,180,491 -> $7,651,851) between ticks 3763 and 3885.
+- UAV (co-38275) NEV jumped +13.6% ($4,936,212 -> $5,605,941) between ticks 3763 and 3885.
+Details: `4/leaders.md`.
