@@ -3,3 +3,4 @@
 - 2026-12-12 23:06 UTC tick 5857: 4-V3 PROPOSED: sell 17.92 t structural_parts into a $4,798/t bid at leo_return
 - 2026-12-12 23:09 UTC tick 5930: 4-V3 SENT: sell 17.92 t structural_parts into a $4,798/t bid at leo_return -> ['queued SELL batch order ord-49969 @ leo_return: 17.92t structural_parts >= $4798.00/t (clears end-of-tick)']
 - 2026-12-12 23:25 UTC tick 6297: 4-V4 PROPOSED: reply to co-36910: "Can you supply 6.4 t of liquid oxygen to leo_return for $2,000/t delivered, or c"
+- 2026-12-12 23:26 UTC tick 6321: 4-V4 FAILED: reply to co-36910: "Can you supply 6.4 t of liquid oxygen to leo_return for $2,000/t delivered, or c" -> []

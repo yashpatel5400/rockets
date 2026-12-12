@@ -3,16 +3,16 @@
   {
    "kind": "send_comms",
    "recipient_id": "co-36910",
-   "topic": "Re: your message",
-   "body": "uzay here: thanks. Our offers: flight-proven ascent + booster-landing programs at $3,000 each (software_license), LOX/metals/structural parts in LEO via the order book, debris intel. Send an escrowed P2P proposal and we answer within minutes."
+   "topic": "LOX 6.4 t at leo_freeflyer",
+   "body": "uzay here: we can sell you 6.4 t of liquid oxygen for pickup at leo_freeflyer at $1,600/t, available now, by escrowed P2P contract paid on transfer. We cannot deliver to leo_return (no flights right now). Send the escrowed proposal and we accept."
   }
  ],
  "rollback": [
   {
    "kind": "send_comms",
    "recipient_id": "co-36910",
-   "topic": "Re: your message",
-   "body": "uzay here: thanks. Our offers: flight-proven ascent + booster-landing programs at $3,000 each (software_license), LOX/metals/structural parts in LEO via the order book, debris intel. Send an escrowed P2P proposal and we answer within minutes."
+   "topic": "LOX 6.4 t at leo_freeflyer",
+   "body": "uzay here: we can sell you 6.4 t of liquid oxygen for pickup at leo_freeflyer at $1,600/t, available now, by escrowed P2P contract paid on transfer. We cannot deliver to leo_return (no flights right now). Send the escrowed proposal and we accept."
   }
  ]
 }
