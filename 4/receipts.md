@@ -35,3 +35,12 @@ Every batch sent, with its approval id. Newest at the bottom.
 - cash before: 3711441.54  after: 3711433.22  delta: -8.319999999832362
 - receipts (1):
   - tick 3708 action_receipt: `{"seq":2279,"tick":3708,"kind":"action_receipt","data":{"created_id":"bp-40534","ok":true,"summary":"registered blueprint 'uzay_beam_r1' (bp-40534)","tick":3708}}`
+
+### 4-003 use 1/1000 (agent, 2026-12-12 21:48 UTC, tick 4000 -> 4001)
+- why: leo_return debris 13.809 t >= 0.15; new impact imp-04000-a2bc at leo_return
+- idempotency_key: `uzay-4-003-1-2b7e6f562ec388b1`  HTTP: 200
+- actions: `[{"kind": "set_policy", "assembly_id": "asm-41249", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-41249"}]`
+- cash before: 2093275.59  after: 2095348.8
+- reaction: POST at 21:48:23 UTC
+  - tick 4001 ok=True: updated policy on asm-41249
+  - tick 4001 ok=True: repacked 'uzay_pilot_1' (asm-41249) into kit kit-41282 (12.9t) at leo_return
