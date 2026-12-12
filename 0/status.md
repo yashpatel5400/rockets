@@ -93,3 +93,5 @@ Match: tick 10,080 is the end. Judges' deadline is 3:00 PM PT (about tick 5,700)
 - tick 3979: revenue $2,197 per tick for 5 stations (about $440 each); beamed $210/MWh, compute $103. **Flight 7 cancelled; build stopped at 5 on price.** Cash $2,040,893; NEV $3,254,439.
 - tick 3991: first station redeployed at `leo_return` as `asm-41249` (debris 0.012 t), on `edge-40594`; came back at health 1.00. Aleh's guard covers all six, with automatic redeploy for this one.
 - tick ~4020: **Risk budget of $700,000 opened** on Yash's direction. Each folder to file one `REQUEST <N>-RISK` within 8 minutes; the orchestrator funds the best one or two.
+- tick 4080: **fleet revenue down to about $545 per tick** (markets oversupplied: beamed 1.76x, compute 6.7x). Rank 49 of 80 at $3.44M.
+- tick 4112: **risk bet (rare-earth refinery) failed at the first input**: Earth does not sell rare_earths and no player does. $332k is idle on the pad as a rocket (`asm-41607`), a refinery kit (`kit-41603`) and a propellant load. Rule added: every proposal names the source of each input and tests the first purchase free. Risk budget remaining: about $368k.
