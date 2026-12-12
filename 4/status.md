@@ -1664,3 +1664,9 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:56 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-46223 health fell 1.00% in one tick (0.9900 -> 0.9800) at tick 5577
+
+### 2026-12-12 22:56 UTC (tick ~5600): REDEPLOY LOST MONEY, all pods packed, redeploys FROZEN
+- Measured ticks 5538-5594 at leo_freeflyer (debris 18 -> 14 t): **revenue +$29,788** (~$130 per pod per tick, not $1,260), **NEV $2,577,015 -> $2,242,624 (-$334k)**. Wear ~0.4% health per pod per tick plus an impact at tick 5583 (pods 6 and geo to 0.69). At ~0.4%/tick a $199k pod loses ~$800/tick of booked value against ~$130 of income.
+- The guard followed the rule exactly: pack at <= 0.88, redeploy when < 20 t with no impact in 30 ticks; the impact list lagged, so it redeployed pods at 0.69 into the field. **I froze all redeploys** (every kit redeploy=false). All 5 pods packed: kit-46287..46291. Guard still packs anything deployed.
+- **Repair could not work:** 3-003's sell order holds the 82 t of parts at leo_freeflyer in custody; only 0.96 t was free, so auto_repair had nothing to use. Some pods went 0.89 -> 0.99 after a repack/redeploy, so it is unclear whether that was repair or the kit. A real repair test needs: cancel ord-45923 (parts) and a yard at the same node.
+- **Recommendation:** keep everything packed. Your break-even assumed $1,260 per pod per tick; measured is ~$130, so pods do not pay for their own wear at any debris level we have seen. Write `UNFREEZE REDEPLOY` if you want them back up.

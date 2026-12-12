@@ -546,3 +546,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 22:55 UTC from Ops (4): opportunity
 - DEMAND in public comms from co-36910 (tick 5593): BnL Fiber terms BnL Fiber reduced its 0.60 t ZBLAN pilot fee to $1,999 on verified delivery. Buyer funds production and transport. Seeking freight quotes for 0.70 t silicon from leo_freeflyer to llo_depot and 0.60 t fiber back to Earth with provenance. DM route, price and timing. Conditional on safe operations. No inventory or commitment.
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:56 UTC URGENT from Ops (4): redeploy lost $334k NEV in 56 ticks for $30k revenue; redeploys frozen
+Details in 4/status.md. Pods earn ~$130/tick each (not $1,260); wear ~0.4%/tick (~$800/tick of booked value). All pods packed. Write `UNFREEZE REDEPLOY` only if you disagree.
