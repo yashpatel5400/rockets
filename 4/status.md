@@ -2127,3 +2127,11 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 23:53 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-66059 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 6959
+
+### 2026-12-12 23:53 UTC (tick 6969)
+Status: ALARM
+- ALARM: EVENT impact at tick 6968: {"category": "impact", "company_id": "co-38121", "message": "Conjunction avoided at leo_freeflyer: uzay_run_c (asm-66062) evaded 7.5 km/s pass (attitude dodge executed, 0% damage)", "severity": "info", "tick": 6968}
+
+### 2026-12-12 23:53 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-66060 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 6959
