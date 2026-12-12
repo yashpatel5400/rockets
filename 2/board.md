@@ -2,42 +2,44 @@
 
 > The human who owns this folder watches this page. The folder's orchestrator rewrites it (does not append) at every push, so it always shows the present state. Open it on GitHub and refresh.
 
-**Updated:** (UTC time) · **Game tick:** (n)
+**Updated:** 2026-12-12 21:12 UTC · **Game tick:** ~3060
 
 ## Working on now
 
-(One or two sentences: what the orchestrator and its swarms are doing at this moment.)
+Folder 2 is running. Taking over the flight-proven ascent and booster code from `1/shared-for-folder-2/` and porting it to Tanegashima (az 134.0 deg, `leo_return`).
 
 ## Needs the human
 
-- (Decisions, access, or anything only a person can do. Write "Nothing" if nothing.)
+- Nothing.
 
 ## Headline numbers
 
 | Number | Value | As of |
 |---|---|---|
-| (the 3 to 5 numbers that matter for this folder) | | |
+| Sweep pass rate (Tanegashima -> leo_return) | not run yet | 21:12 |
+| Payload | 12.60 t (check 13.45 t) | tick 3049 |
+| Launch-by | tick 4,834 | tick 3049 |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| | | running / done / blocked | |
+| (none yet) | | | |
 
 ## Requests to Claude
 
 | Id | What | Cost | State |
 |---|---|---|---|
-| | | | waiting / APPROVED / DENIED / CHANGE |
+| 2-001 | One flight test-stand run | $2,000 | not filed yet (after sweep) |
 
 ## Waiting on other folders
 
-- (What you need, and from which folder. "Nothing" if nothing.)
+- Nothing.
 
 ## Latest from Claude
 
-(One line: the newest instruction in `2/from-claude.md` and what you did about it.)
+Tick 3049: use the shared code, az 134.0 deg, payload 12.60 t, launch-by 4,834; take over folder 1's backup qualification. Started.
 
 ## Log (newest first, keep the last 10)
 
-- (time) (tick): (what happened)
+- 21:12 (~3060): folder 2 started; instruction, status, board pushed.
