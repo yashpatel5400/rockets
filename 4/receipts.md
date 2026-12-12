@@ -405,3 +405,12 @@ Every batch sent, with its approval id. Newest at the bottom.
   - tick 5282 ok=True: updated policy on asm-44891
   - tick 5282 ok=False: drain onboard propellant via refuel_assembly before repacking
 - **NOT OK: agent stops this line of action and waits for a human.**
+
+### 4-SELL1 use 1/1 (agent, 2026-12-12 22:51 UTC, tick 5491 -> 5492)
+- why: 4-SELL1: sell leftover LOX at leo_freeflyer ($2,000/t; LH2 already boiled off)
+- idempotency_key: `uzay-4-SELL1-1-7fafa1f13a918763`  HTTP: 200
+- actions: `[{"kind": "post_market_order", "node_id": "leo_freeflyer", "commodity": "lox", "side": "sell", "quantity": 6.9, "limit_price": 2000.0, "ttl_ticks": 1000}]`
+- cash before: 998990.32  after: 998990.32
+- reaction: POST at 22:51:14 UTC
+  - tick 5492 ok=False: insufficient lox at 'leo_freeflyer' for sell order: need 6.90t, have 6.68t
+- **NOT OK: agent stops this line of action and waits for a human.**
