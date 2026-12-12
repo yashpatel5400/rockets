@@ -36,6 +36,15 @@ USES = RUN / "agent_uses.json"
 RECEIPTS = FOLDER / "receipts.md"
 
 
+EXP_DIR = FOLDER / "experiments"
+
+
+def exp_spec(aid):
+    """Experiments 4-X<n>: the spec file fixes the exact apply and rollback batches (cap 2 sends)."""
+    f = EXP_DIR / f"{aid}.json"
+    return json.loads(f.read_text()) if aid.startswith("4-X") and f.exists() else None
+
+
 def uses():
     return json.loads(USES.read_text()) if USES.exists() else {}
 
@@ -73,11 +82,18 @@ def check(aid, actions, fast=False):
         st = approval_state(aid)
     if st != "approved":
         return st
-    bad = [a.get("kind") for a in actions if a.get("kind") not in ALLOWED.get(aid, set())]
-    if bad:
-        return f"action kinds {bad} not allowed under {aid}"
-    if uses().get(aid, 0) >= CAPS.get(aid, 0):
-        return f"{aid} cap reached ({CAPS.get(aid)})"
+    spec = exp_spec(aid)
+    if spec is not None:
+        if canonical(actions) not in (canonical(spec["apply"]), canonical(spec["rollback"])):
+            return f"{aid}: batch is not exactly the approved apply or rollback batch"
+        if uses().get(aid, 0) >= 2:
+            return f"{aid} cap reached (2: apply + rollback)"
+    else:
+        bad = [a.get("kind") for a in actions if a.get("kind") not in ALLOWED.get(aid, set())]
+        if bad:
+            return f"action kinds {bad} not allowed under {aid}"
+        if uses().get(aid, 0) >= CAPS.get(aid, 0):
+            return f"{aid} cap reached ({CAPS.get(aid)})"
     hb = RUN / "recorder.heartbeat"
     if not hb.exists() or time.time() - json.loads(hb.read_text())["t"] > 30:
         return "recorder not live"
@@ -123,7 +139,7 @@ def send(aid, actions, why, dry_run=False, fast=False):
     tick1, cash1 = latest_cash(con)
     datas = [json.loads(raw)["data"] for _, raw in receipts]
     ok = status == 200 and len(datas) == len(actions) and all(d.get("ok") for d in datas)
-    lines = [f"\n### {aid} use {n}/{CAPS[aid]} (agent, {utc()}, tick {tick0} -> {tick1})",
+    lines = [f"\n### {aid} use {n}/{CAPS.get(aid, 2)} (agent, {utc()}, tick {tick0} -> {tick1})",
              f"- why: {why}",
              f"- idempotency_key: `{idem}`  HTTP: {status}",
              f"- actions: `{json.dumps(actions)[:700]}`",

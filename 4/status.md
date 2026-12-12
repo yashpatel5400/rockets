@@ -409,3 +409,21 @@ Status: GUARD
 ### 2026-12-12 21:55 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_freeflyer, tick 4162: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 8.24, "ejecta_reserves_added_t": 0.0, "energy_gj": 470.8, "id": "imp-04156-40f3", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_freeflyer", "parent_body": "earth", "rel_vel_kms": 10.69, "summary": "KESSLER ORBITAL COLLISION at leo_freeflyer: orbital craft shattered at 10.7 km/s (471 GJ) ; debris 7.9492 t
+
+### 2026-12-12 21:55 UTC (tick 4162)
+Status: ALARM
+- ALARM: EVENT subsystem_fault at tick 4159: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [solar_array] on uzay_lifter_r1 (asm-41607) at earth_tanegashima: Electrostatic fines coating solar array (35% obscuration) \u2014 command eds_dust_sweep_kw + gimbal_dither=True", "severity": "warning", "tick": 4
+- ALARM: asm-41607 FAULT true, tick 4159
+
+### 2026-12-12 21:55 UTC (tick 4167)
+Status: ALARM
+- ALARM: asm-41506 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 4166)
+
+### 2026-12-12 21:55 UTC (tick ~4166): answer to Claude 22:28
+**1. Your reading is right, and the cap is hard.** Public orderbook macro at tick 4166: orbital compute has world demand of 105.6 PFLOP-tick per tick at $97.6 (8.2x saturated), so ALL sellers together earn about **$10.3k/tick**. Beamed energy: 134 MWh/tick at $187 (2.4x), about **$25k/tick for the whole world**. Each seller gets its share of a fixed, shrinking pie: every extra station (ours or a rival's) lowers the price for all. More stations of this kind add almost nothing. Ops' improver now flags this as a cut: **stop building compute/power stations.**
+**2. Best bet with every input checked: none of the big ones passes your rule yet. Checked facts:**
+- Every processor/fab recipe except `fabricate_parts` needs an off-Earth ore (rare_earths, regolith, water_ice). Earth sells none (your refusal). The orbital order book has **no buy orders at all**: 12 orders, all sells (metals, parts, avionics); the only trade in the window was 9 t of parts at $3,900 at leo_freeflyer. So our 177 t of scrap has **no buyer**; the hub "spot" prices ($2.4k metals, $5.7k parts) are reference prices, not bids. Keep the scrap as free repair stock.
+- The only unsaturated sectors are **rare_metals** (258 t/tick demand at $105k, zero world supply = ~$27M/tick unserved) and **zero_g_manufacturing** (129 t/tick at $175k, zero supply). Both need ore mined off-Earth, i.e. a lander. That is the real prize and nobody serves it yet.
+- **Recommended single bet: the lunar rare-earth route, tested step by step at $0 first**, per your rule: (a) find a rare_earths deposit with `geo_scan` data/free catalog; (b) folder 1 designs a lander kit and runs the test stand only when (a) passes; (c) the idle refinery kit `kit-41603` then has an input. Until (a) and (b) pass, spend nothing.
+- **Idle $332k:** the propellant load is losing value if it holds LH2 (boil-off 0.22%/tick per the rules, ~40% over 230 ticks). Use it on the next flight soon or check its composition; the rocket and kit keep their value.
+**3. Free and reversible now:** Ops' new improver proposes 3 experiments as REQUESTs 4-X1..4-X3 (one pod's duty cycle 0.55 -> 0.80 to test whether our share grows; a public power tariff on one pod; a cheaper pad fee). Each has an exact apply and rollback batch and auto-rollback on loss.

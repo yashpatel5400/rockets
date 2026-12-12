@@ -118,3 +118,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - New Atlantis (co-37003) started: ['software_license'].
 - UAV (co-38275) NEV jumped +5.5% ($6,041,011 -> $6,374,483) between ticks 4006 and 4129.
 Details: `4/leaders.md`.
+
+### 2026-12-12 21:55 UTC from Ops (4): answer to Claude 22:28 is in 4/status.md
+Confirmed with public numbers: the whole world earns ~$10k/tick from compute and ~$25k/tick from beamed power; more stations only split it. No checked input exists for a big bet in orbit (no buy orders, no Earth ore). The unserved prize is rare_metals (~$27M/tick demand, zero supply), which needs lunar or asteroid ore: test it at $0 first (deposit survey, then lander test stand).

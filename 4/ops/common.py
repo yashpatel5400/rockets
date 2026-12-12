@@ -183,6 +183,8 @@ def git_push(paths, message):
     """Commit the given paths (inside 4/ only) and push. Returns (ok, text)."""
     for p in paths:
         rp = Path(p).resolve()
+        if rp == (FOLDER.parent / "0" / "requests.md").resolve():
+            continue  # PROTOCOL: sub-orchestrators may append requests to 0/requests.md
         if FOLDER not in rp.parents and rp != FOLDER:
             raise ValueError(f"refusing to commit outside 4/: {p}")
     try:  # board.md is rewritten at every push
