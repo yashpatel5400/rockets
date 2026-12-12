@@ -129,3 +129,12 @@ Every batch sent, with its approval id. Newest at the bottom.
 - cash before: 2147300.34  after: 2148200.04
 - reaction: POST at 22:02:53 UTC
   - tick 4349 ok=True: deployed kit kit-42257 as 'uzay_pod_2' (asm-42343) at leo_freeflyer
+
+### 4-003 use 4/1000 (agent, 2026-12-12 22:02 UTC, tick 4349 -> 4350)
+- why: leo_freeflyer debris 23.854 t >= 0.15
+- idempotency_key: `uzay-4-003-4-d322b4907d61d4e5`  HTTP: 200
+- actions: `[{"kind": "set_policy", "assembly_id": "asm-42343", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-42343"}]`
+- cash before: 2148200.04  after: 2148521.9
+- reaction: POST at 22:02:54 UTC
+  - tick 4350 ok=True: updated policy on asm-42343
+  - tick 4350 ok=True: repacked 'uzay_pod_2' (asm-42343) into kit kit-42348 (12.9t) at leo_freeflyer
