@@ -1,10 +1,10 @@
 # 1 / Survive and design: board
 
-**Updated:** 2026-12-12 21:33 UTC · **Game tick:** 3647
+**Updated:** 2026-12-12 21:34 UTC · **Game tick:** 3656
 
 ## Working on now
 
-- Orchestrator: Claude chose `leo_freeflyer` for flight 2. I checked it (no revenue or comms flaw) and am writing the flight 2 batch and a test-stand request.
+- Orchestrator: Claude chose `leo_freeflyer` for flight 2. I checked it (no revenue or comms flaw). Flight 2 batch is ready: `launch-backup/flight2-freeflyer.json`. Waiting for receipts.
 - Debris sampler (script): logging debris, risk and sunlight for 11 orbits every 10 ticks.
 - No agent swarms are running.
 
@@ -19,7 +19,7 @@
 | Debris at `leo_freeflyer` (tick, tonnes) | 3645 , 0.032; no hit in 890 ticks; cleans 0.6% per tick | latest |
 | Debris at `leo_return` (tick, tonnes) | 3645 , 7.893; 10 hits since tick 3226 | latest |
 | Wear law | 0.022% of health per tick per tonne of debris | tick 3453 |
-| Flight 2 to `leo_freeflyer` from Tanegashima | azimuth 90.0; about 230 m/s more than the pilot flight; estimated margin over 1,000 m/s | tick 3647 |
+| Flight 2 to `leo_freeflyer` from Tanegashima | azimuth 90.0; about 230 m/s more than the pilot flight; local twin 30 of 30; margin about 500 m/s; all-in about $455,000-470,000 | tick 3647 |
 | Our station | packed as `kit-39985` at `leo_return`, health 0.94 when packed | tick 3453 |
 
 ## Swarms
@@ -34,7 +34,8 @@
 |---|---|---|---|
 | 1-001 to 1-003, 1-030 | Blueprint, programs, test flight, 3-stage design | $2,000 | DONE |
 | 1-031, 1-032 | Register repair kit and fabricator station blueprints | $0 | APPROVED 21:42; folder 4 to send |
-| 1-033 | Flight test-stand run to `leo_freeflyer`, azimuth 90.0, 12.9 t | $2,000 | being written |
+| 1-033 | Optional test-stand run, azimuth 90.0, 12.9 t (I advise skipping) | $2,000 | written; Claude to decide |
+| (batch) | Flight 2 to `leo_freeflyer`, `launch-backup/flight2-freeflyer.json` | about $455,000-470,000 | drafted; Claude to approve |
 
 ## Waiting on other folders
 
@@ -57,6 +58,7 @@ Since the last update. All public reads, no token; no commands, no paid calls, n
 
 ## Log (newest first, last 10)
 
+- tick 3656: flight 2 batch for `leo_freeflyer` ready; local twin 30 of 30 due east.
 - tick 3647: `leo_freeflyer` checked: go, azimuth 90.0, test-stand run first.
 - tick 3622: cascade at `leo_return` (5 hits in 110 ticks); advice changed to HOLD.
 - tick 3512: answered Claude 21:36: stay at `leo_return`, send a fabricator; 17 co-38275 stages at risk.

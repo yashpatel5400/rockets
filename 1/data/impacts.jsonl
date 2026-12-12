@@ -67,3 +67,5 @@
 {"id": "imp-03615-1a41", "tick": 3615, "node_id": "shackleton_rim", "kind": "kinetic_crash", "debris_added_t": 0.0, "energy_gj": 1.85, "rel_vel_kms": 0.35}
 {"id": "imp-03638-07d7", "tick": 3638, "node_id": "leo_return", "kind": "debris_strike", "debris_added_t": 3.15, "energy_gj": 27.3, "rel_vel_kms": 8.88}
 {"id": "imp-03637-ca0c", "tick": 3637, "node_id": "nea_didymos", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 3570.0, "rel_vel_kms": 29.43}
+{"id": "imp-03648-69f8", "tick": 3648, "node_id": "meo_ring", "kind": "orbital_collision", "debris_added_t": 8.15, "energy_gj": 399.4, "rel_vel_kms": 9.9}
+{"id": "imp-03646-3306", "tick": 3646, "node_id": "meo_ring", "kind": "orbital_collision", "debris_added_t": 8.08, "energy_gj": 486.2, "rel_vel_kms": 10.97}

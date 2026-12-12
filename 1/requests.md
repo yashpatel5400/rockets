@@ -84,3 +84,20 @@ Expected return: none directly. Built later for $140,400; earns $415-460 per tic
 Depends on: nothing.
 Risk and what happens if it fails: a rejected registration is a failed receipt at no cost.
 Evidence: `1/pilot-choice.md`; co-38275's fabricator kit repaired itself at tick 3308.
+
+### REQUEST 1-033 (optional; my advice is to skip it and save the 6-10 minutes)
+What: One flight test-stand run of the flight 2 ascent, due east from Tanegashima with 12.9 t.
+Exact actions: one call, sent once, never auto-retried:
+```json
+POST /v1/company/test-stand/flight
+{"blueprint_id": "bp_starter_lifter_mk1", "phase": "ascent", "spaceport_id": "earth_tanegashima",
+ "launch_azimuth_deg": 90.0, "payload_mass_t": 12.9,
+ "script": "<contents of 1/shared-for-folder-2/uav_ascent.py>",
+ "booster_script": "<contents of 1/shared-for-folder-2/uav_booster.py>"}
+```
+Cost: $2,000.
+Expected return: none directly. It confirms the propellant left before the plane change.
+Depends on: nothing.
+Risk and what happens if it fails: $2,000 spent; I read the trace.
+Pass criteria: `outcome: success`; `booster_recovered: true`; propellant remaining 5.0 t or more (about 3.2 t is needed for the 251 m/s plane change and the climb to 560 km).
+Evidence: local twin 30 of 30, 6.8-7.2 t left; the twin predicted 5.96 t for the pilot flight and the live result was 6.2 t. `1/launch-backup/flight2-freeflyer.json`.

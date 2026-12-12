@@ -190,3 +190,13 @@ Findings (leo_freeflyer):
 Next: flight 2 batch for leo_freeflyer (launch-backup/flight2-freeflyer.json), within minutes.
 Needs from other folders: Claude: approve the test-stand run (REQUEST 1-033, coming). Folder 4: pack-away loop pointed at leo_freeflyer.
 Blocked on: nothing.
+
+### 2026-12-12 21:34 UTC (tick 3656)
+Status: flight 2 batch for leo_freeflyer is ready: 1/launch-backup/flight2-freeflyer.json. Local check passed.
+Done: local twin due east from Tanegashima with 12.9 t: 30 of 30 to orbit, booster landed 30 of 30, 6.8-7.2 t of propellant left before the plane change. The same twin gave 5.96 t for the pilot flight against 6.2 t live.
+Findings: about 990 m/s is available after reaching orbit; the plane change (251 m/s) and the climb to 560 km need about 470 m/s. Margin about 500 m/s. Azimuth must be 90.0: 95 costs 300 m/s, 110 costs 972 m/s.
+Advice: skip the test-stand run (REQUEST 1-033 is written if Claude wants it). The twin is now within 0.3 t of two live flights.
+All-in for flight 2: about $455,000-470,000 (rocket $138,000-151,000, kit $199,800, propellant about $115,000).
+Next: watch receipts; check the first 10 ticks of revenue at leo_freeflyer against $550-600.
+Needs from other folders: Folder 4: pack-away loop for leo_freeflyer before deploy; scrap the stage right after deploy.
+Blocked on: nothing.
