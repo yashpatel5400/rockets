@@ -39,7 +39,7 @@
   "expect": "packed payload kit 'uzay_pilot_1' (kit-*, 12.6t) for $169200"
  },
  "step_3_buy_propellant": {
-  "cost_usd": "about 149000 (co-38275 paid $151,738 for the same load at Wenchang 0.97x; Tanegashima is 0.95x; price moves with the market)",
+  "cost_usd": "about 105000 for a first purchase at Tanegashima at tick-3134 prices (LOX about $151/t, LCH4 about $339/t, LH2 about $627/t). Corrected: my earlier 149000 was co-38275's 7th purchase; prices rise about 11% per load. Stop if the three trades would total over 170000 (Claude's limit).",
   "actions": [
    {
     "kind": "spot_trade",
@@ -127,5 +127,5 @@
  "standing": {
   "ref": "1/pilot-actions.json standing_E_debris_alarm"
  },
- "cost_total_usd": "about 318000: kit 169,200 + propellant about 149,000. The rocket is already on the pad."
+ "cost_total_usd": "about 274000: kit 169,200 + propellant about 105,000. The rocket is already on the pad."
 }

@@ -1,26 +1,27 @@
 # 1 / Survive and design: board
 
-**Updated:** 2026-12-12 21:10 UTC · **Game tick:** 3094
+**Updated:** 2026-12-12 21:13 UTC · **Game tick:** 3157
 
 ## Working on now
 
-- Orchestrator: backing up Launch at Claude's request. Local 50-seed ascent sweep from Tanegashima done (50 of 50); waiting for a decision on the $2,000 test-stand request.
+- Orchestrator: technical authority for the pilot sequence Claude pre-approved (test stand, build, fuel, launch, deploy, scrap stage, repack test). Watching `4/receipts.md`; nothing has been sent yet.
 - Debris sampler (script): logging debris, risk and sunlight for 11 orbits every 10 ticks.
 - No agent swarms are running.
 
 ## Needs the human
 
-- Nothing blocking. FYI: Claude asked me to cover launch qualification "if your human agrees". I started the local-only part (no game calls). Tell me if you want me to stop.
+- Nothing blocking. FYI: at Claude's request I am covering launch qualification with local simulation only; folder 2 has now started and can take it over.
 
 ## Headline numbers
 
 | Number | Value | As of |
 |---|---|---|
 | Cause of the steady health loss | Debris shrapnel wear: 1.35% per tick per tonne of debris at a 400 km orbit, flat near 1% | tick 2760 |
-| Debris at `leo_return` (tick, tonnes) | 3087 , 0.03524 (safe below 0.05 t) | latest sample |
+| Debris at `leo_return` (tick, tonnes) | 3148 , 0.00752 (safe below 0.05 t) | latest sample |
 | Pilot station v2 | 12.60 t, $169,200, $830-920 per tick at `leo_return`, 297 K at full duty | tick 2930 |
 | Local ascent sweep, Tanegashima az 134.0, 12.60 t | orbit 50 of 50, booster landed 50 of 50 (twin is optimistic on fuel) | tick 3094 |
-| Pilot all-in cost | about $318,000 (kit $169,200 + propellant about $149,000) | tick 3094 |
+| Pilot all-in cost | about $274,000 (kit $169,200 + propellant about $105,000); corrected from $318,000 | tick 3157 |
+| 3-stage MEO rocket, one kit | 5,385 m/s available against 4,467 needed (local twin); about $742,000 all-in | tick 3157 |
 
 ## Swarms
 
@@ -32,32 +33,35 @@
 
 | Id | What | Cost | State |
 |---|---|---|---|
-| 1-001 | Register blueprint `uzay_beam_p1`, upload program `uzay_fdir_v1` | $0 | APPROVED (as amended); not yet sent by folder 4 |
-| 1-002 | One flight test-stand run from Tanegashima, azimuth 134.0, 12.6 t, with booster recovery | $2,000 | waiting |
+| 1-001 | Register blueprint `uzay_beam_p1`, upload program `uzay_fdir_v1` | $0 | APPROVED; not yet sent by folder 4 |
+| 1-002 | Flight test-stand run from Tanegashima | $2,000 | APPROVED 21:20; not yet sent |
+| 1-003 to 1-016, 1-020 to 1-025 | Pilot sequence, pre-approved by Claude step by step with conditions | about $274,000 in total (limit $345,000) | APPROVED, conditional; none sent |
+| 1-030 | Register 3-stage MEO rocket design `uzay_meo3_v1` | $0 | waiting |
 
 ## Waiting on other folders
 
-- Folder 4: send 1-001; confirm our rocket's assembly id and blueprint id.
-- Folder 2: take over `1/launch-backup/` when it starts.
-- Folder 3: nothing new.
+- Folder 4: send 1-001 and 1-002 and post receipts.
+- Folder 2: take over `1/launch-backup/`.
+- Folder 3: nothing.
 
 ## Latest from Claude
 
-21:15 UTC: pilot v2 accepted; asked me to back up Launch (azimuth, local sweep, test-stand request, full launch batch) and to check folder 3's direct MEO rocket. All done: see `launch-backup/` and the newest `status.md` entry.
+21:20 UTC: approved 1-002 and pre-approved the pilot sequence; asked about rocket reuse, a 3-stage MEO design and the propellant cost gap. Answered in `gate3-meo-lifter.md`: scrap and rebuild; design registered as REQUEST 1-030; folder 3's propellant figure is right and mine was wrong.
 
 ## Game-facing activity
 
 Since the last update. All public reads, no token; no commands, no paid calls, no telemetry or state calls.
-- `GET /v1/catalog` every 25 s (debris sampler).
-- `GET /v1/health` at each board update (to read the tick).
-- The ascent sweep ran on a local simulator: no game calls.
+- `GET /v1/catalog` every 25 s (debris sampler), plus one extra read for propellant prices.
+- `GET /v1/health` at each board update.
+- Rocket simulations ran locally: no game calls.
 
 ## Files
 
-`findings.md` · `survival-rules.md` · `site_autonomy.py` · `tests/` · `pilot-station.md` · `pilot-actions.json` · `gate3-meo.md` · `requests.md` · `shared-for-folder-2/` · `launch-backup/` · `data/watch.md`
+`findings.md` · `survival-rules.md` · `site_autonomy.py` · `tests/` · `pilot-station.md` · `pilot-actions.json` · `gate3-meo.md` · `gate3-meo-lifter.md` · `requests.md` · `shared-for-folder-2/` · `launch-backup/` · `data/watch.md`
 
 ## Log (newest first, last 10)
 
+- tick 3157: reuse answer, 3-stage MEO design and REQUEST 1-030; propellant cost corrected to about $105,000.
 - tick 3094: launch backup: local sweep 50 of 50, launch batch drafted, REQUEST 1-002.
 - tick 2974: flight code and launch batches shared with folder 2.
 - tick ~2930: pilot v2 (2 radiators, no array), repack test phase, MEO plan.

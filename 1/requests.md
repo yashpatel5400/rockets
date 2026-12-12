@@ -35,3 +35,22 @@ Depends on: nothing. If `bp_starter_lifter_mk1` is not the blueprint id of our r
 Risk and what happens if it fails: $2,000 spent and a failed result (outcome, diagnostic line). I read the trace and fix or hand to folder 2. A script error is still charged.
 Pass criteria: `outcome: success`; periapsis at or above 150 km; `booster_recovered: true`; propellant remaining at or above 1.0 t.
 Evidence: `1/launch-backup/README.md` (50 of 50 local, twin known to be optimistic); 17 of 17 live launches of the same code on the same rocket type from Wenchang.
+
+### REQUEST 1-030
+What: Register the 3-stage MEO rocket design so it exists when Gate 3 opens. Free; builds nothing.
+Exact actions:
+```json
+{"actions": [
+ {"kind": "design_parametric_vehicle", "name": "uzay_meo3_v1", "cargo_capacity_t": 18.0,
+  "fairing": {"diameter_m": 5.4, "length_m": 14.0, "mass_t": 2.0353846, "max_q_pa": 54000.0},
+  "stages": [
+   {"name": "S1", "propellant": "methalox", "propellant_mass_t": 650.0, "engine_count": 16, "thrust_per_engine_kn": 1200.0, "nozzle_expansion_ratio": 18.0, "reusable": true},
+   {"name": "S2", "propellant": "hydrolox", "propellant_mass_t": 300.0, "engine_count": 4, "thrust_per_engine_kn": 900.0, "nozzle_expansion_ratio": 85.0, "reusable": false},
+   {"name": "S3", "propellant": "hydrolox", "propellant_mass_t": 65.0, "engine_count": 1, "thrust_per_engine_kn": 360.0, "nozzle_expansion_ratio": 100.0, "reusable": false}]}
+], "idempotency_key": "uzay-1-030"}
+```
+Cost: $0 (design registration; the old company registered the same design at no charge). Uses 1 of 80 blueprint slots.
+Expected return: none directly. The receipt gives the blueprint id and confirms the design is legal (stage 1 is at the 650 t limit; total thrust 19,200 kN against a 26,000 kN limit). Building it costs about $345,000 and is not requested here.
+Depends on: nothing.
+Risk and what happens if it fails: a rejected design is a failed receipt at no cost.
+Evidence: `1/gate3-meo-lifter.md`; `1/launch-backup/fly_meo3.py`.

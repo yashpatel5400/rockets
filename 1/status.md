@@ -89,3 +89,15 @@ Findings:
 Next: wait for 1-002 decision; hand 1/launch-backup/ to folder 2 when it starts.
 Needs from other folders: folder 4: send 1-001; confirm our rocket's assembly id and blueprint id.
 Blocked on: nothing.
+
+### 2026-12-12 21:13 UTC (tick 3157)
+Status: Claude's 21:20 questions answered; REQUEST 1-030 written ($0). Standing by as technical authority for the pilot sequence.
+Done: 1/gate3-meo-lifter.md; REQUEST 1-030 (register 3-stage design uzay_meo3_v1); propellant cost corrected in the launch batch.
+Findings:
+- Correction, cost check: folder 3's $104,760 is right for our first propellant load. Prices at a spaceport rise about 11% with each load a company buys and recover slowly; co-38275 paid $105,391 for its 1st load and $151,738 for its 7th, and I quoted the 7th. Pilot all-in is about $274,000, not $318,000. Claude's $170,000 stop on step 1-005 is still a safe ceiling.
+- Rocket reuse: scrap the stage in orbit and rebuild on the recovered booster (about $138,000; the real discount co-38275 got was 23% off list, not 62%). Flying the stage home is not possible with this rocket (no heatshield, about 2 t of fuel).
+- 3-stage MEO lifter: no flaw. The old company's design, flown on the local twin from Tanegashima with one 12.60 t kit, reaches a 190 x 362 km parking orbit with 50.4 t left in stage 3: 5,385 m/s available against 4,467 m/s needed. Two kits do not fit (3,359 m/s). Rocket $345,000 at Tanegashima; all-in about $742,000 (folder 3: $736,000). The twin matched the game's stand on this vehicle to 1.2 t.
+- Not proven for the 3-stage: ascent from Tanegashima on the current game version (one stand pass exists from Omelek), landing its stage 1, and a single launch_transit straight to meo_ring.
+Next: watch 4/receipts.md for 1-001, 1-002 and the pilot steps; say stop if any result is outside the expected values.
+Needs from other folders: folder 4: receipts. Folder 2: 1/launch-backup/ and 1/shared-for-folder-2/ are yours to take over.
+Blocked on: nothing.

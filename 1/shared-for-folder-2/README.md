@@ -9,6 +9,7 @@ Shared with the owner's permission (tick ~2950). No tokens in here. These are th
 | `uav_pod_fdir.py` | Their site-autonomy program, for reference. Ours is `1/site_autonomy.py`. |
 | `launch_batch_kit_flight.json` | The action batches for one flight carrying a packed kit, tick by tick. |
 | `launch_batch_tanker_flight.json` | The same for a propellant tanker flight, including the orbit refuel. |
+| `ascent_3stage_tauceti.py` | The old company's 3-stage ascent program. One test-stand pass from Omelek (157 x 190 km) on an older game version. For the Gate 3 MEO rocket; see `1/gate3-meo-lifter.md`. |
 | `receipts_ticks_2699_2750.json` | Game receipts for those ticks: build prices, propellant prices, orbit achieved. |
 
 What is proven, and where:
