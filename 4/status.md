@@ -1487,3 +1487,11 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:54 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-46121 health fell 1.00% in one tick (0.9700 -> 0.9600) at tick 5547
+
+### 2026-12-12 22:54 UTC (tick 5570)
+Status: ALARM
+- ALARM: EVENT impact at tick 5569: {"category": "impact", "company_id": "co-38121", "message": "Conjunction avoided at leo_freeflyer: uzay_pod_5 (asm-46119) evaded 8.9 km/s pass (attitude dodge executed, 0% damage)", "severity": "info", "tick": 5569}
+
+### 2026-12-12 22:54 UTC
+Status: GUARD
+- PACKED ['asm-46117', 'asm-46118', 'asm-46120', 'asm-46121'] -> ['kit-46211', 'kit-46212', 'kit-46213', 'kit-46214'] at tick 5568: asm-46117 health 0.880 <= 0.88; asm-46118 health 0.880 <= 0.88; asm-46120 health 0.880 <= 0.88; asm-46121 health 0.880 <= 0.88. ok=True. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
