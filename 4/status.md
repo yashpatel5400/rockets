@@ -767,3 +767,12 @@ Status: GUARD
 ### 2026-12-12 22:12 UTC
 Status: GUARD
 - GUARD STOPPED: pack batch not fully ok: [{'created_id': None, 'ok': True, 'summary': 'updated policy on asm-41607', 'tick': 4570}, {'created_id': None, 'ok': False, 'summary': 'drain onboard propellant via refuel_assembly before repacking', 'tick': 4570}]
+
+### 2026-12-12 22:12 UTC (tick 4575)
+Status: ALARM
+- ALARM: EVENT subsystem_fault at tick 4575: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [cryo_ullage] on uzay_lifter_r1 (asm-41607) at leo_return: Cryogenic tank ullage self-pressurizing (315.0 kPa; relief vents >285 kPa) \u2014 raise cryocooler_kw for Carnot ZBO", "severity": "warning", "tick": 457
+- ALARM: asm-42956 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 4575)
+
+### 2026-12-12 22:12 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_freeflyer, tick 4579: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 11.89, "ejecta_reserves_added_t": 0.0, "energy_gj": 661.7, "id": "imp-04579-c85b", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_freeflyer", "parent_body": "earth", "rel_vel_kms": 10.55, "summary": "KESSLER ORBITAL COLLISION at leo_freeflyer: orbital craft shattered at 10.6 km/s (662 GJ); debris 319.1988 t
