@@ -754,3 +754,12 @@ Status: ALARM
 ### 2026-12-12 22:12 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_freeflyer, tick 4568: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.89, "ejecta_reserves_added_t": 0.0, "energy_gj": 51.6, "id": "imp-04561-a6b5", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_freeflyer", "parent_body": "earth", "rel_vel_kms": 12.74, "summary": "Hypervelocity debris strike at leo_freeflyer: orbital craft struck at 12.7 km/s (52 GJ) \u00b7 ; debris 325.7799 t
+
+### 2026-12-12 22:12 UTC (tick 4571)
+Status: ALARM
+- ALARM: asm-41607 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 4569)
+- ALARM: EVENT subsystem_fault at tick 4570: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [cryo_ullage] on uzay_lifter_r1 (asm-41607) at leo_return: Cryogenic tank ullage self-pressurizing (315.0 kPa; relief vents >285 kPa) \u2014 raise cryocooler_kw for Carnot ZBO", "severity": "warning", "tick": 457
+
+### 2026-12-12 22:12 UTC
+Status: GUARD
+- PACKED ['asm-41607'] -> [] at tick 4569: leo_return debris 2.666 t >= 0.15. ok=False. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
