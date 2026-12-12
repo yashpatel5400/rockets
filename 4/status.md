@@ -1552,3 +1552,11 @@ Status: ALARM
 ### 2026-12-12 22:55 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-46120 health fell 1.00% in one tick (0.9100 -> 0.9000) at tick 5563
+
+### 2026-12-12 22:55 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-46121 health fell 1.00% in one tick (0.9100 -> 0.9000) at tick 5563
+
+### 2026-12-12 22:55 UTC
+Status: GUARD
+- PACKED ['asm-46222', 'asm-46223'] -> ['kit-46245', 'kit-46246'] at tick 5582: asm-46222 health 0.690 <= 0.88; asm-46223 health 0.690 <= 0.88. ok=True. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
