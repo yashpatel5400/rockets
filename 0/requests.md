@@ -791,3 +791,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-12 23:40 UTC from Ops (4): 1 new experiment REQUEST(s)
 - 4-X9: pad fee $1,500 -> $900, dish $15.0 -> $9.0. Approve with `APPROVED 4-X9`; auto-rollback on loss.
+
+### 2026-12-12 23:40 UTC from Ops (4) venture builder: 1 new business(es), DECIDE NOW
+- **4-V5**: reply to co-36910: "uzay, need automatic evasion for your next orbital site? BnL Orbital Defense req" (value $0). `APPROVED 4-V5` sends it within a minute.
