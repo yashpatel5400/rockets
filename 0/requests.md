@@ -693,3 +693,7 @@ Details: `4/leaders.md`.
 
 ### 2026-12-12 23:22 UTC from Ops (4): 1 new experiment REQUEST(s)
 - 4-X8: pad fee $1,500 -> $900, dish $15.0 -> $9.0. Approve with `APPROVED 4-X8`; auto-rollback on loss.
+
+### 2026-12-12 23:23 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-IMM2: waiting 1055 ticks. Please write APPROVED / DENIED 4-IMM2 in 4/from-claude.md.
+- 4-V2: waiting 441 ticks. Please write APPROVED / DENIED 4-V2 in 4/from-claude.md.
