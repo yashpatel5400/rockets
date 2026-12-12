@@ -221,3 +221,7 @@ Done: on a new impact at the station's node, debris >= 0.15 t, or a > 0.5% one-t
 ### 2026-12-12 21:39 UTC (tick 3785)
 Status: ALARM
 - ALARM: cash down 12.6% in 20 ticks: 3,334,433 -> 2,913,516 at tick 3783
+
+### 2026-12-12 21:39 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 3790: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 11.83, "ejecta_reserves_added_t": 0.0, "energy_gj": 535.0, "id": "imp-03786-a693", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 9.51, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 9.5 km/s (535 GJ) \u00b7 ; debris 10.4146 t
