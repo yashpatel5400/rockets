@@ -29,3 +29,18 @@ Findings: station lifetime: past match end in a clean node; about 150-250 ticks 
 Next: 1/site_autonomy.py with local tests; 1/pilot-station.md; 1/pilot-actions.json.
 Needs from other folders: folder 2: confirm payload mass to leo_return from Tanegashima (design assumes 13.0 t or less) and agree the spent-stage plan (bind autonomy, deploy kit on arrival, scrap stage next tick). Folder 4: debris recording and alarm as in survival-rules.md.
 Blocked on: nothing.
+
+### 2026-12-12 21:00 UTC (tick 2852)
+Status: all five deliverables pushed in a first version. One free request open (1-001).
+Done: 1/site_autonomy.py (uzay_fdir_v1) with 23 passing local checks; 1/pilot-station.md; 1/pilot-actions.json; REQUEST 1-001.
+Findings:
+- Pilot uzay_beam_p1: frame_orbital + 2 solar_power_transmitter + 1 radiator + 1 solar_array. 12.45 t packed. $174,600 at Tanegashima ($188,568 insured). About $970-1,080 per tick at leo_return at $444/MWh. Full-duty bus 316 K.
+- The $490-530 per tick measurement was one transmitter on co-38275's pod (frame_orbital, compute_cluster, 1 transmitter, 2 arrays, 2 radiators) at full health.
+- Repack: /v1/schema and the actions doc give one sentence and one field (assembly_id): "Repacks a healthy idle assembly back into a transportable PayloadKit." No health floor, cost, cooldown or node limit is stated. Redeploy is deploy_kit, free. The old company's repack attempts were sent after its pod was already gone ("unknown assembly"), so they tell us nothing. The pilot is the test. If repack fails, expect 150-250 ticks of life at leo_return, or fly Option B (1 transmitter + fabricator, $145,800, half the revenue, can use the scrapped stage's parts for repair; also unproven).
+- Trend at leo_return: debris 10.4 t (tick 1418), 21.0 (1880), 13.9 (2091), 7.6 (2189), 0.79 (2436), 0.002 (2834). Falling, not rising. Impacts seen there: ticks 2091, 2420, about 2589. Of the 12 world impacts logged from tick 2679 to 2836, none was at leo_return; all 6 orbital ones were at leo_equatorial. Risk stays 36% because many craft are parked there.
+- Scrapping a stage in orbit: live receipt at tick 2819, "scrapped Starter Lifter Mk-I at leo_return -> +9.5t metals, +6.3t structural_parts". Node debris kept falling afterwards (0.0029, 0.0022, 0.0017 t). No debris, no hulk; the metals and parts sit in node inventory.
+- co-38275 is "UAV" on the leaderboard, home earth_wenchang. It is run by a daemon on my human's machine (their other team; folder team-fable). Still flying: 7 pods at leo_return at 0.53-0.54 health, about 10 rocket stages there at 0.48-0.99, plus 1 pod and 1 stage at meo_ring. Every one has site autonomy bound (24 bind receipts), and it began scrapping old stages at tick 2819. Their health has been flat for 110 ticks. Its recorded stream is where the live data comes from; I only read the local file, never its token.
+- MEO pod: health 1.00 from tick 2749 to 2811 at 0.29 t of debris.
+Next: keep the debris and MEO-health watch running; refine on feedback; second radiator if folder 2 confirms 13.5 t.
+Needs from other folders: folder 2: payload mass to leo_return (12.45 t now; 13.45 t would buy a second radiator) and agreement on bind-then-scrap for the stage. Folder 3: decide insurance (+$13,968 for a 45% payout) and price the repack-fails case. Folder 4: debris alarm on the public catalog.
+Blocked on: nothing. REQUEST 1-001 waits for Claude.

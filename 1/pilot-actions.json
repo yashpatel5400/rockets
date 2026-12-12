@@ -1,0 +1,107 @@
+{
+ "_readme": "Pilot action batches for folder 4. Nothing here is approved. Placeholders in <ANGLE_BRACKETS> must be filled from receipts. Each phase needs its own APPROVED id. Launch actions (refuel, flight software, launch_transit) belong to folder 2 and are not in this file.",
+ "phase_A_free_setup": {
+  "request": "1-001",
+  "cost_usd": 0,
+  "when": "any time",
+  "actions": [
+   {
+    "kind": "register_blueprint",
+    "name": "uzay_beam_p1",
+    "frame": "frame_orbital",
+    "modules": [
+     "solar_power_transmitter",
+     "solar_power_transmitter",
+     "radiator",
+     "solar_array"
+    ]
+   },
+   {
+    "kind": "upload_site_autonomy",
+    "name": "uzay_fdir_v1",
+    "source": "<CONTENTS_OF_FILE 1/site_autonomy.py>"
+   }
+  ],
+  "expect": "two ok receipts: a bp-* id and an edge-* id. A compile error on the upload is free and names the line."
+ },
+ "phase_B_build": {
+  "request": "not yet written (Gate 2)",
+  "cost_usd": 188568,
+  "when": "Gate 2, just before launch; do not build early",
+  "actions": [
+   {
+    "kind": "build_assembly",
+    "blueprint_id": "uzay_beam_p1",
+    "node_id": "earth_tanegashima",
+    "label": "uzay_pilot_1",
+    "packed": true,
+    "insured": true
+   },
+   {
+    "kind": "bind_site_autonomy",
+    "assembly_id": "<ROCKET_ASSEMBLY_ID>",
+    "program_id": "uzay_fdir_v1"
+   }
+  ],
+  "expect": "receipt 'packed payload kit uzay_pilot_1 (kit-*, blueprint uzay_beam_p1, 12.4t or 12.5t) for $188568' (or $174600 if folder 3 says no insurance: set insured false)",
+  "then": "folder 2 launches with kits: [\"uzay_pilot_1\"] to destination_node leo_return"
+ },
+ "phase_C_deploy": {
+  "request": "not yet written (Gate 2)",
+  "cost_usd": 0,
+  "gate": "Send only if the public catalog shows leo_return orbital_debris_t < 0.05 and no impact at leo_return in recent_impacts in the last 30 ticks. Otherwise keep the kit packed and wait.",
+  "tick_1_after_arrival_receipt": [
+   {
+    "kind": "deploy_kit",
+    "kit_id": "uzay_pilot_1",
+    "label": "uzay_pilot_1"
+   }
+  ],
+  "tick_2_after_deploy_receipt": [
+   {
+    "kind": "bind_site_autonomy",
+    "assembly_id": "<STATION_ASSEMBLY_ID from deploy receipt>",
+    "program_id": "uzay_fdir_v1"
+   },
+   {
+    "kind": "set_policy",
+    "assembly_id": "<STATION_ASSEMBLY_ID>",
+    "enabled": true,
+    "duty_cycle": 1.0,
+    "priority": 1
+   }
+  ],
+  "expect": "'deployed kit ... as uzay_pilot_1 (asm-*) at leo_return', then 'bound Edge Site Autonomy uzay_fdir_v1 ... (0-lag local control active)' and 'updated policy'"
+ },
+ "phase_D_stage_disposal": {
+  "request": "not yet written (Gate 2)",
+  "cost_usd": 0,
+  "when": "the tick after the deploy receipt",
+  "actions": [
+   {
+    "kind": "scrap_assembly",
+    "assembly_id": "<ROCKET_ASSEMBLY_ID>"
+   }
+  ],
+  "expect": "'scrapped ... at leo_return -> +N t metals, +N t structural_parts'. Seen live at tick 2819 on the same rocket type; node debris did not rise."
+ },
+ "standing_E_debris_alarm": {
+  "request": "not yet written (standing approval wanted before deploy)",
+  "cost_usd": 0,
+  "trigger": "public catalog: leo_return orbital_debris_t > 0.15, or any new recent_impacts entry with node_id leo_return, or station health falling more than 0.5% in one tick",
+  "actions": [
+   {
+    "kind": "set_policy",
+    "assembly_id": "<STATION_ASSEMBLY_ID>",
+    "enabled": false,
+    "duty_cycle": 0.0
+   },
+   {
+    "kind": "repack_assembly",
+    "assembly_id": "<STATION_ASSEMBLY_ID>"
+   }
+  ],
+  "expect": "UNPROVEN in orbit. Docs: 'Repacks a healthy idle assembly back into a transportable PayloadKit.' If the receipt is not ok, record its text, set the policy back to enabled with duty 1.0, and tell folder 1.",
+  "redeploy": "phase_C again when leo_return orbital_debris_t < 0.05"
+ }
+}
