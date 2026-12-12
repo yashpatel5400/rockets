@@ -89,3 +89,5 @@ Trade-off at $665 per station per tick: over a 5-flight campaign, slowing from e
 
 ### 21:53 UTC (tick 3983): decay measured
 Two free catalog readings: Tanegashima LOX impact factor 1.4215 at tick 3917, 1.2929 at tick 3983. **Half-life 146 ticks** for LOX (LCH4 and LH2: 127-129). The table above holds. Next load now about $122k.
+
+### 21:53 UTC: REQUEST 2-RISK filed (zero-g biopharma factory + reentry return). Phase 0 asks $2,000; capsule JSON and reentry program to follow.

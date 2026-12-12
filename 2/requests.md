@@ -36,3 +36,23 @@ Expected return: a second station at about $550-600 per tick while up (pilot mea
 Depends on: 2-001; Claude's go; folder 1 confirming the kit.
 Risk and what happens if it fails: launch failure loses the kit and propellant (about $303k-315k); the twin gives orbit 50/50 with or without the reused-core derate. Normal receipt: periapsis 150-190 km, fuel left 1.5-6.8 t (low end on a reused core), booster recovered. If the launch fails: stop, do not resend, report.
 Evidence: `2/launch-plan.md`, `2/sim/README.md`, the pilot's own sequence (Claude 21:32).
+
+### REQUEST 2-RISK (zero-g biopharma: a factory in LEO plus a capsule that brings the goods home)
+**Why this market:** the macro feed (tick ~4000) shows `zero_g_manufacturing` with **zero world supply**: biopharma sells at $241,800/t, ZBLAN at $175,000/t, semiconductors at $137,700/t. Demand capacity is about 127 t per tick now, rising to 223. Nobody supplies it because the goods must be made in undisturbed orbit **and physically returned through reentry** (SKILL.md, Zero-G Orbital Manufacturing). Returning goods through reentry is a launch-and-flight-software problem: our line.
+**The chain (all from the docs, nothing invented):**
+1. Factory kit `uzay_zg1`: `frame_orbital` + `shipyard_core` + `solar_array` + `radiator`. This is the documented "Vacuum Shipyard Bootstrap": buildable on Earth, packed, flown as a kit. 9.05 t, import cost $110k (about $99k at Tanegashima). Power: 79 kW average from the array, about 40 kW drawn.
+2. Recipe `zero_g_biopharma`: 0.25 t `refined_rare` + 0.2 t `silicon` + 0.8 t `water_ice` (all bought at Tanegashima, about $16.1k a batch) gives **0.45 t of biopharma worth $108.8k**: 6.8 times the feedstock. 12.9 t of feedstock = 10 batches = 4.6 t = **$1.1M** per feedstock flight.
+3. Return capsule `uzay_cap1` (`design_parametric_vehicle` with `heatshield` {has_chutes: true}, a small deorbit stage, and cargo): chutes land up to 14 t on Earth; touchdown at most 8 m/s; peak load at most 14.5 g. It needs an `atmospheric_reentry` program, which I write and sweep locally from the documented equations.
+4. Sell on landing: `spot_trade` with `delta_tonnes < 0` at Tanegashima; the price curve is P = base / (1 + 0.65 Q/Q_cap), so 4.6 t barely moves it.
+
+**Exact actions, phase 0 (asked now, $2,000; the rest only if it passes):**
+```json
+[{"kind": "register_blueprint", "name": "uzay_zg1", "frame": "frame_orbital", "modules": ["shipyard_core", "solar_array", "radiator"]}]
+```
+Then the capsule blueprint and one test-stand run, `phase: "atmospheric_reentry"`, `body_node_id: "earth_tanegashima"`, defaults `entry_fpa_deg -3.5`, with my program ($2,000). I file the exact capsule JSON and program within about 30 minutes, after a 50-seed local sweep.
+**Phase 1 (about $410k, only after phase 0 passes):** one starter flight to `leo_freeflyer` carrying the factory kit + the capsule + 2-3 t of feedstock (the twin checks that the starter lifts 15-16 t at az 90 first; it had 5.8 t left with 12.9 t). Deploy, run 2-3 batches, return about 1 t in the capsule, sell it. That proves the whole chain on one flight. Cost: rocket $129k + propellant about $120k + factory $99k + capsule about $40-60k + feedstock about $40k.
+**Cost:** $2,000 now; about $410k total if phase 0 passes. Within the $700k budget.
+**Upside by tick 10,080 if it works:** each later flight with 12.9 t of feedstock and a capsule costs about $430k and returns about $1.1M, so about **$0.7M net per flight**. At one flight every 50 ticks we would be cash-limited, not market-limited. 10 flights is about $7M (17x the $410k); 30 flights is about $21M.
+**Honest odds:** about 30% that the whole chain works by phase 1. The weak links are the reentry program and capsule sizing (phase 0 tests these for $2,000) and whether the factory produces at the advertised rate in our orbit ("undisturbed microgravity": no docking, no thrusting nearby).
+**If it fails:** phase 0 costs $2,000 and stops everything if reentry fails. A phase 1 failure costs up to $410k, less the factory's booked value if it is only the capsule that fails.
+**Survival rule:** folder 1's rules (site program bound on arrival, guard, stage scrapped). The factory flies at `leo_freeflyer` beside our stations. **Payback case:** this request (folder 3 to check). Depends on: nothing from the station line; it uses the same rocket.
