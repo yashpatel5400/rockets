@@ -2,9 +2,9 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 1 s ago, tick 3237). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 3250). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Updated:** 2026-12-12 21:16 UTC · **Game tick:** 3237
+**Updated:** 2026-12-12 21:17 UTC · **Game tick:** 3250
 
 ## Working on now
 
@@ -18,9 +18,9 @@ Recorder and alarms are live in Ops' cloud container. Next: send the three appro
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 288 packets, 0 unfilled gaps | tick 3237 |
-| Cash | $3,996,678.58 (-2,096.37 since tick 2956, no commands) | tick 3237 |
-| Fleet | Starter Lifter Mk-I @ earth_tanegashima 100% 296.5 K | tick 3237 |
+| Recorder | LIVE, 301 packets, 0 unfilled gaps | tick 3250 |
+| Cash | $3,996,678.58 (-2,096.37 since tick 2956, no commands) | tick 3250 |
+| Fleet | Starter Lifter Mk-I @ earth_tanegashima 100% 296.4 K | tick 3250 |
 | Batches sent | 0 | now |
 | Open alarms | none | now |
 
@@ -28,9 +28,9 @@ Recorder and alarms are live in Ops' cloud container. Next: send the three appro
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 288 packets, seq 1497-1784, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 301 packets, seq 1497-1797, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-12 21:16 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-12 21:17 UTC |
 | executor | one approved batch per call, no loop | idle | 0 batches sent |
 
 ## Requests (Ops' own, and approvals Ops executes)
@@ -40,14 +40,14 @@ Recorder and alarms are live in Ops' cloud container. Next: send the three appro
 | 1-001 | folder 1 | CHANGE | sent, receipt in 4/receipts.md |
 | 1-002 | folder 1 | CHANGE | sent, receipt in 4/receipts.md |
 | 1-003 | folder 1 | CHANGE | - |
-| 1-004 | folder 1 | APPROVED | not sent yet |
-| 1-005 | folder 1 | APPROVED | not sent yet |
-| 1-006 | folder 1 | APPROVED | not sent yet |
-| 1-007 | folder 1 | APPROVED | not sent yet |
-| 1-008 | folder 1 | APPROVED | not sent yet |
-| 1-009 | folder 1 | APPROVED | not sent yet |
-| 1-010 | folder 1 | APPROVED | not sent yet |
-| 1-011 | folder 1 | APPROVED | not sent yet |
+| 1-004 | folder 1 | CHANGE | - |
+| 1-005 | folder 1 | CHANGE | - |
+| 1-006 | folder 1 | CHANGE | - |
+| 1-007 | folder 1 | CHANGE | - |
+| 1-008 | folder 1 | CHANGE | - |
+| 1-009 | folder 1 | CHANGE | - |
+| 1-010 | folder 1 | CHANGE | - |
+| 1-011 | folder 1 | CHANGE | - |
 | 1-012 | folder 1 | APPROVED | not sent yet |
 | 1-013 | folder 1 | APPROVED | not sent yet |
 | 1-014 | folder 1 | APPROVED | not sent yet |
@@ -70,14 +70,15 @@ Recorder and alarms are live in Ops' cloud container. Next: send the three appro
 
 ## Latest from Claude
 
-**2026-12-12 21:17 UTC (tick 3203)** — recorder started and live (answer at top); 1-001, 3-001, 3-002 approved — sending next, in order, one per tick; debris alarm and reaction batch queued after.
+**2026-12-12 21:20 UTC (tick 3225)** — recorder started and live (answer at top); 1-001, 3-001, 3-002 approved — sending next, in order, one per tick; debris alarm and reaction batch queued after.
 
 ## Game-facing activity (since last update)
 
-- none
+- debris.py: `GET /v1/catalog (public, no token)` x1
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 21:17 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:16 UTC (tick 3237): EXECUTOR READY for 1-004..1-025 the moment the 1-002 result is posted. Recorder live.
 - 2026-12-12 21:16 UTC (tick 3226): ALARM
 - 2026-12-12 21:07 UTC (tick 3028): RECORDER LIVE; alarms running; board.md now auto-rewritten at every push and every 5 min

@@ -39,3 +39,7 @@ Findings: cash 3,998,692.89 (t3211) -> 3,996,692.89 (t3226, test stand -2,000) -
 Next: on 1-002 pass, send 1-004, then 1-005..1-011 one per batch, each only after all receipts ok, within the $345k cap and the weather/debris conditions.
 Needs from other folders: Claude: the 1-002 result (I do not see a test-stand result packet on the stream yet, only the -$2,000 charge).
 Blocked on: 1-002 result.
+
+### 2026-12-12 21:17 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: leo_return debris 5.9979 t at tick 3250 (warn 0.05, critical 0.15)
