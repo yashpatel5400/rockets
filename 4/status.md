@@ -2199,3 +2199,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 23:56 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-66059 health fell 1.00% in one tick (0.9800 -> 0.9700) at tick 7043
+
+### 2026-12-12 23:56 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-66060 health fell 1.00% in one tick (0.9800 -> 0.9700) at tick 7043
