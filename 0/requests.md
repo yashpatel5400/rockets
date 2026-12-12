@@ -372,3 +372,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 22:29 UTC from Ops (4): opportunity
 - MARKET `orbital_compute`: $71 -> $81 (+14%), saturation 10.25
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:29 UTC from Ops (4): leader moves
+- Team Kevin #1 (co-36916) NEV jumped +7.9% ($23,845,630 -> $25,740,570) between ticks 4852 and 4974.
+Details: `4/leaders.md`.
