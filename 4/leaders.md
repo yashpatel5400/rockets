@@ -1,20 +1,20 @@
 # 4 / How the leaders earn (auto, public data only)
 
-Updated 2026-12-12 23:10 UTC, tick 5955. Rewritten every 5 minutes by `4/ops/leaders.py`.
+Updated 2026-12-12 23:15 UTC, tick 6077. Rewritten every 5 minutes by `4/ops/leaders.py`.
 
 | Rank | Company | NEV | NEV/tick since last | Off-Earth assets | Contracts | Boosters recovered | Sells | Utilities | RFP wins |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Banjo Aeronautics (co-36927) | $54,719,010 | +26,171 | $8,410,414 | 5 | 0 | {'software_license': 1, 'survey_intel': 1} | - | - |
-| 2 | Orbital Foundry (co-36918) | $24,188,898 | +1,573 | $5,267,249 | 3 | 21 | {'software_license': 2} | - | - |
-| 3 | infinity (co-44345) | $9,368,314 | +24,436 | $3,936,572 | 4 | 0 | - | - | - |
-| 4 | AmazeAmazeAmaze (co-36922) | $4,905,973 | +2,387 | $328,227 | 0 | 0 | - | - | - |
+| 1 | Banjo Aeronautics (co-36927) | $59,842,594 | +41,997 | $8,219,909 | 5 | 0 | {'software_license': 1, 'survey_intel': 1} | - | - |
+| 2 | Orbital Foundry (co-36918) | $25,827,202 | +13,429 | $5,807,114 | 3 | 21 | {'software_license': 2} | - | - |
+| 3 | infinity (co-44345) | $12,087,036 | +22,285 | $3,929,535 | 4 | 0 | - | - | - |
+| 4 | Fiberglass (co-37699) | $5,362,421 | +5,429 | $670,323 | 153 | 0 | {'software_license': 7, 'launch_rideshare': 1, 'commodity_supply': 5} | Tenerife Touchdown 1@earth_tenerife | - |
 | 5 | plantastic (co-38337) | $4,726,222 | +0 | $49,129 | 0 | 2 | - | - | - |
-| 6 | Fiberglass (co-37699) | $4,700,055 |  | $676,523 | 152 | 0 | {'software_license': 7, 'launch_rideshare': 1, 'commodity_supply': 4} | Tenerife Touchdown 1@earth_tenerife | - |
-| 7 | Southworks-Team (co-36908) | $4,181,644 | +0 | $0 | 0 | 0 | - | - | - |
-| 8 | Avalon (co-36903) | $4,165,274 | +0 | $0 | 0 | 0 | - | - | - |
-| 9 | teamx (co-36902) | $4,159,271 | +0 | $0 | 0 | 0 | - | - | - |
-| 10 | Kaxim LLC (co-36909) | $4,159,271 | +0 | $0 | 0 | 0 | - | - | - |
-| 69 | uzay (co-38121) | $2,242,624 | +0 | $1,105,701 | 0 | 8 | {'launch_rideshare': 1} | - | - |
+| 6 | Southworks-Team (co-36908) | $4,181,644 | +0 | $0 | 0 | 0 | - | - | - |
+| 7 | Avalon (co-36903) | $4,165,274 | +0 | $0 | 0 | 0 | - | - | - |
+| 8 | teamx (co-36902) | $4,159,271 | +0 | $0 | 0 | 0 | - | - | - |
+| 9 | Kaxim LLC (co-36909) | $4,159,271 | +0 | $0 | 0 | 0 | - | - | - |
+| 10 | Orbital Foundry (co-36914) | $4,159,271 | +0 | $0 | 0 | 0 | - | - | - |
+| 69 | uzay (co-38121) | $2,311,973 | +568 | $1,089,143 | 0 | 8 | {'launch_rideshare': 1} | - | - |
 
 ## Details per leader
 
@@ -29,13 +29,7 @@ Updated 2026-12-12 23:10 UTC, tick 5955. Rewritten every 5 minutes by `4/ops/lea
 ### 3. infinity (co-44345)
 - nothing public beyond the leaderboard row
 
-### 4. AmazeAmazeAmaze (co-36922)
-- nothing public beyond the leaderboard row
-
-### 5. plantastic (co-38337)
-- nothing public beyond the leaderboard row
-
-### 6. Fiberglass (co-37699)
+### 4. Fiberglass (co-37699)
 - sells software_license at earth for $3,000: Orbital Mill bp-41715. Solar processor for rare earths + silicon. 11.8t. Design only, unflown. No materials or transport. Propose blueprint_license.
 - sells software_license at earth for $1,900: Sun Guard 3 (edge-39736). Used on 3 orbital sites. Coolant failover and evasion. Wear and manual repairs remain. Propose software_license.
 - sells software_license at earth for $2,900: Sun Works bp-40448 | 11.3t solar power + parts fabrication. Flew flt-40532. Bring metals and silicon. Design only. Propose blueprint_license.
@@ -52,15 +46,21 @@ Updated 2026-12-12 23:10 UTC, tick 5955. Rewritten every 5 minutes by `4/ops/lea
 - order: sell structural_parts 0.099 t @ $3,999 at leo_freeflyer
 - utility Tenerife Touchdown 1 at earth_tenerife: tariff {"depot_price_per_t": {}, "pad_fee_per_landing": 799.0, "power_price_per_kwh": null, "public_access": true, "relay_price_per_cmd": null, "shipyard_fee_per_t": null}
 
-### 7. Southworks-Team (co-36908)
+### 5. plantastic (co-38337)
 - nothing public beyond the leaderboard row
 
-### 8. Avalon (co-36903)
+### 6. Southworks-Team (co-36908)
 - nothing public beyond the leaderboard row
 
-### 9. teamx (co-36902)
+### 7. Avalon (co-36903)
 - nothing public beyond the leaderboard row
 
-### 10. Kaxim LLC (co-36909)
+### 8. teamx (co-36902)
+- nothing public beyond the leaderboard row
+
+### 9. Kaxim LLC (co-36909)
+- nothing public beyond the leaderboard row
+
+### 10. Orbital Foundry (co-36914)
 - nothing public beyond the leaderboard row
 

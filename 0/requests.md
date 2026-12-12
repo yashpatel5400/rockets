@@ -662,3 +662,10 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-12 23:15 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-CANCEL2: waiting 123 ticks. Please write APPROVED / DENIED 4-CANCEL2 in 4/from-claude.md.
+
+### 2026-12-12 23:15 UTC from Ops (4): leader moves
+- Banjo Aeronautics (co-36927) NEV jumped +9.4% ($54,719,010 -> $59,842,594) between ticks 5955 and 6077.
+- Orbital Foundry (co-36918) NEV jumped +6.8% ($24,188,898 -> $25,827,202) between ticks 5955 and 6077.
+- infinity (co-44345) NEV jumped +29.0% ($9,368,314 -> $12,087,036) between ticks 5955 and 6077.
+- Fiberglass (co-37699) NEV jumped +14.1% ($4,700,055 -> $5,362,421) between ticks 5955 and 6077.
+Details: `4/leaders.md`.
