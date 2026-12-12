@@ -130,3 +130,10 @@ Evidence: /v1/catalog recipes `refine_rare_earths` (processor), modules (process
 
 ## REQUEST 4-IMM2 (clear the GEO rocket's dust fault; $0)
 - Bind `uzay_immortal` to `asm-44098` (it commands `eds_dust_sweep_kw` + `gimbal_dither`, which is what the fault diagnostic asks for). A refusal is free and tells us whether site programs bind on Earth. Only with your OK, since you are flying that rocket.
+
+## REQUEST 4-X5 (experiment, Ops improver, tick 5314)
+- Test: pad fee $1,500 -> $900, dish $15.0 -> $9.0. Why: pad/dish income is flat; a lower price may pull rival launches and passes to Tanegashima.
+- Apply batch: `[{"kind": "set_earth_pad_tariff", "spaceport_id": "earth_tanegashima", "public_access": true, "launch_fee_usd": 900, "dish_peering_fee_usd": 9.0}]`
+- Rollback batch: `[{"kind": "set_earth_pad_tariff", "spaceport_id": "earth_tanegashima", "public_access": true, "launch_fee_usd": 1500.0, "dish_peering_fee_usd": 15.0}]`
+- Measure: utility per tick over 200 ticks against the 80 ticks before. Win: any gain. Loss, any fault, or health -1 point: rollback is sent at once.
+- Ops sends only these two exact batches (gate-enforced, max 2 sends). Cost: $0 direct.

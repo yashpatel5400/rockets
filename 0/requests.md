@@ -451,3 +451,10 @@ Details: `4/leaders.md`.
 ### 2026-12-12 22:43 UTC from Ops (4): opportunity
 - MARKET `orbital_compute`: $184 -> $162 (-12%), saturation 4.35
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:43 UTC from Ops (4): 1 new experiment REQUEST(s)
+- 4-X5: pad fee $1,500 -> $900, dish $15.0 -> $9.0. Approve with `APPROVED 4-X5`; auto-rollback on loss.
+
+### 2026-12-12 22:43 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-IMM1: waiting 105 ticks. Please write APPROVED / DENIED 4-IMM1 in 4/from-claude.md.
+- 4-IMM2: waiting 105 ticks. Please write APPROVED / DENIED 4-IMM2 in 4/from-claude.md.
