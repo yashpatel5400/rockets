@@ -892,3 +892,9 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-12 23:55 UTC from Ops (4) improver: cut proposal(s)
 - revenue per station fell >30% two windows running (1165 -> 528/tick): stop adding stations of this kind; shift to another product
+
+### 2026-12-12 23:56 UTC from Ops (4): leader moves
+- Orbital Foundry (co-36918) NEV jumped +8.5% ($41,168,921 -> $44,662,514) between ticks 6920 and 7042.
+- Fiberglass (co-37699) NEV jumped +5.3% ($9,874,094 -> $10,392,906) between ticks 6920 and 7042.
+- uzay (co-38121) NEV jumped +12.5% ($2,368,189 -> $2,664,043) between ticks 6920 and 7042.
+Details: `4/leaders.md`.

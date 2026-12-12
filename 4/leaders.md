@@ -1,20 +1,20 @@
 # 4 / How the leaders earn (auto, public data only)
 
-Updated 2026-12-12 23:51 UTC, tick 6920. Rewritten every 5 minutes by `4/ops/leaders.py`.
+Updated 2026-12-12 23:56 UTC, tick 7042. Rewritten every 5 minutes by `4/ops/leaders.py`.
 
 | Rank | Company | NEV | NEV/tick since last | Off-Earth assets | Contracts | Boosters recovered | Sells | Utilities | RFP wins |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Banjo Aeronautics (co-36927) | $74,283,148 | +20,076 | $9,418,737 | 5 | 0 | {'software_license': 1, 'survey_intel': 1} | - | - |
-| 2 | Orbital Foundry (co-36918) | $41,168,921 | +31,336 | $10,456,012 | 3 | 21 | {'software_license': 2} | - | - |
-| 3 | infinity (co-44345) | $25,306,522 | +14,577 | $4,544,711 | 4 | 0 | - | - | - |
-| 4 | Fiberglass (co-37699) | $9,874,094 | +6,026 | $643,044 | 182 | 0 | {'software_license': 7, 'launch_rideshare': 1, 'commodity_supply': 5} | Tenerife Touchdown 1@earth_tenerife | - |
+| 1 | Banjo Aeronautics (co-36927) | $77,472,629 | +26,143 | $9,412,895 | 5 | 0 | {'software_license': 1, 'survey_intel': 1} | - | - |
+| 2 | Orbital Foundry (co-36918) | $44,662,514 | +28,636 | $10,325,369 | 3 | 21 | {'software_license': 2} | - | - |
+| 3 | infinity (co-44345) | $11,728,523 | -111,295 | $12,702,286 | 5 | 0 | - | - | - |
+| 4 | Fiberglass (co-37699) | $10,392,906 | +4,253 | $642,771 | 182 | 0 | {'software_license': 7, 'launch_rideshare': 1, 'commodity_supply': 5} | Tenerife Touchdown 1@earth_tenerife | - |
 | 5 | plantastic (co-38337) | $4,726,222 | +0 | $49,129 | 0 | 2 | - | - | - |
 | 6 | Southworks-Team (co-36908) | $4,181,644 | +0 | $0 | 0 | 0 | - | - | - |
 | 7 | Avalon (co-36903) | $4,165,274 | +0 | $0 | 0 | 0 | - | - | - |
 | 8 | teamx (co-36902) | $4,159,271 | +0 | $0 | 0 | 0 | - | - | - |
 | 9 | Kaxim LLC (co-36909) | $4,159,271 | +0 | $0 | 0 | 0 | - | - | - |
 | 10 | Orbital Foundry (co-36914) | $4,159,271 | +0 | $0 | 0 | 0 | - | - | - |
-| 68 | uzay (co-38121) | $2,368,189 | +471 | $1,083,272 | 0 | 8 | - | - | - |
+| 63 | uzay (co-38121) | $2,664,043 | +2,425 | $1,118,622 | 0 | 8 | - | - | - |
 
 ## Details per leader
 
