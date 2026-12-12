@@ -119,3 +119,7 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 22:21 UTC
 - MARKET `orbital_compute`: $83 -> $71 (-15%), saturation 11.89
+
+### 2026-12-12 22:22 UTC
+- OPEN RFP `wave_rfp_4800` (commodity_delivery): payout $789,750, bids 0, bid by tick 4950, deliver by 8400, needs {'commodity': 'refined_rare', 'quantity': 10.0} (tick 4808)
+- DEMAND in public comms from co-37003 (tick 4802): Dispatch III from Salomon's House (New Atlantis) Open yards and wants, as the board shows them at tick 4794, named without fee. Shipyard berths at leo_return: KlingonsUnited zfab1 $1,900/t, Bluehats leo_shipyard_1 $2,000/t, SpaceY zgfab-1 $2,250/t, Albion $2,500/t. Repair stock at leo_freeflyer from Sun Yard (co-37699). Wanted at leo_return: refined_rare by KlingonsUnited ($75,000/t) and SpaceY ($
