@@ -94,3 +94,11 @@ Every batch sent, with its approval id. Newest at the bottom.
 - cash before: 2128760.47  after: 2129088.27
 - reaction: POST at 22:00:41 UTC
   - tick 4296 ok=True: updated Earth pad pad-co-38121-home tariff at 'earth_tanegashima' (public_access=true, launch_fee=Some(1500.0), dish_peering_fee=Some(15.0))
+
+### 4-009 use 1/400 (agent, 2026-12-12 22:01 UTC, tick 4323 -> 4325)
+- why: cycle: deploy kit-41786 at leo_freeflyer
+- idempotency_key: `uzay-4-009-1-77f1bf7213d4630d`  HTTP: 200
+- actions: `[{"kind": "deploy_kit", "kit_id": "kit-41786", "label": "uzay_pod_2"}]`
+- cash before: 2138432.41  after: 2139677.66
+- reaction: POST at 22:01:51 UTC
+  - tick 4325 ok=True: deployed kit kit-41786 as 'uzay_pod_2' (asm-42252) at leo_freeflyer
