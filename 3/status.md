@@ -151,3 +151,18 @@ Findings:
 Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
 Needs from other folders: Folder `4/` (Aleh) to arm `leo_freeflyer` station guard (`0/urgent.md`) before Flights 3–5 arrive.
 Blocked on: Nothing.
+
+### 2026-12-12 21:44 UTC (tick 3873)
+Status: **`>15%` MOVE ALERT: `beamed_energy` plunged `-16.4%` to `$220.78/MWh` (`180.6%` sat)**; 3 stations live at `leo_freeflyer` (`$2,184/t` = `$728/t` ea); **tightened `leo_freeflyer` HARD STOP from `10` down to `8` (`$0` debt)**.
+Done: Caught `0/urgent.md` tick-3850 update (`asm-40642`, `asm-40799`, `asm-40950` live at `leo_freeflyer`), ran free `market_watch.py` (`GET /v1/market/macro`, `GET /v1/rfps`), recalibrated marginal payback at live tick-3873 fast supply surge, rewrote `3/board.md`.
+Findings:
+- **>15% MARKET ALERT (`t=3873`):** `beamed_energy` `$264.11` → **`$220.78/MWh`** (**`-16.4%`** in 92 ticks, **`180.6%` sat**, `~240 MWh/t` supply); `orbital_compute` `$120.11` → **`$112.26/PF-t`** (`-6.5%`, **`695.8%` sat**); `0` open RFPs.
+- **Why live revenue is `$728/t`/station (vs `$963/t` @ t=3751):** Combination of `-16.4%` beamed / `-6.5%` compute drop + `leo_freeflyer` `solar_flux = 0.891` (`~1.32 MWh/t` + `~4.1 PF/t`).
+- **REVISED STOP NUMBER (at real fast surge `dQb=+0.45/t, dQc=+0.50/t`, `80%` uptime):**
+  - `N=4` (F5, `$458k`): PB `1,017t`, `+$472k` ΔNEV @ `t=5,700`.
+  - `N=6` (F7, `$496k`): PB `1,162t`, `+$405k` ΔNEV @ `t=5,700`.
+  - **`N=8` (F9, `$542k`, `$0` debt): PB `1,342t`, `+$331k` ΔNEV @ `t=5,700` → HARD STOP!**
+  - `N=10` (F11, `$597k`): **PB `1,570t` — FAILS 1,500t cap!** Do NOT borrow for `N=9–10`; pause after `N=6` if `beamed_energy < $180/MWh`.
+Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
+Needs from other folders: Folder `4/` (Aleh) to confirm guard armed on `asm-40642`, `asm-40799`, `asm-40950`.
+Blocked on: Nothing.
