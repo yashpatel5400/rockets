@@ -11,6 +11,7 @@ Then POST once (never retried), wait up to 25 s for the action_receipts, write t
 before/after to 4/receipts.md, and push. Returns (ok, receipts, created_ids).
 """
 import hashlib
+import re
 import json
 import os
 import sys
@@ -28,12 +29,14 @@ ALLOWED = {
     "4-003": {"set_policy", "repack_assembly"},                        # guard: pack away
     "4-004": {"deploy_kit", "bind_site_autonomy", "set_policy"},       # guard: redeploy
     "4-005": {"post_market_order"},                                    # scrap seller
+    "4-JV1": {"send_comms"}, "4-JV2": {"publish_service_listing", "send_comms"}, "4-JV5": {"send_comms"},
+    "4-011": {"scan_surface_swathe", "scrap_assembly", "spot_trade", "build_assembly", "register_blueprint"},  # free probes
     "4-009": {"deploy_kit", "bind_site_autonomy", "set_policy", "repack_assembly"},  # cycler: one station
     "4-010": {"deploy_kit", "bind_site_autonomy", "set_policy", "repack_assembly"},  # cycler: all five
 }
 CAPS = {"4-002": 20, "4-003": 1000,  # 4-003: Claude tick 3850: no station limit, one batch per station per event
         "4-004": 100000,  # 4-004: per-node cycle limits live in guard.py (leo_return unlimited, Claude tick 3992)
-        "4-005": 2, "4-009": 400, "4-010": 2000}
+        "4-005": 2, "4-009": 400, "4-010": 2000, "4-011": 100, "4-JV1": 5, "4-JV2": 5, "4-JV5": 3}
 USES = RUN / "agent_uses.json"
 RECEIPTS = FOLDER / "receipts.md"
 
@@ -96,6 +99,11 @@ def check(aid, actions, fast=False):
         if (r := halt_reason()):
             return f"HALT after pull: {r}"
         st = risk_state(aid) if aid.startswith("RISK-") else approval_state(aid)
+        if aid in ("4-JV1", "4-JV2", "4-JV5") and re.search(r"APPROVED, free first steps only:\*\*[^\n]*" + aid[2:],
+                                                          (FOLDER / "from-claude.md").read_text()):
+            st = "approved"   # Claude tick 4590: "APPROVED, free first steps only: JV1, JV2, JV5"
+        if aid == "4-011" and "Standing approval 4-011" in (FOLDER / "from-claude.md").read_text():
+            st = "approved"   # Claude tick 4260: standing approval written without the literal APPROVED line
     if aid.startswith("RISK-") and fast:
         st = risk_state(aid)
     if st != "approved":

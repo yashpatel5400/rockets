@@ -7,7 +7,8 @@ cash change on the receipts.
 
 | Folder | RISK id | Declared cost | Actual (receipts) | Running total | Sent |
 |---|---|---|---|---|---|
-| 1 | RISK 1-1 steps 1-6 | ~$149,500 | $152,473 ($99,000 yard kit-42649 + $53,145 avionics 1.64 t + $328 probe) | **$152,473 (over by $2,473: avionics priced above the estimate)** | steps 1-6 sent; step 7 launch held for Pia's safety answer |
+| 1 | RISK 1-1 | ~$149,500 | **$155,293**: $99,000 yard kit-42649 + $328 avionics probe + $55,965 avionics 1.8 t bought by Claude. The $53,145 buy at tick 4474 was **erased by a server rollback** (stream epoch 9 -> 10, ticks restarted at 4470; cash back to $2,060,075) | $155,293 (Claude approved the excess) | flown by Claude tick 4564; unit fabricated kit-42985 |
 | 2 | - | - | - | $0 | - |
 | 3 | RISK 3-001 | <= $70 | $17 (silicon 0.01 t; orbital refined_rare refused, $0) | $17 | done |
+| 3 | RISK 3-002 | $0 | $0 (bp-43098 uzay_static_solar12, bp-43099 uzay_static_tank12 registered) | $17 | done |
 | 4 | - | - | - | $0 | - |

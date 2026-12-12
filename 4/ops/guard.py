@@ -169,39 +169,26 @@ def main():
             if not h or ctick is None:
                 continue
             cur = h[-1][1]
-            older = [d for t, d in h if t <= h[-1][0] - 10]
-            window = 20 if n == "leo_return" else 30          # Claude tick 3992: 20 ticks at leo_return
+            window = 50                                  # Claude tick 4395/4590: < 1 t and no impact for 50 ticks
             recent_imp = [i for i in imps if i.get("node_id") == n and i.get("tick", 0) > ctick - window]
             cycles = cfg.setdefault("cycles", {})
-            if n != "leo_return" and cycles.get(n, 0) >= 3:  # leo_return: no cap (Claude tick 3992)
+            kits = [k for k in kits if k.get("label") and k.get("redeploy", True)]
+            if not kits or not (cur < 1.0 and len(h) >= 2 and not recent_imp):
                 continue
-            if not (cur < 0.15 and older and cur < older[-1] and not recent_imp):
-                continue
-            why = f"{n} debris {cur:.4f} t < 0.15 and falling (was {older[-1]:.4f} 10+ ticks ago), no impact in {window} ticks"
-            ok, datas, created = gate.send("4-004", [{"kind": "deploy_kit", "kit_id": k["kit"], "label": k.get("label") or "uzay_pod"}
-                                                     for k in kits], why, fast=True)
-            asms = [c for c in created if c and str(c).startswith("asm-")]
+            why = f"{n} debris {cur:.4f} t < 1.0 and no impact in {window} ticks"
+            acts = []
+            for k in kits:   # ONE batch, label used as id (measured by Claude tick ~4575): no unguarded tick
+                acts += [{"kind": "deploy_kit", "kit_id": k["kit"], "label": k["label"]},
+                         {"kind": "bind_site_autonomy", "assembly_id": k["label"], "program_id": cfg.get("program_id", "edge-40594")},
+                         {"kind": "set_policy", "assembly_id": k["label"], "enabled": True, "duty_cycle": 1.0, "priority": 1}]
+            ok, datas, created = gate.send("4-004", acts, why, fast=True)
             if not datas:
-                continue       # not sent (gate said no): keep waiting
-            deployed = [k["kit"] for k, d in zip(kits, datas) if d.get("ok")]
+                continue
+            deployed = [k["kit"] for k, d in zip(kits, datas[0::3]) if d.get("ok")]
             cfg["packed"] = [k for k in cfg["packed"] if k["kit"] not in deployed]
+            cycles[n] = cycles.get(n, 0) + 1
             CFG.write_text(json.dumps(cfg))
-            if asms:
-                acts = []
-                for a in asms:
-                    acts += [{"kind": "bind_site_autonomy", "assembly_id": a, "program_id": cfg.get("program_id", "edge-40594")},
-                             {"kind": "set_policy", "assembly_id": a, "enabled": True, "duty_cycle": 1.0, "priority": 1}]
-                ok2, datas2, _ = gate.send("4-004", acts, f"bind {cfg.get('program_id', 'edge-40594')} and switch on {asms}", fast=True)
-                cycles[n] = cycles.get(n, 0) + 1
-                CFG.write_text(json.dumps(cfg))
-                time.sleep(3)
-                _, now_sts = stations(con)
-                before = {k["kit"]: k.get("health_at_pack") for k in kits}
-                after = {a: now_sts.get(a, {}).get("health") for a in asms}
-                note(f"REDEPLOYED {asms} at {n} ({why}); bind+on ok={ok2}; cycle {cycles[n]} at {n}; "
-                     f"health at pack {before} -> after deploy {after}")
-                if not ok2:
-                    stop(f"bind/switch-on not ok: {datas2}")
+            note(f"REDEPLOYED {deployed} at {n} ({why}) in one batch; ok={ok}; receipts {[d.get('summary') for d in datas]}")
             if not ok:
                 stop(f"redeploy batch not fully ok: {datas}")
         time.sleep(0.5)
