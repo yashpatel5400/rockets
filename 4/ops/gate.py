@@ -68,6 +68,20 @@ def fast_approval(aid):
     return "approved" if words[-1] == "APPROVED" else f"{aid} has a later {words[-1]}"
 
 
+def risk_state(aid):
+    """RISK-<N>-<seq>: approved if 'RISK <N>-<seq>' is written in folder N's requests.md and no DENIED/HALT for it."""
+    import re
+    n, rid = aid.split("-", 2)[1], aid.split("-", 1)[1]
+    f = FOLDER.parent / n / "requests.md"
+    if not f.exists() or not re.search(rf"^#+ RISK {re.escape(rid)}\b", f.read_text(), re.M):
+        return f"no 'RISK {rid}' entry in {n}/requests.md"
+    for k in range(5):   # REQUEST ids and RISK ids can collide (3-001): only "DENIED RISK <id>" blocks
+        g = FOLDER.parent / str(k) / "from-claude.md"
+        if g.exists() and re.search(rf"DENIED RISK {re.escape(rid)}\b", g.read_text()):
+            return f"DENIED RISK {rid}"
+    return "approved"
+
+
 def check(aid, actions, fast=False):
     """Return None if sending is allowed, else the reason. fast=True: no git pull (guard emergencies);
     HALT is still caught within 5 s because the watcher runs the kill switch itself."""
@@ -81,9 +95,18 @@ def check(aid, actions, fast=False):
             return f"git pull failed: {txt[:200]}"
         if (r := halt_reason()):
             return f"HALT after pull: {r}"
-        st = approval_state(aid)
+        st = risk_state(aid) if aid.startswith("RISK-") else approval_state(aid)
+    if aid.startswith("RISK-") and fast:
+        st = risk_state(aid)
     if st != "approved":
         return st
+    if aid.startswith("RISK-"):           # Claude 22:03: folder RISK entries <= $150k, cash floor $500k
+        if uses().get(aid, 0) >= 60:
+            return f"{aid} cap reached (60 batches)"
+        hb = RUN / "recorder.heartbeat"
+        if not hb.exists() or time.time() - json.loads(hb.read_text())["t"] > 30:
+            return "recorder not live"
+        return None
     spec = exp_spec(aid)
     if spec is not None:
         if canonical(actions) not in (canonical(spec["apply"]), canonical(spec["rollback"])):
@@ -141,7 +164,7 @@ def send(aid, actions, why, dry_run=False, fast=False):
     tick1, cash1 = latest_cash(con)
     datas = [json.loads(raw)["data"] for _, raw in receipts]
     ok = status == 200 and len(datas) == len(actions) and all(d.get("ok") for d in datas)
-    lines = [f"\n### {aid} use {n}/{CAPS.get(aid, 2)} (agent, {utc()}, tick {tick0} -> {tick1})",
+    lines = [f"\n### {aid} use {n}/{CAPS.get(aid, 60 if aid.startswith('RISK-') else 2)} (agent, {utc()}, tick {tick0} -> {tick1})",
              f"- why: {why}",
              f"- idempotency_key: `{idem}`  HTTP: {status}",
              f"- actions: `{json.dumps(actions)[:700]}`",

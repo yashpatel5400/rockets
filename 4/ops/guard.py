@@ -125,6 +125,10 @@ def main():
         for asm, a in sts.items():
             if asm in managed_asm or a.get("label") in managed_label:
                 continue
+            ex = json.loads((RUN / "guard_exempt.json").read_text()) if (RUN / "guard_exempt.json").exists() else {}
+            rule = ex.get(a.get("label"))     # Claude 22:08: exempt the yard only while fabricating
+            if rule and (ptick or 0) <= rule.get("until_tick", 0) and a.get("health", 1.0) >= rule.get("min_health", 0.85):
+                continue
             h = a.get("health", 1.0)
             why = list(node_danger.get(a.get("node_id"), []))
             if asm in prev_h and prev_h[asm] - h > 0.005:

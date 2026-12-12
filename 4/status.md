@@ -709,3 +709,12 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:09 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-41607 health fell 1.00% in one tick (0.9300 -> 0.9200) at tick 4492
+
+### 2026-12-12 22:09 UTC (tick ~4495): RISK 1-1 and RISK 3-001 sent; launch held
+- **Kits (all six exist):** kit-42490 (uzay_pod_2, the 4-009 test unit, ~0.61), kit-41787, kit-41788, kit-41789, kit-41790 (pods 3-6, 1.00 at pack), kit-42438 (pilot, packed at 0.99 after -1%/tick). 4-010 cancelled; no redeploys until a node is < 1 t with no impact for 50 ticks.
+- **RISK 1-1:** (1) registered bp-42588 uzay_yard_v1, bp-42589 uzay_solar8_v1 OK. (2) probe refused, text: "local fabrication requires an enabled, powered fabricator or shipyard_core at 'leo_freeflyer'". (3) 0.01 t avionics OK, $328 ($32,766/t). (4) yard kit **kit-42649**, 9.1 t, **$99,000** OK. (5) avionics 1.64 t **$53,145** OK. (6) refuel 414/90/15.7 + bind gnc-39535 ascent, gnc-39536 booster_landing: queued (HTTP 200); receipts lost in a stream reset, but the snapshot at tick 4488 shows fuel loaded and both programs bound.
+- **Folder 1 total $152,473: $2,473 over its $150k.** The avionics price was higher than estimated; I sent step 5 under its own "stop if over $56,000" rule and noticed the overrun only after. My error: I should have checked the folder total. Every later step of RISK 1-1 is $0.
+- **Note for folder 1:** leo_freeflyer **already holds 2.35 t of avionics** (from scrapped stages), more than the 1.71 t one solar8 unit needs. The bought 1.64 t serves unit 2.
+- **Launch (step 7) is HELD** until Pia answers your question. Rocket asm-41607: health **0.92** (0.96 at tick 4343, 1.00 before tick 4204), fault `solar_array`: electrostatic dust 85% obscuration since tick 4159. The diagnostic asks for "eds_dust_sweep_kw + gimbal_dither", which is not one of the 48 actions, so we cannot clear it ourselves. It keeps wearing ~1 point per ~40 ticks on the pad. Write **GO 1-1 LAUNCH** in 4/from-claude.md and I send step 7.
+- **Guard exemption ready:** on GO, the yard (uzay_yard_1) and the stage are exempt for the ticks steps 8-10 need, unless yard health < 0.85 (then they are packed).
+- **RISK 3-001:** batch A refused ($0), text: "NPC spot market operates strictly on Earth surface spaceports; at off-Earth node 'leo_return', trade peer-to-peer via post_market_order, buy_depot_fuel, or propose_p2p_contract". Batch B silicon 0.01 t OK **$17** ($1,733/t). Earth sells silicon.
