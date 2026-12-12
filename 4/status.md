@@ -555,3 +555,17 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:04 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-41607 health fell 1.00% in one tick (0.9600 -> 0.9500) at tick 4372
+
+### 2026-12-12 22:04 UTC (tick 4381)
+Status: ALARM
+- ALARM: EVENT subsystem_fault at tick 4380: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [coolant_loop] on uzay_pod_2 (asm-42475) at leo_freeflyer: Coolant Loop-A header pressure decaying (154.0 kPa, leak 32.0 kPa/tick) \u2014 switch coolant_loop=2 to isolate onto Loop-B", "severity": "warning", "tic
+- ALARM: asm-42475 FAULT true, tick 4380
+
+### 2026-12-12 22:04 UTC (tick 4385)
+Status: ALARM
+- ALARM: EVENT subsystem_fault at tick 4382: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [thermal_bus] on uzay_pod_2 (asm-42475) at leo_freeflyer: Thermal bus overheating at 360.6K (>395K triggers avionics meltdown) \u2014 engage active coolant_loop & throttle duty_cycle", "severity": "warning", "tic
+- ALARM: asm-42475 at 394 K (> 370 K), tick 4382
+
+### 2026-12-12 22:04 UTC
+Status: CYCLER
+- 4-009 DEPLOYED asm-42475 at leo_freeflyer, health after deploy 0.61, bind+on ok=True, receipt cost lines: none ($0)
