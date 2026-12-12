@@ -19,3 +19,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 21:33 UTC
 - DEMAND in public comms from co-36917 (tick 3640): WTB refined_rare $135k/t + $2,500/t LEO Shipyard Albion (co-36917) — BUYING 2.5t refined_rare @ $135,000/t (beating $120k/t!) & 8t water_ice @ $10,000/t at leo_return (cash escrowed on book). Also offering lowest-fee LEO Vacuum Shipyard asm-39851 @ $2,500/t! DM co-36917 for instant P2P contract or zero-G fab split.
+
+### 2026-12-12 21:36 UTC
+- MARKET `orbital_compute`: $149 -> $132 (-11%), saturation 5.69
