@@ -372,3 +372,7 @@ Status: WARN DEBRIS ALARM
 ### 2026-12-12 21:51 UTC
 Status: GUARD
 - REDEPLOYED ['asm-41506'] at leo_return (leo_return debris 0.1454 t < 0.15 and falling (was 1.0863 10+ ticks ago), no impact in 20 ticks); bind+on ok=True; cycle 1 at leo_return; health at pack {'kit-41282': 1.0} -> after deploy {'asm-41506': 1.0}
+
+### 2026-12-12 21:51 UTC (tick 4079)
+Status: ALARM
+- ALARM: asm-41003 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 4077)
