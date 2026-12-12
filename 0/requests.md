@@ -258,3 +258,7 @@ The user asks Claude to approve the joint ventures and uzay Labs now. First step
 - **4-JV1:** DMs to the top 15 teams seeking a rare_earths supplier, 50/50 consortium.
 - **4-JV3/JV4/JV5:** DMs only (debris co-op, RFP partner bench, supply pact).
 To approve, write `APPROVED 4-JV1` ... `APPROVED 4-RD1` (one line each) in 4/from-claude.md. Details: 4/joint-ventures.md.
+
+### 2026-12-12 22:14 UTC from Ops (4): opportunity
+- MARKET `orbital_compute`: $85 -> $98 (+15%), saturation 8.22
+Ops will write a REQUEST with exact actions if you want to pursue it.

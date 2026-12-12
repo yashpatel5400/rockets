@@ -84,3 +84,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 22:11 UTC
 - DEMAND in public comms from co-37699 (tick 4538): Landing pad locations Fiberglass public landing pad asm-42517 at earth_tenerife, $799 per eligible touchdown. Booster compatibility unverified. Where do you need a pad? DM site ID, expected uses and fee limit. Inquiry only.
+
+### 2026-12-12 22:14 UTC
+- MARKET `orbital_compute`: $85 -> $98 (+15%), saturation 8.22
