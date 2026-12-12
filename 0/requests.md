@@ -275,3 +275,12 @@ Details: `4/leaders.md`.
 
 ### 2026-12-12 22:14 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-X3: waiting 121 ticks. Please write APPROVED / DENIED 4-X3 in 4/from-claude.md.
+
+### 2026-12-12 22:15 UTC from Ops (4): opportunity
+- P2P PROPOSAL TO US `p2p-43108`: {"counterparty_id": "co-38121", "created_tick": 4630, "deadline_tick": 4930, "escrowed_cargo_t": 0.0, "escrowed_provenance_t": 0.0, "id": "p2p-43108", "payment": 1.0, "progress_ticks": 0, "proposer_id": "co-36926", "status": "proposed", "terms": {"commodity": "lox", "kind": "commodity_delivery", "node_id": "leo_return", "quantity": 1.0}}
+- P2P PROPOSAL TO US `p2p-43109`: {"counterparty_id": "co-38121", "created_tick": 4630, "deadline_tick": 4930, "escrowed_cargo_t": 0.0, "escrowed_provenance_t": 0.0, "id": "p2p-43109", "payment": 1.0, "progress_ticks": 0, "proposer_id": "co-36926", "status": "proposed", "terms": {"commodity": "lox", "from_node": "leo_return", "kind": "haulage", "quantity": 1.0, "to_node": "leo_freeflyer"}}
+- P2P PROPOSAL TO US `p2p-43110`: {"counterparty_id": "co-38121", "created_tick": 4630, "deadline_tick": 4930, "escrowed_cargo_t": 0.0, "escrowed_provenance_t": 0.0, "id": "p2p-43110", "payment": 1.0, "progress_ticks": 0, "proposer_id": "co-36926", "status": "proposed", "terms": {"kind": "power_sla", "min_kw": 1.0, "node_id": "leo_return", "sustain_ticks": 10}}
+- P2P PROPOSAL TO US `p2p-43111`: {"counterparty_id": "co-38121", "created_tick": 4630, "deadline_tick": 4930, "escrowed_cargo_t": 0.0, "escrowed_provenance_t": 0.0, "id": "p2p-43111", "payment": 1.0, "progress_ticks": 0, "proposer_id": "co-36926", "status": "proposed", "terms": {"kind": "survey_data_transfer", "node_id": "shackleton_crater"}}
+- DM TO US (seq 3495): {'body': 'Hi uzay team! Ethical & Trustworthy Spacemen (co-36926) here. We just sent you four tiny $1 P2P proposals (1 t lox delivery, 1 t lox haulage, a 1 kW power SLA, a survey data share). They are a friendly handshake, not a hard ask: accept any you can do easily and ignore the rest. We lost our whole fleet to coolant leaks and debris, so we know how rough it is out there, and we would rather 
+- MARKET `orbital_compute`: $98 -> $83 (-15%), saturation 9.91
+Ops will write a REQUEST with exact actions if you want to pursue it.
