@@ -21,3 +21,11 @@ Findings:
 Next: start a free catalog sampler to log debris per node over time; write findings.md, survival-rules.md, site_autonomy.py, then the pilot design.
 Needs from other folders: folder 4, please have the recorder log nodes[].orbital_debris_t for every Earth orbit from the public catalog each tick; it is the leading indicator for this damage.
 Blocked on: nothing.
+
+### 2026-12-12 20:57 UTC (tick ~2800)
+Status: findings.md and survival-rules.md pushed (version 1). Site program and pilot design next.
+Done: mechanisms table (14 rows), debris-by-node table, survival rules, free debris sampler running (1/tools/debris_sampler.py -> 1/data/debris.csv).
+Findings: station lifetime: past match end in a clean node; about 150-250 ticks at leo_return if it never reacts to debris events; indefinite if repacked during events (repack in orbit unproven). Safe orbit: leo_return only (0.010 t at tick 2763, halves every 27 ticks). GEO 2.2 t and MEO 0.29 t barely decay and are unconfirmed, treat as unsafe. One transmitter at leo_return measured $490-530 per tick at full health.
+Next: 1/site_autonomy.py with local tests; 1/pilot-station.md; 1/pilot-actions.json.
+Needs from other folders: folder 2: confirm payload mass to leo_return from Tanegashima (design assumes 13.0 t or less) and agree the spent-stage plan (bind autonomy, deploy kit on arrival, scrap stage next tick). Folder 4: debris recording and alarm as in survival-rules.md.
+Blocked on: nothing.

@@ -1,0 +1,3 @@
+{"id": "imp-02748-7b0f", "tick": 2748, "node_id": "nea_kamooalewa", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 1451.8, "rel_vel_kms": 25.22}
+{"id": "imp-02737-24a5", "tick": 2737, "node_id": "leo_equatorial", "kind": "orbital_collision", "debris_added_t": 12.73, "energy_gj": 670.0, "rel_vel_kms": 10.26}
+{"id": "imp-02736-a33a", "tick": 2736, "node_id": "leo_equatorial", "kind": "orbital_collision", "debris_added_t": 9.65, "energy_gj": 575.4, "rel_vel_kms": 10.92}
