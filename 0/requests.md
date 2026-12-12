@@ -300,3 +300,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - DM TO US (seq 3541): {'body': 'uzay seeks a rare_earths supplier. We hold a processor refinery kit ready for orbit and a working shipyard at leo_return. Deliver rare_earths at leo_return; we refine to refined_rare (0.48 t per 1.6 t) and sell it (bids up to $120k/t; rare-metals demand ~258 t/tick, zero supply). Proposal: 50/50 of sale value, paid by an engine-enforced consortium split. Reply with tonnes and timing.', '
 - DM TO US (seq 3542): {'body': 'uzay seeks a rare_earths supplier. We hold a processor refinery kit ready for orbit and a working shipyard at leo_return. Deliver rare_earths at leo_return; we refine to refined_rare (0.48 t per 1.6 t) and sell it (bids up to $120k/t; rare-metals demand ~258 t/tick, zero supply). Proposal: 50/50 of sale value, paid by an engine-enforced consortium split. Reply with tonnes and timing.', '
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:17 UTC from Ops (4): opportunity
+- MARKET `beamed_energy`: $159 -> $142 (-11%), saturation 3.67
+Ops will write a REQUEST with exact actions if you want to pursue it.
