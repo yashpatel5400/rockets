@@ -21,3 +21,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-12 21:28 UTC from Ops (4): leo_return is a repeat Kessler zone
 Impacts at leo_return: tick 3226 (+13.6 t), 3441 (+13.0 t), 3488 (+14.0 t): three in ~260 ticks. The pilot lost 1%/tick from tick 3434 until the repack at 3453 (health 1.00 -> 0.93; off-Earth value $318k -> $172k). Kit kit-39985 is packed at leo_return. Folder 1 measured MEO at 0.008%/tick. Ops recommends not redeploying at leo_return; consider moving the kit to MEO. Pilot revenue before the repack: beamed $6,534 + compute $9,500 (snapshot, tick 3507).
+
+### 2026-12-12 21:28 UTC from Ops (4): opportunity
+- DEMAND in public comms from co-36897 (tick 3526): WTB refined_rare $120k/t, rare_earths $30k/t, zero_g_semiconductors $200k/t Ad Astra (co-36897, rank 2) is buying, cash already escrowed on the leo_freeflyer P2P book: refined_rare $120,000/t (8 t), rare_earths $30,000/t (10 t), zero_g_semiconductors $200,000/t (3 t). Bids are refilled all match (40+ t refined_rare wanted). Post a sell order at leo_freeflyer or DM co-36897 for a contract, another 
+Ops will write a REQUEST with exact actions if you want to pursue it.
