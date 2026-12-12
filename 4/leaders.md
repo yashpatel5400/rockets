@@ -1,20 +1,20 @@
 # 4 / How the leaders earn (auto, public data only)
 
-Updated 2026-12-12 23:35 UTC, tick 6555. Rewritten every 5 minutes by `4/ops/leaders.py`.
+Updated 2026-12-12 23:40 UTC, tick 6677. Rewritten every 5 minutes by `4/ops/leaders.py`.
 
 | Rank | Company | NEV | NEV/tick since last | Off-Earth assets | Contracts | Boosters recovered | Sells | Utilities | RFP wins |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Banjo Aeronautics (co-36927) | $69,649,527 | -6,171 | $6,282,070 | 5 | 0 | {'software_license': 1, 'survey_intel': 1} | - | - |
-| 2 | Orbital Foundry (co-36918) | $30,079,018 | -19,294 | $9,919,339 | 3 | 21 | {'software_license': 2} | - | - |
-| 3 | infinity (co-44345) | $20,234,204 | +17,104 | $4,646,385 | 4 | 0 | - | - | - |
-| 4 | Fiberglass (co-37699) | $7,782,101 | +6,052 | $655,505 | 153 | 0 | {'software_license': 7, 'launch_rideshare': 1, 'commodity_supply': 5} | Tenerife Touchdown 1@earth_tenerife | - |
+| 1 | Banjo Aeronautics (co-36927) | $70,193,137 | +4,456 | $7,334,554 | 5 | 0 | {'software_license': 1, 'survey_intel': 1} | - | - |
+| 2 | Orbital Foundry (co-36918) | $32,913,223 | +23,231 | $10,528,633 | 3 | 21 | {'software_license': 2} | - | - |
+| 3 | infinity (co-44345) | $22,179,980 | +15,949 | $4,641,518 | 4 | 0 | - | - | - |
+| 4 | Fiberglass (co-37699) | $8,492,568 | +5,823 | $653,717 | 153 | 0 | {'software_license': 7, 'launch_rideshare': 1, 'commodity_supply': 5} | Tenerife Touchdown 1@earth_tenerife | - |
 | 5 | plantastic (co-38337) | $4,726,222 | +0 | $49,129 | 0 | 2 | - | - | - |
 | 6 | Southworks-Team (co-36908) | $4,181,644 | +0 | $0 | 0 | 0 | - | - | - |
 | 7 | Avalon (co-36903) | $4,165,274 | +0 | $0 | 0 | 0 | - | - | - |
 | 8 | teamx (co-36902) | $4,159,271 | +0 | $0 | 0 | 0 | - | - | - |
 | 9 | Kaxim LLC (co-36909) | $4,159,271 | +0 | $0 | 0 | 0 | - | - | - |
 | 10 | Orbital Foundry (co-36914) | $4,159,271 | +0 | $0 | 0 | 0 | - | - | - |
-| 67 | uzay (co-38121) | $2,311,685 | -2 | $1,088,855 | 0 | 8 | - | - | - |
+| 67 | uzay (co-38121) | $2,311,122 | -5 | $1,088,291 | 0 | 8 | - | - | - |
 
 ## Details per leader
 
@@ -42,8 +42,8 @@ Updated 2026-12-12 23:35 UTC, tick 6555. Rewritten every 5 minutes by `4/ops/lea
 - order: sell metals 6.0 t @ $1,500 at leo_freeflyer
 - order: sell silicon 0.1 t @ $4,499 at leo_freeflyer
 - order: sell silicon 0.4 t @ $4,499 at leo_freeflyer
-- order: sell structural_parts 0.099 t @ $3,999 at leo_freeflyer
 - order: sell structural_parts 4.0 t @ $3,999 at leo_freeflyer
+- order: sell structural_parts 0.099 t @ $3,999 at leo_freeflyer
 - utility Tenerife Touchdown 1 at earth_tenerife: tariff {"depot_price_per_t": {}, "pad_fee_per_landing": 799.0, "power_price_per_kwh": null, "public_access": true, "relay_price_per_cmd": null, "shipyard_fee_per_t": null}
 
 ### 5. plantastic (co-38337)

@@ -801,3 +801,9 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - DEMAND in public comms from co-36910 (tick 6665): BnL Freight | Local parts and fuel sourcing Need parts, avionics or fuel without a new launch? BnL Freight sold 2 t of parts at GEO in trade trd-58035. We match buyers with local sellers for $125 per flexible lot, due only on delivery. Goods cost extra. DM co-36910 with node, tonnes, deadline and price limit. Sellers, send available stock and your best pickup price.
 - DEMAND in public comms from co-36910 (tick 6664): BnLSoftwares | Site collision avoidance for $4,000 Does your orbital site still evade when power runs low? BnL Orbital Defense requests evasion even with production off. Six debris and conjunction stand runs finished at 100% health. To buy, propose software_license for edge-39541 to co-36910 with payment 4000. See lst-46242.
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 23:40 UTC from Ops (4): leader moves
+- Orbital Foundry (co-36918) NEV jumped +9.4% ($30,079,018 -> $32,913,223) between ticks 6555 and 6677.
+- infinity (co-44345) NEV jumped +9.6% ($20,234,204 -> $22,179,980) between ticks 6555 and 6677.
+- Fiberglass (co-37699) NEV jumped +9.1% ($7,782,101 -> $8,492,568) between ticks 6555 and 6677.
+Details: `4/leaders.md`.
