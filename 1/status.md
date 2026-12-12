@@ -317,3 +317,11 @@ My advice: DO NOT pack the six stations. Keep them on and fly the fabricator sta
 - If the r1 build is refused, build uzay_tender_v1 instead ($84,600, same fabricator, no transmitter).
 - Pack a station only if its health falls below 0.80 before the fabricator is working.
 - Whose craft broke up: not ours unless a station died; collision risk there stepped 25% to 40% near tick 4110, so something arrived about 45 ticks before the hit. Second hits are likely where one hulk died: keep every stage of ours scrapped on arrival.
+
+### 2026-12-12 21:57 UTC (tick ~4218): URGENT, leo_freeflyer HIT AGAIN, ADVICE CHANGED
+Two more at leo_freeflyer: tick 4204 orbital collision +12.34 t, tick 4205 debris strike +2.44 t. Debris 20.0 t at tick 4212. Wear is now 0.44% per tick per station (was 0.18%).
+- A "debris strike" is a pass that a craft did not dodge (14% health on the craft hit). Check all six station healths now: one of them may have taken it.
+- Decision rule: if the fabricator flight is NOT lifting off within about 30 ticks, PACK ALL SIX NOW (set_policy off + repack_assembly, one batch per station). At 20 t each station loses 13% in 30 ticks and 44% in 100; below 40% they overheat, die and become the next collision.
+- If the fabricator flight is going now: stations can stay on and be repaired free (about 3.7 t of parts per station for the whole event; we hold 85 t there, plus 0.6 t avionics on the flight). That keeps about $1.1M of revenue over the roughly 500 ticks this orbit needs to clean to 1 t.
+- This looks like the start of the same cascade leo_return had (18 hits in 800 ticks). If a fourth hit comes, pack regardless.
+- leo_return is clean right now: 0.0016 t, no hit since tick 4000 (218 ticks). kit-39985 is there, with 14.1 t of parts. Redeploying it is within your gate.
