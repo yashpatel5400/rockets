@@ -86,3 +86,11 @@ Every batch sent, with its approval id. Newest at the bottom.
 - cash before: 2128083.51  after: 2128422.01
 - reaction: POST at 22:00:35 UTC
   - tick 4294 ok=True: updated policy on asm-41506
+
+### 4-X2 use 1/2 (agent, 2026-12-12 22:00 UTC, tick 4295 -> 4296)
+- why: experiment apply: pad fee $2,500 -> $1,500, dish $25.0 -> $15.0
+- idempotency_key: `uzay-4-X2-1-716c6cccb5b3001c`  HTTP: 200
+- actions: `[{"kind": "set_earth_pad_tariff", "spaceport_id": "earth_tanegashima", "public_access": true, "launch_fee_usd": 1500, "dish_peering_fee_usd": 15.0}]`
+- cash before: 2128760.47  after: 2129088.27
+- reaction: POST at 22:00:41 UTC
+  - tick 4296 ok=True: updated Earth pad pad-co-38121-home tariff at 'earth_tanegashima' (public_access=true, launch_fee=Some(1500.0), dish_peering_fee=Some(15.0))
