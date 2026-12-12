@@ -32,7 +32,9 @@ ALLOWED = {
     "4-JV1": {"send_comms"}, "4-JV2": {"publish_service_listing", "send_comms"}, "4-JV5": {"send_comms"},
     "4-SELL1": {"post_market_order"},
     "4-CANCEL1": {"cancel_market_order", "cancel_listing"},
-    "4-CANCEL2": {"cancel_listing"},                                   # free: lst-43216 rideshare only (Claude 23:11)           # free: ord-45923 parts, lst-43216 rideshare                                  # LOX/LH2 leftovers at leo_freeflyer
+    "4-CANCEL2": {"cancel_listing"},
+    "4-VSELL": {"post_market_order"},
+    "4-TRIAL1": {"deploy_kit", "bind_site_autonomy", "set_policy", "repack_assembly"},  # one-pod trial, only on APPROVED 4-TRIAL1                                  # Claude 23:27 standing: sales into escrowed bids                                   # free: lst-43216 rideshare only (Claude 23:11)           # free: ord-45923 parts, lst-43216 rideshare                                  # LOX/LH2 leftovers at leo_freeflyer
     "4-IMM1": {"upload_site_autonomy", "deploy_kit", "bind_site_autonomy", "set_policy"},  # self-repair test
     "4-IMM2": {"deploy_kit", "bind_site_autonomy", "set_policy", "upload_site_autonomy"},  # yard + pods at leo_return
     "4-IMM3": {"repair_assembly"},                                     # medic
@@ -42,7 +44,7 @@ ALLOWED = {
 }
 CAPS = {"4-002": 20, "4-003": 1000,  # 4-003: Claude tick 3850: no station limit, one batch per station per event
         "4-004": 100000,  # 4-004: per-node cycle limits live in guard.py (leo_return unlimited, Claude tick 3992)
-        "4-005": 2, "4-009": 400, "4-010": 2000, "4-011": 100, "4-SELL1": 1, "4-CANCEL1": 1, "4-CANCEL2": 1, "4-IMM1": 3, "4-IMM2": 4, "4-IMM3": 3000, "4-JV1": 5, "4-JV2": 5, "4-JV5": 3}
+        "4-005": 2, "4-009": 400, "4-010": 2000, "4-011": 100, "4-SELL1": 1, "4-CANCEL1": 1, "4-CANCEL2": 1, "4-VSELL": 10, "4-TRIAL1": 3, "4-IMM1": 3, "4-IMM2": 4, "4-IMM3": 3000, "4-JV1": 5, "4-JV2": 5, "4-JV5": 3}
 USES = RUN / "agent_uses.json"
 RECEIPTS = FOLDER / "receipts.md"
 
@@ -135,6 +137,13 @@ def check(aid, actions, fast=False):
             return f"action kinds {bad} not allowed under {aid}"
         if uses().get(aid, 0) >= CAPS.get(aid, 0):
             return f"{aid} cap reached ({CAPS.get(aid)})"
+        if aid == "4-VSELL":   # Claude 23:27: sales only; parts >= $3,000/t, metals >= $1,500/t; <= 20 t per bid
+            floor = {"structural_parts": 3000.0, "metals": 1500.0}
+            for a in actions:
+                if a.get("side") != "sell" or a.get("commodity") not in floor:
+                    return "4-VSELL: sales of structural_parts or metals only"
+                if float(a.get("limit_price", 0)) < floor[a["commodity"]] or not 0 < float(a.get("quantity", 0)) <= 20.0:
+                    return "4-VSELL: below price floor or over 20 t"
     hb = RUN / "recorder.heartbeat"
     if not hb.exists() or time.time() - json.loads(hb.read_text())["t"] > 30:
         return "recorder not live"

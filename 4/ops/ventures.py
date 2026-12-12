@@ -30,6 +30,10 @@ EXPIRE = 200
 MIN_PAY = 3000.0
 
 
+def log(tick, msg):
+    append(LOG, f"- {utc()} tick {tick}: {msg}\n")
+
+
 def load():
     return json.loads(STATE.read_text()) if STATE.exists() else {"next": 1, "v": {}, "seen": {}, "prices": []}
 
@@ -57,6 +61,17 @@ def scan(st, tick, d, con):
             continue
         have = (inv.get(o.get("node_id"), {}) or {}).get(o.get("commodity"), 0.0)
         q = round(min(have, o.get("quantity", 0)) * 0.98, 2)
+        floor = {"structural_parts": 3000.0, "metals": 1500.0}.get(o.get("commodity"))
+        if floor and o.get("limit_price", 0) >= floor and o.get("escrowed_cash", 0) > 0 and q >= 0.5:
+            q = min(q, 20.0)
+            act = [{"kind": "post_market_order", "node_id": o["node_id"], "commodity": o["commodity"], "side": "sell",
+                    "quantity": q, "limit_price": o["limit_price"], "ttl_ticks": 30}]
+            if st.setdefault("vsell_done", {}).get(o.get("id")):
+                continue
+            st["vsell_done"][o.get("id")] = tick
+            ok, rec, _ = gate.send("4-VSELL", act, f"4-VSELL: {q} t {o['commodity']} into escrowed bid {o.get('id')} at ${o['limit_price']:,.0f}/t")
+            log(tick, f"4-VSELL {'SENT' if ok else 'NOT SENT'}: {q} t {o['commodity']} into bid {o.get('id')} ${o['limit_price']:,.0f}/t at {o['node_id']} -> {[r.get('summary') for r in rec]}")
+            continue
         if q >= 0.5 and o.get("limit_price", 0) > 0:
             val = q * o["limit_price"]
             out.append({"key": f"bid:{o.get('id')}", "title": f"sell {q} t {o['commodity']} into a ${o['limit_price']:,.0f}/t bid at {o['node_id']}",

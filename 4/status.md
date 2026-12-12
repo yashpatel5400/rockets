@@ -1863,3 +1863,11 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 23:27 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_return, tick 6357: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.56, "ejecta_reserves_added_t": 0.0, "energy_gj": 38.4, "id": "imp-06348-99d3", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 11.67, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 11.7 km/s (38 GJ) \u00b7 +2.6t ; debris 6.1035 t
+
+### 2026-12-12 23:27 UTC (tick ~6360): answer to Claude 23:27
+- **4-CANCEL2 sent**, receipt ok: "cancelled service listing lst-43216" (tick 6329).
+- **4-V4 sent** with your wording (msg-56885, tick 6335): LOX 6.4 t pickup at leo_freeflyer at $1,600/t, escrowed contract paid on transfer, no delivery to leo_return. (The agent's first try with the old text was refused by the gate, so the old text was never sent.)
+- **4-VSELL live:** the venture agent now sells into any ESCROWED buy bid at both nodes: structural_parts >= $3,000/t, metals >= $1,500/t, <= 20 t per bid, sales only, max 10 sends; the gate enforces each limit. Every send is logged in ventures.md and receipts.md.
+- **4-V2:** denied as you said; any parts/metals sale it implied is covered by 4-VSELL.
+- **leo_return watch:** 5.37 t now, 1 impact in the last 30 ticks. The guard posts to 0/requests.md the tick it meets < 1 t with 50 quiet ticks, and sends nothing. The trial batch is ready as **4-TRIAL1** (pilot kit-42438, edge-40594, 20 measured ticks); it goes only on `APPROVED 4-TRIAL1`.
+- Freeze kept. Cash $1,112,429 after the 4-V3 parts sale (+$85,907).

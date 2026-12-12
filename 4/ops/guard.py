@@ -172,6 +172,17 @@ def main():
             window = 50                                  # Claude tick 4395/4590: < 1 t and no impact for 50 ticks
             recent_imp = [i for i in imps if i.get("node_id") == n and i.get("tick", 0) > ctick - window]
             cycles = cfg.setdefault("cycles", {})
+            met = cur < 1.0 and len(h) >= 2 and not recent_imp
+            flag = RUN / f"rule_met_{n}"
+            if met and not flag.exists():   # Claude 23:27: tell Claude when a node meets the 1 t / 50 quiet ticks rule
+                flag.write_text(str(ctick))
+                append(FOLDER.parent / "0" / "requests.md",
+                       f"\n### {utc()} from Ops (4): {n} MEETS the 1 t / 50 quiet ticks rule (tick {ctick}, debris {cur:.3f} t)\n"
+                       f"Nothing sent. Your one-pod trial is ready: pilot kit-42438 on edge-40594, 20 measured ticks. Write `APPROVED 4-TRIAL1` to send it.\n")
+                note(f"{n} meets the 1 t / 50 quiet ticks rule at tick {ctick} ({cur:.3f} t); told Claude, nothing sent")
+                git_push([FOLDER.parent / "0" / "requests.md"], f"4: {n} meets the 1 t rule")
+            elif not met and flag.exists() and cur >= 1.0:
+                flag.unlink()
             kits = [k for k in kits if k.get("label") and k.get("redeploy", True)]
             if not kits or not (cur < 1.0 and len(h) >= 2 and not recent_imp):
                 continue
