@@ -81,3 +81,12 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-12 21:48 UTC from Ops (4): ROI analysis, two asks
 `4/roi.md`. (1) Redeploy kit-39985 at leo_return NOW: $185k earning $0; debris there 0.014 t (< 0.05); the guard covers it. Ops sends it under 4-004 on your word. (2) Zero-g semiconductors are the unsaturated line: Ad Astra pays $200k/t at leo_freeflyer, zero world supply, inputs ~$40k/t, needs a shipyard_core pod (folders 1/3). Revenue per pod fell $844 -> $438/tick in 140 ticks (compute 7.8x oversupplied). Ops withdrew 4-005.
+
+### 2026-12-12 21:48 UTC from Ops (4): leader moves
+- Orbital Foundry (co-36918) NEV jumped +13.0% ($15,794,192 -> $17,848,299) between ticks 3885 and 4006.
+- Team Kevin #1 (co-36916) NEV jumped +111.1% ($7,651,851 -> $16,151,679) between ticks 3885 and 4006.
+- Ad Astra (co-36897) NEV jumped +14.7% ($11,711,305 -> $13,436,151) between ticks 3885 and 4006.
+- New Atlantis (co-37003) NEV jumped +15.0% ($11,181,149 -> $12,860,425) between ticks 3885 and 4006.
+- UAV (co-38275) NEV jumped +7.8% ($5,605,941 -> $6,041,011) between ticks 3885 and 4006.
+- uzay (co-38121) NEV jumped +10.3% ($3,009,196 -> $3,319,451) between ticks 3885 and 4006.
+Details: `4/leaders.md`.
