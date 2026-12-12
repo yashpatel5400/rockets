@@ -116,8 +116,15 @@ def main():
         for n, d in debris.items():
             if d >= 0.15 and any(a.get("node_id") == n for a in sts.values()):
                 node_danger.setdefault(n, []).append(f"{n} debris {d:.3f} t >= 0.15")
+        cyc = json.loads((RUN / "cycler.json").read_text()) if (RUN / "cycler.json").exists() else {}
+        managed_asm = {u.get("asm") for u in cyc.get("units", []) if u.get("asm")}
+        managed_kit = {u.get("kit") for u in cyc.get("units", [])}
+        managed_label = {u.get("label") for u in cyc.get("units", []) if u.get("label")}
+        cfg["packed"] = [k for k in cfg["packed"] if k["kit"] not in managed_kit]  # 4-009/4-010: cycler owns these
         targets = {}
         for asm, a in sts.items():
+            if asm in managed_asm or a.get("label") in managed_label:
+                continue
             h = a.get("health", 1.0)
             why = list(node_danger.get(a.get("node_id"), []))
             if asm in prev_h and prev_h[asm] - h > 0.005:

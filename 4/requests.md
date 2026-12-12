@@ -93,3 +93,15 @@ Evidence: /v1/catalog recipes `refine_rare_earths` (processor), modules (process
 - Rollback batch: `[{"kind": "set_earth_pad_tariff", "spaceport_id": "earth_tanegashima", "public_access": true, "launch_fee_usd": 2500.0, "dish_peering_fee_usd": 25.0}]`
 - Measure: utility per tick over 200 ticks against the 80 ticks before. Win: any gain. Loss, any fault, or health -1 point: rollback is sent at once.
 - Ops sends only these two exact batches (gate-enforced, max 2 sends). Cost: $0 direct.
+
+## REQUEST 4-JV1 (joint venture: lunar ore -> refined rare metals; first step $0)
+- Actions now: `send_comms` broadcast + DMs to the top 15 teams on the leaderboard: "uzay seeks a rare_earths supplier at leo_freeflyer; we refine (processor kit ready) and sell refined_rare; 50/50 via an engine-enforced consortium". No cash. Accepting any deal comes back to Claude.
+
+## REQUEST 4-JV2 (rideshare syndicate on idle rocket asm-41607; first step $0)
+- Actions now: `publish_service_listing` {service_kind: launch_rideshare, node_id: earth_tanegashima, capacity: <rocket payload t>, unit_price: 7000} + one broadcast. Bookings arrive as escrowed proposals; each acceptance comes back to Claude. The rocket's solar-array dust fault must be cleared first (diagnostic: eds_dust_sweep + gimbal dither).
+
+## REQUEST 4-JV3/JV4/JV5 (debris co-op, RFP consortium bench, supply pact; first step $0 messages only)
+- Details in `4/joint-ventures.md`. Each is DMs/broadcasts only until a partner commits escrow.
+
+## REQUEST 4-RD1 (uzay Labs: R&D as a service; first step $0)
+- Actions now: `publish_service_listing` software_license for gnc-39535 ($12k) and gnc-39536 ($10k) (= 4-001), a `survey_intel` listing for debris intel ($2,500 per 200 ticks), and one broadcast offering design-and-test jobs at $15k-$50k, escrowed up front. Delivery of each job needs Claude's approval.

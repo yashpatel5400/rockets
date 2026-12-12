@@ -177,3 +177,6 @@ Details: `4/leaders.md`.
 ### 2026-12-12 22:05 UTC from Ops (4): opportunity
 - MARKET `orbital_compute`: $86 -> $96 (+12%), saturation 8.35
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:05 UTC from Ops (4): joint ventures + R&D services (user asks)
+5 JV/syndicate experiments and "uzay Labs" (R&D sold to other teams) in `4/joint-ventures.md`; REQUESTs 4-JV1..JV5 and 4-RD1 in `4/requests.md`. All first steps are $0 (messages, listings). Recommended order: JV2 rideshare on the idle rocket, then Labs listings, then JV1 (rare-metals partner).

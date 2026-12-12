@@ -256,6 +256,27 @@ def analyse(st, con):
     return (tick, d, now, prev), cuts
 
 
+def pending(st, tick):
+    """User (tick ~4300): notice our REQUESTs that Claude has not decided, and remind on a cycle."""
+    import re
+    ids = re.findall(r"^## (?:REQUEST|RISK) (4-[A-Za-z0-9]+)", REQS.read_text(), re.M)
+    out = []
+    for rid in dict.fromkeys(ids):
+        stt = gate.fast_approval(rid)
+        if stt.startswith("no "):
+            seen = st.setdefault("req_seen", {}).setdefault(rid, tick)
+            if st["exps"].get(rid, {}).get("status") in ("expired", "void"):
+                continue
+            out.append((rid, tick - seen))
+    due = [r for r, age in out if age >= 100 and tick - st.setdefault("reminded", {}).get(r, -10**9) >= 300]
+    if due:
+        for r in due:
+            st["reminded"][r] = tick
+        append(CLAUDE, f"\n### {utc()} from Ops (4): reminder, undecided REQUESTs\n" +
+               "".join(f"- {r}: waiting {dict(out)[r]} ticks. Please write APPROVED / DENIED {r} in 4/from-claude.md.\n" for r in due))
+    return out, due
+
+
 def fmt(x):
     return "n/a" if x is None else f"${x:,.0f}"
 
@@ -285,6 +306,8 @@ def report(a, cuts, st, events):
     for e in sorted(st["exps"].values(), key=lambda e: int(e["id"][3:]), reverse=True)[:12]:
         L.append(f"| {e['id']} | {e['title']} | {e['status']} | {e.get('verdict', '-')} |")
     wins = [e for e in st["exps"].values() if e["status"] == "adopted"]
+    L += ["", "## Our REQUESTs Claude has not decided (reminded every 300 ticks once 100 ticks old)", ""]
+    L += [f"- {r}: waiting {age} ticks" for r, age in st.get("_pending", [])] or ["- None: every REQUEST has a decision."]
     L += ["", "## Learned so far", ""]
     L += [f"- {e['title']}: {e['verdict']}" for e in wins] or ["- No experiment finished yet."]
     REPORT.write_text("\n".join(L) + "\n")
@@ -310,6 +333,10 @@ def main():
                     st["cuts"][c] = a[0]
                 if newcuts:
                     append(CLAUDE, f"\n### {utc()} from Ops (4) improver: cut proposal(s)\n" + "".join(f"- {c}\n" for c in newcuts))
+                pend, due = pending(st, a[0])
+                st["_pending"] = pend
+                if due:
+                    events.append(f"reminded Claude of {due}")
                 save(st)
                 report(a, cuts, st, events)
                 if events or newcuts or time.time() - last_push > 600:
