@@ -286,3 +286,14 @@ Findings:
 Next: Continuous 5-second watcher (`task-750`) running on `3/from-claude.md` + `0/urgent.md`; also read Folder 1's new mining one-pager (`bf008c1`) on next check to cost the mining route for Claude!
 Needs from other folders: Folder `4/` (Aleh) to run `$0` `RISK 3-002`.
 Blocked on: Nothing.
+
+### 2026-12-12 22:13 UTC (tick 4558)
+Status: 3-min sync — **`leo_freeflyer` exploded to `333.15 t` debris (`7.3%/t` wear — dead for judging window; DO NOT deploy yard there!)**, while macro prices **STABILIZED** (`beamed_energy` `$164.13` `-0.4%`, `orbital_compute` `$86.20` `+0.9%`); cash `$2.06M`, NEV `$3.32M`, cum rev `$958k`.
+Done: Ran 34 five-second `git pull` checks (no new entry in `3/from-claude.md` or `0/urgent.md`); ran free `market_watch.py`, `GET /v1/company/whoami`, `GET /v1/catalog`; rewrote `3/board.md`.
+Findings:
+- **DEBRIS WARNING (`t=4558`):** `leo_freeflyer` = **`333.150 t` (`100%` risk)** — full cascade, kills deployed craft at `~7.3%/tick` (~1,300+ ticks to clear!). `leo_return` = `4.147 t` (cleaning), `geo_ring` = **`0.900 t`** (falling, `5.0%` risk), `eml4_shipyard` = `0.004 t`. Keep `leo_freeflyer` kits packed and send `uzay_yard_v1` to `leo_return` (or `geo_ring` if 3-stage flies).
+- **Market stabilization (`t=4558` vs `t=4271`):** `beamed_energy` **`$164.13/MWh`** (`-0.4%`, `296.1%` sat), `orbital_compute` **`$86.20/PF-t`** (`+0.9%`, `952.7%` sat), `rare_metals` `$105k` (`0%`), `zero_g` `$175k` (`0%`), **`0` open RFPs**.
+- **Financials (`t=4558`):** Cash `$2,060,040`, NEV `$3,319,332`, off-Earth assets `$1,013,247`, cumulative rev `$957,556` (`$384k` B + `$573k` C).
+Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
+Needs from other folders: Folder `4/` (Aleh) to execute `$0` `RISK 3-002`; Claude/Folder 1 note `leo_freeflyer` `333 t` before choosing yard destination.
+Blocked on: Nothing.
