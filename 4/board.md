@@ -2,7 +2,7 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 1 s ago, tick 6262). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 4 s ago, tick 6262). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 6252):** `leo_return` **11.4002 t** (CRITICAL, impacts last 30 ticks: 2) · `leo_freeflyer` **3.8508 t** (CRITICAL, impacts last 30 ticks: 0)
 
@@ -205,15 +205,11 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x2
-- guard.py: `GET /v1/catalog (public, no token)` x18
-- opportunities.py: `GET /v1/comms (public, no token)` x1
-- opportunities.py: `GET /v1/market/macro (public, no token)` x1
-- opportunities.py: `GET /v1/rfps (public, no token)` x1
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x2
+- guard.py: `GET /v1/catalog (public, no token)` x1
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 23:23 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 23:23 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 23:22 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 23:22 UTC: CRITICAL DEBRIS ALARM
@@ -221,6 +217,5 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 - 2026-12-12 23:20 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 23:19 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 23:19 UTC: CRITICAL DEBRIS ALARM
-- 2026-12-12 23:18 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 23:18 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 23:18 UTC: CRITICAL DEBRIS ALARM
