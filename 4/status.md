@@ -67,3 +67,9 @@ Status: WARN DEBRIS ALARM
 ### 2026-12-12 21:22 UTC
 Status: CLEARED DEBRIS ALARM
 - CLEARED: leo_return debris back to 0.0484 t at tick 3387
+
+### 2026-12-12 21:23 UTC (tick 3407)
+Status: ALARM
+- ALARM: cash down 5.0% in 20 ticks: 3,996,605 -> 3,796,797 at tick 3405
+- ALARM: cash dropped 199,800 at tick 3405 with no command sent in the prior 5 min
+- ALARM: cash dropped 103,220 at tick 3406 with no command sent in the prior 5 min
