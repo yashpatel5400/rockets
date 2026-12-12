@@ -2,9 +2,9 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 2 s ago, tick 3441). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 1 s ago, tick 3442). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Updated:** 2026-12-12 21:25 UTC · **Game tick:** 3441
+**Updated:** 2026-12-12 21:25 UTC · **Game tick:** 3442
 
 ## Working on now
 
@@ -18,9 +18,9 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 513 packets, 0 unfilled gaps | tick 3441 |
-| Cash | $3,702,759.34 (-296,015.61 since tick 2956, no commands) | tick 3441 |
-| Fleet | uzay_pilot_1 @ leo_return 97% 291.9 K | tick 3441 |
+| Recorder | LIVE, 514 packets, 0 unfilled gaps | tick 3442 |
+| Cash | $3,703,403.56 (-295,371.39 since tick 2956, no commands) | tick 3442 |
+| Fleet | uzay_pilot_1 @ leo_return 97% 292.0 K | tick 3442 |
 | Batches sent | 0 | now |
 | Open alarms | CRITICAL leo_return debris 6.0 t (gate 0.05 t) | now |
 
@@ -28,7 +28,7 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 513 packets, seq 1497-2009, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 514 packets, seq 1497-2010, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-12 21:25 UTC |
 | executor | one approved batch per call, no loop | idle | 0 batches sent |
@@ -74,11 +74,11 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x1
 - snapshot.py: `GET /v1/company/telemetry?compact=0` x1
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:24 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:24 UTC: CRITICAL DEBRIS ALARM
@@ -88,4 +88,3 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 - 2026-12-12 21:24 UTC (tick 3416): ALARM
 - 2026-12-12 21:23 UTC (tick 3407): ALARM
 - 2026-12-12 21:22 UTC: CLEARED DEBRIS ALARM
-- 2026-12-12 21:21 UTC: WARN DEBRIS ALARM
