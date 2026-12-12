@@ -788,3 +788,23 @@ Status: WARN DEBRIS ALARM
 ### 2026-12-12 22:13 UTC
 Status: CLEARED DEBRIS ALARM
 - CLEARED: leo_return debris back to 0.0244 t at tick 4602
+
+### 2026-12-12 22:15 UTC
+Status: LICENSE DESK
+- skipped proposal p2p-43108 from co-36926: terms {"commodity": "lox", "kind": "commodity_delivery", "node_id": "leo_return", "quantity": 1.0}, payment 1.0 (needs software_license of gnc-39535/39536 at our price). Claude: decide by hand if wanted.
+
+### 2026-12-12 22:15 UTC
+Status: LICENSE DESK
+- skipped proposal p2p-43109 from co-36926: terms {"commodity": "lox", "from_node": "leo_return", "kind": "haulage", "quantity": 1.0, "to_node": "leo_freeflyer"}, payment 1.0 (needs software_license of gnc-39535/39536 at our price). Claude: decide by hand if wanted.
+
+### 2026-12-12 22:15 UTC
+Status: LICENSE DESK
+- skipped proposal p2p-43110 from co-36926: terms {"kind": "power_sla", "min_kw": 1.0, "node_id": "leo_return", "sustain_ticks": 10}, payment 1.0 (needs software_license of gnc-39535/39536 at our price). Claude: decide by hand if wanted.
+
+### 2026-12-12 22:15 UTC
+Status: LICENSE DESK
+- skipped proposal p2p-43111 from co-36926: terms {"kind": "survey_data_transfer", "node_id": "shackleton_crater"}, payment 1.0 (needs software_license of gnc-39535/39536 at our price). Claude: decide by hand if wanted.
+
+### 2026-12-12 22:15 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 4643: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.76, "ejecta_reserves_added_t": 0.0, "energy_gj": 49.5, "id": "imp-04634-a3bf", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 12.77, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 12.8 km/s (50 GJ) \u00b7 +2.8t ; debris 1.5705 t
