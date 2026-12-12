@@ -2,9 +2,9 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 2 s ago, tick 3461). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 3478). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Updated:** 2026-12-12 21:25 UTC · **Game tick:** 3461
+**Updated:** 2026-12-12 21:26 UTC · **Game tick:** 3478
 
 ## Working on now
 
@@ -18,9 +18,9 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 535 packets, 0 unfilled gaps | tick 3461 |
-| Cash | $3,709,935.91 (-288,839.04 since tick 2956, no commands) | tick 3461 |
-| Fleet | none | tick 3461 |
+| Recorder | LIVE, 552 packets, 0 unfilled gaps | tick 3478 |
+| Cash | $3,709,919.96 (-288,854.99 since tick 2956, no commands) | tick 3478 |
+| Fleet | none | tick 3478 |
 | Batches sent | 0 | now |
 | Open alarms | CRITICAL leo_return debris 6.0 t (gate 0.05 t) | now |
 
@@ -28,9 +28,9 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 535 packets, seq 1497-2031, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 552 packets, seq 1497-2048, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-12 21:25 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-12 21:26 UTC |
 | executor | one approved batch per call, no loop | idle | 0 batches sent |
 
 ## Requests (Ops' own, and approvals Ops executes)
@@ -62,6 +62,8 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 | 1-030 | folder 1 | APPROVED | not sent yet |
 | 3-001 | folder 3 | CHANGE | - |
 | 3-002 | folder 3 | CHANGE | - |
+| 4-001 | Ops | waiting | - |
+| 4-002 | Ops | waiting | - |
 
 ## Waiting on other folders
 
@@ -74,7 +76,8 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 
 ## Game-facing activity (since last update)
 
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
+- debris.py: `GET /v1/catalog (public, no token)` x2
+- snapshot.py: `GET /v1/company/telemetry?compact=0` x2
 
 ## Log (newest first, last 10)
 
