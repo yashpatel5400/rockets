@@ -1,25 +1,25 @@
-# 4 / Improver: what works, what to cut, what we are testing (auto, tick 4497, 2026-12-12 22:09 UTC)
+# 4 / Improver: what works, what to cut, what we are testing (auto, tick 4521, 2026-12-12 22:10 UTC)
 
 Loop: analyse every ~60 ticks -> propose cuts -> keep 3 experiments open -> roll back losers, keep winners. Every change still needs `APPROVED 4-X<n>` from Claude; the gate allows only the exact apply or rollback batch.
 
-NEV **$3,320,918** · cash $2,060,052 · stations 0
+NEV **$3,320,287** · cash $2,060,040 · stations 0
 
 ## Money lines, per tick (last 80 ticks vs the 80 before)
 
 | Line | Now | Before | Verdict |
 |---|---|---|---|
-| Orbital compute | $0 | $120 | shrinking |
-| Beamed power | $0 | $70 | shrinking |
+| Orbital compute | $0 | $58 | shrinking |
+| Beamed power | $0 | $33 | shrinking |
 | Pad + dish fees | $0 | $0 | - |
-| DSN downlink (cost) | $1 | $1 | cost growing |
-| Revenue per station | $0 | $318 | shrinking |
-| NEV change | $-769 | $-1,009 | growing |
+| DSN downlink (cost) | $1 | $1 | cost shrinking |
+| Revenue per station | $0 | $304 | shrinking |
+| NEV change | $-769 | $-1,061 | growing |
 
 ## Cut list (proposed to Claude, never cut automatically)
 
-- revenue per station fell >30% two windows running (318 -> 0/tick): stop adding stations of this kind; shift to another product
-- compute revenue halved in one window (120 -> 0/tick): market saturating
-- power revenue halved in one window (70 -> 0/tick): market saturating
+- revenue per station fell >30% two windows running (304 -> 0/tick): stop adding stations of this kind; shift to another product
+- compute revenue halved in one window (58 -> 0/tick): market saturating
+- power revenue halved in one window (33 -> 0/tick): market saturating
 
 ## Experiments
 
@@ -31,11 +31,12 @@ NEV **$3,320,918** · cash $2,060,052 · stations 0
 
 ## Our REQUESTs Claude has not decided (reminded every 300 ticks once 100 ticks old)
 
-- 4-JV1: waiting 96 ticks
-- 4-JV2: waiting 96 ticks
-- 4-JV3: waiting 96 ticks
-- 4-RD1: waiting 96 ticks
-- 4-X3: waiting 0 ticks
+- 4-JV1: waiting 120 ticks
+- 4-JV2: waiting 120 ticks
+- 4-JV3: waiting 120 ticks
+- 4-RD1: waiting 120 ticks
+- 4-X3: waiting 24 ticks
+- 4-ENT1: waiting 0 ticks
 
 ## Learned so far
 

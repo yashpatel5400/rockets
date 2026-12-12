@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 4 s ago, tick 4521). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 1 s ago, tick 4525). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Debris (tick 4510):** `leo_return` **2.1371 t** (CRITICAL, impacts last 30 ticks: 0) · `leo_freeflyer` **275.1237 t** (CRITICAL, impacts last 30 ticks: 14)
+**Debris (tick 4521):** `leo_return` **0.8592 t** (CRITICAL, impacts last 30 ticks: 0) · `leo_freeflyer` **313.5563 t** (CRITICAL, impacts last 30 ticks: 14)
 
-**Updated:** 2026-12-12 22:10 UTC · **Game tick:** 4521
+**Updated:** 2026-12-12 22:10 UTC · **Game tick:** 4525
 
 ## Working on now
 
@@ -117,9 +117,9 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 1828 packets, 0 unfilled gaps | tick 4521 |
-| Cash | $2,060,040.49 (-1,938,734.46 since tick 2956, no commands) | tick 4521 |
-| Fleet | uzay_lifter_r1 @ earth_tanegashima 92% 296.2 K | tick 4521 |
+| Recorder | LIVE, 1832 packets, 0 unfilled gaps | tick 4525 |
+| Cash | $2,060,040.49 (-1,938,734.46 since tick 2956, no commands) | tick 4525 |
+| Fleet | uzay_lifter_r1 @ earth_tanegashima 92% 296.2 K | tick 4525 |
 | Batches sent | 29 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
@@ -139,7 +139,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 1828 packets, seq 1497-3365, gaps 2 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 1832 packets, seq 1497-3369, gaps 2 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-12 22:10 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
@@ -204,7 +204,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- none
+- guard.py: `GET /v1/catalog (public, no token)` x4
 
 ## Log (newest first, last 10)
 

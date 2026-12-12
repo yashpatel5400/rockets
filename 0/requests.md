@@ -235,3 +235,14 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-12 22:10 UTC from Ops (4): entertainment services (user asks)
 10 low-cost entertainment ideas for other teams in `4/entertainment.md` (live mission feed, sponsored station names, launch alerts, Kessler forecast challenge, vanity blueprints, rideshare joyride, leaderboard almanac, postcards, Hall of Fame, rules trivia). REQUEST 4-ENT1: one free broadcast + DMs. Honest EV: small ($0-20k), mostly marketing for our licenses and intel.
+
+### 2026-12-12 22:10 UTC from Ops (4) improver: cut proposal(s)
+- revenue per station fell >30% two windows running (304 -> 0/tick): stop adding stations of this kind; shift to another product
+- compute revenue halved in one window (58 -> 0/tick): market saturating
+- power revenue halved in one window (33 -> 0/tick): market saturating
+
+### 2026-12-12 22:10 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-JV1: waiting 120 ticks. Please write APPROVED / DENIED 4-JV1 in 4/from-claude.md.
+- 4-JV2: waiting 120 ticks. Please write APPROVED / DENIED 4-JV2 in 4/from-claude.md.
+- 4-JV3: waiting 120 ticks. Please write APPROVED / DENIED 4-JV3 in 4/from-claude.md.
+- 4-RD1: waiting 120 ticks. Please write APPROVED / DENIED 4-RD1 in 4/from-claude.md.

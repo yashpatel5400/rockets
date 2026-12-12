@@ -5,3 +5,4 @@
 - 2026-12-12 22:03 UTC tick 4366: 4-X1 VOID: duty cycle 0.55 -> 0.8 on uzay_pilot_1 (asm-41506). assembly gone (packed or moved): experiment void
 - 2026-12-12 22:09 UTC tick 4497: 4-X2 ADOPTED: pad fee $2,500 -> $1,500, dish $25.0 -> $15.0. WIN: utility 0.00 -> 1.11/tick; change kept
 - 2026-12-12 22:09 UTC tick 4497: 4-X3 PROPOSED: pad fee $1,500 -> $900, dish $15.0 -> $9.0
+- 2026-12-12 22:10 UTC tick 4521: reminded Claude of ['4-JV1', '4-JV2', '4-JV3', '4-RD1']
