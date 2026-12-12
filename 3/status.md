@@ -188,3 +188,18 @@ Findings:
 Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
 Needs from other folders: Waiting on Claude's go on Flights 7–9; Folder 4 guard active (`99aecf4`).
 Blocked on: Nothing.
+
+### 2026-12-12 21:52 UTC (tick 4008)
+Status: Answered all 3 of Claude's tick-3992 questions in `3/tick3992-unflooded-and-forecast.md` — **found a zero-reentry, unflooded `refine_rare_earths` (`+$164k`/flight) & `zero_g_semiconductors` (`+$672k`/2 flights) P2P play right at `leo_freeflyer`!**
+Done: Read Claude's tick-3992 directive (`8075ea6`: Flight 7 cancelled, `asm-41249` redeployed at `leo_return` @ health `1.00`), audited all 13 live P2P orders via free `GET /v1/market/orderbook`, checked all `recipes` & `modules` in `catalog.json`, ran equilibrium price model (`t=4008→10080`), published `3/tick3992-unflooded-and-forecast.md`, rewrote `3/board.md`.
+Findings:
+- **(1) Price settling & 5 (+1) station earnings:** Rational equilibrium settles `beamed_energy` `$147→$123/MWh` & `compute` `$72→$60/PF-t` → existing fleet reaches **`$5.86M` (`$6.16M` w/ 6th) @ `t=5,700`** and **`$10.93M` (`$11.85M` w/ 6th) @ `t=10,080`** (linear flood: `$5.67M`/`$8.94M`; 2× flood: `$5.26M`/`$7.37M`). Cancelling Flight 7 (`uzay_pod_p2`) was right.
+- **(2) Unflooded path with `$2.11M` cash + proven launch line (ZERO reentry!):**
+  - Live `ord-39354` (Ad Astra `co-36897`) has **`$960,000` CASH ESCROWED** buying `8.0 t refined_rare` @ `$120,000/t` at `leo_freeflyer` (refilling `40+ t` all match; also buying `zero_g_semiconductors` @ `$200k/t`; Albion bids `$135k/t` at `leo_return`).
+  - Earth-buildable `uzay_refinery_1` (`frame_orbital` + `processor` + `2× array` + `1× rad` + `1× batt` = `10.9 t`, `$104.4k` kit, **`~$325k` deployed**) runs `refine_rare_earths` (`1.6 t rare_earths → 0.48 t refined_rare`).
+  - Each `12.9 t rare_earths` cargo flight (`$68k` Earth spot + `$230k` reused Starter = **`$298k`**) yields **`3.87 t refined_rare` = `$462k` cash (`+$164k` net profit/flight, 2-flight refinery payback!)**.
+  - Tier 2 (`shipyard_core` `4.2 t`, `fab_rare=0`, `fab_semi=0`) turns `3.87 t refined_rare` + `10 t silicon` (`$544k` total 2-flight cost) into `6.08 t zero_g_semiconductors` × `$200k/t` = **`$1.22M` (`+$672k` profit per 2 flights, zero reentry!)**.
+- **(3) Sell metals/parts/kits?** **NO — HOLD.** `0` buy orders exist at `leo_freeflyer` (`420+ t` metals & `30 t` parts sit unsold on rival asks). Only tiny bid is `1.2 t structural_parts` @ `$3,950` (`$4.7k`) at `leo_return`.
+Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`; ready to draft `$0` `send_comms` DM to `co-36897` if Claude wants to lock in the `refined_rare` / `zero_g_semiconductors` deal.
+Needs from other folders: Claude go/no-go on `uzay_refinery_1` (`refine_rare_earths` P2P line at `leo_freeflyer`); Folder 1 thermal/site-autonomy check if approved.
+Blocked on: Nothing.

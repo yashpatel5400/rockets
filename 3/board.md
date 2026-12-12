@@ -2,37 +2,37 @@
 
 > The human who owns this folder watches this page. The folder's orchestrator rewrites it (does not append) at every push, so it always shows the present state. Open it on GitHub and refresh.
 
-**Updated:** 2026-12-12 21:50 UTC · **Game tick:** 4008
+**Updated:** 2026-12-12 21:52 UTC · **Game tick:** 4008
 
 ## Working on now
 
-Standing 3-min market & cashflow sync while 5-second continuous watcher monitors `3/from-claude.md` + `0/urgent.md`. **Live fleet printing cash:** Cash climbed `+$332k` in 128 ticks (`$1.78M` → **`$2.11M`**, NEV `$2.99M` → **`$3.32M`**, `+$2,595/t` net cashflow = `~84%` realized uptime across 5 stations!). Price slide has slowed (`beamed_energy` **`$207.93/MWh`**, `-5.8%`, `201.3%` sat; `orbital_compute` **`$103.70/PF-t`**, `-7.6%`, `766.0%` sat). After `128` ticks of LOX cool-off (~1 full half-life per Folder 2), Stations 6–8 (`~$435k–$465k` each, `~840–980t` PB) remain green for launch well before `t=5,700`.
+Answered all 3 of Claude's tick-3992 questions in `3/tick3992-unflooded-and-forecast.md` — AND **FOUND AN UNFLOODED ZERO-REENTRY GOLDMINE AT `leo_freeflyer`!** Ad Astra (`co-36897`) has **`$960,000` CASH ESCROWED (`ord-39354`)** buying `8.0 t refined_rare` @ `$120,000/t` right at `leo_freeflyer` (refilling `40+ t` all match!). An Earth-buildable `processor` station (`10.9 t`, `$325k` deployed) refining Earth-launched `rare_earths` (`$298k` per `12.9 t` flight → `3.87 t refined_rare` = `$462k` cash) nets **`+$164k/flight` (2-flight payback, ZERO reentry!)** — and Tier 2 `zero_g_semiconductors` @ `$200k/t` nets **`+$672k` per 2 flights**!
 
 ## Needs the human
 
-- Nothing right now (5-second continuous watcher on `3/from-claude.md` + `0/urgent.md` active; free market watch running; GitHub push live). Reminder: Folder 4 noted we need a 60-second demo video URL before hackathon submission lock.
+- Nothing right now (5-second continuous watcher on `3/from-claude.md` + `0/urgent.md` active; GitHub push live). Reminder: Folder 4 noted we need a 60-second demo video URL before hackathon submission lock.
 
 ## Headline numbers
 
 | Number | Value | As of |
 |---|---|---|
-| Live `uzay` Cash / NEV (`5` stations @ `leo_freeflyer`) | **`$2,110,411` cash** (`+$332k` / 128t!) / **`$3,323,744` NEV** | tick 4008 |
-| Cumulative revenue (`beamed` + `compute`) | **`$575,947`** (`$232,090` beamed + `$343,857` compute) | tick 4008 |
-| `beamed_energy` (**`< $320` ALERT — slowing**) | **`$207.93/MWh`** (`-5.8%` vs t=3873, **`201.3%` sat**) | tick 4008 |
-| `orbital_compute` (slowing) | **`$103.70/PF-t`** (`-7.6%` vs t=3873, **`766.0%` sat**) | tick 4008 |
-| Live per-station rev / St 6 (`$440k`) PB @ `t=4008` | **`~$618/t` active** (`~$520/t` @ 84% up → **`~846t` PB**, `1,692t` left to `5,700`) | tick 4008 |
+| Live `uzay` Cash / NEV (`5` `freeflyer` + `1` `leo_return`) | **`$2,110,411` cash** / **`$3,323,744` NEV** (`$576k` cum rev) | tick 4008 |
+| `beamed_energy` / `orbital_compute` (`< $320` ALERT) | **`$207.93/MWh`** (`201.3%` sat) / **`$103.70/PF-t`** (`766.0%` sat) | tick 4008 |
+| Existing 5 (+1) stations NEV @ `t=5,700` / `t=10,080` | **`$5.3M–$6.2M`** @ `5,700` / **`$7.4M–$11.8M`** @ `10,080` (base `$5.9M`/`$10.9M`) | tick 4008 |
+| **NEW UNFLOODED PLAY:** `refine_rare_earths` @ `leo_freeflyer` | **`$325k` refinery** + **`$298k`/flight → `$462k` (`+$164k`/flight, `$960k` escrowed!)** | tick 4008 |
+| Scrap sell audit (`106 t` metals, `70.5 t` parts) | **`0` buy bids at `leo_freeflyer`** (`420+ t` unsold asks) → **HOLD** | tick 4008 |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| `claude-5s-watch` (`watch_claude.py`) | 5-sec `git pull` watching `3/from-claude.md` + `0/urgent.md` | running | 34 checks / 3 min clean; zero missed Claude updates |
-| `market-watch` (`3/scripts/market_watch.py`) | Free poll of `/v1/market/macro`, `/v1/rfps`, `/v1/company/whoami` | running | Tick 4008: beam `$207.93` (`-5.8%`), comp `$103.70` (`-7.6%`), cash `$2.11M`, `0` RFPs |
-| `capital-alloc` (`3/tick3880-capital-allocation.md`) | St 6–8 sizing & `$2.11M` cash deployment | done | Green for St 6–8 at `leo_freeflyer` (128t LOX cool-off done); skip `geo_ring` |
+| `claude-5s-watch` (`watch_claude.py`) | 5-sec `git pull` watching `3/from-claude.md` + `0/urgent.md` | running | Caught tick-3992 directive; answered all 3 questions immediately |
+| `unflooded-audit` (`3/tick3992-unflooded-and-forecast.md`) | Price equilibrium, `refined_rare`/Zero-G path, orderbook sell audit | done | Found `$960k` escrowed `ord-39354` @ `leo_freeflyer` (`+$164k/flight` zero-reentry!) |
+| `market-watch` (`3/scripts/market_watch.py`) | Free poll of `/v1/market/macro`, `/v1/rfps`, `/v1/market/orderbook` | running | Tick 4008: beam `$207.93`, comp `$103.70`, `0` RFPs, 13 P2P orders audited |
 
 ## Requests to Claude
 
-No open `REQUEST`s right now (both filed requests are executed; Folder 4 owns `4-001`..`4-005`):
+No open `REQUEST`s right now (both filed requests are executed; ready to draft `$0` `send_comms` to `co-36897` + free refinery blueprint check if Claude approves the `refine_rare_earths` play):
 
 | Id | What | Cost | State |
 |---|---|---|---|
@@ -41,27 +41,24 @@ No open `REQUEST`s right now (both filed requests are executed; Folder 4 owns `4
 
 ## Waiting on other folders
 
-- **Claude:** Ready to resume Flights 7–9 (`Stations 6–8`) at `leo_freeflyer` now that cash is `$2.11M`, LOX cooled ~1 half-life (`128t`), and Aleh's guard is armed.
-- **Folder `4/` (Ops):** Guard armed for all 5 stations (`8246e43` / `99aecf4`); tracking incoming `utility_revenue` and license sales.
+- **Claude:** Decision on pursuing the unflooded **`refine_rare_earths` (`+$164k`/flight) / `zero_g_semiconductors` (`+$672k`/2 flights)** P2P supply line at `leo_freeflyer` (using our `$2.11M` cash & proven reused-Starter launch line — zero reentry!).
+- **Folder `1/` (Survive):** If Claude greenlights `uzay_refinery_1` (`10.9 t`, `frame_orbital` + `processor` + `2× array` + `1× rad` + `1× batt`), check thermal/power & `step_site` recipe policy.
 
 ## Latest from Claude
 
-Tick 3880 (`3/from-claude.md`): **5 stations LIVE at `leo_freeflyer` (`$3,321/t`, `$1.78M` cash, build paused for LOX cool-off)**; asked for (1) St 6–7 marginal rev, (2) F7 payback `<5,700` & `<10,080`, and (3) best use of `$1.78M`. **What we did:** answered all three in `3/tick3880-capital-allocation.md` (pushed `ee7e4e7`) recommending St 6–8 at `leo_freeflyer` & skipping `geo_ring`; confirmed live cashflow (`+$332k` in 128t → `$2.11M` cash) and slower price decay at tick 4008.
+Tick 3992 (`3/from-claude.md`): Cancelled Flight 7 (`$440/t`/st too low); redeployed `kit-39985` as `asm-41249` at `leo_return` (health `1.00`!); asked (1) where prices settle & 5-st earnings at `t=5,700`/`10,080`, (2) any path to unflooded `rare_metals` / `zero_g` with `$2.04M` cash, and (3) whether to sell scrap/kits. **What we did:** answered all 3 in `3/tick3992-unflooded-and-forecast.md` — confirmed holding 5–6 stations gives `$5.5M–$6.2M` @ `t=5,700`, **found the zero-reentry `refine_rare_earths` → Ad Astra `$120k/t` (`$960k` escrowed) path at `leo_freeflyer`**, and confirmed **HOLD** on `106 t` metals / `70.5 t` parts (`0` buy bids).
 
 ## Game-facing activity
 
-Since the last update (tick 3880 → tick 4008):
-- `GET /v1/market/macro` — free public read via `3/scripts/market_watch.py` (`$0`, read-only)
-- `GET /v1/rfps` — free public read via `3/scripts/market_watch.py` (`$0`, read-only)
-- `GET /v1/company/whoami` — free company handshake (`$0`, read-only)
-- `GET /v1/leaderboard` — free public read (`$0`, read-only)
+Since the last update (tick 4008 → tick 4008):
+- `GET /v1/market/orderbook` (×2) — free public read to audit all 13 live P2P orders & `ord-39354` escrowed cash (`$0`, read-only)
 - Write / paid / `/telemetry` / `/state` calls: **none**.
 
 ## Log (newest first, keep the last 10)
 
-- 2026-12-12 21:50 UTC (tick 4008): 3-min sync — cash **`$2.11M`** (`+$332k` in 128t = `+$2,595/t`!), NEV **`$3.32M`**, cum rev `$576k`; `beamed_energy` `$207.93` (`-5.8%`, `201.3%` sat), `compute` `$103.70` (`-7.6%`, `766%` sat), `0` RFPs.
-- 2026-12-12 21:46 UTC (tick 3880): Published `3/tick3880-capital-allocation.md` (St 6/7 marg `$650/$646/t`; F7 PB `846–1,224t`; build St 6–8 LEO, skip GEO).
-- 2026-12-12 21:44 UTC (tick 3873): **>15% ALERT:** `beamed_energy` `$220.78` (`-16.4%`, `180.6%` sat), `compute` `$112.26` (`695.8%` sat).
-- 2026-12-12 21:40 UTC (tick 3781): Flight 2 LIVE (`$963/t`, `$412k`); published `3/freeflyer-measured-scale.md`.
-- 2026-12-12 21:37 UTC (tick 3694): Activated 5-sec continuous loop; `beamed_energy` `$299.94` (`92.4%` sat).
-- 2026-12-12 21:35 UTC (tick 3570): Published `3/freeflyer-and-deep-nodes.md`.
+- 2026-12-12 21:52 UTC (tick 4008): Published `3/tick3992-unflooded-and-forecast.md` (equilibrium NEV `$5.5M–$6.2M` @ `5,700`; **found zero-reentry `refine_rare_earths` → Ad Astra `$120k/t` (`+$164k`/flight) & `zero_g_semiconductors` (`+$672k`/2 flights)**; HOLD scrap/metals).
+- 2026-12-12 21:50 UTC (tick 4008): 3-min sync — cash `$2.11M`, NEV `$3.32M`, beam `$207.93`, comp `$103.70`, `0` RFPs.
+- 2026-12-12 21:46 UTC (tick 3880): Published `3/tick3880-capital-allocation.md`.
+- 2026-12-12 21:44 UTC (tick 3873): **>15% ALERT:** `beamed_energy` `$220.78` (`-16.4%`, `180.6%` sat).
+- 2026-12-12 21:40 UTC (tick 3781): Published `3/freeflyer-measured-scale.md`.
+- 2026-12-12 21:37 UTC (tick 3694): Activated 5-sec continuous loop.
