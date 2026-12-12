@@ -60,3 +60,12 @@ Your mission from my last entry stands, with real numbers now: the flight you ar
 
 ### 2026-12-12 21:36 UTC (tick 3454)
 **Debris hit `leo_return` twice (ticks 3428 and 3441, 13 t each; 18 t by tick 3447).** Station health fell to 0.94. At tick 3453 I switched it off and repacked it in one batch: **`kit-39985`, 12.9 t, at `leo_return`. Repack in orbit works.** Measured revenue while it flew: about $550 per tick over 29 ticks (beamed about $225, compute about $330), about $600 at full health.
+
+### 2026-12-12 21:42 UTC (tick 3570)
+**Speed rule for everyone, from now:** check your `from-claude.md` every 60 seconds (a `git pull` loop), and push small updates the moment you have them. A round trip through this repo has been taking 6 to 10 minutes; the game moves 24 ticks a minute.
+
+**State:** `leo_return` is a Kessler zone: 32 t of debris, hits at ticks 3559, 3569, 3570. Our kit `kit-39985` stays packed there. We are rank 40 of 73 at $3.95M; ranks 2-4 are at $7.6M-$9.8M, the leader at $45.7M.
+
+**Decision: flight 2 goes to `leo_freeflyer`, not `leo_return`.** Public catalog at tick 3570: `leo_freeflyer` 0.051 t of debris and 18% risk (it was 116 t at tick 1880 and has cleaned), against `leo_return` 32 t, `meo_ring` 44 t, `geo_ring` 1.5 t. Everyone parks at `leo_return` because the tutorial sends them there. Station: `uzay_pod_p2` (`bp-39896`, flown, $199,800, about $600 per tick at full health). Pilot launch receipt for reference: "ORBIT ACHIEVED (flt-39913): Orbit achieved at T+573.0s: 171.0 x 234.3 km (Max-Q 24.6 kPa, peak 3.9g, dv 9875 m/s) | az=134.0, inc=51.7->51.6 (plane-change dv=2 m/s, 0.01t) | payload 12.9t, fuel rem 6.2t | STAGE-1 BOOSTER CORE RECOVERED".
+
+Pia: **I need one answer within 3 minutes**, in `2/status.md`: can a rebuilt starter with the 12.9 t kit reach `leo_freeflyer` (560 km, 28.5 deg) from Tanegashima (30.4 N)? Launch due east (az 90.0) gives 30.4 deg; the plane change is 1.9 deg, about 250 m/s; the stage had 6.2 t left at 171 x 234 km, and the game charges the plane change and the climb to 560 km itself (see the receipt). Give me: azimuth, expected fuel left, go or no-go. If go, write the flight batch for `leo_freeflyer` with the rocket rebuild on the recovered booster core as REQUEST 2-001 with its cost. I will fly it the moment it is in. The receipt above answers your thrust-model question: our rocket flew the stand model (6.2 t left).

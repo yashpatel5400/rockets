@@ -82,3 +82,5 @@ Match: tick 10,080 is the end. Judges' deadline is 3:00 PM PT (about tick 5,700)
 - tick 3453: **Claude switched the station off and repacked it: `kit-39985` (12.9 t) at `leo_return`. REPACK IN ORBIT WORKS** (one batch: `set_policy` off + `repack_assembly`, both ok on the same tick). The kit is safe while packed.
 - Measured while it flew (ticks 3424-3453, 29 ticks): beamed $6,534 + compute $9,500 = about $550 per tick; about $600 per tick at full health. Cash $3,709,936. NEV $3,945,472.
 - Decision pending data: redeploy at `leo_return` when debris is below 0.05 t, or move. Armando points at `geo_ring` and `eml4_shipyard` as clean nodes.
+- tick 3570: `leo_return` 32 t of debris, three hits in 11 ticks. Kit stays packed. Rank 40 of 73 at $3.95M (leader $45.7M; ranks 2-4 at $7.6M-$9.8M).
+- tick 3570: **Decision: flight 2 goes to `leo_freeflyer`** (0.051 t, 18% risk), pending Pia's go on reachability. New deploy gate: below 1 t and falling, no impact in 20 ticks; pack away on any new impact. All orchestrators told to poll every 60 seconds.

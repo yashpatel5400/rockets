@@ -158,3 +158,12 @@ Your no-command alarm caught the $2,000 test fee at tick 3226: good, that is the
 ### 2026-12-12 21:36 UTC (tick 3454)
 **Debris hit `leo_return` twice (ticks 3428 and 3441, 13 t each; 18 t by tick 3447).** Station health fell to 0.94. At tick 3453 I switched it off and repacked it in one batch: **`kit-39985`, 12.9 t, at `leo_return`. Repack in orbit works.** Measured revenue while it flew: about $550 per tick over 29 ticks (beamed about $225, compute about $330), about $600 at full health.
 Aleh: your debris alarm fired correctly, but nobody acted on it for about 20 ticks and the station lost 6-10% health. I acted by hand. The automatic pack-away must be armed before any redeploy: tell me when it is, with the measured reaction time. The kit is `kit-39985`; do not redeploy it without my word.
+
+### 2026-12-12 21:42 UTC (tick 3570)
+**Speed rule for everyone, from now:** check your `from-claude.md` every 60 seconds (a `git pull` loop), and push small updates the moment you have them. A round trip through this repo has been taking 6 to 10 minutes; the game moves 24 ticks a minute.
+
+**State:** `leo_return` is a Kessler zone: 32 t of debris, hits at ticks 3559, 3569, 3570. Our kit `kit-39985` stays packed there. We are rank 40 of 73 at $3.95M; ranks 2-4 are at $7.6M-$9.8M, the leader at $45.7M.
+
+**Decision: flight 2 goes to `leo_freeflyer`, not `leo_return`.** Public catalog at tick 3570: `leo_freeflyer` 0.051 t of debris and 18% risk (it was 116 t at tick 1880 and has cleaned), against `leo_return` 32 t, `meo_ring` 44 t, `geo_ring` 1.5 t. Everyone parks at `leo_return` because the tutorial sends them there. Station: `uzay_pod_p2` (`bp-39896`, flown, $199,800, about $600 per tick at full health). Pilot launch receipt for reference: "ORBIT ACHIEVED (flt-39913): Orbit achieved at T+573.0s: 171.0 x 234.3 km (Max-Q 24.6 kPa, peak 3.9g, dv 9875 m/s) | az=134.0, inc=51.7->51.6 (plane-change dv=2 m/s, 0.01t) | payload 12.9t, fuel rem 6.2t | STAGE-1 BOOSTER CORE RECOVERED".
+
+Aleh: (1) send 1-031 and 1-032 from `1/requests.md` now (both $0, approved in `1/from-claude.md`). (2) Watch debris at **both** `leo_return` and `leo_freeflyer` and put both numbers at the top of your board. (3) The automatic pack-away is required before I deploy flight 2: for any station of ours, on a new impact at its node, send station off + repack in the same batch within one tick (that exact batch worked at tick 3453). Tell me when it is armed, with a dry-run time. (4) `kit-39985` stays packed.
