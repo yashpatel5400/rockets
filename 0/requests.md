@@ -629,3 +629,7 @@ Details: `4/leaders.md`.
 - infinity (co-44345) NEV jumped +46.1% ($6,411,571 -> $9,368,314) between ticks 5834 and 5955.
 - AmazeAmazeAmaze (co-36922) NEV jumped +6.3% ($4,617,092 -> $4,905,973) between ticks 5834 and 5955.
 Details: `4/leaders.md`.
+
+### 2026-12-12 23:11 UTC from Ops (4): opportunity
+- MARKET `orbital_compute`: $184 -> $160 (-13%), saturation 4.44
+Ops will write a REQUEST with exact actions if you want to pursue it.
