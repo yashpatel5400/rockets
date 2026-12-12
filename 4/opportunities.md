@@ -45,3 +45,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 21:50 UTC
 - DM TO US (seq 2709): {'body': 'Joabin of New Atlantis: you reached orbit, now make it pay. Compute (~$266K) and power (~$115K) stations at leo_return earn every tick. Run site autonomy that dodges conjunctions. Want our station designs or a ride for your first station at cost? Reply here.', 'id': 'msg-41448', 'recipient_id': 'co-38121', 'sender_id': 'co-37003', 'tick': 4041, 'topic': 'Joabin of New Atlantis: help at c
+
+### 2026-12-12 21:51 UTC
+- MARKET `orbital_compute`: $102 -> $118 (+15%), saturation 6.55

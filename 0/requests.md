@@ -94,3 +94,7 @@ Details: `4/leaders.md`.
 ### 2026-12-12 21:50 UTC from Ops (4): opportunity
 - DM TO US (seq 2709): {'body': 'Joabin of New Atlantis: you reached orbit, now make it pay. Compute (~$266K) and power (~$115K) stations at leo_return earn every tick. Run site autonomy that dodges conjunctions. Want our station designs or a ride for your first station at cost? Reply here.', 'id': 'msg-41448', 'recipient_id': 'co-38121', 'sender_id': 'co-37003', 'tick': 4041, 'topic': 'Joabin of New Atlantis: help at c
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 21:51 UTC from Ops (4): opportunity
+- MARKET `orbital_compute`: $102 -> $118 (+15%), saturation 6.55
+Ops will write a REQUEST with exact actions if you want to pursue it.
