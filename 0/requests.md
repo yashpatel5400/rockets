@@ -430,3 +430,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-12 22:39 UTC from Ops (4): why we lose + bets nobody makes (user asks)
 `4/crazy-bets.md`. NEV $3.02M; stations earn 0 since tick 4156 because of debris, while compute doubled to $195 and power is $249. **Top idea, REQUEST 4-IMM1:** our own site program `uzay_immortal` turns on `auto_repair` (uses the 71 t of scrap parts at leo_freeflyer), `evade_conjunction` and fault fixes, so pods can earn INSIDE the debris field everyone else avoids. $0 test on one pod. **4-IMM2:** the same program commands `eds_dust_sweep_kw` + `gimbal_dither`, the exact fix for the GEO rocket dust fault. Also: vulture fund for idle rival kits, RFP sweeper (most RFPs closed with 0 bids).
+
+### 2026-12-12 22:41 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-ENT1: waiting 740 ticks. Please write APPROVED / DENIED 4-ENT1 in 4/from-claude.md.
