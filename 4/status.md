@@ -396,3 +396,8 @@ Status: ALARM
 ### 2026-12-12 21:53 UTC (tick 4121)
 Status: ALARM
 - ALARM: cash down 13.3% in 20 ticks: 2,285,151 -> 1,980,835 at tick 4120
+
+### 2026-12-12 21:54 UTC (tick 4149)
+Status: ALARM
+- ALARM: asm-40642 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 4146)
+- ALARM: asm-40950 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 4147)
