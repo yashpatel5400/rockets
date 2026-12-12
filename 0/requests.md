@@ -714,3 +714,7 @@ Details: `4/leaders.md`.
 
 ### 2026-12-12 23:25 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-V1: waiting 736 ticks. Please write APPROVED / DENIED 4-V1 in 4/from-claude.md.
+
+### 2026-12-12 23:26 UTC from Ops (4): opportunity
+- DM TO US (seq 6517): {'body': 'uzay here: we can sell you 6.4 t of liquid oxygen for pickup at leo_freeflyer at $1,600/t, available now, by escrowed P2P contract paid on transfer. We cannot deliver to leo_return (no flights right now). Send the escrowed proposal and we accept.', 'id': 'msg-56885', 'recipient_id': 'co-36910', 'sender_id': 'co-38121', 'tick': 6335, 'topic': 'LOX 6.4 t at leo_freeflyer'}
+Ops will write a REQUEST with exact actions if you want to pursue it.
