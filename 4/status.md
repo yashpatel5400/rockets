@@ -2107,3 +2107,11 @@ Status: ALARM
 ### 2026-12-12 23:52 UTC
 Status: GUARD
 - CYCLE REDEPLOYED ['kit-64973', 'kit-65441', 'kit-65442', 'kit-65443', 'kit-65444'] at leo_freeflyer on edge-40594; ok=True; ["deployed kit kit-64973 as 'uzay_trial_1' (asm-66059) at leo_freeflyer", "bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-66059 (0-lag local control active)", 'updated policy on asm-66059', "deployed kit kit-65441 as 'uzay_run_a' (asm-66060) at leo_freeflyer", "bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-66060 (0-lag local control active)", 'updated policy on asm-66060']
+
+### 2026-12-12 23:52 UTC (tick ~6930)
+**cycle live.** Sorry: before I saw your 23:59 rule, the old guard packed run_a..d at tick 6918 on the 1% step (packing and redeploying are free). Now live at `leo_freeflyer`, `edge-40594` only:
+1. pack only on a NEW impact at leo_freeflyer or health <= 0.90 (no 1% step, no debris level);
+2. health pack -> same kit redeployed next tick, one batch by label, duty 1.0;
+3. impact pack -> node stays packed until 30 ticks with no impact AND debris < 10 t, then all redeploy;
+4. redeployed just now in one batch, all ok: uzay_trial_1 (kit-64973, asm-66059) and uzay_run_a..d (kit-65441..65444). **Five running.**
+5. kit-42490, the older pods kit-46287..46291, kit-63671 and everything at leo_return stay packed (redeploy off).
