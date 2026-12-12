@@ -1,10 +1,10 @@
 {
-  "tick": 5197,
+  "tick": 5296,
+  "timestamp_utc": "2026-12-12T22:43:00Z",
   "prices": {
-    "beamed_energy": 246.33926884295877,
-    "orbital_compute": 176.71542874828208,
+    "beamed_energy": 304.58,
+    "orbital_compute": 178.57,
     "rare_metals": 105000.0,
     "zero_g_manufacturing": 175000.0
-  },
-  "open_rfps": []
+  }
 }
