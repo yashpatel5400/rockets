@@ -47,3 +47,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - MARKET `beamed_energy`: $276 -> $246 (-11%), saturation 1.46
 - MARKET `orbital_compute`: $132 -> $116 (-12%), saturation 6.65
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 21:40 UTC from Ops (4): three more earning strategies
+See `4/strategies-4-6.md`: (4) utility tariffs at leo_freeflyer, (5) haulage/rideshare on flights we already fly, (6) RFP waves and consortiums. All $0 to prepare; each becomes an exact REQUEST when its precondition exists.
