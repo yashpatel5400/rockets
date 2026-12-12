@@ -1,0 +1,298 @@
+[
+ {
+  "label": "live model, 12.60 t, wind 0-15 m/s, 50 seeds",
+  "n": 50,
+  "orbit_ok": 50,
+  "booster_ok": 42,
+  "peri_km": [
+   157.8,
+   161.75,
+   169.9
+  ],
+  "apo_km": [
+   367.9,
+   419.25,
+   523.6
+  ],
+  "fuel_t": [
+   1.73,
+   2.39,
+   2.79
+  ],
+  "maxq_kpa": [
+   21.18,
+   21.68,
+   22.63
+  ],
+  "qalpha_frac": [
+   0.009,
+   0.02,
+   0.04
+  ],
+  "g": [
+   3.52,
+   3.54,
+   3.56
+  ],
+  "v_td": [
+   -1,
+   1.04,
+   1.13
+  ],
+  "fails": [
+   {
+    "seed": 1,
+    "payload": 12.6,
+    "wind": 5.55,
+    "model": "live",
+    "ok": true,
+    "reason": "success_auto_seco",
+    "peri_km": 166.3,
+    "apo_km": 384.1,
+    "ecc": 0.0164,
+    "t": 659.5,
+    "maxq_kpa": 21.35,
+    "qalpha_frac": 0.017,
+    "g": 3.54,
+    "fuel_t": 2.74,
+    "booster_ok": false,
+    "booster": "rud_entry_q",
+    "v_td": -1,
+    "booster_dr_km": -1,
+    "booster_fuel_t": -1
+   },
+   {
+    "seed": 6,
+    "payload": 12.6,
+    "wind": 3.0,
+    "model": "live",
+    "ok": true,
+    "reason": "success_auto_seco",
+    "peri_km": 165.7,
+    "apo_km": 382.7,
+    "ecc": 0.0163,
+    "t": 660.0,
+    "maxq_kpa": 21.97,
+    "qalpha_frac": 0.021,
+    "g": 3.53,
+    "fuel_t": 2.62,
+    "booster_ok": false,
+    "booster": "rud_entry_q",
+    "v_td": -1,
+    "booster_dr_km": -1,
+    "booster_fuel_t": -1
+   },
+   {
+    "seed": 8,
+    "payload": 12.6,
+    "wind": 14.1,
+    "model": "live",
+    "ok": true,
+    "reason": "success_auto_seco",
+    "peri_km": 169.9,
+    "apo_km": 390.2,
+    "ecc": 0.0166,
+    "t": 657.5,
+    "maxq_kpa": 22.23,
+    "qalpha_frac": 0.038,
+    "g": 3.54,
+    "fuel_t": 2.77,
+    "booster_ok": false,
+    "booster": "rud_entry_q",
+    "v_td": -1,
+    "booster_dr_km": -1,
+    "booster_fuel_t": -1
+   },
+   {
+    "seed": 10,
+    "payload": 12.6,
+    "wind": 10.05,
+    "model": "live",
+    "ok": true,
+    "reason": "success_auto_seco",
+    "peri_km": 162.0,
+    "apo_km": 420.1,
+    "ecc": 0.0194,
+    "t": 667.0,
+    "maxq_kpa": 21.41,
+    "qalpha_frac": 0.014,
+    "g": 3.54,
+    "fuel_t": 2.29,
+    "booster_ok": false,
+    "booster": "rud_entry_q",
+    "v_td": -1,
+    "booster_dr_km": -1,
+    "booster_fuel_t": -1
+   },
+   {
+    "seed": 17,
+    "payload": 12.6,
+    "wind": 3.45,
+    "model": "live",
+    "ok": true,
+    "reason": "success_auto_seco",
+    "peri_km": 164.4,
+    "apo_km": 374.2,
+    "ecc": 0.0158,
+    "t": 660.0,
+    "maxq_kpa": 21.76,
+    "qalpha_frac": 0.02,
+    "g": 3.53,
+    "fuel_t": 2.65,
+    "booster_ok": false,
+    "booster": "rud_entry_q",
+    "v_td": -1,
+    "booster_dr_km": -1,
+    "booster_fuel_t": -1
+   }
+  ]
+ },
+ {
+  "label": "live model, 13.45 t, wind 0-15 m/s, 50 seeds",
+  "n": 50,
+  "orbit_ok": 50,
+  "booster_ok": 49,
+  "peri_km": [
+   155.7,
+   160.3,
+   166.5
+  ],
+  "apo_km": [
+   393.0,
+   466.2,
+   597.2
+  ],
+  "fuel_t": [
+   0.65,
+   1.42,
+   1.89
+  ],
+  "maxq_kpa": [
+   21.18,
+   21.66,
+   22.63
+  ],
+  "qalpha_frac": [
+   0.009,
+   0.02,
+   0.04
+  ],
+  "g": [
+   3.52,
+   3.54,
+   3.59
+  ],
+  "v_td": [
+   -1,
+   1.11,
+   1.13
+  ],
+  "fails": [
+   {
+    "seed": 25,
+    "payload": 13.45,
+    "wind": 2.4,
+    "model": "live",
+    "ok": true,
+    "reason": "success_auto_seco",
+    "peri_km": 164.0,
+    "apo_km": 407.9,
+    "ecc": 0.0183,
+    "t": 662.5,
+    "maxq_kpa": 21.69,
+    "qalpha_frac": 0.021,
+    "g": 3.53,
+    "fuel_t": 1.78,
+    "booster_ok": false,
+    "booster": "rud_entry_q",
+    "v_td": -1,
+    "booster_dr_km": -1,
+    "booster_fuel_t": -1
+   }
+  ]
+ },
+ {
+  "label": "stand model, 12.60 t, wind 0-15 m/s, 50 seeds",
+  "n": 50,
+  "orbit_ok": 50,
+  "booster_ok": 50,
+  "peri_km": [
+   185.9,
+   187.35,
+   188.7
+  ],
+  "apo_km": [
+   323.9,
+   346.75,
+   376.0
+  ],
+  "fuel_t": [
+   6.17,
+   6.38,
+   6.66
+  ],
+  "maxq_kpa": [
+   24.62,
+   25.21,
+   26.42
+  ],
+  "qalpha_frac": [
+   0.009,
+   0.01,
+   0.025
+  ],
+  "g": [
+   3.92,
+   3.96,
+   3.99
+  ],
+  "v_td": [
+   0.68,
+   0.77,
+   0.84
+  ],
+  "fails": []
+ },
+ {
+  "label": "stand model, 13.45 t, wind 0-15 m/s, 50 seeds",
+  "n": 50,
+  "orbit_ok": 50,
+  "booster_ok": 50,
+  "peri_km": [
+   186.0,
+   187.9,
+   188.7
+  ],
+  "apo_km": [
+   323.5,
+   355.95,
+   376.1
+  ],
+  "fuel_t": [
+   5.33,
+   5.59,
+   5.85
+  ],
+  "maxq_kpa": [
+   24.59,
+   25.16,
+   26.34
+  ],
+  "qalpha_frac": [
+   0.009,
+   0.01,
+   0.025
+  ],
+  "g": [
+   3.91,
+   3.95,
+   3.98
+  ],
+  "v_td": [
+   0.68,
+   0.78,
+   0.9
+  ],
+  "fails": []
+ }
+]

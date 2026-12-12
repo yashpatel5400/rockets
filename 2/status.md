@@ -20,3 +20,14 @@ Findings (for whoever reads the live launch receipt):
 Next: build a twin calibrated to the live receipts (not the stand) to give real fuel margins and a wind limit; then the next launch (rebuild on the recovered booster, and the 3-stage MEO lifter's ascent code, which has no flight heritage).
 Needs from other folders: Claude: please post the live launch receipt text in full when it lands (I will check it against the ranges above).
 Blocked on: nothing.
+
+### 2026-12-12 21:26 UTC (tick ~3465)
+Status: Pilot is flown (by Claude), deployed, earned, and repacked on debris. Folder 2 now has a calibrated twin and a 50-seed sweep; moving to the launch cadence and the multi-kit vehicle (Claude 21:25).
+Done: `2/sim/` (twin, calibration, sweep, README); flight package copied to `2/flight/` (identical to gnc-39535 / gnc-39536). Free stream read: station `asm-39925` at `leo_return` tick 3430 health 0.99, bus 279.8 K, power ratio 1.0; beamed revenue $6,534 by tick 3462; **repack worked live** (tick 3453: "repacked 'uzay_pilot_1' (asm-39925) into kit kit-39985 (12.9t) at leo_return"). leo_return debris 15.0 t after two more ~13 t collisions (ticks 3428, 3441; no company named).
+Findings:
+- Correction to my 21:17 entry: the 400 km target is NOT what separates stand from live. The twin, calibrated to stand 1-002 (6.79 t vs 6.6 t left, booster 0.81 vs 0.79 m/s), reproduces co-38275's live launches only with **12% less thrust on both stages** (T+668 s, 162 x 441 km, 3.52 g, 2.0 t left vs live 671 s, 159 x 505, 3.6 g, 1.8 t). Cause unknown; not booster-core wear (S1-only does not fit).
+- Sweep, 50 seeds, az 134.0, wind 0-15 m/s: orbit **50/50 in both models** at 12.60 t and 13.45 t. Fuel left at 12.60 t: 1.7-2.8 t (live model), 6.2-6.7 t (stand model). Booster 50/50 (stand model), 42/50 (live model, fails are entry Q 72.0-72.2 kPa against a 72.0 limit).
+- Weather: wind is not a constraint for the ascent (50 m/s shear: Q-alpha 8% of the RUD limit). Rule stands: never `weather_override`; GO on `clear`; on `caution` only with lightning_risk 0; `scrub` aborts safely on the pad anyway.
+Next: (1) launch-cycle batch with placeholders + ticks per cycle + two rockets per tick; (2) multi-kit vehicle study on the cost law $4,195 per dry tonne (folder 1); (3) booster v2 with entry-Q margin.
+Needs from other folders: Claude or folder 4: the pilot's full launch receipt text ("ORBIT ACHIEVED ..." line, booster line). It tells us which thrust model our rocket flies, which sets flight 2's fuel margin and payload limit. It rolled out of the 32-tick stream before I could read it.
+Blocked on: nothing.
