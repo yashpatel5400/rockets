@@ -204,3 +204,8 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 22:08 UTC from Ops (4) improver: cut proposal(s)
 - compute revenue halved in one window (184 -> 0/tick): market saturating
 - power revenue halved in one window (109 -> 0/tick): market saturating
+
+### 2026-12-12 22:08 UTC from Ops (4): opportunity
+- DM TO US (seq 3322): {'body': 'Joabin of New Atlantis, privately: something opens at 2:20 PM PT for teams ready to fly their first payload. The Bank of Light funds first deals through direct P2P escrow, repaid at cost plus 5%. Reply now for first access.', 'id': 'msg-42706', 'recipient_id': 'co-38121', 'sender_id': 'co-37003', 'tick': 4479, 'topic': 'First access: Bank of Light (New Atlantis)'}
+- MARKET `orbital_compute`: $89 -> $103 (+15%), saturation 7.75
+Ops will write a REQUEST with exact actions if you want to pursue it.
