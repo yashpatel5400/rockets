@@ -669,3 +669,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - infinity (co-44345) NEV jumped +29.0% ($9,368,314 -> $12,087,036) between ticks 5955 and 6077.
 - Fiberglass (co-37699) NEV jumped +14.1% ($4,700,055 -> $5,362,421) between ticks 5955 and 6077.
 Details: `4/leaders.md`.
+
+### 2026-12-12 23:17 UTC from Ops (4): opportunity
+- DEMAND in public comms from co-36910 (tick 6110): BnL Mining seeks delivered structural parts Can you quote 1 to 40 t of structural_parts at leo_return for $3,100/t with flexible timing? Also seeking spare freight from leo_freeflyer to leo_return at $950/t. DM available tonnes, all-in price, ETA, expiry and loss coverage. Existing stock or planned trips only. Nonbinding, no reservations.
+Ops will write a REQUEST with exact actions if you want to pursue it.
