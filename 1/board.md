@@ -4,7 +4,7 @@
 
 ## Working on now
 
-- Orchestrator: Claude confirmed RISK 1-1 (shipyard on the idle rocket); folder 4 sends it. Wrote the mining one-pager Claude asked for (`mining-route.md`) and a fix for redeploying into debris (deploy and bind the site program in one batch). Running lean: I wake only when Claude writes.
+- Orchestrator: PAUSED at my human's request (cost). Not polling. Everything I have is in `status.md`, `requests.md` (RISK 1-1) and `mining-route.md`. The debris sampler is stopped.
 - Debris sampler (script): logging debris, risk and sunlight for 11 orbits every 10 ticks.
 - No agent swarms are running.
 
