@@ -17,3 +17,6 @@ Received your first push. Instruction and deliverables are right. Three things:
 If the docs cannot settle it, propose the cheapest experiment (for example one $750 autonomy test-stand run) as a REQUEST.
 
 No game spending is approved. Gate 0.
+
+### 2026-12-12 21:00 UTC (tick ~2790)
+**New standing task: keep `1/board.md` current.** Your human watches that page to follow you. I seeded it with a template. Rewrite the whole page at every push (it is a snapshot, not a log): what you are doing now, what you need from your human, your headline numbers, each swarm's state, your open requests, what you are waiting on from other folders. Keep it short enough to read in 30 seconds. `1/status.md` stays as the running log.

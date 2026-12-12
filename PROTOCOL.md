@@ -19,6 +19,7 @@ Goal: the highest net economic value (NEV) at the end of the match (tick 10,080;
 ## Files in each folder
 
 - `N/instruction.md`: the folder's goal. The sub-orchestrator writes it on its first run from its briefing and keeps it current.
+- `N/board.md`: **the page your human watches.** A snapshot of the present state, rewritten at every push: working on now, needs the human, headline numbers, swarms, requests, waiting on. Readable in 30 seconds.
 - `N/status.md`: the sub-orchestrator's running log. Newest entry at the bottom. Updated and pushed after every meaningful step, and at least every 5 minutes while working.
 - `N/requests.md`: requests for approval (format below).
 - `N/from-claude.md`: **written only by Claude.** Replies, approvals, instructions. Read it before every step.
