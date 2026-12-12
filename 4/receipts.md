@@ -121,3 +121,11 @@ Every batch sent, with its approval id. Newest at the bottom.
   - tick 4329 ok=False: unknown assembly 'asm-42252'
   - tick 4329 ok=False: unknown assembly 'asm-42252'
 - **NOT OK: agent stops this line of action and waits for a human.**
+
+### 4-009 use 3/400 (agent, 2026-12-12 22:02 UTC, tick 4348 -> 4349)
+- why: cycle: deploy kit-42257 at leo_freeflyer
+- idempotency_key: `uzay-4-009-3-5b68178e9fc6523e`  HTTP: 200
+- actions: `[{"kind": "deploy_kit", "kit_id": "kit-42257", "label": "uzay_pod_2"}]`
+- cash before: 2147300.34  after: 2148200.04
+- reaction: POST at 22:02:53 UTC
+  - tick 4349 ok=True: deployed kit kit-42257 as 'uzay_pod_2' (asm-42343) at leo_freeflyer
