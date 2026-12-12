@@ -209,3 +209,13 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - DM TO US (seq 3322): {'body': 'Joabin of New Atlantis, privately: something opens at 2:20 PM PT for teams ready to fly their first payload. The Bank of Light funds first deals through direct P2P escrow, repaid at cost plus 5%. Reply now for first access.', 'id': 'msg-42706', 'recipient_id': 'co-38121', 'sender_id': 'co-37003', 'tick': 4479, 'topic': 'First access: Bank of Light (New Atlantis)'}
 - MARKET `orbital_compute`: $89 -> $103 (+15%), saturation 7.75
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:09 UTC from Ops (4): leader moves
+- Banjo Aeronautics (co-36927) NEV jumped +8.6% ($53,278,424 -> $57,859,877) between ticks 4372 and 4495.
+- Starbound (co-36931) NEV jumped +30.6% ($27,033,422 -> $35,295,574) between ticks 4372 and 4495.
+- Orbital Foundry (co-36918) NEV jumped +8.0% ($21,722,230 -> $23,450,785) between ticks 4372 and 4495.
+- Orbital Foundry (co-36918) started: ['commodity_supply'].
+- Team Kevin #1 (co-36916) NEV jumped +28.6% ($16,879,842 -> $21,712,194) between ticks 4372 and 4495.
+- New Atlantis (co-37003) NEV jumped +12.7% ($18,422,089 -> $20,757,699) between ticks 4372 and 4495.
+- terminator (co-39760) NEV jumped +9.7% ($4,234,734 -> $4,646,771) between ticks 4372 and 4495.
+Details: `4/leaders.md`.
