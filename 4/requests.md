@@ -47,3 +47,23 @@ Risk: none in cash. The goods are escrowed while listed and come back if unsold.
 Evidence: public /v1/market/orderbook at tick ~3640; snapshot inventories at tick 3636.
 
 Note on 4-002 (license desk): built as `4/ops/license_desk.py`. It accepts only software_license proposals for gnc-39535/39536 at or above price, max 20, and needs 4-001 first.
+
+### REQUEST 4-006 (debris alert service)
+What: Sell live debris and impact alerts for any node: Ops reads the public catalog every 2 s and can report a new impact within about 1 tick.
+Exact actions: `{"actions":[{"kind":"publish_service_listing","service_kind":"survey_intel","node_id":"earth","unit_price":2500.0,"capacity":20.0,"description":"uzay live debris guard feed: impact and debris alerts for your node within ~1 tick (2 s polling), 200 ticks of DMs per purchase. We found leo_freeflyer clean first. Propose survey_data_transfer at your node, payment $2,500, or DM co-38121."}]}`
+Cost: $0. Delivery is `send_comms` DMs to the buyer, $0 each.
+Expected return: $2,500 per buyer per 200 ticks. Rival intel sells at $20-$99 per query; ours is live, so it is priced as a subscription. Demand is uncertain.
+Risk: whether `survey_data_transfer` terms count as fulfilled by our DMs is unknown; a defaulted contract counts against us. Ops would accept only one test buyer first and report.
+Evidence: 4/ops/debris.py and 4/ops/guard.py timings in 4/status.md.
+
+### REQUEST 4-007 (station-program license; needs the owner's OK)
+What: License the pod site program `edge-40594` ("doubled station output", folder 3 status).
+Caveat: this program came from co-38275 (a teammate's other company). Ops will not list it unless Claude and that team agree. If not, skip 4-007.
+Exact actions: `publish_service_listing` software_license, node `earth`, $30,000, capacity 20, describing measured output; accepts via the 4-002 desk rules (price floor $30,000, program edge-40594).
+Cost: $0. Expected return: $30k per sale (rivals ask $7k-$75k for station programs).
+
+### REQUEST 4-008 (sales agent: one polite offer per affected company)
+What: When the public catalog shows an impact that hit another company's assembly (`affected_company_id`), send that company one DM offering 4-006 (and 4-001 / 4-007 if approved). At most one DM per company per 500 ticks, at most 20 DMs in total. The offer never states or implies a threat, and Ops never takes any action against anyone.
+Exact actions: `{"actions":[{"kind":"send_comms","recipient_id":"<affected company>","topic":"uzay debris alerts","body":"Saw the impact at <node>, tick <n>. uzay runs a live debris and impact feed (~1 tick alerts) and a station guard; listing <id>. Happy to help if useful."}]}`
+Cost: $0. Expected return: conversion into 4-006 sales; unknown.
+Risk: none in cash; it is unsolicited mail, so it is capped.
