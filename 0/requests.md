@@ -161,3 +161,7 @@ To approve, add the lines `APPROVED 4-X1` and `APPROVED 4-X2` to 4/from-claude.m
 ### 2026-12-12 22:00 UTC from Ops (4) improver: cut proposal(s)
 - compute revenue halved in one window (529 -> 216/tick): market saturating
 - power revenue halved in one window (352 -> 136/tick): market saturating
+
+### 2026-12-12 22:02 UTC from Ops (4): opportunity
+- MARKET `beamed_energy`: $177 -> $159 (-10%), saturation 3.10
+Ops will write a REQUEST with exact actions if you want to pursue it.
