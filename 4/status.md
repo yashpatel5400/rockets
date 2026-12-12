@@ -1054,3 +1054,7 @@ Status: ALARM
 - ALARM: asm-44098 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 5197)
 - ALARM: EVENT subsystem_fault at tick 5198: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [cryo_ullage] on uzay_geo_lifter_1 (asm-44098) at leo_freeflyer: Cryogenic tank ullage self-pressurizing (315.0 kPa; relief vents >285 kPa) \u2014 raise cryocooler_kw for Carnot ZBO", "severity": "warning", "tick
 - ALARM: asm-44098 FAULT true, tick 5198
+
+### 2026-12-12 22:39 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 5203: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 7.81, "ejecta_reserves_added_t": 0.0, "energy_gj": 476.8, "id": "imp-05201-23a4", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 11.05, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 11.1 km/s (477 GJ) \u00b7; debris 64.1897 t
