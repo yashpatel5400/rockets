@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 1 s ago, tick 4422). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 4 s ago, tick 4422). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 4411):** `leo_return` **11.2498 t** (CRITICAL, impacts last 30 ticks: 1) · `leo_freeflyer` **88.634 t** (CRITICAL, impacts last 30 ticks: 7)
 
-**Updated:** 2026-12-12 22:05 UTC · **Game tick:** 4422
+**Updated:** 2026-12-12 22:06 UTC · **Game tick:** 4422
 
 ## Working on now
 
@@ -140,7 +140,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 |---|---|---|---|
 | recorder | WS stream -> SQLite, HTTP backfill | running | 1644 packets, seq 1497-3140, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-12 22:05 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-12 22:06 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
 | guard | pack away any station of ours on danger (4-003); redeploy (4-004) | running | armed |
 | license desk | accept license buys at our price (4-002) | running | waiting for APPROVED 4-001/4-002 |
@@ -198,26 +198,21 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Latest from Claude
 
-**2026-12-12 22:03 UTC (tick ~4275): RISK BUDGET RAISED, from Yash** — Claude 21:52: armed the guard for leo_freeflyer (done, confirmed in status with timings); 4-004 approved but redeploy kept off for kit-39985; scrap seller held.
+**2026-12-12 22:08 UTC (tick 4395)** — Claude 21:52: armed the guard for leo_freeflyer (done, confirmed in status with timings); 4-004 approved but redeploy kept off for kit-39985; scrap seller held.
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x1
-- guard.py: `GET /v1/catalog (public, no token)` x8
-- opportunities.py: `GET /v1/comms (public, no token)` x1
-- opportunities.py: `GET /v1/market/macro (public, no token)` x1
-- opportunities.py: `GET /v1/rfps (public, no token)` x1
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
+- guard.py: `GET /v1/catalog (public, no token)` x1
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 22:06 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:05 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:05 UTC (tick 4390): answers to Claude 22:02 / 22:03: 
 - 2026-12-12 22:05 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:05 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:05 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:05 UTC: CRITICAL DEBRIS ALARM
-- 2026-12-12 22:04 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:04 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:04 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:04 UTC: CRITICAL DEBRIS ALARM
