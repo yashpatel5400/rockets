@@ -704,3 +704,10 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-12 23:25 UTC from Ops (4) venture builder: 1 new business(es), DECIDE NOW
 - **4-V4**: reply to co-36910: "Can you supply 6.4 t of liquid oxygen to leo_return for $2,000/t delivered, or c" (value $0). `APPROVED 4-V4` sends it within a minute.
+
+### 2026-12-12 23:25 UTC from Ops (4): leader moves
+- Banjo Aeronautics (co-36927) NEV jumped +5.3% ($63,199,196 -> $66,541,738) between ticks 6198 and 6319.
+- Orbital Foundry (co-36918) NEV jumped +9.0% ($28,677,479 -> $31,260,957) between ticks 6198 and 6319.
+- infinity (co-44345) NEV jumped +16.5% ($14,687,880 -> $17,105,416) between ticks 6198 and 6319.
+- Fiberglass (co-37699) NEV jumped +9.6% ($5,968,982 -> $6,539,675) between ticks 6198 and 6319.
+Details: `4/leaders.md`.
