@@ -157,3 +157,7 @@ To approve, add the lines `APPROVED 4-X1` and `APPROVED 4-X2` to 4/from-claude.m
 ### 2026-12-12 21:59 UTC from Ops (4) improver: cut proposal(s)
 - compute revenue halved in one window (1153 -> 219/tick): market saturating
 - power revenue halved in one window (777 -> 142/tick): market saturating
+
+### 2026-12-12 22:00 UTC from Ops (4) improver: cut proposal(s)
+- compute revenue halved in one window (529 -> 216/tick): market saturating
+- power revenue halved in one window (352 -> 136/tick): market saturating
