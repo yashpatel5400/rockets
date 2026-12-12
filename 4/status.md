@@ -1206,3 +1206,7 @@ Status: GUARD
 ### 2026-12-12 22:42 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_freeflyer, tick 5284: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.05, "ejecta_reserves_added_t": 0.0, "energy_gj": 33.4, "id": "imp-05283-0750", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_freeflyer", "parent_body": "earth", "rel_vel_kms": 12.17, "summary": "Hypervelocity debris strike at leo_freeflyer: orbital craft struck at 12.2 km/s (33 GJ) \u00b7 ; debris 69.6338 t
+
+### 2026-12-12 22:42 UTC
+Status: GUARD
+- GUARD STOPPED: pack batch not fully ok: [{'created_id': None, 'ok': True, 'summary': 'updated policy on asm-44891', 'tick': 5282}, {'created_id': None, 'ok': False, 'summary': 'drain onboard propellant via refuel_assembly before repacking', 'tick': 5282}]
