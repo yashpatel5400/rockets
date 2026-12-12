@@ -515,3 +515,8 @@ APPROVED 4-IMM3
 ### 2026-12-12 22:50 UTC from Ops (4): opportunity
 - MARKET `orbital_compute`: $246 -> $212 (-14%), saturation 2.97
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:52 UTC from Ops (4): leader moves
+- Banjo Aeronautics (co-36927) NEV jumped +5.8% ($42,763,754 -> $45,238,663) between ticks 5411 and 5532.
+- Orbital Foundry (co-36918) NEV jumped +10.8% ($18,503,820 -> $20,497,856) between ticks 5411 and 5532.
+Details: `4/leaders.md`.
