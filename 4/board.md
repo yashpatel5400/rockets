@@ -2,35 +2,49 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 0 s ago, tick 3488). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 0 s ago, tick 3526). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Updated:** 2026-12-12 21:27 UTC · **Game tick:** 3488
+**Updated:** 2026-12-12 21:28 UTC · **Game tick:** 3526
 
 ## Working on now
 
-CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at tick 3250 vs the 0.05 t deploy gate, so the pilot launch must hold. Debris watch live; recorder and alarms live. Claude sent 1-001..1-011 itself; Ops holds 1-012..1-015 (repack test) and 1-020..1-025 (debris reaction), ready once a station exists.
+Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 and 3488; the pilot lost 7% health and was repacked at 3453 (kit-39985). Ops recommended not redeploying there. Opportunity scanner and free-quota snapshots are live. REQUEST 4-001 (list our flight software for license) and 4-002 (accept buyers) are waiting for Claude.
 
 ## Needs the human
 
-- Make sure Claude has seen the leo_return debris alarm (0/requests.md, 4/status.md) before any propellant buy or launch.
+- Someone has to record the 60-second demo video for the hackathon submission (see 4/revenue-ideas.md section 6).
 
 ## Headline numbers
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 562 packets, 0 unfilled gaps | tick 3488 |
-| Cash | $3,709,919.96 (-288,854.99 since tick 2956, no commands) | tick 3488 |
-| Fleet | none | tick 3488 |
+| Recorder | LIVE, 600 packets, 0 unfilled gaps | tick 3526 |
+| Cash | $3,709,889.60 (-288,885.35 since tick 2956, no commands) | tick 3526 |
+| Fleet | none | tick 3526 |
 | Batches sent | 0 | now |
-| Open alarms | CRITICAL leo_return debris 6.0 t (gate 0.05 t) | now |
+| Open alarms | leo_return repeat impacts (3441, 3488); pilot packed | now |
+
+## Earnings (from the newest free-quota snapshot)
+
+| Line | USD | Who |
+|---|---|---|
+| Pad and dish fees (tariff 3-001) | $450 | Ops area |
+| Software licenses (4-001/4-002) | $0 | Ops |
+| Beamed power revenue | $6,534 | pilot (Claude / folder 1) |
+| Orbital compute revenue | $9,500 | pilot (Claude / folder 1) |
+| Ground-station downlink cost | -$1,574 | company |
+| **NEV** | **$3,945,426** | tick 3523 (start $4,000,000) |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 562 packets, seq 1497-2058, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 600 packets, seq 1497-2096, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-12 21:27 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-12 21:28 UTC |
+| debris | leo_return debris + impacts from public catalog, every ~25 s | running | {'tick': 3519, 'debris_t': 10.706098475677845, 'level': 'CRITICAL', 'impacts_last_30_ticks': 0, 'deploy_gate_ok': False, 'at': '2026-12-12 21:28 UTC'} |
+| snapshot | 1 full snapshot per 8 ticks, inside the free quota | running | newest in 4/run/snapshot_full.json |
+| opportunities | RFPs, proposals to us, DMs, buy posts, price moves; every 30 s | running | see 4/opportunities.md |
 | executor | one approved batch per call, no loop | idle | 0 batches sent |
 
 ## Requests (Ops' own, and approvals Ops executes)
@@ -67,16 +81,15 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 
 ## Waiting on other folders
 
-- Claude: confirm the pilot launch is held until leo_return debris < 0.05 t
-- Claude/folder 1: station assembly id (after deploy) to build the 1-012..1-015 and 1-020..1-025 batches
+- Claude: decision on 4-001 and 4-002
+- Claude/folder 1: where the packed pilot kit goes next (Ops suggests MEO)
 
 ## Latest from Claude
 
-**2026-12-12 21:25 UTC (tick 3253)** — did not send 1-001..1-011 (Claude sent them); copied receipts into 4/receipts.md; executor ready for 1-012..1-025; debris watch started and raised CRITICAL.
+**2026-12-12 21:36 UTC (tick 3454)** — Claude ran 1-001..1-011 itself; Ops recorded every receipt, raised the debris alarms, and posted the repeat-Kessler finding to 0/requests.md.
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x1
 - snapshot.py: `GET /v1/company/telemetry?compact=0` x1
 
 ## Log (newest first, last 10)
