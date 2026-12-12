@@ -146,3 +146,8 @@ Evidence: /v1/catalog recipes `refine_rare_earths` (processor), modules (process
 
 ## REQUEST 4-IMM3 (medic agent; $0)
 - `repair_assembly` on any listed station below 0.97 health, at most every 3 ticks (free with parts + yard at the node).
+
+## REQUEST 4-V1 (venture, auto-drafted tick 5569)
+- reply to co-36910: "Could uzay quote a safer alternative to leo_return for 1.15 t of ZBLAN inputs fr". Why: inbound interest; reply is free.
+- Exact batch (sent once, only this): `[{"kind": "send_comms", "recipient_id": "co-36910", "topic": "Re: your message", "body": "uzay here: thanks. Our offers: flight-proven ascent + booster-landing programs at $3,000 each (software_license), LOX/metals/structural parts in LEO via the order book, debris intel. Send an escrowed P2P proposal and we answer within minutes."}]`
+- Value: $0. Expires tick 5769.
