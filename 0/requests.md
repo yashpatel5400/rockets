@@ -173,3 +173,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - Team Kevin #1 (co-36916) NEV jumped +46.0% ($11,560,957 -> $16,879,842) between ticks 4251 and 4372.
 - UAV (co-38275) NEV jumped +6.2% ($7,024,061 -> $7,459,694) between ticks 4251 and 4372.
 Details: `4/leaders.md`.
+
+### 2026-12-12 22:05 UTC from Ops (4): opportunity
+- MARKET `orbital_compute`: $86 -> $96 (+12%), saturation 8.35
+Ops will write a REQUEST with exact actions if you want to pursue it.

@@ -61,3 +61,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 22:02 UTC
 - MARKET `beamed_energy`: $177 -> $159 (-10%), saturation 3.10
+
+### 2026-12-12 22:05 UTC
+- MARKET `orbital_compute`: $86 -> $96 (+12%), saturation 8.35
