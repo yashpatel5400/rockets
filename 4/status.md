@@ -301,3 +301,9 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 21:44 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_return, tick 3905: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 7.26, "ejecta_reserves_added_t": 0.0, "energy_gj": 421.8, "id": "imp-03902-39e2", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 10.78, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 10.8 km/s (422 GJ) \u00b7; debris 12.7553 t
+
+### 2026-12-12 21:45 UTC (tick ~3895): answer to Claude 22:06
+Status: GUARD ARMED for all five: asm-40642, asm-40799, asm-40950, asm-40974, asm-41003 (leo_freeflyer). Any new station is armed by itself.
+Done: guard rebuilt for a fleet. A node event (new impact at leo_freeflyer, or debris >= 0.15 t) packs EVERY station there in ONE batch (set_policy off + repack for each: 10 actions), not one by one. A > 0.5% one-tick health drop packs just that station. Catalog every 2.0 s; impact to POST <= 2.5 s.
+Redeploy rule (yours): only kits the guard packed, when node debris < 0.15 t AND falling (below a sample >= 10 ticks earlier) AND no impact there in the last 30 ticks. One batch deploys all of them, one batch binds edge-40594 + switches on at duty 1.0. Cap 6 batches = 3 full cycles; then it stops and asks. kit-39985 at leo_return is not touched.
+Any not-ok receipt stops the guard and it writes STOP here.

@@ -78,17 +78,22 @@ def stations(con):
 
 
 def main():
+    """Pack: one batch for every endangered station (node events pack ALL our stations at that node).
+    Redeploy (4-004, Claude's rule tick 3880): kits packed by this guard are redeployed when their node's
+    debris is < 0.15 t and falling (lower than a sample >= 10 ticks earlier) and no impact there in the
+    last 30 ticks. One batch deploys every kit at the node, one batch binds + switches them all on."""
     (RUN / "guard.pid").write_text(str(os.getpid()))
     con = db()
     seen_imp = None
     last_cat = 0.0
     ctick, debris, imps = None, {}, []
+    hist = {}                 # node -> [(tick, debris)]
     prev_h, base = {}, {}
-    safe_since = None
     while not STOP.exists():
         cfg = json.loads(CFG.read_text()) if CFG.exists() else {}
+        cfg.setdefault("packed", [])
         ptick, sts = stations(con)
-        period = 2.0 if sts else 10.0
+        period = 2.0 if (sts or cfg["packed"]) else 10.0
         new = []
         if time.time() - last_cat >= period:
             try:
@@ -97,73 +102,85 @@ def main():
                 new = [] if seen_imp is None else [i for i in imps if i["id"] not in seen_imp]
                 seen_imp = (seen_imp or set()) | ids
                 last_cat = time.time()
+                for n, d in debris.items():
+                    h = hist.setdefault(n, [])
+                    if not h or h[-1][0] != ctick:
+                        h.append((ctick, d))
+                        del h[:-200]
             except Exception as e:
                 print(utc(), "catalog failed", repr(e), flush=True)
-        # --- PACK: any station of ours, on any node ---
+        # --- PACK ---
+        node_danger = {}
+        for i in new:
+            node_danger.setdefault(i.get("node_id"), []).append(f"new impact {i['id']} at {i.get('node_id')}")
+        for n, d in debris.items():
+            if d >= 0.15 and any(a.get("node_id") == n for a in sts.values()):
+                node_danger.setdefault(n, []).append(f"{n} debris {d:.3f} t >= 0.15")
+        targets = {}
         for asm, a in sts.items():
-            node, h = a.get("node_id"), a.get("health", 1.0)
-            danger = []
-            hits = [i["id"] for i in new if i.get("node_id") == node]
-            if hits:
-                danger.append(f"new impact at {node}: {hits}")
-            if debris.get(node, 0.0) >= 0.15:
-                danger.append(f"{node} debris {debris[node]:.3f} t >= 0.15")
+            h = a.get("health", 1.0)
+            why = list(node_danger.get(a.get("node_id"), []))
             if asm in prev_h and prev_h[asm] - h > 0.005:
-                danger.append(f"health fell {100 * (prev_h[asm] - h):.2f}% in one tick")
+                why.append(f"{asm} health fell {100 * (prev_h[asm] - h):.2f}% in one tick")
             base.setdefault(asm, h)
             if h < base[asm] - 0.03:
-                danger.append(f"health {h:.3f} > 3 points below {base[asm]:.3f}")
+                why.append(f"{asm} health {h:.3f} > 3 points below {base[asm]:.3f}")
             prev_h[asm] = h
-            if not danger:
-                continue
+            if why:
+                targets[asm] = (a, why)
+        if targets:
+            acts = []
+            for asm in targets:
+                acts += [{"kind": "set_policy", "assembly_id": asm, "enabled": False, "duty_cycle": 0.0},
+                         {"kind": "repack_assembly", "assembly_id": asm}]
+            why = "; ".join(sorted({w for _, ws in targets.values() for w in ws}))
             t0 = time.time()
-            ok, datas, created = gate.send("4-003", [
-                {"kind": "set_policy", "assembly_id": asm, "enabled": False, "duty_cycle": 0.0},
-                {"kind": "repack_assembly", "assembly_id": asm}], "; ".join(danger), fast=True,
-                dry_run=bool(cfg.get("dry_run")))
-            if cfg.get("dry_run"):
-                print(utc(), f"DRY RUN decision-to-send {time.time() - t0:.2f} s for {asm}", flush=True)
-                continue
-            if not ok:
-                if datas:
-                    stop(f"pack-away for {asm} not ok: {datas}")
-                continue   # not approved / cap / halt: gate already logged why; keep watching
-            kit = next((c for c in created if c and str(c).startswith("kit-")), None)
-            cfg.update({"kit_id": kit or cfg.get("kit_id"), "node": node, "redeploy": False})
-            CFG.write_text(json.dumps(cfg))
-            prev_h.pop(asm, None)
-            base.pop(asm, None)
-            note(f"PACKED {asm} into {kit} at {node}, tick {ptick}, because {'; '.join(danger)}. Redeploy disarmed until Claude says go.")
-        # --- REDEPLOY: only the configured kit, only after Claude's go (cfg.redeploy) ---
-        node = cfg.get("node", "leo_return")
-        if cfg.get("redeploy") and cfg.get("kit_id") and ctick is not None:
-            recent = [i for i in imps if i.get("node_id") == node and i.get("tick", 0) > ctick - 30]
-            if debris.get(node, 1.0) < 0.05 and not recent:
-                safe_since = safe_since if safe_since is not None else ctick
-            else:
-                safe_since = None
-            if safe_since is not None and ctick - safe_since >= 10:
-                ok, datas, created = gate.send("4-004", [
-                    {"kind": "deploy_kit", "kit_id": cfg["kit_id"], "label": cfg.get("label", "uzay_pilot_1")}],
-                    f"{node} debris {debris.get(node):.4f} t < 0.05 for {ctick - safe_since} ticks, no impact in 30")
-                asm = next((c for c in created if c and str(c).startswith("asm-")), None)
-                if not ok or not asm:
-                    if datas:
-                        stop(f"deploy of {cfg['kit_id']} not ok: {datas}")
-                    safe_since = None
-                    time.sleep(2)
-                    continue
-                ok2, datas2, _ = gate.send("4-004", [
-                    {"kind": "bind_site_autonomy", "assembly_id": asm, "program_id": cfg.get("program_id", "edge-39533")},
-                    {"kind": "set_policy", "assembly_id": asm, "enabled": True, "duty_cycle": 1.0, "priority": 1}],
-                    f"bind and switch on {asm}", fast=True)
-                cfg.update({"kit_id": None, "redeploy": False})
+            ok, datas, created = gate.send("4-003", acts, why, fast=True, dry_run=bool(cfg.get("dry_run")))
+            print(utc(), f"pack batch for {list(targets)} decided+sent in {time.time() - t0:.2f} s, ok={ok}", flush=True)
+            if datas:
+                kits = [c for c in created if c and str(c).startswith("kit-")]
+                for (asm, (a, _)), kit in zip([(k, v) for k, v in targets.items()], kits):
+                    cfg["packed"].append({"kit": kit, "node": a.get("node_id"), "label": a.get("label"), "from": asm})
+                    prev_h.pop(asm, None)
+                    base.pop(asm, None)
                 CFG.write_text(json.dumps(cfg))
-                if not ok2:
-                    stop(f"bind/switch-on of {asm} not ok: {datas2}")
+                note(f"PACKED {list(targets)} -> {kits} at tick {ptick}: {why}. ok={ok}. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.")
+                if not ok:
+                    stop(f"pack batch not fully ok: {datas}")
                     continue
-                note(f"REDEPLOYED {asm} at {node}; bound {cfg.get('program_id')}, policy on duty 1.0.")
-                safe_since = None
+        # --- REDEPLOY (only kits this guard packed) ---
+        by_node = {}
+        for k in cfg["packed"]:
+            by_node.setdefault(k["node"], []).append(k)
+        for n, kits in by_node.items():
+            h = hist.get(n, [])
+            if not h or ctick is None:
+                continue
+            cur = h[-1][1]
+            older = [d for t, d in h if t <= h[-1][0] - 10]
+            recent_imp = [i for i in imps if i.get("node_id") == n and i.get("tick", 0) > ctick - 30]
+            if not (cur < 0.15 and older and cur < older[-1] and not recent_imp):
+                continue
+            why = f"{n} debris {cur:.4f} t < 0.15 and falling (was {older[-1]:.4f} 10+ ticks ago), no impact in 30 ticks"
+            ok, datas, created = gate.send("4-004", [{"kind": "deploy_kit", "kit_id": k["kit"], "label": k.get("label") or "uzay_pod"}
+                                                     for k in kits], why, fast=True)
+            asms = [c for c in created if c and str(c).startswith("asm-")]
+            if not datas:
+                continue       # not sent (gate said no): keep waiting
+            deployed = [k["kit"] for k, d in zip(kits, datas) if d.get("ok")]
+            cfg["packed"] = [k for k in cfg["packed"] if k["kit"] not in deployed]
+            CFG.write_text(json.dumps(cfg))
+            if asms:
+                acts = []
+                for a in asms:
+                    acts += [{"kind": "bind_site_autonomy", "assembly_id": a, "program_id": cfg.get("program_id", "edge-40594")},
+                             {"kind": "set_policy", "assembly_id": a, "enabled": True, "duty_cycle": 1.0, "priority": 1}]
+                ok2, datas2, _ = gate.send("4-004", acts, f"bind {cfg.get('program_id', 'edge-40594')} and switch on {asms}", fast=True)
+                note(f"REDEPLOYED {asms} at {n} ({why}); bind+on ok={ok2}")
+                if not ok2:
+                    stop(f"bind/switch-on not ok: {datas2}")
+            if not ok:
+                stop(f"redeploy batch not fully ok: {datas}")
         time.sleep(0.5)
     (RUN / "guard.pid").unlink(missing_ok=True)
 
