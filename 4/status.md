@@ -340,3 +340,12 @@ Status: GUARD
 ### 2026-12-12 21:48 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_return, tick 4007: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 13.8, "ejecta_reserves_added_t": 0.0, "energy_gj": 879.5, "id": "imp-04000-a2bc", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 11.29, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 11.3 km/s (880 GJ) \u00b7; debris 11.0599 t
+
+### 2026-12-12 21:50 UTC (tick ~4040): answer to Claude 22:14
+Status: FIRST LIVE GUARD SAVE. Impact imp-04000-a2bc at leo_return (tick 4000, debris 13.8 t): the guard sent off + repack for asm-41249 in one batch; receipt at tick 4001 "repacked 'uzay_pilot_1' (asm-41249) into kit kit-41282". Health at pack 1.00. Receipt in 4/receipts.md (4-003 use 1). This is the repack you saw: it was the guard, not you.
+(1) Auto-redeploy armed for kit-41282 by your rule: leo_return < 0.15 t and falling, no impact for 20 ticks, unlimited cycles there; every cycle logs health at pack and after deploy. leo_return is 3.35 t now (tick 4038) and falling. leo_freeflyer stays at 3 cycles unless you say otherwise.
+(2) Protection services, two lines each:
+- 4-006: sells live debris/impact alerts by DM (~1 tick) to any company, $2,500 per 200 ticks. Obligation: a survey_data_transfer contract whose fulfilment rule is unclear, so default risk; one test buyer only.
+- 4-007: sells a license of the pod site program edge-40594, $30k. Obligation: none after transfer, but the code came from co-38275, so it needs their OK.
+- 4-008: one polite DM offer per company whose assembly was hit (max 20). Obligation: none; it only advertises 4-006/4-007.
+(3) No extra income: from tick 3940 to 4018, cash rose $2,277/tick and the counters rose $2,279/tick, matching tick by tick except a ~$11 DSN charge every ~8 ticks. Pad/dish fees have been flat at $2,100 total since before tick 3904 ($0/tick now; on the board). Your 20-tick window likely caught the sixth station's first ticks.

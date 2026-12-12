@@ -140,7 +140,8 @@ def main():
             if datas:
                 kits = [c for c in created if c and str(c).startswith("kit-")]
                 for (asm, (a, _)), kit in zip([(k, v) for k, v in targets.items()], kits):
-                    cfg["packed"].append({"kit": kit, "node": a.get("node_id"), "label": a.get("label"), "from": asm})
+                    cfg["packed"].append({"kit": kit, "node": a.get("node_id"), "label": a.get("label"), "from": asm,
+                                          "health_at_pack": a.get("health"), "packed_tick": ptick})
                     prev_h.pop(asm, None)
                     base.pop(asm, None)
                 CFG.write_text(json.dumps(cfg))
@@ -158,10 +159,14 @@ def main():
                 continue
             cur = h[-1][1]
             older = [d for t, d in h if t <= h[-1][0] - 10]
-            recent_imp = [i for i in imps if i.get("node_id") == n and i.get("tick", 0) > ctick - 30]
+            window = 20 if n == "leo_return" else 30          # Claude tick 3992: 20 ticks at leo_return
+            recent_imp = [i for i in imps if i.get("node_id") == n and i.get("tick", 0) > ctick - window]
+            cycles = cfg.setdefault("cycles", {})
+            if n != "leo_return" and cycles.get(n, 0) >= 3:  # leo_return: no cap (Claude tick 3992)
+                continue
             if not (cur < 0.15 and older and cur < older[-1] and not recent_imp):
                 continue
-            why = f"{n} debris {cur:.4f} t < 0.15 and falling (was {older[-1]:.4f} 10+ ticks ago), no impact in 30 ticks"
+            why = f"{n} debris {cur:.4f} t < 0.15 and falling (was {older[-1]:.4f} 10+ ticks ago), no impact in {window} ticks"
             ok, datas, created = gate.send("4-004", [{"kind": "deploy_kit", "kit_id": k["kit"], "label": k.get("label") or "uzay_pod"}
                                                      for k in kits], why, fast=True)
             asms = [c for c in created if c and str(c).startswith("asm-")]
@@ -176,7 +181,14 @@ def main():
                     acts += [{"kind": "bind_site_autonomy", "assembly_id": a, "program_id": cfg.get("program_id", "edge-40594")},
                              {"kind": "set_policy", "assembly_id": a, "enabled": True, "duty_cycle": 1.0, "priority": 1}]
                 ok2, datas2, _ = gate.send("4-004", acts, f"bind {cfg.get('program_id', 'edge-40594')} and switch on {asms}", fast=True)
-                note(f"REDEPLOYED {asms} at {n} ({why}); bind+on ok={ok2}")
+                cycles[n] = cycles.get(n, 0) + 1
+                CFG.write_text(json.dumps(cfg))
+                time.sleep(3)
+                _, now_sts = stations(con)
+                before = {k["kit"]: k.get("health_at_pack") for k in kits}
+                after = {a: now_sts.get(a, {}).get("health") for a in asms}
+                note(f"REDEPLOYED {asms} at {n} ({why}); bind+on ok={ok2}; cycle {cycles[n]} at {n}; "
+                     f"health at pack {before} -> after deploy {after}")
                 if not ok2:
                     stop(f"bind/switch-on not ok: {datas2}")
             if not ok:

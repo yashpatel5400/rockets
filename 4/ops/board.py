@@ -103,6 +103,20 @@ def status_log():
     return [f"{h}: {s or ''}" for h, s in ents][-10:][::-1]
 
 
+def per_station():
+    import sqlite3
+    try:
+        con = sqlite3.connect(f"file:{DB_PATH}?mode=ro", uri=True, timeout=10)
+        rows = con.execute("SELECT tick, raw FROM packets WHERE type='telemetry_pulse' ORDER BY seq DESC LIMIT 41").fetchall()
+        (t1, r1), (t0, r0) = rows[0], rows[-1]
+        a, b = json.loads(r0)["data"], json.loads(r1)["data"]
+        rev = lambda d: d["beamed_power_revenue_usd"] + d["orbital_compute_revenue_usd"]
+        n = len([x for x in b["assemblies"] if not x["node_id"].startswith("earth")]) or 1
+        return f"${(rev(b) - rev(a)) / (t1 - t0) / n:,.0f}/tick ({n} stations, total ${(rev(b) - rev(a)) / (t1 - t0):,.0f}/tick)"
+    except Exception as e:
+        return f"n/a ({e!r:.40})"
+
+
 def earnings():
     import sqlite3
     try:
@@ -118,6 +132,7 @@ def earnings():
             f"| Beamed power revenue | ${sc.get('beamed_power_revenue_usd', 0):,.0f} | pilot (Claude / folder 1) |\n"
             f"| Orbital compute revenue | ${sc.get('orbital_compute_revenue_usd', 0):,.0f} | pilot (Claude / folder 1) |\n"
             f"| Ground-station downlink cost | -${sc.get('dsn_downlink_cost', 0):,.0f} | company |\n"
+            f"| Revenue per station, last 40 ticks | {per_station()} | build another pod only if > $400/tick (4/roi.md) |\n"
             f"| **NEV** | **${sc.get('net_economic_value', 0):,.0f}** | tick {t} (start $4,000,000) |")
 
 

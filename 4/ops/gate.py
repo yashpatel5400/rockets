@@ -30,7 +30,8 @@ ALLOWED = {
     "4-005": {"post_market_order"},                                    # scrap seller
 }
 CAPS = {"4-002": 20, "4-003": 1000,  # 4-003: Claude tick 3850: no station limit, one batch per station per event
-        "4-004": 6, "4-005": 2}
+        "4-004": 100000,  # 4-004: per-node cycle limits live in guard.py (leo_return unlimited, Claude tick 3992)
+        "4-005": 2}
 USES = RUN / "agent_uses.json"
 RECEIPTS = FOLDER / "receipts.md"
 
