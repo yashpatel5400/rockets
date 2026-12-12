@@ -1100,3 +1100,12 @@ Status: ALARM
 ### 2026-12-12 22:40 UTC (tick 5225)
 Status: ALARM
 - ALARM: EVENT subsystem_fault at tick 5225: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [avionics_seu] on uzay_geo_lifter_1 (asm-44098) at leo_freeflyer: SRAM EDAC uncorrected SEU count elevated (8) \u2014 command edac_scrub in step_site before SEL trips", "severity": "warning", "tick": 5225}
+
+### 2026-12-12 22:40 UTC (tick 5230)
+Status: ALARM
+- ALARM: EVENT subsystem_fault at tick 5226: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [cryo_ullage] on uzay_geo_lifter_1 (asm-44098) at leo_freeflyer: Cryogenic tank ullage self-pressurizing (315.0 kPa; relief vents >285 kPa) \u2014 raise cryocooler_kw for Carnot ZBO", "severity": "warning", "tick
+- ALARM: cash dropped 132 at tick 5229 with no command sent in the prior 5 min
+
+### 2026-12-12 22:40 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 5232: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 7.17, "ejecta_reserves_added_t": 0.0, "energy_gj": 357.1, "id": "imp-05228-ba1f", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 9.98, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 10.0 km/s (357 GJ) \u00b7 ; debris 56.7349 t
