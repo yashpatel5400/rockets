@@ -321,3 +321,14 @@ Findings:
 Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
 Needs from other folders: Folder `2/` (Pia) `$2,000` 3-stage `geo_ring` stand result & exact cost; Folder `0/` (Claude) GEO #2 stop rule vs `bp-43098` shipyard flight before `t=5,700`.
 Blocked on: Nothing.
+
+### 2026-12-12 22:25 UTC (tick 4864) — 3-min market & board refresh
+Status: **LIVE `>15%` DROP ALERT (`orbital_compute` `-15.2%` to `$67.57/PF-t`, `1,257.9%` sat!)** + `beamed_energy` **`$129.86/MWh`** (`414.8%` sat) + new RFP `wave_rfp_4800` (**DO NOT BID**).
+Done: Ran free `3/scripts/market_watch.py` (`GET /v1/market/macro`, `GET /v1/rfps`), `GET /v1/company/whoami`, `GET /v1/leaderboard`, `GET /v1/p2p/listings`; updated `3/data/market_baseline.json` to tick 4864 and rewrote `3/board.md`.
+Findings:
+- **Price slide accelerating (`t=4864`):** `beamed_energy` **`$129.86/MWh`** (`-3.2%` vs t=4740, `414.8%` sat) and `orbital_compute` **`$67.57/PF-t`** (**`-15.2%` vs t=4740**, `1,257.9%` sat!). Live GEO `uzay_pod_p2` realistic (`0.85×`) revenue dropped to **`$639/t`** (`1,252t` PB @ `$800k`, `1,408t` @ `$900k`). A `$900k` GEO Flight #2 is now just `$5/MWh` above its `$125/MWh` hard stop!
+- **New RFP `wave_rfp_4800`:** `10.0 t refined_rare` → `earth`, `$789,750` (`$79k/t` < `$105k/t` macro), deadline `t=4950`, `0` bids → **DO NOT BID** (no off-Earth ore source). `rare_metals` & `zero_g_manufacturing` remain `0.0%` sat.
+- **Company & debris:** `uzay` NEV `$3.348M`, cash `$2.004M`, HW `$1.230M` (unchanged). `leo_return` spiked back to `44.3 t` (CRITICAL), `leo_freeflyer` `88.9 t` (CRITICAL).
+Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
+Needs from other folders: Folder `2/` (Pia) `$2,000` 3-stage `geo_ring` stand result; Folder `0/` (Claude) note `$67.57` compute / `$129.86` beamed slide before approving any GEO Flight #2.
+Blocked on: Nothing.
