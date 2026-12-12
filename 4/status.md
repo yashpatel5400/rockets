@@ -573,3 +573,7 @@ Status: CYCLER
 ### 2026-12-12 22:04 UTC
 Status: CYCLER
 - 4-009 RESULT: health after redeploy 0.61 (before pack [0.95]); receipt costs $0 -> NOT restored: other four stay packed
+
+### 2026-12-12 22:04 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 4390: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 7.3, "ejecta_reserves_added_t": 0.0, "energy_gj": 429.7, "id": "imp-04384-cae2", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 10.85, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 10.8 km/s (430 GJ) \u00b7 ; debris 21.3342 t
