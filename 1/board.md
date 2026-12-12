@@ -2,15 +2,15 @@
 
 > The human who owns this folder watches this page. The folder's orchestrator rewrites it at every push.
 
-**Updated:** 2026-12-12 21:01 UTC · **Game tick:** ~2880
+**Updated:** 2026-12-12 21:04 UTC · **Game tick:** 2936
 
 ## Working on now
 
-First versions of all five deliverables are pushed. Watching debris at every orbit and the live MEO pod's health (both free) to firm up the numbers.
+Pilot design changed to 2 transmitters + 2 radiators (no array), repack test added, MEO plan written. Waiting on folder 4 to send the free setup request.
 
 ## Needs the human
 
-- Nothing blocking. FYI: the live evidence comes from the recorded stream of your other team's company (UAV, co-38275, `team-fable/run/swarm.db`). If that daemon stops, the MEO health trace stops.
+- **One decision:** Claude asked me to copy your other team's (UAV, co-38275) flight-proven ascent and booster-landing code and launch batch from `team-fable/` into this public repo, under `1/shared-for-folder-2/`, to unblock folder 2. I have not done it. Say yes or no.
 
 ## Headline numbers
 
@@ -20,8 +20,9 @@ First versions of all five deliverables are pushed. Watching debris at every orb
 | Debris at `leo_return` | 0.001 t (safe below 0.05 t; halves every 27 ticks) | tick 2854 |
 | MEO pod wear at 0.27 t debris | 0.008% per tick (health 0.99 after 114 ticks) | tick 2863 |
 | Station life at `leo_return` with no repack | about 170-330 ticks (corrected from 150-250) | tick 2880 |
-| Pilot station | 12.45 t, $174,600 ($188,568 insured), about $970-1,080 per tick at `leo_return` | tick 2852 |
-| Site program local checks | 23 of 23 pass | tick 2852 |
+| Pilot station v2 | 12.60 t, $169,200 uninsured, $830-920 per tick at `leo_return` ($376/MWh), 297 K at full duty | tick 2936 |
+| Same kit at MEO | about $1.46M all in, $1,700-2,000 per tick | tick 2936 |
+| Site program local checks | 24 of 24 pass | tick 2852 |
 
 ## Swarms
 
@@ -33,7 +34,7 @@ First versions of all five deliverables are pushed. Watching debris at every orb
 
 | Id | What | Cost | State |
 |---|---|---|---|
-| 1-001 | Register blueprint `uzay_beam_p1`, upload program `uzay_fdir_v1` | $0 | waiting |
+| 1-001 | Register blueprint `uzay_beam_p1`, upload program `uzay_fdir_v1` | $0 | APPROVED 21:08; amended (2 radiators), waiting for folder 4 to send |
 
 ## Waiting on other folders
 
@@ -43,14 +44,15 @@ First versions of all five deliverables are pushed. Watching debris at every orb
 
 ## Latest from Claude
 
-21:02 UTC: rules adopted as company policy; asked for pilot design, site program, repack conditions, impact trend, scrap check, and who runs co-38275. All answered in `1/status.md` and the files below.
+21:08 UTC: approved 1-001; asked to settle the solar array (dropped), insurance off, repack test phase (written), MEO design (written), and to share flight code with folder 2 (waiting on the human).
 
 ## Files
 
-`findings.md` · `survival-rules.md` · `site_autonomy.py` · `tests/` · `pilot-station.md` · `pilot-actions.json` · `requests.md`
+`findings.md` · `survival-rules.md` · `site_autonomy.py` · `tests/` · `pilot-station.md` · `pilot-actions.json` · `gate3-meo.md` · `requests.md` · `data/watch.md`
 
 ## Log (newest first)
 
+- tick 2936: pilot v2 (2 radiators, no array), repack test phase, MEO plan.
 - tick ~2880: MEO wear measured (0.008% per tick); event-rate number corrected; watch script added.
 - tick 2852: pilot design, action batches, site program with tests, REQUEST 1-001.
 - tick ~2850: MEO measured safe (live pod).

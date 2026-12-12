@@ -67,10 +67,10 @@ def step_site(telem, mem):
         cmd["auto_repair"] = True
         cmd["repair_kw"] = 15.0
 
-    # Heater ceiling sized for a small battery (170 kWh): 8 kW costs 69 kWh per tick.
-    hmax = 2.0
-    if batt > 0.30:
-        hmax = 8.0
+    # Heater ceiling: spend at most half of the stored energy above one tick of base load
+    # (a tick is 8.64 h), so heating can never cause the brownout it is meant to prevent.
+    base_kw = _num(telem, "base_draw_kw", 7.0)
+    hmax = clamp((kwh - base_kw * 8.64) / 17.28, 0.0, 8.0)
 
     # 1. Radiation latch-up: power-cycle the avionics, carry no load this tick.
     if _flag(telem, "sel_latched"):
@@ -79,7 +79,7 @@ def step_site(telem, mem):
         cmd["duty_cycle"] = 0.0
         if t_bus < 252.0:
             cmd["coolant_loop"] = "stowed"
-            cmd["heater_kw"] = clamp(256.0 - t_bus, 1.0, hmax)
+            cmd["heater_kw"] = clamp(256.0 - t_bus, 0.0, hmax)
         return cmd
 
     # 2. Flare now, or a storm within 2 ticks: shed load.
@@ -105,7 +105,7 @@ def step_site(telem, mem):
     # 5. Temperature. Freeze damage below 218 K, wear x4.5 when hot, 28% per tick above 395 K.
     if t_bus < 252.0:
         cmd["coolant_loop"] = "stowed"
-        cmd["heater_kw"] = clamp(256.0 - t_bus, 1.0, hmax)
+        cmd["heater_kw"] = clamp(256.0 - t_bus, 0.0, hmax)
     elif t_bus > 344.0:
         cmd["duty_cycle"] = 0.0
     elif t_bus > 322.0:

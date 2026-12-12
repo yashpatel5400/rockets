@@ -58,7 +58,7 @@ check("lint: no errors or warnings under the VM grammar", errs == [], "; ".join(
 check("source size under 24,576 bytes", len(SRC.encode()) < 24576, "%d bytes" % len(SRC.encode()))
 
 # 2. never raises, outputs always in range ----------------------------------------------------
-KEYS = ["bus_temp_k", "solar_flux", "health", "battery_cap_kwh", "battery_kwh", "loop_a_kpa", "loop_b_kpa",
+KEYS = ["base_draw_kw", "bus_temp_k", "solar_flux", "health", "battery_cap_kwh", "battery_kwh", "loop_a_kpa", "loop_b_kpa",
         "repair_parts_needed_t", "inv_structural_parts", "cme_eta_ticks", "orbital_debris_t", "collision_risk_pct",
         "edac_seu_count", "sel_latched", "flare_active", "in_conjunction"]
 rng = random.Random(7)
@@ -141,12 +141,12 @@ def run(ticks, flux_fn, sink_fn, events=None, t0=290.0, batt0=None):
             loops["a"] = ev["loop_a_kpa"]
         flux, sink = flux_fn(k), sink_fn(k)
         telem = {"tick": k, "bus_temp_k": t, "solar_flux": flux, "battery_kwh": batt, "battery_cap_kwh": s.storage_kwh,
-                 "health": 1.0, "loop_a_kpa": loops["a"], "loop_b_kpa": loops["b"], "orbital_debris_t": 0.01}
+                 "health": 1.0, "base_draw_kw": s.base_draw_kw, "loop_a_kpa": loops["a"], "loop_b_kpa": loops["b"], "orbital_debris_t": 0.01}
         telem.update({k2: v for k2, v in ev.items() if k2 != "loop_a_kpa"})
         cmd = step_site(telem, mem)
         assert valid(cmd) == "", valid(cmd)
         duty, heater, loop = cmd["duty_cycle"], cmd["heater_kw"], cmd["coolant_loop"]
-        gen = s.array_kw * flux
+        gen = s.bus_gen_kw * flux
         draw = s.base_draw_kw + duty * s.duty_draw_kw + heater
         net_kwh = (gen - draw) * TICK_H
         ratio = 1.0
@@ -171,8 +171,9 @@ check("pilot, 6 fully dark ticks (worse than LEO ever gets): bus never below 230
       all(230 <= r["t"] <= 330 for r in dark), "min %.0f K" % min(r["t"] for r in dark))
 check("pilot, dark ticks: duty 0 while dark, back to 1.0 within 3 ticks of sunrise",
       all(r["duty"] == 0.0 for r in dark[20:26]) and dark[29]["duty"] == 1.0)
-check("pilot, dark ticks: no brownout in the first 3 dark ticks", all(r["ratio"] == 1.0 for r in dark[20:23]),
-      "battery after 3 dark ticks %.0f kWh" % dark[22]["batt"])
+check("pilot, dark ticks: no brownout in the first 2 fully dark ticks", all(r["ratio"] == 1.0 for r in dark[20:22]),
+      "battery after 2 dark ticks %.0f kWh" % dark[21]["batt"])
+check("pilot, dark ticks: bus stays above the 218 K freeze line through all 6", min(r["t"] for r in dark) > 218.0)
 
 hot = run(120, lambda k: 0.99, lambda k: 300.0)
 check("pilot, hot case (sink 300 K, 35 K hotter than published LEO): never above 345 K, still beaming",

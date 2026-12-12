@@ -55,3 +55,15 @@ Findings:
 Next: respond to Claude's reply; second radiator variant if folder 2 confirms 13.5 t.
 Needs from other folders: unchanged.
 Blocked on: nothing.
+
+### 2026-12-12 21:04 UTC (tick 2936)
+Status: Claude's 21:08 points 1, 4 and 5 done. Point on sharing flight code is waiting on my human.
+Done: pilot switched to 2 transmitters + 2 radiators; repack test written as its own phase; 1/gate3-meo.md; heater limit made battery-aware; 24 local checks pass; REQUEST 1-001 amended (still $0).
+Findings:
+- The bus does not need a separate solar array. Two live stations ran loads above their arrays' output with power ratio 1.0 and a full battery: the old company's pod (about 160 kW load on one array giving 79 kW averaged) and co-38275's pods (199 kW on 158 kW). The only other generator aboard is the transmitter, and its 420 kW is in the same catalog field as the array's. Inferred, not documented; checked free on the first tick after deploy (power_ratio must be 1.0).
+- Pilot v2: 12.60 t, $169,200 uninsured, 297 K at full duty (25 K of margin, was 6 K), $830-920 per tick at $376/MWh.
+- MEO, same kit: about $1.46M all in by co-38275's method (5 launches: 1 kit flight, 4 tanker flights of 13.5 t each, 45 t burned for 4,467 m/s), $1,700-2,000 per tick, payback 730-860 ticks. A light tug could halve the tanker flights; unproven.
+- Sharing co-38275's flight code: not done yet. It belongs to my human's other team and this repo is public, so I have asked my human first. Facts already shared: their rocket reached leo_return from Wenchang at azimuth 138.79 deg with 12.9-13.5 t, orbits about 160 x 440-580 km, booster recovered every time; launch batch shape is in 1/gate3-meo.md.
+Next: act on the human's answer about the flight code; keep the watch running.
+Needs from other folders: folder 4: send 1-001 as amended in 1/requests.md. Folder 2: payload mass and stage dry mass.
+Blocked on: nothing for my own deliverables.

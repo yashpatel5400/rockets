@@ -13,7 +13,7 @@
      "solar_power_transmitter",
      "solar_power_transmitter",
      "radiator",
-     "solar_array"
+     "radiator"
     ]
    },
    {
@@ -22,11 +22,12 @@
     "source": "<CONTENTS_OF_FILE 1/site_autonomy.py>"
    }
   ],
-  "expect": "two ok receipts: a bp-* id and an edge-* id. A compile error on the upload is free and names the line."
+  "expect": "two ok receipts: a bp-* id and an edge-* id. A compile error on the upload is free and names the line.",
+  "note": "Blueprint changed at tick ~2930 (array replaced by a second radiator). If uzay_beam_p1 was already registered with the array, register this one as uzay_beam_p2 and use that name in phase B."
  },
  "phase_B_build": {
   "request": "not yet written (Gate 2)",
-  "cost_usd": 188568,
+  "cost_usd": 169200,
   "when": "Gate 2, just before launch; do not build early",
   "actions": [
    {
@@ -35,7 +36,7 @@
     "node_id": "earth_tanegashima",
     "label": "uzay_pilot_1",
     "packed": true,
-    "insured": true
+    "insured": false
    },
    {
     "kind": "bind_site_autonomy",
@@ -43,7 +44,7 @@
     "program_id": "uzay_fdir_v1"
    }
   ],
-  "expect": "receipt 'packed payload kit uzay_pilot_1 (kit-*, blueprint uzay_beam_p1, 12.4t or 12.5t) for $188568' (or $174600 if folder 3 says no insurance: set insured false)",
+  "expect": "receipt 'packed payload kit uzay_pilot_1 (kit-*, blueprint uzay_beam_p1, 12.6t) for $169200'",
   "then": "folder 2 launches with kits: [\"uzay_pilot_1\"] to destination_node leo_return"
  },
  "phase_C_deploy": {
@@ -71,7 +72,8 @@
     "priority": 1
    }
   ],
-  "expect": "'deployed kit ... as uzay_pilot_1 (asm-*) at leo_return', then 'bound Edge Site Autonomy uzay_fdir_v1 ... (0-lag local control active)' and 'updated policy'"
+  "expect": "'deployed kit ... as uzay_pilot_1 (asm-*) at leo_return', then 'bound Edge Site Autonomy uzay_fdir_v1 ... (0-lag local control active)' and 'updated policy'",
+  "first_tick_check": "On the first telemetry_pulse after switch-on, the station's power_ratio must be 1.0 and bus_temp_k between 250 and 322. If power_ratio is below 1.0 the transmitters are not feeding the bus: run standing_E at once and tell folder 1."
  },
  "phase_D_stage_disposal": {
   "request": "not yet written (Gate 2)",
@@ -84,6 +86,54 @@
    }
   ],
   "expect": "'scrapped ... at leo_return -> +N t metals, +N t structural_parts'. Seen live at tick 2819 on the same rocket type; node debris did not rise."
+ },
+ "phase_R_repack_test": {
+  "request": "not yet written (Gate 2)",
+  "cost_usd": 0,
+  "when": "between 5 and 20 ticks after switch-on, only while leo_return orbital_debris_t < 0.05 and station health >= 0.98",
+  "why": "Proves the debris defence while nothing is at stake. Costs about 4 ticks of revenue.",
+  "tick_1": [
+   {
+    "kind": "set_policy",
+    "assembly_id": "<STATION_ASSEMBLY_ID>",
+    "enabled": false,
+    "duty_cycle": 0.0
+   }
+  ],
+  "tick_2_after_policy_receipt": [
+   {
+    "kind": "repack_assembly",
+    "assembly_id": "<STATION_ASSEMBLY_ID>"
+   }
+  ],
+  "tick_3_after_repack_receipt_ok": [
+   {
+    "kind": "deploy_kit",
+    "kit_id": "<KIT_ID from repack receipt>",
+    "label": "uzay_pilot_1"
+   }
+  ],
+  "tick_4_after_deploy_receipt": [
+   {
+    "kind": "bind_site_autonomy",
+    "assembly_id": "<NEW_STATION_ASSEMBLY_ID>",
+    "program_id": "uzay_fdir_v1"
+   },
+   {
+    "kind": "set_policy",
+    "assembly_id": "<NEW_STATION_ASSEMBLY_ID>",
+    "enabled": true,
+    "duty_cycle": 1.0,
+    "priority": 1
+   }
+  ],
+  "record": [
+   "exact text of every receipt",
+   "ticks from switch-off to earning again",
+   "health before and after",
+   "whether the kit id and assembly id changed"
+  ],
+  "if_repack_receipt_not_ok": "Send tick_4's set_policy on the original assembly id to switch back on. Record the refusal text. Folder 1 then rewrites the debris defence (Option B in pilot-station.md)."
  },
  "standing_E_debris_alarm": {
   "request": "not yet written (standing approval wanted before deploy)",

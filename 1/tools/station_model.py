@@ -40,6 +40,7 @@ class Station:
         self.base_draw_kw = MODS[frame].get("power_draw_kw", 0.0) + sum(MODS[m].get("power_draw_kw", 0.0) for m in self.modules if m == "radiator")
         self.duty_draw_kw = sum(MODS[m].get("power_draw_kw", 0.0) for m in self.modules if m != "radiator")
         self.array_kw = sum(MODS[m].get("power_gen_kw", 0.0) for m in self.modules if m == "solar_array")
+        self.bus_gen_kw = sum(MODS[m].get("power_gen_kw", 0.0) for m in self.modules)  # arrays + transmitters
         self.beam_kw = sum(MODS[m].get("power_gen_kw", 0.0) for m in self.modules if m == "solar_power_transmitter")
         self.base_heat_kw = MODS[frame].get("heat_gen_kw", 0.0)
         self.duty_heat_kw = sum(MODS[m].get("heat_gen_kw", 0.0) for m in self.modules)
@@ -76,11 +77,15 @@ class Station:
         return self.beam_kw * TICK_H / 1000.0 * o["coupling"] * o["sunlit"] * BEAM_EFF * duty
 
 
-PILOT = Station("frame_orbital", ["solar_power_transmitter", "solar_power_transmitter", "radiator", "solar_array"])
+# v2 (tick ~2920): the solar array is dropped for a second radiator. Two live pods ran loads above
+# their arrays' output with power ratio 1.0 (Tau Ceti: 208 kW load on one 120 kW array; co-38275:
+# 199 kW on 158 kW averaged), so the transmitters' own 420 kW each feeds the bus.
+PILOT = Station("frame_orbital", ["solar_power_transmitter", "solar_power_transmitter", "radiator", "radiator"])
+PILOT_V1 = Station("frame_orbital", ["solar_power_transmitter", "solar_power_transmitter", "radiator", "solar_array"])
 UAV_POD = Station("frame_orbital", ["compute_cluster", "solar_power_transmitter", "solar_array", "solar_array", "radiator", "radiator"])
 
 if __name__ == "__main__":
-    for name, s in (("pilot", PILOT), ("uav_pod (reference)", UAV_POD)):
+    for name, s in (("pilot v2", PILOT), ("pilot v1", PILOT_V1), ("uav_pod (reference)", UAV_POD)):
         print(name, "mass %.2f t" % s.mass_t, "cost@0.90 $%.0f" % s.cost(), "insured $%.0f" % s.cost(insured=True),
               "slots %d/%d" % (s.slots_used, s.slots), "storage %.0f kWh" % s.storage_kwh)
         print("  draw base %.1f kW, full duty %.1f kW; array %.0f kW; heat full duty %.0f kW; reject cap %.0f kW" % (
