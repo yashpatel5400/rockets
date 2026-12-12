@@ -1774,3 +1774,8 @@ Sent at tick 5930 (receipt ok, ord-49969, 17.92 t parts at $4,798, expires 5998)
 ### 2026-12-12 23:10 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_return, tick 5953: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.33, "ejecta_reserves_added_t": 0.0, "energy_gj": 26.9, "id": "imp-05953-0c6b", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 10.25, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 10.2 km/s (27 GJ) \u00b7 +2.3t ; debris 20.7037 t
+
+### 2026-12-12 23:10 UTC (tick 5962)
+Status: ALARM
+- ALARM: trd-50345 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 5961)
+- ALARM: trd-50346 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 5961)
