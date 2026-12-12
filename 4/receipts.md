@@ -218,3 +218,12 @@ Every batch sent, with its approval id. Newest at the bottom.
 - reaction: POST at 22:06:39 UTC
   - tick 4440 ok=True: registered blueprint 'uzay_yard_v1' (bp-42588)
   - tick 4440 ok=True: registered blueprint 'uzay_solar8_v1' (bp-42589)
+
+### RISK-1-1 use 2/60 (agent, 2026-12-12 22:07 UTC, tick 4444 -> 4447)
+- why: RISK 1-1 step 2: free probe, expected refusal naming requirements
+- idempotency_key: `uzay-RISK-1-1-2-2437cca49f6cbd10`  HTTP: 200
+- actions: `[{"kind": "build_assembly", "blueprint_id": "bp-42589", "node_id": "leo_freeflyer", "use_local_fabrication": true, "packed": true}]`
+- cash before: 2159464.58  after: 2159464.58
+- reaction: POST at 22:06:54 UTC
+  - tick 4446 ok=False: local fabrication requires an enabled, powered fabricator or shipyard_core at 'leo_freeflyer'
+- **NOT OK: agent stops this line of action and waits for a human.**
