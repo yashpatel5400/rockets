@@ -138,3 +138,13 @@ Every batch sent, with its approval id. Newest at the bottom.
 - reaction: POST at 22:02:54 UTC
   - tick 4350 ok=True: updated policy on asm-42343
   - tick 4350 ok=True: repacked 'uzay_pod_2' (asm-42343) into kit kit-42348 (12.9t) at leo_freeflyer
+
+### 4-009 use 4/400 (agent, 2026-12-12 22:03 UTC, tick 4350 -> 4353)
+- why: cycle: bind edge-40594 + on, duty 1.0, asm-42343
+- idempotency_key: `uzay-4-009-4-603c302886d7af1e`  HTTP: 200
+- actions: `[{"kind": "bind_site_autonomy", "assembly_id": "asm-42343", "program_id": "edge-40594"}, {"kind": "set_policy", "assembly_id": "asm-42343", "enabled": true, "duty_cycle": 1.0, "priority": 1}]`
+- cash before: 2148521.9  after: 2149573.02
+- reaction: POST at 22:02:59 UTC
+  - tick 4352 ok=False: unknown assembly 'asm-42343'
+  - tick 4352 ok=False: unknown assembly 'asm-42343'
+- **NOT OK: agent stops this line of action and waits for a human.**
