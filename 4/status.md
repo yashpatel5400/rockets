@@ -1362,3 +1362,18 @@ Status: ALARM
 - ALARM: asm-46118 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 5539)
 - ALARM: asm-46117 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 5539)
 - ALARM: EVENT impact at tick 5540: {"category": "impact", "company_id": "co-38121", "message": "Conjunction avoided at leo_freeflyer: uzay_geo_pod_1 (asm-46121) evaded 8.9 km/s pass (attitude dodge executed, 0% damage)", "severity": "info", "tick": 5540}
+
+### 2026-12-12 22:53 UTC (tick 5545)
+Status: ALARM
+- ALARM: EVENT subsystem_fault at tick 5543: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [coolant_loop] on uzay_pod_3 (asm-46117) at leo_freeflyer: Coolant Loop-A header pressure decaying (154.0 kPa, leak 32.0 kPa/tick) \u2014 switch coolant_loop=2 to isolate onto Loop-B", "severity": "warning", "tic
+- ALARM: asm-46121 FAULT true, tick 5543
+- ALARM: asm-46118 FAULT true, tick 5543
+- ALARM: asm-46117 FAULT true, tick 5543
+- ALARM: EVENT impact at tick 5544: {"category": "impact", "company_id": "co-38121", "message": "Conjunction avoided at leo_freeflyer: uzay_pod_6 (asm-46120) evaded 9.4 km/s pass (attitude dodge executed, 0% damage)", "severity": "info", "tick": 5544}
+- ALARM: EVENT subsystem_fault at tick 5545: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [coolant_loop] on uzay_pod_6 (asm-46120) at leo_freeflyer: Coolant Loop-A header pressure decaying (154.0 kPa, leak 32.0 kPa/tick) \u2014 switch coolant_loop=2 to isolate onto Loop-B", "severity": "warning", "tic
+- ALARM: EVENT impact at tick 5545: {"category": "impact", "company_id": "co-38121", "message": "Conjunction avoided at leo_freeflyer: uzay_geo_pod_1 (asm-46121) evaded 7.6 km/s pass (attitude dodge executed, 0% damage)", "severity": "info", "tick": 5545}
+- ALARM: asm-46120 FAULT true, tick 5545
+
+### 2026-12-12 22:53 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 5549: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.12, "ejecta_reserves_added_t": 0.0, "energy_gj": 33.8, "id": "imp-05545-a031", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 12.04, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 12.0 km/s (34 GJ) \u00b7 +2.1t ; debris 47.0214 t
