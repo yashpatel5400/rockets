@@ -2,3 +2,4 @@
 {"id": "imp-02737-24a5", "tick": 2737, "node_id": "leo_equatorial", "kind": "orbital_collision", "debris_added_t": 12.73, "energy_gj": 670.0, "rel_vel_kms": 10.26}
 {"id": "imp-02736-a33a", "tick": 2736, "node_id": "leo_equatorial", "kind": "orbital_collision", "debris_added_t": 9.65, "energy_gj": 575.4, "rel_vel_kms": 10.92}
 {"id": "imp-02833-4ca5", "tick": 2833, "node_id": "moon", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 1230.4, "rel_vel_kms": 15.84}
+{"id": "imp-02898-710c", "tick": 2898, "node_id": "belt_ceres", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 3172.6, "rel_vel_kms": 28.89}
