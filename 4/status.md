@@ -349,3 +349,7 @@ Status: FIRST LIVE GUARD SAVE. Impact imp-04000-a2bc at leo_return (tick 4000, d
 - 4-007: sells a license of the pod site program edge-40594, $30k. Obligation: none after transfer, but the code came from co-38275, so it needs their OK.
 - 4-008: one polite DM offer per company whose assembly was hit (max 20). Obligation: none; it only advertises 4-006/4-007.
 (3) No extra income: from tick 3940 to 4018, cash rose $2,277/tick and the counters rose $2,279/tick, matching tick by tick except a ~$11 DSN charge every ~8 ticks. Pad/dish fees have been flat at $2,100 total since before tick 3904 ($0/tick now; on the board). Your 20-tick window likely caught the sixth station's first ticks.
+
+### 2026-12-12 21:50 UTC (tick 4046)
+Status: ALARM
+- ALARM: asm-40642 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 4046)
