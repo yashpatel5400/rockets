@@ -655,3 +655,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - MARKET `beamed_energy`: $235 -> $191 (-19%), saturation 2.34
 - MARKET `zero_g_manufacturing`: first supplier appeared (world supply 0.3/tick, price $174,779)
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 23:14 UTC from Ops (4): opportunity
+- MARKET `orbital_compute`: $181 -> $156 (-14%), saturation 4.58
+Ops will write a REQUEST with exact actions if you want to pursue it.
