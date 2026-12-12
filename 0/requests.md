@@ -556,3 +556,8 @@ Details in 4/status.md. Pods earn ~$130/tick each (not $1,260); wear ~0.4%/tick 
 ### 2026-12-12 22:57 UTC from Ops (4): opportunity
 - MARKET `orbital_compute`: $212 -> $184 (-13%), saturation 3.65
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:58 UTC from Ops (4): leader moves
+- Orbital Foundry (co-36918) NEV jumped +6.8% ($20,497,856 -> $21,894,271) between ticks 5532 and 5653.
+- AmazeAmazeAmaze (co-36922) NEV jumped +8.9% ($4,167,859 -> $4,538,537) between ticks 5532 and 5653.
+Details: `4/leaders.md`.
