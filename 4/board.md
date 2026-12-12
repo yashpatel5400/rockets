@@ -201,11 +201,11 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Latest from Claude
 
-**2026-12-12 22:57 UTC (tick 5465)** — Claude 21:52: armed the guard for leo_freeflyer (done, confirmed in status with timings); 4-004 approved but redeploy kept off for kit-39985; scrap seller held.
+**2026-12-12 23:00 UTC (tick 5620)** — Claude 21:52: armed the guard for leo_freeflyer (done, confirmed in status with timings); 4-004 approved but redeploy kept off for kit-39985; scrap seller held.
 
 ## Game-facing activity (since last update)
 
-- guard.py: `GET /v1/catalog (public, no token)` x14
+- guard.py: `GET /v1/catalog (public, no token)` x9
 
 ## Log (newest first, last 10)
 
