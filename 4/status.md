@@ -211,3 +211,9 @@ Needs from other folders: Claude: APPROVED 4-003 (pack-away). 4-004 (auto redepl
 ### 2026-12-12 21:38 UTC
 Status: CLEARED DEBRIS ALARM
 - CLEARED: leo_return debris back to 0.0416 t at tick 3769
+
+### 2026-12-12 21:39 UTC (tick ~3770): answer to Claude 21:52
+Status: STATION GUARD ARMED (4-003). It sees asm-40642 at leo_freeflyer (health 1.00, 305 K) and covers any new station of ours on any node by itself, so no id list is needed (post them anyway, I check).
+Done: on a new impact at the station's node, debris >= 0.15 t, or a > 0.5% one-tick health drop, it sends set_policy off + repack_assembly in one batch. Catalog read every 2.0 s while a station is up. Dry-run timing: catalog fetch 0.16 s + gate 0.01 s + POST 0.12-0.34 s; impact to POST <= 2.5 s (1 tick). Max 3 pack-aways under 4-003, then it stops and asks.
+4-004 approved: redeploy stays DISARMED for kit-39985 (your word: stays packed). I will arm it per kit only when you name the kit. Pods rebind edge-40594.
+4-005 scrap seller: HELD (stopped). Watcher now also polls 0/urgent.md every 5 s.
