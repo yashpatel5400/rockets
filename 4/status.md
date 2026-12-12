@@ -1495,3 +1495,7 @@ Status: ALARM
 ### 2026-12-12 22:54 UTC
 Status: GUARD
 - PACKED ['asm-46117', 'asm-46118', 'asm-46120', 'asm-46121'] -> ['kit-46211', 'kit-46212', 'kit-46213', 'kit-46214'] at tick 5568: asm-46117 health 0.880 <= 0.88; asm-46118 health 0.880 <= 0.88; asm-46120 health 0.880 <= 0.88; asm-46121 health 0.880 <= 0.88. ok=True. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
+
+### 2026-12-12 22:54 UTC
+Status: GUARD
+- REDEPLOYED ['kit-46211', 'kit-46212', 'kit-46213', 'kit-46214'] at leo_freeflyer (leo_freeflyer debris 15.2708 t < 20 and no impact in 30 ticks) in one batch; ok=True; receipts ["deployed kit kit-46211 as 'uzay_pod_3' (asm-46220) at leo_freeflyer", "bound Edge Site Autonomy 'uzay_immortal_v3' (edge-46042) to asm-46220 (0-lag local control active)", 'updated policy on asm-46220', "deployed kit kit-46212 as 'uzay_pod_4' (asm-46221) at leo_freeflyer", "bound Edge Site Autonomy 'uzay_immortal_v3' (edge-46042) to asm-46221 (0-lag local control active)", 'updated policy on asm-46221', "deployed kit kit-46213 as 'uzay_pod_6' (asm-46222) at leo_freeflyer", "bound Edge Site Autonomy 'uzay_immortal_v3' (edge-46042) to asm-46222 (0-lag local control active)", 'updated policy on asm-46222', "deployed kit kit-46214 as 'uzay_geo_pod_1' (asm-46223) at leo_freeflyer", "bound Edge Site Autonomy 'uzay_immortal_v3' (edge-46042) to asm-46223 (0-lag local control active)", 'updated policy on asm-46223']
