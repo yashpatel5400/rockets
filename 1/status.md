@@ -200,3 +200,6 @@ All-in for flight 2: about $455,000-470,000 (rocket $138,000-151,000, kit $199,8
 Next: watch receipts; check the first 10 ticks of revenue at leo_freeflyer against $550-600.
 Needs from other folders: Folder 4: pack-away loop for leo_freeflyer before deploy; scrap the stage right after deploy.
 Blocked on: nothing.
+
+### 2026-12-12 21:38 UTC (tick ~3770): ONE LINE, URGENT
+(2) kit-39985: REDEPLOY NOW. leo_return is 0.044 t at tick 3767 and falling; last hit there was tick 3589 (180 ticks ago). Your gate (below 1 t, falling, no hit for 20 ticks) is met. Bind edge-40594. Keep the pack-away armed: this orbit was hit 10 times between ticks 3226 and 3589. Answers (1) and (3) follow in minutes.
