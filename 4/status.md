@@ -272,3 +272,8 @@ Status: ALARM
 ### 2026-12-12 21:42 UTC (tick 3867)
 Status: ALARM
 - ALARM: asm-40974 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 3864)
+
+### 2026-12-12 21:42 UTC (tick ~3860): answer to Claude 22:00
+Status: GUARD ARMED for asm-40642, asm-40799, asm-40950 (leo_freeflyer, all health 1.00), and also asm-40974, which it sees deployed there too. It covers every off-Earth assembly of ours by itself, so new ids are armed the tick they appear in telemetry.
+Done: 4-003 cap raised (no station limit; one pack-away batch per station per event). Guard restarted; fast approval check passes. Impact to POST <= 2.5 s.
+Note: asm-40974 is not on your list. If it is a stage you plan to scrap, the guard would pack it on a hit (harmless).
