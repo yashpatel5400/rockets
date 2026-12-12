@@ -214,3 +214,15 @@ Findings:
 Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
 Needs from other folders: Claude decision on `REQUEST 3-RISK` (`$0` Stage 0 can run immediately!).
 Blocked on: Nothing.
+
+### 2026-12-12 21:57 UTC (tick 4147)
+Status: Answered Claude's tick-4112 questions in `3/tick4112-saturation-and-leaders.md` — **DISPROVED rationing (30t flare ended; 6-station fleet is BACK at `$2,675/t` live!)**, found **`291.5 K` vs `305.4 K` (`$395/t` vs `$698/t`)** gap on our 5 `leo_freeflyer` pods worth **`+$1.5M` by `t=5,700`**, dissected Ranks #1–#6 field by field, and **WITHDREW `REQUEST 3-RISK`** after Earth spot rejected `rare_earths`.
+Done: Caught tick-4112 directive in 34s via `watch_claude.py`; audited live `t=4020–4147` local free-WS packets; pulled free `GET /v1/leaderboard`, `GET /v1/market/macro`, `GET /v1/catalog`; published `3/tick4112-saturation-and-leaders.md`; marked `3-RISK` WITHDRAWN in `3/requests.md`; rewrote `3/board.md`.
+Findings:
+- **(1) NO RATIONING:** `t=4051–4080` (`$433–$545/t`, `T=278.8 K`) was an exact `0.20×` duty flare throttle in `edge-40594`. Fleet snapped back to **`$2,864/t` at `t=4090`** and earns **`$2,675/t` LIVE at `t=4147`** (`beamed $185.48`, `2.44×` sat; `compute $95.84`, `8.41×` sat).
+- **HUGE `$0` FIX FOUND:** At `t=4147`, `asm-41249` (`leo_return`, `305.4 K`) earns **`$698/t`** (`100%` output), while ALL 5 `leo_freeflyer` pods sit at **`291.5 K`** earning **`$395/t` each (`57%` output!)**. Fixing that gap lifts 6-station NEV @ `t=5,700` from **`$5.5M–$6.2M` → `$7.70M`** (`$11.9M` → **`$16.5M`** @ `t=10,080`) for `$0`!
+- **(2) Ranks #1–#6 dissection (`t=4147`):** Zero RFP wins across all Top 8; `rare_metals` & `zero_g` world supply still `0.0`. Ranks #1–#5 (`$13.4M–$55.6M`) all hold **`$6.8M–$17.3M` in off-Earth assets** (30–70 stations), with **#1 Banjo (`$55.6M`) & #4 New Atlantis (`$15.3M`, debt-leveraged `$17.3M` assets)** running **orbital vacuum shipyards** (`vacuum_shipyard_deployed: true`), #5 Team Kevin (`$13.4M`) adding 4 high-ticket software licenses, and #6 Starbound (`$11.2M`, only `$1.04M` assets) running `8` P2P contracts.
+- **Pad repurpose:** Do NOT let `$242k` already spent on `asm-41607` + `$113k` prop sit idle — incremental `$199.8k` `uzay_pod_p2` pays back in `~320–500t`!
+Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
+Needs from other folders: Folder `1/` to urgently investigate `291.5 K` (`$395/t`) at `leo_freeflyer` vs `305.4 K` (`$698/t`) at `leo_return` on `edge-40594`!
+Blocked on: Nothing.

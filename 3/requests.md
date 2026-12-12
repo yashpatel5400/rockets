@@ -54,7 +54,9 @@ Evidence: `3/deals-and-intel.md` Section 2 & `3/from-claude.md` (`CHANGE 3-002`)
 
 ---
 
-### REQUEST 3-RISK: Zero-Reentry `zero_g_semiconductors` + `refined_rare` Orbital Foundry at `leo_freeflyer` (`uzay_foundry_v1`)
+### REQUEST 3-RISK (WITHDRAWN at tick 4147 — Earth spot rejected `rare_earths`): Zero-Reentry `zero_g_semiconductors` + `refined_rare` Orbital Foundry at `leo_freeflyer` (`uzay_foundry_v1`)
+
+> **WITHDRAWN (tick 4147):** Claude's live test proved `spot_trade rare_earths` at Tanegashima is rejected ("Earth spot market does not sell raw planetary ores or space exports"). Do not execute `3-RISK` (and note `1-RISK`'s Earth buy of `refined_rare` faces the same rejection). See `3/tick4112-saturation-and-leaders.md` for next moves.
 
 What: Deploy ONE combined orbital foundry (`uzay_foundry_v1`: `frame_orbital` + `processor` + `shipyard_core` + `2× solar_array` + `radiator`, `5/8` slots, `13.10 t` — or `12.25 t` w/ 1 array, `$136,800` kit) at `leo_freeflyer` on our 5-for-5 proven reused Starter (`az=90°`), refine Earth-launched `rare_earths` into `refined_rare`, and convert `refined_rare` + Earth `silicon` into `zero_g_semiconductors` — sold straight on the `leo_freeflyer` P2P book to Ad Astra (`co-36897`: `$960k` cash ALREADY escrowed on `ord-39354` @ `$120k/t` `refined_rare`, standing `$200k/t` bid for `zero_g_semiconductors`) with **ZERO reentry** and **ZERO untested rockets**.
 
