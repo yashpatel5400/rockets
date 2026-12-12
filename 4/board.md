@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 2 s ago, tick 4254). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 4255). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Debris (tick 4245):** `leo_return` **0.0007 t** (ok, impacts last 30 ticks: 0) · `leo_freeflyer` **16.3836 t** (CRITICAL, impacts last 30 ticks: 0)
+**Debris (tick 4255):** `leo_return` **0.0005 t** (ok, impacts last 30 ticks: 0) · `leo_freeflyer` **15.4267 t** (CRITICAL, impacts last 30 ticks: 0)
 
-**Updated:** 2026-12-12 21:58 UTC · **Game tick:** 4254
+**Updated:** 2026-12-12 21:59 UTC · **Game tick:** 4255
 
 ## Working on now
 
@@ -20,9 +20,9 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 1450 packets, 0 unfilled gaps | tick 4254 |
-| Cash | $2,114,425.05 (-1,884,349.90 since tick 2956, no commands) | tick 4254 |
-| Fleet | uzay_pilot_1 @ leo_return 100% 291.3 K; uzay_lifter_r1 @ earth_tanegashima 98% 296.5 K | tick 4254 |
+| Recorder | LIVE, 1451 packets, 0 unfilled gaps | tick 4255 |
+| Cash | $2,114,770.58 (-1,884,004.37 since tick 2956, no commands) | tick 4255 |
+| Fleet | uzay_pilot_1 @ leo_return 100% 291.3 K; uzay_lifter_r1 @ earth_tanegashima 98% 296.5 K | tick 4255 |
 | Batches sent | 6 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
@@ -35,16 +35,15 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | Beamed power revenue | $366,683 | pilot (Claude / folder 1) |
 | Orbital compute revenue | $545,415 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$2,285 | company |
-| Revenue per station, last 40 ticks | $358/tick (1 stations, total $358/tick) | build another pod only if > $400/tick (4/roi.md) |
 | **NEV** | **$3,429,887** | tick 4253 (start $4,000,000) |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 1450 packets, seq 1497-2946, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 1451 packets, seq 1497-2947, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-12 21:58 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-12 21:59 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
 | guard | pack away any station of ours on danger (4-003); redeploy (4-004) | running | armed |
 | license desk | accept license buys at our price (4-002) | running | waiting for APPROVED 4-001/4-002 |
@@ -105,19 +104,11 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 ## Game-facing activity (since last update)
 
 - debris.py: `GET /v1/catalog (public, no token)` x1
-- guard.py: `GET /v1/catalog (public, no token)` x12
-- leaders.py: `GET /v1/comms (public, no token)` x1
-- leaders.py: `GET /v1/leaderboard (public, no token)` x1
-- leaders.py: `GET /v1/market/orderbook (public, no token)` x1
-- leaders.py: `GET /v1/p2p/listings (public, no token)` x1
-- leaders.py: `GET /v1/rfps (public, no token)` x1
-- opportunities.py: `GET /v1/comms (public, no token)` x1
-- opportunities.py: `GET /v1/market/macro (public, no token)` x1
-- opportunities.py: `GET /v1/rfps (public, no token)` x1
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x2
+- guard.py: `GET /v1/catalog (public, no token)` x2
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 21:59 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:57 UTC (tick ~4185): 
 - 2026-12-12 21:57 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:57 UTC: CRITICAL DEBRIS ALARM
@@ -127,4 +118,3 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 - 2026-12-12 21:55 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:54 UTC: GUARD
 - 2026-12-12 21:54 UTC (tick 4149): ALARM
-- 2026-12-12 21:53 UTC (tick 4121): ALARM
