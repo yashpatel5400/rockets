@@ -349,3 +349,13 @@ Every batch sent, with its approval id. Newest at the bottom.
 - cash before: 2004061.92  after: 2004061.92
 - reaction: POST at 22:16:08 UTC
   - tick 4660 ok=True: sent comms message msg-43220
+
+### 4-004 use 3/100000 (agent, 2026-12-12 22:19 UTC, tick 4740 -> 4741)
+- why: leo_return debris 0.0599 t < 1.0 and no impact in 50 ticks
+- idempotency_key: `uzay-4-004-3-af3198669d0d0947`  HTTP: 200
+- actions: `[{"kind": "deploy_kit", "kit_id": "kit-42438", "label": "uzay_pilot_1"}, {"kind": "bind_site_autonomy", "assembly_id": "uzay_pilot_1", "program_id": "edge-40594"}, {"kind": "set_policy", "assembly_id": "uzay_pilot_1", "enabled": true, "duty_cycle": 1.0, "priority": 1}]`
+- cash before: 2004181.92  after: 2004732.64
+- reaction: POST at 22:19:31 UTC
+  - tick 4741 ok=True: deployed kit kit-42438 as 'uzay_pilot_1' (asm-43523) at leo_return
+  - tick 4741 ok=True: bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-43523 (0-lag local control active)
+  - tick 4741 ok=True: updated policy on asm-43523
