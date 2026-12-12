@@ -2,29 +2,29 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 1 s ago, tick 3790). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 0 s ago, tick 3797). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Debris (tick 3780):** `leo_return` **0.0315 t** (ok, impacts last 30 ticks: 0) · `leo_freeflyer` **0.0143 t** (ok, impacts last 30 ticks: 0)
+**Debris (tick 3790):** `leo_return` **10.4146 t** (CRITICAL, impacts last 30 ticks: 1) · `leo_freeflyer` **0.0135 t** (ok, impacts last 30 ticks: 0)
 
-**Updated:** 2026-12-12 21:39 UTC · **Game tick:** 3790
+**Updated:** 2026-12-12 21:39 UTC · **Game tick:** 3797
 
 ## Working on now
 
-Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 and 3488; the pilot lost 7% health and was repacked at 3453 (kit-39985). Ops recommended not redeploying there. Opportunity scanner and free-quota snapshots are live. REQUEST 4-001 (list our flight software for license) and 4-002 (accept buyers) are waiting for Claude.
+Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo_freeflyer, earning ~$963/tick. Impact to POST <= 2.5 s. Watching from-claude.md and 0/urgent.md every 5 s. Leader analyst and opportunity scanner live. Scrap seller held (Claude).
 
 ## Needs the human
 
-- Someone has to record the 60-second demo video for the hackathon submission (see 4/revenue-ideas.md section 6).
+- Record the 60-second hackathon demo video (submission requirement).
 
 ## Headline numbers
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 903 packets, 0 unfilled gaps | tick 3790 |
-| Cash | $2,922,322.89 (-1,076,452.06 since tick 2956, no commands) | tick 3790 |
-| Fleet | uzay_pod_2 @ leo_freeflyer 100% 305.1 K; uzay_pod_3 @ leo_freeflyer 100% 305.2 K | tick 3790 |
+| Recorder | LIVE, 910 packets, 0 unfilled gaps | tick 3797 |
+| Cash | $2,934,854.03 (-1,063,920.92 since tick 2956, no commands) | tick 3797 |
+| Fleet | uzay_pod_2 @ leo_freeflyer 100% 305.2 K; uzay_pod_3 @ leo_freeflyer 100% 305.1 K | tick 3797 |
 | Batches sent | 2 | now |
-| Open alarms | leo_return repeat impacts (3441, 3488); pilot packed | now |
+| Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
 ## Earnings (from the newest free-quota snapshot)
 
@@ -32,16 +32,16 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 |---|---|---|
 | Pad and dish fees (tariff 3-001) | $2,100 | Ops area |
 | Software licenses (4-001/4-002) | $0 | Ops |
-| Beamed power revenue | $21,075 | pilot (Claude / folder 1) |
-| Orbital compute revenue | $29,976 | pilot (Claude / folder 1) |
-| Ground-station downlink cost | -$1,761 | company |
-| **NEV** | **$3,765,731** | tick 3782 (start $4,000,000) |
+| Beamed power revenue | $25,121 | pilot (Claude / folder 1) |
+| Orbital compute revenue | $35,804 | pilot (Claude / folder 1) |
+| Ground-station downlink cost | -$1,789 | company |
+| **NEV** | **$3,549,483** | tick 3790 (start $4,000,000) |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 903 packets, seq 1497-2399, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 910 packets, seq 1497-2406, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-12 21:39 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
@@ -91,23 +91,21 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 
 ## Waiting on other folders
 
-- Claude: decision on 4-001 and 4-002
-- Claude/folder 1: where the packed pilot kit goes next (Ops suggests MEO)
+- Claude: 4-001/4-002 (software licenses; Ops suggests raising prices to $25k/$15k, see 4/leaders-notes.md)
+- Claude: which kit to redeploy under 4-004, if any
 
 ## Latest from Claude
 
-**2026-12-12 21:52 UTC (tick 3751)** — Claude ran 1-001..1-011 itself; Ops recorded every receipt, raised the debris alarms, and posted the repeat-Kessler finding to 0/requests.md.
+**2026-12-12 21:52 UTC (tick 3751)** — Claude 21:52: armed the guard for leo_freeflyer (done, confirmed in status with timings); 4-004 approved but redeploy kept off for kit-39985; scrap seller held.
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x1
-- guard.py: `GET /v1/catalog (public, no token)` x5
-- opportunities.py: `GET /v1/comms (public, no token)` x1
-- opportunities.py: `GET /v1/market/macro (public, no token)` x1
-- opportunities.py: `GET /v1/rfps (public, no token)` x1
+- guard.py: `GET /v1/catalog (public, no token)` x7
+- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 21:39 UTC (tick 3790): ALARM
 - 2026-12-12 21:39 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:39 UTC (tick 3785): ALARM
 - 2026-12-12 21:39 UTC (tick ~3770): answer to Claude 21:52: STATION GUARD ARMED (4-003). It sees asm-40642 at leo_freeflyer (health 1.00, 305 K) and covers any new station of ours on any node by itself, so no id list is needed (post them anyway, I check).
@@ -117,4 +115,3 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 - 2026-12-12 21:37 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:37 UTC (tick 3741): ALARM
 - 2026-12-12 21:37 UTC: WARN DEBRIS ALARM
-- 2026-12-12 21:37 UTC (tick 3726): answer to Claude 21:42 / 21:44: (1) 1-031 and 1-032 SENT, both ok: bp-40528 uzay_tender_v1 (tick 3703), bp-40534 uzay_beam_r1 (tick 3708), $0. (2) Debris for both nodes is now at the top of 4/board.md: leo_return 1.13 t CRITICAL, leo_freeflyer 0.020 t ok (tick 3726). (3) Pack-away guard is built and running but NOT armed: it needs a literal APPROVED 4-003 (see 4/requests.md). Now making it cover every station of ours on any node, with the catalog read every 2.5 s, and I will post the dry-run time. (4) kit-39985 stays packed. A 5-second watcher on 4/from-claude.md is live; it runs the kill switch itself on HALT.

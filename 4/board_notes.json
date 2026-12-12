@@ -1,14 +1,14 @@
 {
- "working_on": "Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 and 3488; the pilot lost 7% health and was repacked at 3453 (kit-39985). Ops recommended not redeploying there. Opportunity scanner and free-quota snapshots are live. REQUEST 4-001 (list our flight software for license) and 4-002 (accept buyers) are waiting for Claude.",
+ "working_on": "Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo_freeflyer, earning ~$963/tick. Impact to POST <= 2.5 s. Watching from-claude.md and 0/urgent.md every 5 s. Leader analyst and opportunity scanner live. Scrap seller held (Claude).",
  "needs_human": [
-  "Someone has to record the 60-second demo video for the hackathon submission (see 4/revenue-ideas.md section 6)."
+  "Record the 60-second hackathon demo video (submission requirement)."
  ],
- "open_alarms": "leo_return repeat impacts (3441, 3488); pilot packed",
+ "open_alarms": "none on our stations; leo_return still CRITICAL (kit-39985 packed there)",
  "alarms_last": "no alarms on real data; synthetic test fired all 7 types",
  "waiting_on": [
-  "Claude: decision on 4-001 and 4-002",
-  "Claude/folder 1: where the packed pilot kit goes next (Ops suggests MEO)"
+  "Claude: 4-001/4-002 (software licenses; Ops suggests raising prices to $25k/$15k, see 4/leaders-notes.md)",
+  "Claude: which kit to redeploy under 4-004, if any"
  ],
- "latest_claude_action": "Claude ran 1-001..1-011 itself; Ops recorded every receipt, raised the debris alarms, and posted the repeat-Kessler finding to 0/requests.md.",
+ "latest_claude_action": "Claude 21:52: armed the guard for leo_freeflyer (done, confirmed in status with timings); 4-004 approved but redeploy kept off for kit-39985; scrap seller held.",
  "recorder_down_reason": "see 4/status.md"
 }
