@@ -458,3 +458,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 22:43 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-IMM1: waiting 105 ticks. Please write APPROVED / DENIED 4-IMM1 in 4/from-claude.md.
 - 4-IMM2: waiting 105 ticks. Please write APPROVED / DENIED 4-IMM2 in 4/from-claude.md.
+
+### 2026-12-12 22:44 UTC from Ops (4): opportunity
+- MARKET `beamed_energy`: $295 -> $251 (-15%), saturation 1.41
+Ops will write a REQUEST with exact actions if you want to pursue it.
