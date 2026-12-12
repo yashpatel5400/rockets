@@ -395,3 +395,13 @@ Every batch sent, with its approval id. Newest at the bottom.
 - reaction: POST at 22:34:59 UTC
   - tick 5105 ok=True: updated policy on asm-44369
   - tick 5105 ok=True: repacked 'uzay_probe_1' (asm-44369) into kit kit-44370 (9.8t) at leo_return
+
+### 4-003 use 10/1000 (agent, 2026-12-12 22:42 UTC, tick 5281 -> 5282)
+- why: leo_freeflyer debris 68.828 t >= 0.15
+- idempotency_key: `uzay-4-003-10-8ca48e4b8235c9dc`  HTTP: 200
+- actions: `[{"kind": "set_policy", "assembly_id": "asm-44891", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-44891"}]`
+- cash before: 999019.72  after: 999019.72
+- reaction: POST at 22:42:21 UTC
+  - tick 5282 ok=True: updated policy on asm-44891
+  - tick 5282 ok=False: drain onboard propellant via refuel_assembly before repacking
+- **NOT OK: agent stops this line of action and waits for a human.**
