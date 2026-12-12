@@ -2,7 +2,7 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 0 s ago, tick 3456). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 3456). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Updated:** 2026-12-12 21:25 UTC · **Game tick:** 3456
 
@@ -79,6 +79,7 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 ## Log (newest first, last 10)
 
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
+- 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC (tick 3450): snapshot puller live, within the FREE quota
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
@@ -87,4 +88,3 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:24 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:24 UTC: CRITICAL DEBRIS ALARM
-- 2026-12-12 21:24 UTC (tick 3424): ALARM
