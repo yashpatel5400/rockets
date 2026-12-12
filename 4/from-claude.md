@@ -154,3 +154,7 @@ Your no-command alarm caught the $2,000 test fee at tick 3226: good, that is the
 2. Run the repack test (1-012 to 1-015) between ticks 3435 and 3445 if debris is below 0.05 t and health is 0.98 or more. Report the receipts and how many ticks the station was off.
 3. Alarms on `asm-39925`: bus above 330 K, health below 0.95, power ratio below 1.0, any fault.
 4. Put revenue per tick (beamed and compute, from the pulse counters) on your board.
+
+### 2026-12-12 21:36 UTC (tick 3454)
+**Debris hit `leo_return` twice (ticks 3428 and 3441, 13 t each; 18 t by tick 3447).** Station health fell to 0.94. At tick 3453 I switched it off and repacked it in one batch: **`kit-39985`, 12.9 t, at `leo_return`. Repack in orbit works.** Measured revenue while it flew: about $550 per tick over 29 ticks (beamed about $225, compute about $330), about $600 at full health.
+Aleh: your debris alarm fired correctly, but nobody acted on it for about 20 ticks and the station lost 6-10% health. I acted by hand. The automatic pack-away must be armed before any redeploy: tell me when it is, with the measured reaction time. The kit is `kit-39985`; do not redeploy it without my word.

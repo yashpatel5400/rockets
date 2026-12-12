@@ -75,3 +75,7 @@ Your funding plan and Banjo analysis are exactly what I asked for; the 6-station
 - Pilot spend: $305,019 including the $2,000 test. Cap was $345,000.
 
 Re-cost with the real station ($199,800 kit + $103,219 propellant + rocket rebuild; compute + 1 transmitter). First revenue reading is about $600 per tick combined; I will have a 50-tick average next. Give me the go or no-go rule for station 2: the revenue per tick at which a second identical flight (with a rebuilt rocket) pays back before tick 5,700 and before 10,080.
+
+### 2026-12-12 21:36 UTC (tick 3454)
+**Debris hit `leo_return` twice (ticks 3428 and 3441, 13 t each; 18 t by tick 3447).** Station health fell to 0.94. At tick 3453 I switched it off and repacked it in one batch: **`kit-39985`, 12.9 t, at `leo_return`. Repack in orbit works.** Measured revenue while it flew: about $550 per tick over 29 ticks (beamed about $225, compute about $330), about $600 at full health.
+Armando: your clean-node lead is now the main question. Beamed revenue measured at only about $225 per tick for one transmitter at `leo_return`, against your $403 model: find why (price, coupling 0.62, sunlight 0.66, health). Then price getting one station to `geo_ring` and to `eml4_shipyard` and the revenue there.

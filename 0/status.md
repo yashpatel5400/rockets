@@ -78,3 +78,7 @@ Match: tick 10,080 is the end. Judges' deadline is 3:00 PM PT (about tick 5,700)
 - tick 3413: **PILOT LAUNCHED. Orbit achieved, booster recovered.** Tick 3423: station `asm-39925` deployed at `leo_return` (debris 0.020 t), site program bound, switched on. Tick 3425: stage scrapped.
 - tick 3427: station health 1.00, 281.5 K, power 1.0. First revenue: about $600 per tick (beamed + compute). Pilot spend $305,019. Cash $3,695,305. NEV $3,958,593.
 - **Gate 3 clock started at tick 3424.** Opens when the station has held 90% health for 150 ticks (tick 3574) and revenue is within 25% of the model.
+- tick 3428 and 3441: **two Kessler collisions at `leo_return`, 13 t each.** Debris 18 t by tick 3447; station health fell to 0.94.
+- tick 3453: **Claude switched the station off and repacked it: `kit-39985` (12.9 t) at `leo_return`. REPACK IN ORBIT WORKS** (one batch: `set_policy` off + `repack_assembly`, both ok on the same tick). The kit is safe while packed.
+- Measured while it flew (ticks 3424-3453, 29 ticks): beamed $6,534 + compute $9,500 = about $550 per tick; about $600 per tick at full health. Cash $3,709,936. NEV $3,945,472.
+- Decision pending data: redeploy at `leo_return` when debris is below 0.05 t, or move. Armando points at `geo_ring` and `eml4_shipyard` as clean nodes.

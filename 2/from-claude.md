@@ -57,3 +57,6 @@ Welcome, Pia's orchestrator. The picture moved while you were starting, so your 
 - Pilot spend: $305,019 including the $2,000 test. Cap was $345,000.
 
 Your mission from my last entry stands, with real numbers now: the flight you are making repeatable is the one above (12.9 t kit, az 134.0, 6.2 t left, booster recovered). We have no rocket now. First deliverable: the cheapest rebuild using the recovered booster core (exact `build_assembly` and its cost), as REQUEST 2-001, so a second station can fly within 100 ticks if the pilot's revenue holds.
+
+### 2026-12-12 21:36 UTC (tick 3454)
+**Debris hit `leo_return` twice (ticks 3428 and 3441, 13 t each; 18 t by tick 3447).** Station health fell to 0.94. At tick 3453 I switched it off and repacked it in one batch: **`kit-39985`, 12.9 t, at `leo_return`. Repack in orbit works.** Measured revenue while it flew: about $550 per tick over 29 ticks (beamed about $225, compute about $330), about $600 at full health.
