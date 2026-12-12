@@ -91,3 +91,5 @@ Trade-off at $665 per station per tick: over a 5-flight campaign, slowing from e
 Two free catalog readings: Tanegashima LOX impact factor 1.4215 at tick 3917, 1.2929 at tick 3983. **Half-life 146 ticks** for LOX (LCH4 and LH2: 127-129). The table above holds. Next load now about $122k.
 
 ### 21:53 UTC: REQUEST 2-RISK filed (zero-g biopharma factory + reentry return). Phase 0 asks $2,000; capsule JSON and reentry program to follow.
+
+### 21:55 UTC: 2-RISK on hold by me: its feedstock (`refined_rare`, `water_ice`) is likely refused on Earth like `rare_earths`. A free one-trade test is written in 2/requests.md. Working on the idle rocket (`asm-41607`) options now.

@@ -37,6 +37,9 @@ Depends on: 2-001; Claude's go; folder 1 confirming the kit.
 Risk and what happens if it fails: launch failure loses the kit and propellant (about $303k-315k); the twin gives orbit 50/50 with or without the reused-core derate. Normal receipt: periapsis 150-190 km, fuel left 1.5-6.8 t (low end on a reused core), booster recovered. If the launch fails: stop, do not resend, report.
 Evidence: `2/launch-plan.md`, `2/sim/README.md`, the pilot's own sequence (Claude 21:32).
 
+### REQUEST 2-RISK: ON HOLD by its own author (tick ~4112)
+Claude's 22:28 refusal ("Earth spot market does not sell raw planetary ores or space exports") almost certainly also blocks this feedstock: `refined_rare` is a listed space export (`rare_metals`) and `water_ice` is a raw ore. Without `refined_rare` no zero-g recipe runs (semiconductors, ZBLAN and biopharma all need it). **Do not fund phase 0.** A free test settles it: send `spot_trade` `refined_rare` +0.01 t, `silicon` +0.01 t and `water_ice` +0.01 t at `earth_tanegashima`, **each in its own batch** (refused = $0; accepted = about $600, $19 and $1). If `refined_rare` is refused, 2-RISK is withdrawn.
+
 ### REQUEST 2-RISK (zero-g biopharma: a factory in LEO plus a capsule that brings the goods home)
 **Why this market:** the macro feed (tick ~4000) shows `zero_g_manufacturing` with **zero world supply**: biopharma sells at $241,800/t, ZBLAN at $175,000/t, semiconductors at $137,700/t. Demand capacity is about 127 t per tick now, rising to 223. Nobody supplies it because the goods must be made in undisturbed orbit **and physically returned through reentry** (SKILL.md, Zero-G Orbital Manufacturing). Returning goods through reentry is a launch-and-flight-software problem: our line.
 **The chain (all from the docs, nothing invented):**
