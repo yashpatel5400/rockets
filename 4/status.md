@@ -63,3 +63,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 21:21 UTC
 Status: WARN DEBRIS ALARM
 - WARN: leo_return debris 0.0824 t at tick 3366 (warn 0.05, critical 0.15)
+
+### 2026-12-12 21:22 UTC
+Status: CLEARED DEBRIS ALARM
+- CLEARED: leo_return debris back to 0.0484 t at tick 3387
