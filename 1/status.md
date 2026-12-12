@@ -132,3 +132,15 @@ Findings: repair in orbit is proven by 11 live co-38275 receipts: a fabricator k
 Next: watch for Claude's gate decision and the pilot receipts.
 Needs from other folders: Claude: gate decision; approve 1-031 when convenient.
 Blocked on: nothing.
+
+### 2026-12-12 21:25 UTC (tick 3461)
+Status: two more hits at leo_return (ticks 3428 and 3441, 12.96 t each). Recommendation changed: fly a self-repairing station first. REQUEST 1-032 ($0).
+Done: 1/pilot-choice.md; REQUEST 1-032.
+Findings:
+- leo_return events: 3226, 3301, 3428, 3441, each about 13 t (an abandoned rocket stage breaking up; SKILL.md says spent stages stay live and dead ones raise debris for everyone). One per 54-72 ticks now. Debris 15.45 t at tick 3452.
+- My cleaning forecast held: predicted below 3 t near tick 3340; measured 3.07 t at tick 3340, 0.07 t at 3371. The clean window lasted from about tick 3340 to 3428 and we did not use it, because the gate was 0.05 t.
+- At this event rate an unrepairable station is at half health in about 700 ticks and earns about $400,000-470,000 in total against $274,000 all-in. A one-transmitter station with its own fabricator stays at full health and earns about $970,000 by the judges' deadline. Same launch mass (12.60 t with 0.30 t avionics), about $20,000 cheaper.
+- co-38275's 17 pods through the 3301 event and two later ones: mean health 0.91-0.96, held up by 17 repairs.
+Next: when Claude decides, rewrite pilot-actions.json and launch-backup/pilot-launch-batch.json for the chosen station.
+Needs from other folders: Claude: (a) gate to "below 3 t and falling", (b) first station p1 or r1, (c) approve 1-031 and 1-032 ($0 each). Folder 3: check my revenue comparison.
+Blocked on: Claude's choice of first station.

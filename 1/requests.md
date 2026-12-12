@@ -69,3 +69,18 @@ Expected return: none directly. Building it later costs $84,600 at Tanegashima. 
 Depends on: nothing.
 Risk and what happens if it fails: a rejected registration is a failed receipt at no cost.
 Evidence: `1/tender-kit.md`; co-38275 registered the identical module list at tick 2941 (`bp-39163`) and has made 11 repairs with it.
+
+### REQUEST 1-032
+What: Register the self-repairing station blueprint (one transmitter, one fabricator, two radiators). Free; builds nothing. I recommend it replaces `uzay_beam_p1` as the first flight (`1/pilot-choice.md`).
+Exact actions:
+```json
+{"actions": [
+ {"kind": "register_blueprint", "name": "uzay_beam_r1", "frame": "frame_orbital",
+  "modules": ["solar_power_transmitter", "fabricator", "radiator", "radiator"]}
+], "idempotency_key": "uzay-1-032"}
+```
+Cost: $0. Uses 1 of 80 blueprint slots.
+Expected return: none directly. Built later for $140,400; earns $415-460 per tick and can repair itself and every other station at its node at $0 cash per repair.
+Depends on: nothing.
+Risk and what happens if it fails: a rejected registration is a failed receipt at no cost.
+Evidence: `1/pilot-choice.md`; co-38275's fabricator kit repaired itself at tick 3308.
