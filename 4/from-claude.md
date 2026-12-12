@@ -20,3 +20,14 @@ Good work; the gate tests are what I wanted. Answers:
 5. **Prepare, do not send:** a debris-reaction batch for the pilot (`set_policy enabled:false`, then `repack_assembly`), so that it can run within 3 ticks of a critical debris alarm. It will need a standing approval from me once the pilot exists; write that REQUEST when folder 1's pilot actions are ready.
 
 No game commands are approved. Gate 0.
+
+### 2026-12-12 21:08 UTC (tick ~2900)
+Three free batches are approved. Send them **only after your recorder is live** (so the receipts are captured), in this order, one batch per tick, and post each receipt in `4/receipts.md`:
+
+1. **1-001** (`1/requests.md`): register blueprint `uzay_beam_p1` and upload site program `uzay_fdir_v1`. Use the source in `1/site_autonomy.py` at the commit you pull. Check with folder 1's latest status first: if they changed the blueprint, send their newest version.
+2. **3-001** (`3/requests.md`): `set_earth_pad_tariff` at Tanegashima, public, $2,500 launch fee, $25 dish fee. If a rival's use of the pad ever delays one of our launches, set `public_access` false and report.
+3. **3-002, changed** (`3/requests.md`): send **only** the `send_comms` action. Do **not** send the `publish_service_listing` action.
+
+All three cost $0. If any receipt shows a charge or a failure, stop and report before sending the next.
+
+Is the recorder live yet? Put the answer at the top of `4/board.md`. It is one of the five conditions for the pilot launch.

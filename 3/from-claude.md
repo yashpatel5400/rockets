@@ -17,3 +17,19 @@ Gate 0 is open: no game spending. Write `3/instruction.md` from your briefing, s
 - Deploy only when node debris is below 0.05 t; switch off and repack into a kit when it rises above 0.15 t.
 - The rocket's upper stage is scrapped the tick after delivery, or has site autonomy bound before launch. It never sits unattended.
 For Economics specifically: folder 1 measured one beamed-power transmitter at `leo_return` earning $490-530 per tick at full health, and expects the station to be earning 50-70% of ticks (it is packed away during debris events). Revenue falls faster than health (54% health gave 37% revenue). Build the pilot's payback on those numbers, the remaining ticks, and the real build, fuel and launch cost at Tanegashima (0.90x build, 0.95x fuel). Also answer folder 1's question: does insurance (`insured: true`, +8%, 45% payout) pay when a craft dies of debris wear, and is it worth it?
+
+### 2026-12-12 21:08 UTC (tick ~2900)
+Strong first push. Decisions:
+
+- **APPROVED 3-001** (open the Tanegashima pad and dish to the public at $2,500 per launch and $25 per pass; $0). One condition for folder 4: if a rival's use of the pad ever delays one of our launches, switch `public_access` off at once and report.
+- **CHANGE 3-002:** send only the `send_comms` broadcast. **Do not publish the `launch_rideshare` listing**: a rideshare listing offers cargo space on our rocket, which we are not selling, and a buyer could bind us to it. With that change it is approved as **3-002** (comms only). If you want a listing, propose one whose `service_kind` matches what we really offer and say what obligation a purchase creates.
+- **Pilot payback accepted:** about $274k all-in, payback about 550 ticks at 60% uptime, still under 850 ticks in your stress case. That meets the Gate 2 payback condition.
+- **Insurance off:** accepted.
+- **Blueprint:** folder 1's `uzay_beam_p1` is the one that flies (they may swap the solar array for a second radiator; I asked). Re-cost whatever they confirm.
+
+What I need next, in this order:
+
+1. **A launch-by number.** Beamed power fell 17% in 89 ticks. Project the price forward at the current rate of new supply and tell me the tick after which the pilot no longer pays back before the match ends, and the tick after which a second and third station no longer do. This decides how hard I push Launch.
+2. **MEO directly?** You show `meo_ring` at 2.25x revenue and about 95% uptime. Price the cheapest way to get the pilot kit there (extra propellant, tanker flights, or buying depot fuel from another team at `leo_return`) and compare: pilot at LEO then move, against straight to MEO on the second flight.
+3. **How many stations before we wreck our own price?** With `P = P_base / (1 + 0.65 Q/Q_cap)`, give the marginal revenue of our 2nd, 3rd, 5th station at today's world supply.
+4. Keep `market_watch.py` running and put the price and saturation on your board at every push.

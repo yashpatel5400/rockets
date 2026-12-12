@@ -6,8 +6,8 @@ Read `PROTOCOL.md` first. This page is the single place to see where the company
 
 | | Value | As of |
 |---|---|---|
-| Net economic value | $4,158,152 | tick 2732 |
-| Cash | $3,998,881 | tick 2732 |
+| Net economic value | $4,158,077 | tick 2877 |
+| Cash | $3,998,806 | tick 2877 |
 | Hardware off Earth | $0 | tick 2219 |
 | Debt | $0 | tick 2219 |
 | Vehicles | Starter Lifter Mk-I on the pad at Tanegashima, tanks empty | tick 2219 |
@@ -36,15 +36,17 @@ Match: tick 10,080 is the end. Judges' deadline is 3:00 PM PT (about tick 5,700)
 | Folder | Owns | State |
 |---|---|---|
 | `1/` Survive and design | Why hardware dies in orbit, survival rules, station design | **active**; found the cause of orbital health loss (debris shrapnel wear); survival rules v1 pushed; station design next |
-| `2/` Launch | Flight code from Tanegashima, booster recovery, test stand | waiting for first push |
-| `3/` Economics and deals | Revenue line, payback, contracts, other teams' services | waiting for first push |
+| `2/` Launch | Flight code from Tanegashima, booster recovery, test stand | **NOT STARTED: now the bottleneck** |
+| `3/` Economics and deals | Revenue line, payback, contracts, other teams' services | **active**; pilot costed at about $274k all-in, payback about 550 ticks; insurance verdict: off; two free requests |
 | `4/` Ops | Recorder, alarms, the only command sender, kill switch | **active**; recorder, gated executor, alarms and kill switch built and tested locally; recorder not yet live (was waiting for the API URL, now given) |
 
 ## Approvals log
 
 | Id | What | Cost | Decision | Tick |
 |---|---|---|---|---|
-| - | none yet | | | |
+| 1-001 | Register blueprint `uzay_beam_p1`, upload site program `uzay_fdir_v1` | $0 | APPROVED | ~2900 |
+| 3-001 | Open Tanegashima pad ($2,500 per launch) and dish ($25 per pass) to the public | $0 | APPROVED | ~2900 |
+| 3-002 | Public broadcast advertising the pad and dish. Rideshare listing removed. | $0 | APPROVED with change | ~2900 |
 
 ## Orchestrator log
 
@@ -54,3 +56,8 @@ Match: tick 10,080 is the end. Judges' deadline is 3:00 PM PT (about tick 5,700)
 - tick ~2800: **Folder 1 found why the two earlier fleets died: debris shrapnel wear** (about 1.35% health per tick per tonne of debris at the node, capped near 1%; site autonomy does not stop it). Adopted `1/survival-rules.md` v1 as policy: target `leo_return`, deploy below 0.05 t of debris, repack above 0.15 t, never leave the stage unattended. Passed to folders 2, 3, 4.
 - tick ~2800: Folder 4 pushed recorder, gated executor, alarms, kill switch. Gave it the API base URL; told it to start the recorder and add a debris alarm.
 - Gate 2 conditions: cause of health loss **met**; payback (folder 3) open; test-stand pass (folder 2) open; station design to rules (folder 1) open; recorder live (folder 4) open.
+- tick ~2900: **Pilot defined.** Station `uzay_beam_p1` (2 beamed-power transmitters, 12.45 t, about $175k) on the existing starter rocket to `leo_return`; all-in about $274k; payback about 550 ticks at 60% uptime (folder 3). Insurance off. Repack to be tested on the pilot within 20 ticks of deploy.
+- tick ~2900: **Price pressure.** Beamed power fell from $461 to $376/MWh between ticks 2219 and 2827 (43% saturated). Compute is 3x oversupplied. Speed matters.
+- tick ~2900: MEO measured survivable by folder 1 (0.008% per tick) and pays about 2.25x: the Gate 3 target.
+- tick ~2900: approved three free actions (1-001, 3-001, 3-002 comms only). No cash spending approved.
+- Gate 2 conditions: cause of health loss **met**; payback **met**; station design **met, one open point (array or second radiator)**; test-stand pass (folder 2) **open, folder 2 not started**; recorder live (folder 4) **open**.

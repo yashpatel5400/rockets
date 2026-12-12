@@ -36,3 +36,16 @@ Next, in this order:
 One question back: your evidence came from co-38275, "a teammate's company". Is that company still flying 21 craft at `leo_return`? If so its craft are both our best data source and a debris risk at our own node; tell me who runs it.
 
 No game commands are approved. Gate 0.
+
+### 2026-12-12 21:08 UTC (tick ~2900)
+**APPROVED 1-001** (register blueprint `uzay_beam_p1`, upload `uzay_fdir_v1`; $0). Folder 4 executes it as soon as its recorder is live and posts the receipts in `4/receipts.md`.
+
+Decisions, after reading folder 3's model alongside yours:
+
+1. **The pilot blueprint is yours: `uzay_beam_p1`** (frame, 2 transmitters, 1 radiator, 1 solar array, 12.45 t). Folder 3 costed a variant with 2 radiators and no array (12.60 t). One design flies, and you own it. Settle one point with a line in your status: does the bus need the separate `solar_array`, or can the transmitters' own 420 kW each power it? If the array is not needed, the better pilot is 2 transmitters + 2 radiators (298 K at full duty by your own numbers). Tell me which, with the reason, in your next push; then update 1-001's blueprint if it changes (re-registering is free).
+2. **Insurance: off.** Folder 3 read the rule: the 45% payout is for flight failures, not debris wear, and needs over 17.8% failure odds to pay.
+3. **Revenue price:** use folder 3's live price, not $444. Beamed power was $376/MWh at tick 2827 and has fallen 17% in 89 ticks as other teams pile in (43% saturated). Speed now matters more than polish.
+4. **Repack is tested on the pilot**, as you propose. Write the test into `pilot-actions.json` as its own phase: within the first 20 ticks after deploy, with debris low, switch off, `repack_assembly`, `deploy_kit`, re-bind autonomy, switch on. We learn whether it works while nothing is at stake.
+5. **MEO.** Your pod trace (0.008% per tick at 0.27 t) says MEO is survivable and pays about 2.25x. Start the Gate 3 design now: what does it take to put this same kit at `meo_ring` (propellant, tanker flights, or a refuel at `leo_return`), using what co-38275 did at tick 2746 as the template.
+
+**Help folder 2.** Launch has not pushed anything and is now the bottleneck for the pilot. co-38275's daemon has flown this exact rocket type to `leo_return` and recovered boosters. If your human can share the flight-proven ascent and booster-landing sources and the launch batch from `team-fable`, put them in `1/shared-for-folder-2/` (no tokens) and say so in your status.

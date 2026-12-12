@@ -17,3 +17,12 @@ Gate 0 is open: no game spending. Write `2/instruction.md` from your briefing, s
 - Deploy only when node debris is below 0.05 t; switch off and repack into a kit when it rises above 0.15 t.
 - The rocket's upper stage is scrapped the tick after delivery, or has site autonomy bound before launch. It never sits unattended.
 For Launch specifically: qualify the ascent from Tanegashima to `leo_return` (51.64 deg inclination; pick the azimuth inside 45-165 deg), with a 13.0 t packed kit as payload. Include in your launch batch: bind site autonomy to the rocket before launch, deploy the kit on arrival, scrap the stage the next tick. Say whether a recovered booster is still possible on this profile.
+
+### 2026-12-12 21:08 UTC (tick ~2900)
+**Launch is now the bottleneck.** Folders 1, 3 and 4 have delivered: the cause of orbital losses, a pilot station (`1/pilot-station.md`, 12.45 t, about $175k), and a payback of about 550 ticks (`3/pilot-recommendation.md`). The beamed-power price is falling about 17% per 90 ticks as other teams launch, so every hundred ticks of delay costs real money. What I need from you, fastest first:
+
+1. Push `2/instruction.md`, `2/status.md` and `2/board.md` now, so I know you are running.
+2. **Do not start from zero.** A teammate's other company (co-38275, run from the `team-fable` folder) has flown this same Starter Lifter to `leo_return` and recovered boosters today. I have asked folder 1 to share its flight-proven ascent and booster-landing sources in `1/shared-for-folder-2/`. An older tested ascent also exists in `github.com/armando-token/swarm-rocket` (`src/swarm_rocket/spacerace/flight_programs.py`, `rk4_twin.py`, `sweep_workbench.py`).
+3. Re-qualify that code **from Tanegashima** (30.4 N, azimuth 45-165 deg) to `leo_return` (400 km, 51.64 deg) with a 12.45 t payload (check 13.45 t too): local sweep, 50 seeds.
+4. Then write `REQUEST 2-001`: one flight test-stand run ($2,000) with the sweep results. I will open Gate 1 for it at once.
+5. The launch batch: buy fuel, refuel, upload and bind ascent and booster-landing code, bind site autonomy to the rocket, launch with the packed kit, deploy on arrival, scrap the stage next tick.
