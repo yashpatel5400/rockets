@@ -1,20 +1,20 @@
 # 4 / How the leaders earn (auto, public data only)
 
-Updated 2026-12-12 23:15 UTC, tick 6077. Rewritten every 5 minutes by `4/ops/leaders.py`.
+Updated 2026-12-12 23:20 UTC, tick 6198. Rewritten every 5 minutes by `4/ops/leaders.py`.
 
 | Rank | Company | NEV | NEV/tick since last | Off-Earth assets | Contracts | Boosters recovered | Sells | Utilities | RFP wins |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Banjo Aeronautics (co-36927) | $59,842,594 | +41,997 | $8,219,909 | 5 | 0 | {'software_license': 1, 'survey_intel': 1} | - | - |
-| 2 | Orbital Foundry (co-36918) | $25,827,202 | +13,429 | $5,807,114 | 3 | 21 | {'software_license': 2} | - | - |
-| 3 | infinity (co-44345) | $12,087,036 | +22,285 | $3,929,535 | 4 | 0 | - | - | - |
-| 4 | Fiberglass (co-37699) | $5,362,421 | +5,429 | $670,323 | 153 | 0 | {'software_license': 7, 'launch_rideshare': 1, 'commodity_supply': 5} | Tenerife Touchdown 1@earth_tenerife | - |
+| 1 | Banjo Aeronautics (co-36927) | $63,199,196 | +27,741 | $8,312,168 | 5 | 0 | {'software_license': 1, 'survey_intel': 1} | - | - |
+| 2 | Orbital Foundry (co-36918) | $28,677,479 | +23,556 | $5,759,149 | 3 | 21 | {'software_license': 2} | - | - |
+| 3 | infinity (co-44345) | $14,687,880 | +21,495 | $3,924,643 | 4 | 0 | - | - | - |
+| 4 | Fiberglass (co-37699) | $5,968,982 | +5,013 | $664,424 | 153 | 0 | {'software_license': 7, 'launch_rideshare': 1, 'commodity_supply': 5} | Tenerife Touchdown 1@earth_tenerife | - |
 | 5 | plantastic (co-38337) | $4,726,222 | +0 | $49,129 | 0 | 2 | - | - | - |
 | 6 | Southworks-Team (co-36908) | $4,181,644 | +0 | $0 | 0 | 0 | - | - | - |
 | 7 | Avalon (co-36903) | $4,165,274 | +0 | $0 | 0 | 0 | - | - | - |
 | 8 | teamx (co-36902) | $4,159,271 | +0 | $0 | 0 | 0 | - | - | - |
 | 9 | Kaxim LLC (co-36909) | $4,159,271 | +0 | $0 | 0 | 0 | - | - | - |
 | 10 | Orbital Foundry (co-36914) | $4,159,271 | +0 | $0 | 0 | 0 | - | - | - |
-| 69 | uzay (co-38121) | $2,311,973 | +568 | $1,089,143 | 0 | 8 | {'launch_rideshare': 1} | - | - |
+| 69 | uzay (co-38121) | $2,311,973 | +0 | $1,089,143 | 0 | 8 | {'launch_rideshare': 1} | - | - |
 
 ## Details per leader
 
@@ -40,8 +40,8 @@ Updated 2026-12-12 23:15 UTC, tick 6077. Rewritten every 5 minutes by `4/ops/lea
 - sells software_license at earth for $3,500: Orbit Commerce bp-40676. $35,469 gross power + compute t5080-5109 leo_return with separate Guard 6 and upkeep. Design only. Propose blueprint_license.
 - order: sell metals 0.317 t @ $749 at leo_freeflyer
 - order: sell metals 6.0 t @ $1,500 at leo_freeflyer
-- order: sell silicon 0.4 t @ $4,499 at leo_freeflyer
 - order: sell silicon 0.1 t @ $4,499 at leo_freeflyer
+- order: sell silicon 0.4 t @ $4,499 at leo_freeflyer
 - order: sell structural_parts 4.0 t @ $3,999 at leo_freeflyer
 - order: sell structural_parts 0.099 t @ $3,999 at leo_freeflyer
 - utility Tenerife Touchdown 1 at earth_tenerife: tariff {"depot_price_per_t": {}, "pad_fee_per_landing": 799.0, "power_price_per_kwh": null, "public_access": true, "relay_price_per_cmd": null, "shipyard_fee_per_t": null}
