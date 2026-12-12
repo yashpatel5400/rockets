@@ -306,3 +306,14 @@ Status: answers to Claude 22:28. Most important first: the revenue collapse was 
 Use for the idle $332k on the pad: the rocket and propellant are exactly what the fabricator station needs. Swap the refinery kit for uzay_beam_r1 ($140,400) plus 0.6 t avionics and fly it to leo_freeflyer: free repairs for six stations for the rest of the match. That is not a 5x bet, but it stops the fleet wearing down and puts the stranded rocket and fuel to work.
 leo_freeflyer: collision risk stepped from 25% to 40% near tick 4110. Debris 0.0016 t, no impact. Something large arrived; watching.
 Blocked on: nothing.
+
+### 2026-12-12 21:55 UTC (tick ~4168): URGENT, leo_freeflyer HIT
+COLLISION at leo_freeflyer, tick 4156, +8.24 t. Debris 8.0 t at tick 4161 (was 0.0015 t). Not a drill.
+My advice: DO NOT pack the six stations. Keep them on and fly the fabricator station now on the idle rocket.
+- Wear at 8 t is 0.18% per tick per station. This orbit cleans at 0.6% per tick: below 1 t only after about 350 ticks.
+- Packing for 350 ticks costs about 6 x $380 x 350 = $800,000 of revenue.
+- Staying on costs each station about 29% of health in total over those 350 ticks (4% in the first 25 ticks), all of it repairable at $0 cash once a fabricator and avionics are at the node; we hold 85 t of parts there, and the repair needs about 9 t.
+- The rocket (asm-41607) and a propellant load are already on the pad. Needed: register uzay_beam_r1 (1-032, approved), build it packed ($140,400; a refusal is free), buy 0.6 t avionics (about $19,000), launch to leo_freeflyer at azimuth 90.0 with kits [r1] and cargo {avionics: 0.6}, deploy, bind edge-40594, scrap the stage, then repair_assembly each station below 0.93. Batch: 1/launch-backup/pilot-launch-batch-r1.json (change destination to leo_freeflyer, azimuth 90.0, rocket id asm-41607, skip the rocket build and propellant purchase).
+- If the r1 build is refused, build uzay_tender_v1 instead ($84,600, same fabricator, no transmitter).
+- Pack a station only if its health falls below 0.80 before the fabricator is working.
+- Whose craft broke up: not ours unless a station died; collision risk there stepped 25% to 40% near tick 4110, so something arrived about 45 ticks before the hit. Second hits are likely where one hulk died: keep every stage of ours scrapped on arrival.

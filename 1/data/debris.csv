@@ -1528,3 +1528,14 @@ tick,node,orbital_debris_t,collision_risk_pct,solar_flux
 4151,eml4_shipyard,0.00629,6.305,1.0252
 4151,sel1_sentinel,0.00314,0.233,1.0502
 4151,llo_depot,0.02289,4.452,0.0
+4161,leo_return,0.00576,78.867,0.9458
+4161,leo_equatorial,39.23469,100.0,0.0
+4161,leo_freeflyer,7.99719,53.222,0.0
+4161,sso_polar,129.72163,100.0,0.9914
+4161,meo_ring,60.90535,100.0,1.0283
+4161,geo_ring,1.09826,4.882,1.0277
+4161,lunar_gateway,0.22465,0.238,1.024
+4161,eml2_halo,0.01245,0.012,1.0226
+4161,eml4_shipyard,0.00622,6.305,1.0276
+4161,sel1_sentinel,0.00311,0.233,1.049
+4161,llo_depot,0.02277,4.452,0.88

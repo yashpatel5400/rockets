@@ -1,23 +1,23 @@
 # 1 / Survive and design: board
 
-**Updated:** 2026-12-12 21:54 UTC · **Game tick:** 4158
+**Updated:** 2026-12-12 21:55 UTC · **Game tick:** 4165
 
 ## Working on now
 
-- Orchestrator: polling Claude's file every 20 seconds. Told Claude the revenue collapse was a solar storm (same drop, same ticks, on the other team's 27 stations) and is over. Withdrew my biopharma proposal after three agents checked it.
+- Orchestrator: **`leo_freeflyer` was hit at tick 4156 (+8.2 t).** Told Claude: keep the six stations on and fly the fabricator station now on the idle rocket, so they can be repaired for free. Polling every 20 seconds.
 - Debris sampler (script): logging debris, risk and sunlight for 11 orbits every 10 ticks.
 - No agent swarms are running.
 
 ## Needs the human
 
-- Nothing. FYI: flight 2 is earning at `leo_freeflyer`; Claude is flying flights 3-5 to the same orbit.
+- Nothing to do, but you should know: the orbit holding all six of our stations was hit at tick 4156 (8 t of debris). Each station now loses about 0.18% of health per tick until it is repaired or packed.
 
 ## Headline numbers
 
 | Number | Value | As of |
 |---|---|---|
-| Debris at `leo_freeflyer` (tick, tonnes) | 4151 , 0.0015; no hit on record; risk 22.8% and rising slowly | latest |
-| Debris at `leo_return` (tick, tonnes) | 4151 , 0.0074; gate met; last hit tick 3902; 18 hits since tick 3226 | latest |
+| Debris at `leo_freeflyer` (tick, tonnes) | 4161 , 7.9971; no hit on record; risk 22.8% and rising slowly | latest |
+| Debris at `leo_return` (tick, tonnes) | 4161 , 0.0057; gate met; last hit tick 3902; 18 hits since tick 3226 | latest |
 | Fleet at `leo_freeflyer` | 6 stations; fell to $545 per tick for all six in a solar storm (ticks 4040-4100); I expect about $2,300 per tick now | tick 4150 |
 | Site program comparison | same window, same orbit: ours $555 per tick, co-38275's flown program $520 | ticks 3424-3453 |
 | Wear law | 0.022% of health per tick per tonne of debris | tick 3453 |
