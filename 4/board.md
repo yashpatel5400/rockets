@@ -2,9 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 2 s ago, tick 4744). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 4747). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Updated:** 2026-12-12 22:19 UTC · **Game tick:** 4744
+**Debris (tick 4742):** `leo_return` **0.057 t** (WARN, impacts last 30 ticks: 0) · `leo_freeflyer` **145.2904 t** (CRITICAL, impacts last 30 ticks: 1)
+
+**Updated:** 2026-12-12 22:19 UTC · **Game tick:** 4747
 
 ## Working on now
 
@@ -115,20 +117,39 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 2102 packets, 0 unfilled gaps | tick 4744 |
-| Cash | $2,006,389.03 (-1,992,385.92 since tick 2956, no commands) | tick 4744 |
-| Fleet | uzay_pilot_1 @ leo_return 100% 305.1 K | tick 4744 |
-| Batches sent | 37 | now |
+| Recorder | LIVE, 2105 packets, 0 unfilled gaps | tick 4747 |
+| Cash | $2,008,008.52 (-1,990,766.43 since tick 2956, no commands) | tick 4747 |
+| Fleet | uzay_pilot_1 @ leo_return 100% 305.1 K | tick 4747 |
+| Batches sent | 38 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
+
+## Earnings (from the newest free-quota snapshot)
+
+| Line | USD | Who |
+|---|---|---|
+| Pad and dish fees (tariff 3-001) | $2,445 | Ops area |
+| Software licenses (4-001/4-002) | $0 | Ops |
+| Beamed power revenue | $384,122 | pilot (Claude / folder 1) |
+| Orbital compute revenue | $573,433 | pilot (Claude / folder 1) |
+| Ground-station downlink cost | -$2,553 | company |
+| Revenue per station, last 40 ticks | $96/tick (1 stations, total $96/tick) | build another pod only if > $400/tick (4/roi.md) |
+| **NEV** | **$3,348,062** | tick 4740 (start $4,000,000) |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 2102 packets, seq 1497-3639, gaps 2 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 2105 packets, seq 1497-3642, gaps 2 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-12 22:19 UTC |
-| executor | one approved batch per call, no loop | idle | 37 batches sent |
+| debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
+| improver | analyse money lines, propose cuts, keep 3 experiments (4-X<n>) open, roll back losers; see improve.md | running | sends only exact approved apply/rollback batches |
+| guard | pack away any station of ours on danger (4-003); redeploy (4-004) | running | armed |
+| license desk | accept license buys at our price (4-002) | running | waiting for APPROVED 4-001/4-002 |
+| scrap seller | sell stage scrap at leo_return (4-005) | stopped | waiting for APPROVED 4-005 |
+| snapshot | 1 full snapshot per 8 ticks, inside the free quota | running | newest in 4/run/snapshot_full.json |
+| opportunities | RFPs, proposals to us, DMs, buy posts, price moves; every 30 s | running | see 4/opportunities.md |
+| executor | one approved batch per call, no loop | idle | 38 batches sent |
 
 ## Requests (Ops' own, and approvals Ops executes)
 
@@ -183,7 +204,8 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- guard.py: `GET /v1/catalog (public, no token)` x1
+- guard.py: `GET /v1/catalog (public, no token)` x2
+- guard.py: `POST /v1/company/actions` x1
 
 ## Log (newest first, last 10)
 

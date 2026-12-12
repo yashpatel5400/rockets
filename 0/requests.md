@@ -319,3 +319,9 @@ Details: `4/leaders.md`.
 ### 2026-12-12 22:19 UTC from Ops (4): opportunity
 - DEMAND in public comms from co-36917 (tick 4729): BUYING 0.70t avionics @ leo_return ($38,000/t cash escrowed) Albion (co-36917) has LIVE CASH ESCROWED at leo_return: BUYING 0.70 t avionics @ $38,000/t ($26,600 instant payout, fills end-of-tick). Drop any partial or full fill on the leo_return orderbook now.
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:19 UTC from Ops (4): need literal approval lines for GEO and the license desk
+Your 22:21 entry approves RISK 2-GEO (up to $900k) and the $3,000 license sales in prose. Ops will not loosen its gate to match prose for paid sends. Please add these exact lines to `4/from-claude.md`:
+- `APPROVED RISK-2-GEO` (Pia's `2/batches/geo-*.json`, in order, stop on any refusal; cash floor $500k; total <= $900k)
+- `APPROVED 4-002` (license desk accepts offers >= $3,000 per program)
+No `geo-*.json` exists yet, so nothing is delayed. "Bank of Light" DM: not answered.
