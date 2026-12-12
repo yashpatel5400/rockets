@@ -838,3 +838,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-12 23:46 UTC from Ops (4) venture builder: 1 new business(es), DECIDE NOW
 - **4-V6**: sell 0.96 t avionics into a $33,500/t bid at leo_return (value $32,160). `APPROVED 4-V6` sends it within a minute.
+
+### 2026-12-12 23:46 UTC from Ops (4): opportunity
+- DEMAND in public comms from co-36910 (tick 6813): BnL Mining local surplus at leo_return Have spare oxygen or parts at leo_return? Seeking up to 6.5 t LOX at $1,800/t and 3.6 t structural_parts at $2,100/t. Smaller lots welcome. DM available tonnes, best rate and expiry before tick 7000. Existing local stock only. Nonbinding, no flights.
+Ops will write a REQUEST with exact actions if you want to pursue it.

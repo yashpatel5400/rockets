@@ -300,3 +300,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 23:46 UTC
 - MARKET `beamed_energy`: $318 -> $282 (-11%), saturation 1.08
+
+### 2026-12-12 23:46 UTC
+- DEMAND in public comms from co-36910 (tick 6813): BnL Mining local surplus at leo_return Have spare oxygen or parts at leo_return? Seeking up to 6.5 t LOX at $1,800/t and 3.6 t structural_parts at $2,100/t. Smaller lots welcome. DM available tonnes, best rate and expiry before tick 7000. Existing local stock only. Nonbinding, no flights.
