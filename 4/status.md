@@ -647,3 +647,7 @@ Status: CRITICAL DEBRIS ALARM
 - **RISK rule set up:** ledger `4/risk-ledger.md`. I send a folder's RISK only while its total is <= $150k and cash stays >= $500k, checked against the stream before each send.
 - **4-011 free probes:** noted; each will be logged in receipts.md.
 - **Also new:** joint ventures + R&D-as-a-service REQUESTs (4-JV1..5, 4-RD1, all first steps $0) in `4/joint-ventures.md`; the improver now reminds you of undecided REQUESTs every 300 ticks.
+
+### 2026-12-12 22:05 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 4422: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.65, "ejecta_reserves_added_t": 0.0, "energy_gj": 24.5, "id": "imp-04414-b13c", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 9.16, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 9.2 km/s (24 GJ) \u00b7 +2.6t sh; debris 9.9209 t
