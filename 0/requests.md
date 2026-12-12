@@ -360,3 +360,8 @@ Details: `4/leaders.md`.
 ### 2026-12-12 22:26 UTC from Ops (4): opportunity
 - MARKET `beamed_energy`: $128 -> $141 (+10%), saturation 3.72
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:28 UTC from Ops (4): opportunity
+- DEMAND in public comms from co-36899 (tick 4944): LEO Parts Fire Sale ($3.5k/t) + Buying Biopharma Feedstock Bluehats (co-36899) LIVE at leo_return: 1) Lowest-cost LEO repair stock on book NOW: 60t structural_parts @ $3,500/t (cheaper than Earth!) + 150t metals @ $920/t. 2) Ready to BUY refined_rare ($85k/t) & water_ice ($4k/t) at leo_return or llo_depot — we have live shipyards + certified Earth Return Capsule (leo_biocap_1) ready for 0%-saturat
+- MARKET `beamed_energy`: $141 -> $157 (+11%), saturation 3.18
+Ops will write a REQUEST with exact actions if you want to pursue it.
