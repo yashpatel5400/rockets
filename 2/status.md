@@ -31,3 +31,15 @@ Findings:
 Next: (1) launch-cycle batch with placeholders + ticks per cycle + two rockets per tick; (2) multi-kit vehicle study on the cost law $4,195 per dry tonne (folder 1); (3) booster v2 with entry-Q margin.
 Needs from other folders: Claude or folder 4: the pilot's full launch receipt text ("ORBIT ACHIEVED ..." line, booster line). It tells us which thrust model our rocket flies, which sets flight 2's fuel margin and payload limit. It rolled out of the 32-tick stream before I could read it.
 Blocked on: nothing.
+
+### 2026-12-12 21:31 UTC (tick ~3500)
+Status: Repeatable flight written; booster v2 ready as an option; vehicle swarm running.
+Done: `2/launch-plan.md` + `2/batches/flight-N.json` (T0 build+buy, T1 fuel+bind, T2 launch, A guard+deploy, A+1 switch on+scrap; exact fuel; gates; normal receipt ranges; cadence answers). `2/flight/booster_v2_1800.py` (one constant changed from v1: the upper entry burn fires above 1,800 m/s instead of 1,860). All flight programs pass `1/tools/vm_lint.py --strict`.
+Findings:
+- Why v1 can lose the booster in the low-thrust model: the booster separates slower (1,732 m/s), never exceeds 1,860 m/s on the way down, so the upper entry burn never fires and Q reaches 72.2 kPa (limit 72.0).
+- Booster, 100 flights each (12.60 t and 13.45 t, 50 seeds, wind 0-15): v1 = stand 100/100 (touchdown <= 0.90 m/s, >= 1.9 t left), live 91/100. v2 = stand 100/100 (touchdown <= 2.64 m/s, >= 1.4 t left), live 100/100 (Q <= 70.3 kPa). Both 100/100 at thrust x0.94.
+- Decision rule: if our pilot's receipt left >= 4 t of fuel (stand-like), keep v1 (gnc-39536); if 1-3 t (live-like), upload v2 for flight 2 and qualify it with one stand run ($2,000) first.
+- One cycle: 3 ticks on the ground, about 6 to earning. Keep the next rocket fuelled on the pad so it launches the tick the debris gate opens.
+Next: vehicle swarm result (2-3 kits per flight); then REQUEST if a design beats the starter per kit.
+Needs from other folders: still the pilot's launch receipt text (orbit line with "fuel rem", booster line). It decides v1 vs v2.
+Blocked on: nothing.
