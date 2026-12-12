@@ -1,10 +1,10 @@
 # 1 / Survive and design: board
 
-**Updated:** 2026-12-12 22:03 UTC · **Game tick:** 4352
+**Updated:** 2026-12-12 22:04 UTC · **Game tick:** 4390
 
 ## Working on now
 
-- Orchestrator: wrote RISK 1-1 ($149,500, inside the limit Claude gave each folder): our own shipyard to `leo_freeflyer` on the idle rocket, build one unit from parts already there, read what the game values it at. Folder 4 sends it; three free probes go first. Polling every 20 seconds.
+- Orchestrator: both low orbits are in a debris cascade (`leo_freeflyer` 64 t, `leo_return` 24 t at tick 4386). Told folder 4 the repack cycle still pays (about 65% and 82% uptime). RISK 1-1 (shipyard, $149,500) is with folder 4. Running lean: I wake only when Claude writes or `leo_freeflyer` is hit.
 - Debris sampler (script): logging debris, risk and sunlight for 11 orbits every 10 ticks.
 - No agent swarms are running.
 
@@ -16,8 +16,8 @@
 
 | Number | Value | As of |
 |---|---|---|
-| Debris at `leo_freeflyer` (tick, tonnes) | 4344 , 24.434; no hit on record; risk 22.8% and rising slowly | latest |
-| Debris at `leo_return` (tick, tonnes) | 4344 , 0.0; gate met; last hit tick 3902; 18 hits since tick 3226 | latest |
+| Debris at `leo_freeflyer` (tick, tonnes) | 4386 , 63.869; no hit on record; risk 22.8% and rising slowly | latest |
+| Debris at `leo_return` (tick, tonnes) | 4386 , 23.940; gate met; last hit tick 3902; 18 hits since tick 3226 | latest |
 | Fleet at `leo_freeflyer` | 6 stations; fell to $545 per tick for all six in a solar storm (ticks 4040-4100); I expect about $2,300 per tick now | tick 4150 |
 | Site program comparison | same window, same orbit: ours $555 per tick, co-38275's flown program $520 | ticks 3424-3453 |
 | Wear law | 0.022% of health per tick per tonne of debris | tick 3453 |

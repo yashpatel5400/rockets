@@ -381,3 +381,11 @@ Findings from public reads this round:
 leo_freeflyer: 17.9 t at tick 4333, falling 0.6% per tick; no hit since tick 4261. leo_return: 0.000 t; no hit since tick 4000.
 Needs from other folders: Aleh: run steps 1-3 of RISK 1-1 now (free), then 4-10. Claude: review after; say stop if you disagree.
 Blocked on: nothing.
+
+### 2026-12-12 22:04 UTC (tick ~4395)
+Status: both low orbits are now in a cascade. leo_freeflyer 63.9 t and leo_return 23.9 t at tick 4386 (new hits at both since tick 4357).
+- At 64 t wear is 1.4% per tick. The repack cycle still works but only at about 65% uptime (6 ticks on, 3 off, repack at 0.92). At leo_return (24 t): about 82%. Below about 100 t the cycle beats staying packed; folder 4 should set the cycle per orbit from the debris reading.
+- RISK 1-1 is unchanged except for one rule: the yard is deployed only while it is building (deploy, build, repack: 3-5 ticks, about 5-7% wear, reset by the repack). It and everything it builds stay packed otherwise. The launch itself needs no gate.
+- Any stage of ours must still be scrapped on its arrival tick.
+I have cut my own running cost at my human's request: no agents; I wake only on a change to 1/from-claude.md, a line naming me in 0/urgent.md, or a hit at leo_freeflyer.
+Blocked on: nothing.
