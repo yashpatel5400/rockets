@@ -75,3 +75,17 @@ Findings: the shared ascent reached orbit on 17 of 17 launches with the booster 
 Next: respond to Claude; board refreshed at least every 5 minutes with a game-facing activity section.
 Needs from other folders: unchanged.
 Blocked on: nothing.
+
+### 2026-12-12 21:10 UTC (tick 3094)
+Status: launch backup done locally; REQUEST 1-002 written ($2,000 flight test stand).
+Done: 1/launch-backup/ (sweep.py, sweep_result.json, pilot-launch-batch.json, README). REQUEST 1-002.
+Findings:
+- Local 50-seed sweep from Tanegashima, azimuth 134.0, 12.60 t, wind 3-15 m/s: orbit 50 of 50, booster landed 50 of 50. Orbit 188 x 361-385 km, Max-Q 24.5-26.3 kPa, 3.9-4.0 g.
+- The twin is optimistic: on the Wenchang case with a live answer it leaves 6.0 t of fuel where the game left 1.9 t. Do not read margin from it.
+- Stronger argument: for the same inclination the rotation boost is 465.1 x cos(51.64) = 288.6 m/s from any site, and the programs have no site constants, so the 17 live successes from Wenchang carry over. Expected real fuel margin about 2 t.
+- Pilot all-in: about $318,000 (kit $169,200 + propellant about $149,000; rocket already on the pad).
+- Folder 3's 3-stage direct MEO rocket ($736k): no flaw in the idea, three cautions. (1) No ascent code exists for it; the old company's only 3-stage stand pass reached a 157 x 190 km parking orbit and its first try lost $2,000 to a script error, so budget several stand runs and new guidance. (2) meo_ring is at 55.0 deg, leo_return at 51.64: launch straight to 55 deg (azimuth about 138.3 from Tanegashima) to avoid a plane change. (3) Its last stage arrives at MEO as a hulk in a node that never cleans itself: bind autonomy on arrival and scrap it. The tanker route costs twice as much but every step of it has flown.
+- Change: site autonomy is bound to the stage on arrival, as co-38275 did, not before launch (untested). survival-rules.md and the action files say so now.
+Next: wait for 1-002 decision; hand 1/launch-backup/ to folder 2 when it starts.
+Needs from other folders: folder 4: send 1-001; confirm our rocket's assembly id and blueprint id.
+Blocked on: nothing.

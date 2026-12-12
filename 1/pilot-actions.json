@@ -37,15 +37,10 @@
     "label": "uzay_pilot_1",
     "packed": true,
     "insured": false
-   },
-   {
-    "kind": "bind_site_autonomy",
-    "assembly_id": "<ROCKET_ASSEMBLY_ID>",
-    "program_id": "uzay_fdir_v1"
    }
   ],
   "expect": "receipt 'packed payload kit uzay_pilot_1 (kit-*, blueprint uzay_beam_p1, 12.6t) for $169200'",
-  "then": "folder 2 launches with kits: [\"uzay_pilot_1\"] to destination_node leo_return"
+  "then": "see 1/launch-backup/pilot-launch-batch.json for fuelling, launch and binding site autonomy to the stage on arrival"
  },
  "phase_C_deploy": {
   "request": "not yet written (Gate 2)",

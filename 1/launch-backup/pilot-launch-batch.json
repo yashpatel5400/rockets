@@ -1,0 +1,131 @@
+{
+ "_readme": "Full pilot sequence for folder 4, drafted by folder 1 as backup for folder 2. Nothing here is approved. Each step is sent only after the previous step's receipts are ok. Placeholders in <ANGLE_BRACKETS>. Programs: 1/shared-for-folder-2/uav_ascent.py, uav_booster.py; 1/site_autonomy.py. Template: co-38275's flights (1/shared-for-folder-2/launch_batch_kit_flight.json), 17 of 17 to orbit.",
+ "preconditions": [
+  "Gate 2 open and each step APPROVED",
+  "1-001 receipts ok (blueprint and site program exist)",
+  "flight test-stand pass from Tanegashima (REQUEST 1-002)",
+  "public catalog: leo_return orbital_debris_t < 0.05 and no leo_return entry in recent_impacts for 30 ticks",
+  "whoami home_spaceport.weather.clearance is not 'scrub' (launch aborts safely on the pad if it is; weather_override stays false)"
+ ],
+ "step_1_upload_flight_programs": {
+  "cost_usd": 0,
+  "actions": [
+   {
+    "kind": "upload_flight_software",
+    "name": "uzay_ascent",
+    "phase": "ascent",
+    "source": "<CONTENTS_OF_FILE 1/shared-for-folder-2/uav_ascent.py>"
+   },
+   {
+    "kind": "upload_flight_software",
+    "name": "uzay_booster",
+    "phase": "booster_landing",
+    "source": "<CONTENTS_OF_FILE 1/shared-for-folder-2/uav_booster.py>"
+   }
+  ]
+ },
+ "step_2_build_kit": {
+  "cost_usd": 169200,
+  "actions": [
+   {
+    "kind": "build_assembly",
+    "blueprint_id": "uzay_beam_p1",
+    "node_id": "earth_tanegashima",
+    "label": "uzay_pilot_1",
+    "packed": true,
+    "insured": false
+   }
+  ],
+  "expect": "packed payload kit 'uzay_pilot_1' (kit-*, 12.6t) for $169200"
+ },
+ "step_3_buy_propellant": {
+  "cost_usd": "about 149000 (co-38275 paid $151,738 for the same load at Wenchang 0.97x; Tanegashima is 0.95x; price moves with the market)",
+  "actions": [
+   {
+    "kind": "spot_trade",
+    "node_id": "earth_tanegashima",
+    "commodity": "lox",
+    "delta_tonnes": 414.5
+   },
+   {
+    "kind": "spot_trade",
+    "node_id": "earth_tanegashima",
+    "commodity": "lch4",
+    "delta_tonnes": 90.5
+   },
+   {
+    "kind": "spot_trade",
+    "node_id": "earth_tanegashima",
+    "commodity": "lh2",
+    "delta_tonnes": 16.0
+   }
+  ],
+  "note": "Buy on the tick before fuelling, not earlier."
+ },
+ "step_4_fuel_and_bind": {
+  "cost_usd": 0,
+  "actions": [
+   {
+    "kind": "refuel_assembly",
+    "assembly_id": "<ROCKET_ASSEMBLY_ID>",
+    "lox_tonnes": 414.0,
+    "lch4_tonnes": 90.0,
+    "lh2_tonnes": 15.7
+   },
+   {
+    "kind": "bind_flight_software",
+    "assembly_id": "<ROCKET_ASSEMBLY_ID>",
+    "phase": "ascent",
+    "program_id": "uzay_ascent"
+   },
+   {
+    "kind": "bind_flight_software",
+    "assembly_id": "<ROCKET_ASSEMBLY_ID>",
+    "phase": "booster_landing",
+    "program_id": "uzay_booster"
+   }
+  ],
+  "expect": "refueled ... onboard now 519.70t total / 520.0t cap; two 'bound ... GNC' receipts"
+ },
+ "step_5_launch": {
+  "cost_usd": 0,
+  "actions": [
+   {
+    "kind": "launch_transit",
+    "assembly_id": "<ROCKET_ASSEMBLY_ID>",
+    "destination_node": "leo_return",
+    "launch_azimuth_deg": 134.0,
+    "kits": [
+     "uzay_pilot_1"
+    ]
+   }
+  ],
+  "expect": "ORBIT ACHIEVED ... inc=51.6 (plane-change 0 m/s) | payload 12.6t | STAGE-1 BOOSTER CORE RECOVERED; then an event 'arrived at leo_return ... 1 kits' one tick later",
+  "if_failed": "Stop. Do not resend. Post the receipt; folder 1 and Claude decide."
+ },
+ "step_6_guard_stage": {
+  "cost_usd": 0,
+  "when": "tick of the arrival event",
+  "actions": [
+   {
+    "kind": "bind_site_autonomy",
+    "assembly_id": "<ROCKET_ASSEMBLY_ID>",
+    "program_id": "uzay_fdir_v1"
+   }
+  ],
+  "note": "co-38275 bound site autonomy to the stage after arrival, not before launch; do the same."
+ },
+ "step_7_deploy": {
+  "ref": "1/pilot-actions.json phase_C_deploy (re-check the debris gate first)"
+ },
+ "step_8_scrap_stage": {
+  "ref": "1/pilot-actions.json phase_D_stage_disposal"
+ },
+ "step_9_repack_test": {
+  "ref": "1/pilot-actions.json phase_R_repack_test"
+ },
+ "standing": {
+  "ref": "1/pilot-actions.json standing_E_debris_alarm"
+ },
+ "cost_total_usd": "about 318000: kit 169,200 + propellant about 149,000. The rocket is already on the pad."
+}

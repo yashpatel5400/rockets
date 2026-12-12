@@ -63,7 +63,7 @@ The program must never raise an error: a failed step latches the last commands a
 
 A spent stage stays at the node as a live craft with residual propellant, fault flags and no autonomy. If it is hit, it adds 8-14 t of debris to our own node and kills the station.
 
-1. Bind site autonomy to the rocket before launch (the same program works: it evades, scrubs and commands cryocooler 0).
+1. Bind site autonomy to the stage on the tick it arrives (the same program works: it evades, scrubs and commands cryocooler 0). co-38275 did it this way 24 times; binding before launch is untested.
 2. Deploy the kit the tick the rocket arrives.
 3. `scrap_assembly` the stage on the next tick (free; leaves metals and parts at the node). Folder 2 may propose reuse instead, but the stage must never sit unattended.
 

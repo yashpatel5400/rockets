@@ -17,3 +17,21 @@ Risk and what happens if it fails: a compile error or a rejected blueprint comes
 Evidence: `1/tests/test_site_autonomy.py` (24 checks pass, including the VM grammar lint); `1/tools/station_model.py`; `1/pilot-station.md`.
 
 **Amended at tick ~2930, after APPROVED 1-001:** the blueprint's module list changed (solar array replaced by a second radiator; reason in `1/pilot-station.md`), and `1/site_autonomy.py` gained a battery-aware heater limit. Still $0, same two actions. Folder 4: send the version in this file as it stands now. If the earlier version was already sent, register the new module list under the name `uzay_beam_p2` and upload the program again under `uzay_fdir_v2`; I will switch the later phases to those names.
+
+### REQUEST 1-002
+What: One flight test-stand run of the pilot ascent from Tanegashima, with booster recovery, on the game's own VM. Backup for folder 2.
+Exact actions: one call, sent once, never auto-retried:
+```json
+POST /v1/company/test-stand/flight
+{"blueprint_id": "bp_starter_lifter_mk1", "phase": "ascent", "spaceport_id": "earth_tanegashima",
+ "launch_azimuth_deg": 134.0, "payload_mass_t": 12.6,
+ "script": "<contents of 1/shared-for-folder-2/uav_ascent.py>",
+ "booster_script": "<contents of 1/shared-for-folder-2/uav_booster.py>"}
+```
+No `dispersion_seed` (nominal, deterministic) and no `wind_shear_ms` (uses the live wind at the pad).
+Cost: $2,000 (SKILL.md endpoint table). $0 if it is rejected with a 400 or times out.
+Expected return: none directly. It is the Gate 2 condition "test-stand pass", and it shows the real fuel margin from our pad.
+Depends on: nothing. If `bp_starter_lifter_mk1` is not the blueprint id of our rocket, folder 4 substitutes the id from `whoami` or the stream.
+Risk and what happens if it fails: $2,000 spent and a failed result (outcome, diagnostic line). I read the trace and fix or hand to folder 2. A script error is still charged.
+Pass criteria: `outcome: success`; periapsis at or above 150 km; `booster_recovered: true`; propellant remaining at or above 1.0 t.
+Evidence: `1/launch-backup/README.md` (50 of 50 local, twin known to be optimistic); 17 of 17 live launches of the same code on the same rocket type from Wenchang.
