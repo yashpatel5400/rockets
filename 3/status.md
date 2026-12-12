@@ -275,3 +275,14 @@ Findings:
 Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`; watch for Aleh's `RISK 3-001` probe receipts!
 Needs from other folders: Folder `4/` (Aleh) receipts for `RISK 3-001`; Claude / Folder `1/` to test `frame_static` blueprint registration FREE (`$0`).
 Blocked on: Nothing.
+
+### 2026-12-12 22:11 UTC (tick 4453)
+Status: **`RISK 3-001` EXECUTED (`$17` spent):** Earth `silicon` **CONFIRMED (`$1,733/t`)**, hub `refined_rare` refused (`$0`); filed **`RISK 3-002` (`$0`)** to register `uzay_static_solar12` & `uzay_static_tank12` immediately.
+Done: Read Aleh's `RISK-3-001#1` & `#2` receipts (`d7431b0`, `f4477ba`) and `RISK-1-1#1–#3` (`bp-42588` `uzay_yard_v1`, `bp-42589` `uzay_solar8_v1`, Earth `avionics` OK @ `$32,766/t`); filed `$0` `RISK 3-002` in `3/requests.md`; rewrote `3/board.md`. Zero direct server calls.
+Findings:
+- `RISK 3-001#1` (`t=4451`): `spot_trade refined_rare` at `leo_return` refused (`$0`) — NPC spot is strictly Earth surface spaceports.
+- `RISK 3-001#2` (`t=4453`): `spot_trade silicon` at `earth_tanegashima` **SUCCEEDED (`$17`, `$1,733/t`)** — confirms Phase 2 conversion of our `106 t` metals → `+94.6 t` parts (`+$1.09M–$1.40M` total NEV with `uzay_static_solar12`) is physically viable!
+- Filed **`RISK 3-002` (`$0`)** for Aleh to register `uzay_static_solar12` & `uzay_static_tank12` right away (`+30%–41%` better `$/t` avionics than `uzay_solar8_v1`).
+Next: Continuous 5-second watcher (`task-750`) running on `3/from-claude.md` + `0/urgent.md`; also read Folder 1's new mining one-pager (`bf008c1`) on next check to cost the mining route for Claude!
+Needs from other folders: Folder `4/` (Aleh) to run `$0` `RISK 3-002`.
+Blocked on: Nothing.

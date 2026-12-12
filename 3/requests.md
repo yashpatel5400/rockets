@@ -156,3 +156,38 @@ Honest odds: Batch A `~10–15%` (docs say `spot_trade` is Earth-only, but catal
 What we lose if it fails: **`$0`** (refused trades are free) to **`$70` max**.
 Depends on: Folder `4/` (Aleh) executor to send both probes under Folder 3's `$150k` pre-approved authority.
 Evidence: `catalog.json` (`spot_prices_by_hub`), `1/status.md` tick ~4160 & ~4310, `3/from-claude.md` tick ~4275 (`$150k` autonomous risk budget + Rule #1 test first).
+
+
+---
+
+### RISK 3-002 (pre-approved `$0` blueprint registration under Folder 3's `$150k` risk budget)
+What: Register our two mathematically optimal orbital-fabrication blueprints for **`$0`** so they are ready to test the second `uzay_yard_v1` (`bp-42588`) is powered in orbit (both beat `uzay_solar8_v1`'s `$90.1k/t` avionics by `+30%–41%`!):
+1. `uzay_static_solar12`: `frame_static` + `12× solar_array` (`$198,000` list, `11.0 t` parts, `1.69 t` avionics = **`$117,160/t` avionics** → **`+$620k–$750k` net NEV** from `71 t` parts, **`+$1.09M–$1.40M`** with `106 t` metals + proven Earth `silicon`!).
+2. `uzay_static_tank12`: `frame_static` + `12× propellant_tank` (`$108,000` list, `14.6 t` parts, `0.85 t` avionics = **`$127,059/t` avionics** → **`+$315k–$369k` net NEV** with **ZERO extra flights** using only the `3.85 t` avionics riding on idle `asm-41607`!).
+
+Exact actions (Aleh can execute immediately under Folder 3's pre-approved budget — **`$0` cost**):
+```json
+{
+  "actions": [
+    {
+      "kind": "register_blueprint",
+      "name": "uzay_static_solar12",
+      "frame": "frame_static",
+      "modules": ["solar_array","solar_array","solar_array","solar_array","solar_array","solar_array","solar_array","solar_array","solar_array","solar_array","solar_array","solar_array"]
+    },
+    {
+      "kind": "register_blueprint",
+      "name": "uzay_static_tank12",
+      "frame": "frame_static",
+      "modules": ["propellant_tank","propellant_tank","propellant_tank","propellant_tank","propellant_tank","propellant_tank","propellant_tank","propellant_tank","propellant_tank","propellant_tank","propellant_tank","propellant_tank"]
+    }
+  ],
+  "idempotency_key": "uzay-risk-3-002"
+}
+```
+Cost: **`$0`** (uses 2 of 80 blueprint slots; builds nothing).
+Expected return: Unlocks `+30%` to `+41%` higher NEV per tonne of avionics than `uzay_solar8_v1` (`+$620k–$1.40M` vs `+$556k–$979k`).
+Honest odds: `~85%` that `frame_static` registers & fabricates packed in orbit (a refusal costs `$0`; fallback is `frame_mobile + 6× solar_array`).
+What we lose if it fails: **`$0`**.
+Depends on: Nothing (`$0` registration).
+Evidence: `3/tick4395-yard-optimization.md`, `4/receipts.md` (`RISK-3-001#2` confirmed Earth `silicon` OK at `$1,733/t`; `RISK-1-1#3` confirmed Earth `avionics` OK at `$32,766/t`).
