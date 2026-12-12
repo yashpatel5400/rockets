@@ -156,3 +156,15 @@
 {"id": "imp-04382-056a", "tick": 4382, "node_id": "leo_freeflyer", "kind": "orbital_collision", "debris_added_t": 8.36, "energy_gj": 425.6, "rel_vel_kms": 10.09}
 {"id": "imp-04376-6d00", "tick": 4376, "node_id": "leo_freeflyer", "kind": "orbital_collision", "debris_added_t": 9.0, "energy_gj": 604.5, "rel_vel_kms": 11.59}
 {"id": "imp-04357-cba1", "tick": 4357, "node_id": "leo_freeflyer", "kind": "orbital_collision", "debris_added_t": 12.04, "energy_gj": 721.8, "rel_vel_kms": 10.95}
+{"id": "imp-04409-3cbd", "tick": 4409, "node_id": "leo_freeflyer", "kind": "orbital_collision", "debris_added_t": 7.84, "energy_gj": 484.7, "rel_vel_kms": 11.12}
+{"id": "imp-04403-c1cb", "tick": 4403, "node_id": "leo_freeflyer", "kind": "orbital_collision", "debris_added_t": 10.41, "energy_gj": 524.7, "rel_vel_kms": 10.04}
+{"id": "imp-04396-2ab8", "tick": 4396, "node_id": "nea_bennu", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 2866.5, "rel_vel_kms": 24.61}
+{"id": "imp-04395-7bc3", "tick": 4395, "node_id": "leo_freeflyer", "kind": "orbital_collision", "debris_added_t": 8.13, "energy_gj": 525.5, "rel_vel_kms": 11.37}
+{"id": "imp-04391-22e7", "tick": 4391, "node_id": "leo_freeflyer", "kind": "orbital_collision", "debris_added_t": 9.74, "energy_gj": 567.0, "rel_vel_kms": 10.79}
+{"id": "imp-04432-f6f8", "tick": 4432, "node_id": "leo_freeflyer", "kind": "orbital_collision", "debris_added_t": 8.24, "energy_gj": 424.5, "rel_vel_kms": 10.15}
+{"id": "imp-04426-a83e", "tick": 4426, "node_id": "leo_freeflyer", "kind": "orbital_collision", "debris_added_t": 8.32, "energy_gj": 444.8, "rel_vel_kms": 10.34}
+{"id": "imp-04420-ee14", "tick": 4420, "node_id": "leo_freeflyer", "kind": "orbital_collision", "debris_added_t": 8.28, "energy_gj": 416.5, "rel_vel_kms": 10.03}
+{"id": "imp-04418-25d6", "tick": 4418, "node_id": "leo_freeflyer", "kind": "orbital_collision", "debris_added_t": 8.49, "energy_gj": 590.1, "rel_vel_kms": 11.79}
+{"id": "imp-04417-f245", "tick": 4417, "node_id": "leo_freeflyer", "kind": "orbital_collision", "debris_added_t": 9.53, "energy_gj": 594.5, "rel_vel_kms": 11.17}
+{"id": "imp-04416-2a08", "tick": 4416, "node_id": "leo_freeflyer", "kind": "orbital_collision", "debris_added_t": 10.55, "energy_gj": 630.2, "rel_vel_kms": 10.93}
+{"id": "imp-04414-b13c", "tick": 4414, "node_id": "leo_return", "kind": "debris_strike", "debris_added_t": 2.65, "energy_gj": 24.5, "rel_vel_kms": 9.16}
