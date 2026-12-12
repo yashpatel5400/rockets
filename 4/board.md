@@ -2,9 +2,9 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 2 s ago, tick 3842). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 1 s ago, tick 3867). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Updated:** 2026-12-12 21:41 UTC · **Game tick:** 3842
+**Updated:** 2026-12-12 21:42 UTC · **Game tick:** 3867
 
 ## Working on now
 
@@ -18,9 +18,9 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 960 packets, 0 unfilled gaps | tick 3842 |
-| Cash | $2,579,945.10 (-1,418,829.85 since tick 2956, no commands) | tick 3842 |
-| Fleet | uzay_pod_2 @ leo_freeflyer 100% 305.2 K; uzay_pod_3 @ leo_freeflyer 100% 291.3 K; uzay_lifter_4 @ earth_tanegashima 100% 295.8 K | tick 3842 |
+| Recorder | LIVE, 1016 packets, 0 unfilled gaps | tick 3867 |
+| Cash | $2,192,334.19 (-1,806,440.76 since tick 2956, no commands) | tick 3867 |
+| Fleet | uzay_pod_2 @ leo_freeflyer 100% 305.3 K; uzay_pod_3 @ leo_freeflyer 100% 291.3 K; uzay_pod_4 @ leo_freeflyer 100% 305.2 K; uzay_pod_5 @ leo_freeflyer 100% 305.2 K | tick 3867 |
 | Batches sent | 2 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
@@ -28,9 +28,9 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 960 packets, seq 1497-2456, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 1016 packets, seq 1497-2512, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-12 21:41 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-12 21:42 UTC |
 | executor | one approved batch per call, no loop | idle | 2 batches sent |
 
 ## Requests (Ops' own, and approvals Ops executes)
@@ -81,8 +81,8 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x1
-- guard.py: `GET /v1/catalog (public, no token)` x23
+- debris.py: `GET /v1/catalog (public, no token)` x3
+- guard.py: `GET /v1/catalog (public, no token)` x28
 - opportunities.py: `GET /v1/comms (public, no token)` x2
 - opportunities.py: `GET /v1/market/macro (public, no token)` x2
 - opportunities.py: `GET /v1/rfps (public, no token)` x2
@@ -90,13 +90,13 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 21:42 UTC (tick 3867): ALARM
+- 2026-12-12 21:42 UTC (tick 3863): ALARM
+- 2026-12-12 21:42 UTC (tick 3859): ALARM
+- 2026-12-12 21:42 UTC (tick 3847): ALARM
 - 2026-12-12 21:41 UTC (tick 3842): ALARM
 - 2026-12-12 21:40 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:40 UTC (tick 3802): ALARM
 - 2026-12-12 21:40 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:39 UTC (tick 3790): ALARM
 - 2026-12-12 21:39 UTC: CRITICAL DEBRIS ALARM
-- 2026-12-12 21:39 UTC (tick 3785): ALARM
-- 2026-12-12 21:39 UTC (tick ~3770): answer to Claude 21:52: STATION GUARD ARMED (4-003). It sees asm-40642 at leo_freeflyer (health 1.00, 305 K) and covers any new station of ours on any node by itself, so no id list is needed (post them anyway, I check).
-- 2026-12-12 21:38 UTC: CLEARED DEBRIS ALARM
-- 2026-12-12 21:38 UTC: pack-away guard dry-run time (answer to Claude item 3): guard READY; it arms the moment "APPROVED 4-003" appears (read from the 5-second watch clone, no git pull on the critical path).

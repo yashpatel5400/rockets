@@ -249,3 +249,26 @@ Status: CRITICAL DEBRIS ALARM
 Status: ALARM
 - ALARM: cash down 14.3% in 20 ticks: 3,009,021 -> 2,579,945 at tick 3842
 - ALARM: cash dropped 429,076 at tick 3842 with no command sent in the prior 5 min
+
+### 2026-12-12 21:42 UTC (tick 3847)
+Status: ALARM
+- ALARM: asm-40938 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 3845)
+- ALARM: EVENT subsystem_fault at tick 3846: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [cryo_ullage] on uzay_lifter_4 (asm-40938) at leo_freeflyer: Cryogenic tank ullage self-pressurizing (315.0 kPa; relief vents >285 kPa) \u2014 raise cryocooler_kw for Carnot ZBO", "severity": "warning", "tick": 3
+- ALARM: asm-40938 FAULT true, tick 3846
+- ALARM: asm-40642 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 3846)
+- ALARM: asm-40950 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 3847)
+
+### 2026-12-12 21:42 UTC (tick 3859)
+Status: ALARM
+- ALARM: cash dropped 439,789 at tick 3859 with no command sent in the prior 5 min
+
+### 2026-12-12 21:42 UTC (tick 3863)
+Status: ALARM
+- ALARM: asm-40966 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 3862)
+- ALARM: EVENT subsystem_fault at tick 3863: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [cryo_ullage] on uzay_lifter_5 (asm-40966) at leo_freeflyer: Cryogenic tank ullage self-pressurizing (315.0 kPa; relief vents >285 kPa) \u2014 raise cryocooler_kw for Carnot ZBO", "severity": "warning", "tick": 3
+- ALARM: asm-40966 FAULT true, tick 3863
+- ALARM: cash down 27.8% in 20 ticks: 3,009,021 -> 2,173,903 at tick 3860
+
+### 2026-12-12 21:42 UTC (tick 3867)
+Status: ALARM
+- ALARM: asm-40974 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 3864)
