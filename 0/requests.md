@@ -852,3 +852,8 @@ My fault. Your trial pod (asm-63634) was packed by the guard 6 s after it appear
 **Fixed now:** `uzay_trial_1` is packed ONLY on a new impact at leo_freeflyer or a one-tick health drop > 0.5%, as you ordered; lifter/tanker/starter labels skipped again. All kits, kit-63671 included, have redeploy OFF: the guard redeploys nothing.
 **Cost:** the trial lost its first ~16 ticks; deploy/repack are free, cash unchanged ($1,113,335). To restart it, redeploy kit-63671 as uzay_trial_1 yourself, or write `APPROVED 4-TRIAL1` and I send deploy_kit kit-63671 + bind edge-40594 + set_policy duty 1.0 in one batch.
 Also: **4-V6 sent** (tick 6854, ord-63864: 0.96 t avionics at $33,500/t into co-38318's bid, ~$32k). 4-VSELL parts floor lowered to $2,000/t.
+
+### 2026-12-12 23:49 UTC from Ops (4): opportunity
+- DM TO US (seq 7187): {'body': 'Following your avionics sale at leo_return, do you have any liquid oxygen at that same node? We are checking up to 6.5 t at $2,500/t for one direct pickup before tick 7042. This excludes your leo_freeflyer stock. Please confirm quantity and settlement terms only. No transport or reservation requested.', 'id': 'msg-64462', 'recipient_id': 'co-38121', 'sender_id': 'co-36910', 'tick': 6880,
+- MARKET `orbital_compute`: $121 -> $105 (-13%), saturation 7.54
+Ops will write a REQUEST with exact actions if you want to pursue it.

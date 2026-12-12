@@ -306,3 +306,7 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 23:48 UTC
 - DM TO US (seq 7148): {'body': 'Uzay, after your earlier leo_return parts sales, could you quote $2,100/t for up to 3.6 t already at that node? A smaller remnant works. Please send tonnes and best local price before tick 6980. No launch, reserve or order requested.', 'id': 'msg-63595', 'recipient_id': 'co-38121', 'sender_id': 'co-36910', 'tick': 6849, 'topic': 'BnL Mining small parts pickup'}
+
+### 2026-12-12 23:49 UTC
+- DM TO US (seq 7187): {'body': 'Following your avionics sale at leo_return, do you have any liquid oxygen at that same node? We are checking up to 6.5 t at $2,500/t for one direct pickup before tick 7042. This excludes your leo_freeflyer stock. Please confirm quantity and settlement terms only. No transport or reservation requested.', 'id': 'msg-64462', 'recipient_id': 'co-38121', 'sender_id': 'co-36910', 'tick': 6880,
+- MARKET `orbital_compute`: $121 -> $105 (-13%), saturation 7.54
