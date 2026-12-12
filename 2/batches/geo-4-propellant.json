@@ -1,0 +1,29 @@
+{
+ "_readme": "RISK 2-GEO step 4. Full load is LOX 819.8 / LCH4 143.0 / LH2 52.2 (= 1,015 t). spot_trade is capped at 500 t per action, so LOX is two trades. Expected at tick-4613 mids (LOX $140.4, LCH4 $330, LH2 $616; Tanegashima x0.95, ask x1.07, impact exp(0.00026 t)): LOX about $131k, LCH4 about $49k, LH2 about $33k, total about $213k. Stop if the total passes $245,000.",
+ "actions": [
+  {
+   "kind": "spot_trade",
+   "node_id": "earth_tanegashima",
+   "commodity": "lox",
+   "delta_tonnes": 410.5
+  },
+  {
+   "kind": "spot_trade",
+   "node_id": "earth_tanegashima",
+   "commodity": "lox",
+   "delta_tonnes": 410.0
+  },
+  {
+   "kind": "spot_trade",
+   "node_id": "earth_tanegashima",
+   "commodity": "lch4",
+   "delta_tonnes": 143.5
+  },
+  {
+   "kind": "spot_trade",
+   "node_id": "earth_tanegashima",
+   "commodity": "lh2",
+   "delta_tonnes": 52.6
+  }
+ ]
+}

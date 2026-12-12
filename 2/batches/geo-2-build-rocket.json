@@ -1,0 +1,12 @@
+{
+ "_readme": "RISK 2-GEO step 2, only after the stand passes. Expect about $345,012 (list $383,347 x 0.90; no matching recovered core, so no stage-1 discount). Stop if over $360,000 (it is a fresh build: nothing to undo; post the receipt). Post the asm id.",
+ "actions": [
+  {
+   "kind": "build_assembly",
+   "blueprint_id": "bp-39579",
+   "node_id": "earth_tanegashima",
+   "label": "uzay_geo_lifter_1",
+   "insured": false
+  }
+ ]
+}

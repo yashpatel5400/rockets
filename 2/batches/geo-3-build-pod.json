@@ -1,0 +1,13 @@
+{
+ "_readme": "RISK 2-GEO step 3. uzay_pod_p2 packed, 12.9 t, expect $199,800. One pod only: two (25.8 t) exceed the rocket's 18 t cargo capacity and leave only 3.4 km/s.",
+ "actions": [
+  {
+   "kind": "build_assembly",
+   "blueprint_id": "bp-39896",
+   "node_id": "earth_tanegashima",
+   "label": "uzay_geo_pod_1",
+   "packed": true,
+   "insured": false
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "_readme": "RISK 2-GEO step 9, after step 8's four receipts are ok: scrap the spent stage (Claude's rule). Note: Claude measured that a stage in orbit counts about $79k in company value and scrap counts nothing; scrapping removes a collision target next to the pod.",
+ "actions": [
+  {
+   "kind": "scrap_assembly",
+   "assembly_id": "<ROCKET_ASM>"
+  }
+ ]
+}

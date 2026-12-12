@@ -1,0 +1,155 @@
+{
+ "_readme": "RISK 2-GEO step 7, the tick the stage reaches leo_return. One batch: guard the stage, then up to 16 transfer attempts to geo_ring. The server prices each attempt with its own Lambert at this tick and refuses one it cannot fly (a refusal is free). The FIRST accepted attempt flies; every later one is then refused as 'in transit', which is expected and is NOT a stop signal. Ideal cost from leo_return (51.6 deg to 0.2 deg) is 4,819 m/s; the stage holds 5,289-5,356 m/s with the pod (twin). If all 16 are refused: resend the same batch next tick (the phase changes every tick), up to 20 ticks, and post the first refusal text (it should state the dv or propellant needed). If leo_return debris passes 1 t, or 20 ticks pass: stop, Claude decides (fallback: deploy the pod at leo_return).",
+ "actions": [
+  {
+   "kind": "bind_site_autonomy",
+   "assembly_id": "<ROCKET_ASM>",
+   "program_id": "edge-40594"
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 5.29,
+   "transfer_mode": "hohmann",
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 5.25,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 5.5,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 5.0,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 5.75,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 4.75,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 6.0,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 6.5,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 7.0,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 4.5,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 8.0,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 9.0,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 10.0,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 4.0,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 12.0,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 3.5,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  }
+ ]
+}

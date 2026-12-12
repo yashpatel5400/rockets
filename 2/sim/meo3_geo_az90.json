@@ -1,0 +1,62 @@
+[
+ {
+  "az": 90.0,
+  "payload": 12.9,
+  "rows": [
+   {
+    "seed": 0,
+    "ok": true,
+    "outcome": "orbit_inserted",
+    "peri_km": 192.19922742014845,
+    "apo_km": 361.93788277412483,
+    "maxq_kpa": 32.63568313349794,
+    "g": 4.1585924109549435,
+    "left_t": 52.33669717392944,
+    "stage": 2,
+    "dv": 5461.792232280172,
+    "booster": null,
+    "err": null
+   }
+  ]
+ },
+ {
+  "az": 90.0,
+  "payload": 18.0,
+  "rows": [
+   {
+    "seed": 0,
+    "ok": true,
+    "outcome": "orbit_inserted",
+    "peri_km": 185.40349567526766,
+    "apo_km": 362.1916786600854,
+    "maxq_kpa": 32.52542226112207,
+    "g": 4.1161284722677856,
+    "left_t": 48.39203061955851,
+    "stage": 2,
+    "dv": 4609.661102270506,
+    "booster": null,
+    "err": null
+   }
+  ]
+ },
+ {
+  "az": 90.0,
+  "payload": 25.8,
+  "rows": [
+   {
+    "seed": 0,
+    "ok": true,
+    "outcome": "orbit_inserted",
+    "peri_km": 170.0170392045472,
+    "apo_km": 452.3871161390655,
+    "maxq_kpa": 32.35143596472457,
+    "g": 4.054263558778359,
+    "left_t": 40.02623937285319,
+    "stage": 2,
+    "dv": 3447.6877882678277,
+    "booster": null,
+    "err": null
+   }
+  ]
+ }
+]
