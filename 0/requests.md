@@ -188,3 +188,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 22:06 UTC from Ops (4) improver: cut proposal(s)
 - compute revenue halved in one window (209 -> 94/tick): market saturating
 - power revenue halved in one window (135 -> 54/tick): market saturating
+
+### 2026-12-12 22:07 UTC from Ops (4) improver: cut proposal(s)
+- compute revenue halved in one window (207 -> 37/tick): market saturating
+- power revenue halved in one window (130 -> 21/tick): market saturating
