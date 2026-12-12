@@ -1185,3 +1185,20 @@ Status: ALARM
 ### 2026-12-12 22:42 UTC (tick 5280)
 Status: ALARM
 - ALARM: cash down 19.6% in 20 ticks: 1,242,694 -> 999,020 at tick 5280
+
+### 2026-12-12 22:42 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 5284: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 8.91, "ejecta_reserves_added_t": 0.0, "energy_gj": 434.0, "id": "imp-05282-1eb1", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 9.87, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 9.9 km/s (434 GJ) \u00b7 +; debris 67.1030 t
+
+### 2026-12-12 22:42 UTC (tick 5284)
+Status: ALARM
+- ALARM: EVENT subsystem_fault at tick 5281: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [avionics_seu] on uzay_geo_lifter_1 (asm-44098) at leo_freeflyer: SRAM EDAC uncorrected SEU count elevated (12) \u2014 command edac_scrub in step_site before SEL trips", "severity": "warning", "tick": 5281}
+- ALARM: asm-44891 FAULT true, tick 5281
+- ALARM: asm-44891 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 5281)
+- ALARM: EVENT subsystem_fault at tick 5282: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [cryo_ullage] on uzay_geo_lifter_1 (asm-44098) at leo_freeflyer: Cryogenic tank ullage self-pressurizing (315.0 kPa; relief vents >285 kPa) \u2014 raise cryocooler_kw for Carnot ZBO", "severity": "warning", "tick
+- ALARM: EVENT impact at tick 5282: {"category": "impact", "company_id": "co-38121", "message": "Conjunction avoided at leo_freeflyer: uzay_geo_lifter_1 (asm-44098) evaded 8.5 km/s pass (attitude dodge executed, 0% damage)", "severity": "info", "tick": 5282}
+- ALARM: EVENT impact at tick 5283: {"category": "impact", "company_id": "co-38121", "message": "Hypervelocity debris strike at leo_freeflyer: unautonomous/unpowered uzay_tanker_1 (asm-44891) hit at 12.2 km/s \u00b7 health 86%, +2.0t shrapnel", "severity": "warning", "tick": 5283}
+
+### 2026-12-12 22:42 UTC
+Status: GUARD
+- PACKED ['asm-44891'] -> [] at tick 5281: leo_freeflyer debris 68.828 t >= 0.15. ok=False. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
