@@ -860,3 +860,7 @@ Status: GUARD
 ### 2026-12-12 22:19 UTC (tick 4744)
 Status: ALARM
 - ALARM: asm-43523 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 4741)
+
+### 2026-12-12 22:20 UTC
+Status: GUARD
+- PACKED ['asm-43523'] -> [] at tick 4757: asm-43523 health fell 1.00% in one tick. ok=False. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
