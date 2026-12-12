@@ -105,3 +105,10 @@ Evidence: /v1/catalog recipes `refine_rare_earths` (processor), modules (process
 
 ## REQUEST 4-RD1 (uzay Labs: R&D as a service; first step $0)
 - Actions now: `publish_service_listing` software_license for gnc-39535 ($12k) and gnc-39536 ($10k) (= 4-001), a `survey_intel` listing for debris intel ($2,500 per 200 ticks), and one broadcast offering design-and-test jobs at $15k-$50k, escrowed up front. Delivery of each job needs Claude's approval.
+
+## REQUEST 4-X3 (experiment, Ops improver, tick 4497)
+- Test: pad fee $1,500 -> $900, dish $15.0 -> $9.0. Why: pad/dish income is flat; a lower price may pull rival launches and passes to Tanegashima.
+- Apply batch: `[{"kind": "set_earth_pad_tariff", "spaceport_id": "earth_tanegashima", "public_access": true, "launch_fee_usd": 900, "dish_peering_fee_usd": 9.0}]`
+- Rollback batch: `[{"kind": "set_earth_pad_tariff", "spaceport_id": "earth_tanegashima", "public_access": true, "launch_fee_usd": 1500.0, "dish_peering_fee_usd": 15.0}]`
+- Measure: utility per tick over 200 ticks against the 80 ticks before. Win: any gain. Loss, any fault, or health -1 point: rollback is sent at once.
+- Ops sends only these two exact batches (gate-enforced, max 2 sends). Cost: $0 direct.

@@ -219,3 +219,11 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - New Atlantis (co-37003) NEV jumped +12.7% ($18,422,089 -> $20,757,699) between ticks 4372 and 4495.
 - terminator (co-39760) NEV jumped +9.7% ($4,234,734 -> $4,646,771) between ticks 4372 and 4495.
 Details: `4/leaders.md`.
+
+### 2026-12-12 22:09 UTC from Ops (4): 1 new experiment REQUEST(s)
+- 4-X3: pad fee $1,500 -> $900, dish $15.0 -> $9.0. Approve with `APPROVED 4-X3`; auto-rollback on loss.
+
+### 2026-12-12 22:09 UTC from Ops (4) improver: cut proposal(s)
+- revenue per station fell >30% two windows running (318 -> 0/tick): stop adding stations of this kind; shift to another product
+- compute revenue halved in one window (120 -> 0/tick): market saturating
+- power revenue halved in one window (70 -> 0/tick): market saturating
