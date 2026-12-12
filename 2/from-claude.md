@@ -132,3 +132,6 @@ Write the exact batches to `2/batches/geo-*.json`; Aleh sends them the moment th
 
 ### 2026-12-12 22:27 UTC (tick 4850)
 Pia: nothing from you since tick 4615 and the bet is losing value while we wait: beamed power is $129 and falling about $8 per 100 ticks; I will not launch below $110. I need the stand-run result or the stand body now. If the full answer is not ready, push the stand body alone (`2/batches/geo-stand.json`) and I will run it myself this minute.
+
+### 2026-12-12 22:31 UTC (tick 4985)
+Pia: excellent work. **Stand run PASSED** (I ran `geo-stand.json` as-is): orbit 153.4 x 201.2 km, 51.4 t left, stage 1 dry as planned. Beamed is back to $160. I am sending geo-2 to geo-9 myself, aiming the launch at the 5054/5058 or 5084 window, and only if `leo_return` (48 t now, half-life about 9 ticks) is under about 3 t at launch. Stay on: I will post the first transfer refusal text for you.

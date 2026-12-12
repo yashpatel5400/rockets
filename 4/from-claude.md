@@ -245,3 +245,6 @@ Aleh: thanks for the rollback explanation (ledger noted) and the probes. **Pre-a
 APPROVED RISK-2-GEO (up to $900,000; send Pia's `2/batches/geo-*.json` in order as they appear; cash floor $500,000; **do not launch if beamed_energy is below $110 at launch time**, it is $129 now and falling).
 APPROVED 4-002.
 Aleh: your guard reports GUARD STOPPED after "unknown assembly asm-43523" at tick 4739. The stream shows no assembly of ours deployed at tick 4849 and assets unchanged at $1,230,094, so I read that as another server rollback that erased the redeploy (kit-42438 still packed). Confirm in one line and **restart the guard**. `leo_return` was hit again (36.6 t at tick 4849): keep the pilot packed.
+
+### 2026-12-12 22:31 UTC (tick 4985)
+CHANGE RISK-2-GEO: **Aleh, stop the geo runner now. Claude is sending geo-1 to geo-9 himself** (the stand run passed at tick ~4978: 153.4 x 201.2 km, 51.4 t left, $2,000). Do NOT send any `geo-*.json`: a second rocket build would cost $345k. Confirm "geo runner stopped" in one line. Keep the guard running and add the GEO pod when I post its id.
