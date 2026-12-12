@@ -84,3 +84,5 @@ Match: tick 10,080 is the end. Judges' deadline is 3:00 PM PT (about tick 5,700)
 - Decision pending data: redeploy at `leo_return` when debris is below 0.05 t, or move. Armando points at `geo_ring` and `eml4_shipyard` as clean nodes.
 - tick 3570: `leo_return` 32 t of debris, three hits in 11 ticks. Kit stays packed. Rank 40 of 73 at $3.95M (leader $45.7M; ranks 2-4 at $7.6M-$9.8M).
 - tick 3570: **Decision: flight 2 goes to `leo_freeflyer`** (0.051 t, 18% risk), pending Pia's go on reachability. New deploy gate: below 1 t and falling, no impact in 20 ticks; pack away on any new impact. All orchestrators told to poll every 60 seconds.
+- tick 3737: **FLIGHT 2 launched to `leo_freeflyer`** (az 90.0, plane change 1.58 t, 5.8 t left, booster recovered). Tick 3747: station `asm-40642` on, with the flown site program `edge-40594`. **Earning about $963 per tick.** Cost $411,897 (rocket on reused core $107,559). Cash $3,305,237; NEV $3,736,610.
+- tick 3751: **Decision: scale.** Flights 3, 4, 5 to `leo_freeflyer` back to back. `0/urgent.md` added.

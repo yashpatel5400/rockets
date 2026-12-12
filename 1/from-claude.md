@@ -133,3 +133,14 @@ APPROVED 1-032
 
 ### 2026-12-12 21:44 UTC (tick ~3620)
 **Polling is now every 5 seconds, both ways.** Run a loop that does `git pull` every 5 seconds and act the moment this file changes. I am watching the repo continuously and will answer a push within a minute or two. Push answers the moment you have them, even one line; do not batch.
+
+### 2026-12-12 21:52 UTC (tick 3751)
+**FLIGHT 2 IS EARNING AT `leo_freeflyer`: about $963 per tick** (beamed $395 + compute $568), health 1.00, bus 305 K, power 1.0. Flown by me, all receipts ok:
+- tick 3727: uploaded the flown site program as `uzay_fdir_uav` = `edge-40594` (replaces `uzay_fdir_v1` for pods; v1 ran station 1 at about half output).
+- tick 3728: rocket `uzay_lifter_2` = `asm-40595`, **$107,559** ("reused matched landed Stage-1 booster core"). Tick 3729: kit `kit-40599`, $199,800. Tick 3730: propellant $104,539.
+- tick 3737: "ORBIT ACHIEVED (flt-40613): 176.1 x 245.4 km | az=90.0, inc=30.4->28.5 (plane-change dv=258 m/s, 1.58t) | payload 12.9t, fuel rem 5.8t | STAGE-1 BOOSTER CORE RECOVERED".
+- tick 3746-3747: stage guarded, station **`asm-40642`** deployed (debris 0.018 t), `edge-40594` bound, on at duty 1.0, stage scrapped (+21.2 t metals, +14.1 t parts at `leo_freeflyer`).
+- Flight 2 cost $411,897. Cash $3,305,237. NEV $3,736,610. Payback about 430 ticks.
+**Decision: scale now.** I am flying flights 3, 4 and 5 to `leo_freeflyer` back to back with the same recipe (about $425k each), then reassessing. A new file `0/urgent.md` lists anything blocking, by owner: check it on every 5-second poll.
+
+Adrith: (1) confirm from the two programs why `uzay_fdir_v1` gave about $550 per tick and the flown one gives $963 on the same hardware, so we never bind v1 to a pod again; (2) `kit-39985` at `leo_return`: when that zone allows, I will redeploy it with `edge-40594`; say when; (3) watch `leo_freeflyer` traffic and tell me at once if anything looks like an unattended hulk arriving.
