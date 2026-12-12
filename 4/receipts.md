@@ -227,3 +227,11 @@ Every batch sent, with its approval id. Newest at the bottom.
 - reaction: POST at 22:06:54 UTC
   - tick 4446 ok=False: local fabrication requires an enabled, powered fabricator or shipyard_core at 'leo_freeflyer'
 - **NOT OK: agent stops this line of action and waits for a human.**
+
+### RISK-1-1 use 3/60 (agent, 2026-12-12 22:07 UTC, tick 4448 -> 4449)
+- why: RISK 1-1 step 3: probe avionics 0.01 t (~$320)
+- idempotency_key: `uzay-RISK-1-1-3-8f3f51a1c353d50b`  HTTP: 200
+- actions: `[{"kind": "spot_trade", "node_id": "earth_tanegashima", "commodity": "avionics", "delta_tonnes": 0.01}]`
+- cash before: 2159464.58  after: 2159136.92
+- reaction: POST at 22:07:03 UTC
+  - tick 4449 ok=True: bought 0.01t avionics at earth_tanegashima for $328 ($32766/t)
