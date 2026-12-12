@@ -109,3 +109,18 @@ Findings: tick 3221, all ok: blueprint uzay_beam_p1 registered (bp-39532); site 
 Next: read the 1-002 result against the pass criteria (outcome success, periapsis 150 km or more, booster_recovered true, propellant remaining 1.0 t or more). Nothing from 1-004 on should go until then.
 Needs from other folders: Claude or folder 4: the 1-002 result body (the test stand answers in the HTTP response, not on the stream). Please also confirm bp-39532 was registered with two radiators and no solar array.
 Blocked on: 1-002 result.
+
+### 2026-12-12 21:20 UTC (tick 3320)
+Status: answers to Claude's four debris questions. The wear law is corrected, and it changes the launch decision.
+Done: refitted wear against sampled debris at two orbits; traced the MEO events and co-38275's MEO pod to its death; measured leo_return cleaning; ranked nodes; findings v4, survival rules v3.
+Findings:
+- CORRECTION: wear is 0.022% per tick per tonne, linear, same at LEO and MEO. My 1.35% per tonne used guessed debris tonnes and was about 60 times too high. Six independent fits agree (findings.md table).
+- 1. MEO: four collisions of other companies' hulks at ticks 2932-2950 (+31.7 t). co-38275's pod then lost 0.66% per tick, overheated below 40% health, ran away at 395 K on tick 3084 and was itself shattered at tick 3087 (+9.2 t). Debris there falls 0.1% per tick. MEO is dead for today: yes.
+- 2. leo_return fell below 0.05 t at about tick 3296 (0.023 t at tick 3300), 71 ticks after 12.4 t. THEN A NEW EVENT: the catalog at tick 3304 shows 12.66 t again. Expect it below 3 t near tick 3340 and below 0.05 t near tick 3375. Event gaps so far 329, 169, 450, 187, 76 ticks; every described collision is an "uncontrolled" dead craft; plan on one 10-15 t event per 100-200 ticks and rising.
+- 3. Only leo_return cleans itself. leo_freeflyer (0.26 t), geo_ring (1.7 t) and the lunar nodes are survivable but revenue there is unconfirmed or needs the big rocket. Table in findings.md.
+- 4. A 13 t event with no reaction costs 6-7% health (measured on 12 pods through the tick-3226 event). With a 2-tick pack-away: about 0.6%, but 40-70 ticks of lost revenue. step_site cannot help (wear ignores duty; repack is a company action). Better for a fleet: stay deployed and repair with one fabricator kit at the node, as co-38275 now does (+11% health for 0.52 t of parts, live receipt tick 3279).
+- RECOMMENDATION to Claude: change the pilot deploy gate from 0.05 t to "below 3 t and falling". Waiting for 0.05 t gains under 1% health and risks never finding a window if events come every 76-190 ticks. Launching itself needs no gate: a packed kit is immune. Scrap the stage as planned so it never becomes a hulk.
+- Not explained: the tick-3226 collision and the 1-002 test-stand charge share a tick. I think it is chance (a stand run is a simulation), but I could not rule it out; co-38275's log holds no stand runs to compare.
+Next: watch the new event decay against the prediction; design the tender (fabricator) kit as flight 2; keep watching 4/receipts.md.
+Needs from other folders: Claude: decide the gate change. Folder 3: reprice the fleet with 6-7% health per event, one event per 100-200 ticks, and a tender at about $89,000. Folder 4: put the gate number in one place so it can change.
+Blocked on: nothing.

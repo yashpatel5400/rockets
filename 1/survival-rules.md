@@ -1,33 +1,32 @@
 # 1 / Survival rules
 
-Version 2, tick ~2850 (MEO measured safe). Evidence for each rule is in `1/findings.md`.
+Version 3, tick 3320. Wear law corrected (see `1/findings.md`, version 4). Version 2's 0.05 t gate was about 60 times too strict.
 
 ## The one rule that matters most
 
-**Debris at the node decides whether a station lives.** Health lost per tick = min(about 1%, 1.35% x tonnes of debris at the node). Site autonomy cannot stop it. Read `nodes[].orbital_debris_t` from the free public catalog before every deploy and every tick after.
+**Health lost per tick = 0.022% x tonnes of debris at the node** (measured at `leo_return` and `meo_ring` with sampled debris). Site autonomy cannot stop it; packed kits take none. Read `nodes[].orbital_debris_t` from the free public catalog every tick.
 
-| Debris at our node | Health loss per tick | Action |
+| Debris at our node | Loss per 100 ticks | Action |
 |---|---|---|
-| below 0.05 t | under 0.07%, not measurable below 0.03 t | Operate |
-| 0.05-0.15 t | 0.07-0.2% | Alarm. Operate only if debris is falling |
-| above 0.15 t, or any new impact at our node in `recent_impacts` | 0.2% and up | Switch off and repack into a kit the same tick. Redeploy below 0.05 t |
-| above 0.7 t | about 1% | Never deploy |
+| below 3 t | under 7% if it stayed there; at `leo_return` it clears in under 40 ticks, so under 1% | Deploy and operate |
+| 3-20 t at `leo_return` (a normal event) | 6-7% for the whole event | Keep operating. Repair afterwards if a fabricator is at the node. Do not deploy new kits until below 3 t |
+| above 20 t, or two events stacked | 20% and up | Switch off and repack the same tick, if the pilot has proven repack. Redeploy below 3 t |
+| any craft below 50% health | | Repair, repack or scrap it. Never leave it: below 40% it overheats, dies and becomes the next collision |
 
 ## Orbits
 
-- **Use `leo_return`** (400 km, 51.6 deg). Debris 0.010 t at tick 2763, and it halves every 27 ticks. Tanegashima reaches it with no plane change (azimuth corridor 45-165 deg).
-- **Do not use** `leo_equatorial` (112 t), `sso_polar` (78 t), `leo_freeflyer` (6.5 t).
-- **`meo_ring` is measured safe** at its present 0.29 t: a pod there lost 1% of health in its first 114 ticks (0.008% per tick, close to documented base wear). It earns 2.2 times LEO per transmitter. It needs about 4 tanker flights to reach, so it is a Gate 3 target, not the pilot. Its debris barely decays (0.1% per tick), so a collision there would be permanent: re-check before every deploy.
-- **`geo_ring` (2.2 t) is unconfirmed.** No live trace.
-- The debris thresholds in the table above are for the 400 km orbits. At MEO the alarm is health-based: any loss above 0.05% per tick over 20 ticks.
-- Deploy gate, checked on the launch tick and again on the deploy tick: node debris below 0.05 t, and no impact at the node in the last 30 ticks.
+- **Use `leo_return`.** It is the only node that cleans itself (2.6% per tick plus 0.08 t per tick; a 13 t event is below 3 t in about 38 ticks).
+- **`meo_ring` is dead today** (29.7 t, 0.65% per tick, cleans 0.1% per tick). Do not send anything there before about tick 4500, and only after a fresh check.
+- **Dead:** `leo_equatorial` (66 t), `sso_polar` (116 t and rising).
+- **Possible second homes, unproven for revenue:** `leo_freeflyer` (0.26 t), `geo_ring` (1.7 t, needs the 3-stage rocket), `lunar_gateway` and beyond (clean, far).
+- **Deploy gate: node debris below 3 t and lower than it was 10 ticks ago.** A packed kit is immune, so launching does not need the gate; only `deploy_kit` does.
 
 ## Expected health loss if the rules are followed
 
-- Clean node: 0.006% per tick documented base wear; none visible in 60 ticks of live data.
-- A debris event while deployed, with repack within 3 ticks: about 1-3% per event.
-- A debris event with no reaction: a 1 t event costs about 50% of health; 10 t kills.
-- Events at `leo_return` so far: ticks 2091, 2420 and about 2589, so one per 170-330 ticks; none since. After a 1 t event the node needs about 115 ticks to fall back to 0.05 t; after 10 t, about 200 ticks. Folder 3 should assume the station earns for 50-70% of ticks.
+- Between events: none measurable.
+- Per 13 t event, staying deployed: 6-7%. Expect an event every 100-200 ticks, and more often as more teams leave wrecks. Without repair a station is at about half health after 8 events.
+- With one fabricator kit at the node and parts from scrapped stages: back to 100% after each event for about 0.5 t of parts.
+- Revenue falls faster than health (54% health gave 37% revenue), so repair early.
 
 ## What a station must carry
 
@@ -37,7 +36,7 @@ Version 2, tick ~2850 (MEO measured safe). Evidence for each rule is in `1/findi
 | Radiators | Full-duty heat balance at or below 320 K with a 265 K sink | Derating starts at 335-345 K; 395 K costs 28% per tick |
 | Power | Generation at least 3x the base load, and stored energy for one dark tick of base load (base kW x 8.64 h) | Heater and evasion need power in eclipse |
 | Tanks | Empty | Residual cryogens raise faults and need a cryocooler |
-| Shielding | None exists in the catalog | The only defences are node choice and repacking |
+| Shielding | None exists in the catalog | The defences are node choice, repair by a fabricator at the node, and repacking |
 | Mass | 13.0 t or less packed | Starter rocket carries 13.5 t; 12.9 t has flown |
 | Insurance | `insured: true` (+8%) unless folder 3 says no | Pays 45% on loss; loss odds here are well above 18% |
 

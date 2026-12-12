@@ -1,6 +1,71 @@
 # 1 / Findings: what removes health in orbit
 
-Version 3, tick ~2865 (MEO rate measured). Rows are marked **measured** (seen in live data), **documented** (stated by the game), **stand** (seen only on the autonomy test stand), or **unconfirmed**.
+Version 4, tick 3320. **Version 4 corrects the wear law.** Rows are marked **measured**, **documented**, **stand**, or **unconfirmed**.
+
+## CORRECTION (tick 3300): the wear law is linear and about 60 times gentler per tonne than I said
+
+**Health lost per tick = 0.022% x tonnes of debris at the node.** Same number at 400 km and at MEO. No flat top at 1%.
+
+My earlier "1.35% per tonne" was wrong. It divided real health loss by debris tonnes that I had back-calculated, not measured (the sampler did not exist yet). With debris now measured every 10 ticks:
+
+| Where, when | Craft | Debris measured (t) | Loss per tick | Loss per tonne per tick |
+|---|---|---|---|---|
+| `leo_return`, ticks 3232-3240 | 12 co-38275 pods | 10.0 | 0.21% | 0.021% |
+| `leo_return`, 3240-3250 | same | 7.4 | 0.16% | 0.022% |
+| `leo_return`, 3250-3260 | same | 5.0 | 0.125% | 0.025% |
+| `meo_ring`, 2956-3082 | co-38275 pod `uav_kit_9` | 31.4 to 27.8 | 0.66% | 0.022% |
+| `meo_ring`, 2956-3052 | co-38275 rocket stage | 31.4 to 28.5 | 0.65% | 0.022% |
+| old dead pod, game's own note "debris shrapnel (43.1t)" | 1 | 43.1 | 0.94% | 0.022% |
+
+What this changes:
+- The tick-2589 event at `leo_return` was therefore about 45-50 t (several hulks), not 0.8 t. It took stations to about half health. The tick-3226 event (13.6 t) cost the 12 pods there **6 to 7% each** with no reaction at all.
+- Wear over 100 ticks = 2.2% x tonnes. At 1 t that is 2% per 100 ticks. **The 0.05 t deploy gate is far stricter than needed.** A 3 t gate costs under 1% of health.
+- Still true: site autonomy, duty and temperature do not change this wear; packed kits take none.
+
+## What happened at `meo_ring` (measured)
+
+- Ticks 2932, 2937, 2949, 2950: four orbital collisions, +7.5, +8.7, +7.7, +7.8 t. Debris went from 0.25 t to 31.4 t in 20 ticks. They were **not** co-38275's craft (its pod and stage were alive and logged throughout), so other companies' hulks.
+- co-38275's pod `uav_kit_9` then fell from 0.89 to 0.06 in 126 ticks (0.66% per tick). Below 40% health (tick 3030) its cooling failed; bus temperature climbed 5 K per 2 ticks from 358 K; **thermal runaway at 395.3 K on tick 3084; three ticks later it was hit as an "uncontrolled" hulk: +9.2 t more debris** (tick 3087).
+- MEO debris falls 0.10% per tick. From 29.7 t at tick 3300: 17 t at tick 3850, 9 t at 4500, 2.7 t at 5700, 0.03 t at 10,080 if nothing else breaks up there.
+- **MEO is dead for today.** A station deployed there now loses 0.65% per tick: half its health in 75 ticks, a hulk in about 140. It stays worse than 0.2% per tick until about tick 4500.
+
+## `leo_return` events and cleaning (measured)
+
+| Tick | Kind | Added (t) |
+|---|---|---|
+| 2091 | (before records) | ? |
+| 2420 | (before records) | ? |
+| 2589 | collisions | about 45-50 (inferred from wear) |
+| 3039 | debris strike on a craft | 1.92 |
+| 3226 | orbital collision (a hulk) | 13.62 |
+| about 3302 | new, seen in the catalog at tick 3304 | about 12.6 |
+
+- Gaps: 329, 169, 450, 187, 76 ticks. Mean 240; the last two are the shortest. Every collision the game has described to us reads "uncontrolled <craft> shattered": a craft that died (wear or thermal runaway) and was left in orbit. 69 companies are now registered. **Expect the rate to rise: plan on one 10-15 t event per 100-200 ticks.**
+- Cleaning is faster than I said: about 2.6% per tick **plus a fixed 0.08 t per tick**. 12.4 t (tick 3229) reached 0.023 t at tick 3300: 71 ticks. A 13 t event is below 3 t after about 38 ticks and below 0.05 t after about 70.
+- `collision_risk_pct` at `leo_return` was 49-60% before the newest event and 98% just after: it follows debris, it did not warn in advance.
+
+## Node ranking (tick 3300, public catalog; wear = 0.022% x t)
+
+| Node | Debris (t) | Cleans per tick | Wear per 100 ticks now | Verdict |
+|---|---|---|---|---|
+| `leo_return` | 0.02 to 13 (events) | 2.6% + 0.08 t | 0 between events; 6-7% per 13 t event | **Best. Only node that cleans itself.** Coupling 1x |
+| `leo_freeflyer` | 0.26 | 0.6% | 0.6% | Quiet and cleaning. Not a market hub: whether a transmitter earns there is **unconfirmed** |
+| `geo_ring` | 1.69 | 0.05% | 3.7% | Survivable (loses 37% per 1,000 ticks), but one collision there is permanent, and it needs the 3-stage rocket |
+| `lunar_gateway` | 0.35 | 0.05% | 0.8% | Safe, far, revenue for Earth power unconfirmed |
+| `llo_depot`, `eml2_halo`, `eml4_shipyard`, `sel1_sentinel` | 0.007 to 0.035 | 0.05-0.1% | under 0.1% | Safe, far |
+| `meo_ring` | 29.7 | 0.1% | 65% | Dead today |
+| `leo_equatorial` | 65.7 | 0.1% | dead in 70 ticks | Dead |
+| `sso_polar` | 115.5 and rising (8 collisions, ticks 3177-3248) | none | dead in 40 ticks | Dead |
+
+## Fleet at `leo_return`: pack away, or stay and repair
+
+- **Cost of one 13 t event with no reaction: 6-7% of health** (measured on 12 pods). With a pack-away 2 ticks after the impact: about 0.6% (2 ticks x 13 t x 0.022%), but the station then earns nothing for the 40-70 ticks it stays packed: about $35,000-60,000 of revenue per station per event.
+- `step_site` cannot do it. It sees `orbital_debris_t` but can only set duty, heater, evasion and repair flags; wear does not depend on duty, and repack is a company action. Folder 4's loop is the reaction path: impact appears in the public catalog `recent_impacts` on the tick it happens; action lands 1-2 ticks later.
+- **Stay-and-repair looks better than pack-away for 10-15 t events.** co-38275 does this now (live receipts): a fabricator kit (`uav_tender`, 8.3 t, $89,300) at the node, then `robotic repair restored asm-38660 to 100% (+11%, 6.3 kWh, 0.52t parts)` at tick 3279; +24% cost 1.19 t parts. Parts are `structural_parts` (a scrapped stage gave them 6.3 t each) plus a little `avionics` (0.14 t for a large repair; they were refused once for having 0.09 t). One tender serves every station at the node.
+- Pack-away is still right for a 40 t+ event (2589 size: about 45% of health).
+- **Never leave a dying craft in orbit.** Below 40% health cooling fails, the craft runs away thermally and becomes the next collision. Scrap or repack anything below 50%.
+
+## Earlier text (versions 1-3). Where it disagrees with the correction above, the correction wins.
 
 ## The answer to the top question
 

@@ -1,27 +1,26 @@
 # 1 / Survive and design: board
 
-**Updated:** 2026-12-12 21:17 UTC · **Game tick:** 3249
+**Updated:** 2026-12-12 21:20 UTC · **Game tick:** 3320
 
 ## Working on now
 
-- Orchestrator: waiting for the result of the flight test-stand run (1-002) to check it against the pass criteria before the kit is built.
+- Orchestrator: answered Claude's four debris questions (pushed). Now watching the new debris event at `leo_return` and designing a repair (fabricator) kit as flight 2.
 - Debris sampler (script): logging debris, risk and sunlight for 11 orbits every 10 ticks.
 - No agent swarms are running.
 
 ## Needs the human
 
-- Nothing blocking. FYI: at Claude's request I am covering launch qualification with local simulation only; folder 2 has now started and can take it over.
+- Nothing blocking. FYI: I corrected my own wear number (it was about 60 times too high). The practical effect is that the launch does not need to wait for a near-zero debris reading.
 
 ## Headline numbers
 
 | Number | Value | As of |
 |---|---|---|
-| Cause of the steady health loss | Debris shrapnel wear: 1.35% per tick per tonne of debris at a 400 km orbit, flat near 1% | tick 2760 |
-| Debris at `leo_return` (tick, tonnes) | 3148 , 0.00752 (safe below 0.05 t) | latest sample |
-| Pilot station v2 | 12.60 t, $169,200, $830-920 per tick at `leo_return`, 297 K at full duty | tick 2930 |
-| Local ascent sweep, Tanegashima az 134.0, 12.60 t | orbit 50 of 50, booster landed 50 of 50 (twin is optimistic on fuel) | tick 3094 |
-| Pilot all-in cost | about $274,000 (kit $169,200 + propellant about $105,000); corrected from $318,000 | tick 3157 |
-| 3-stage MEO rocket, one kit | 5,385 m/s available against 4,467 needed (local twin); about $742,000 all-in | tick 3157 |
+| Wear law (corrected) | 0.022% of health per tick per tonne of debris; same at LEO and MEO | tick 3300 |
+| Cost of one 13 t event at `leo_return`, no reaction | 6-7% health (12 live pods) | ticks 3226-3300 |
+| Debris at `leo_return` (tick, tonnes) | 3304 , 12.66: new event. Below 3 t expected near tick 3340 | latest |
+| `meo_ring` | 29.7 t, 0.65% per tick: dead today | tick 3300 |
+| Pilot station v2 | 12.60 t, $169,200, $830-920 per tick, all-in about $274,000 | tick 3157 |
 
 ## Swarms
 
@@ -33,27 +32,27 @@
 
 | Id | What | Cost | State |
 |---|---|---|---|
-| 1-001 | Register blueprint, upload site program | $0 | DONE tick 3221: `bp-39532`, `edge-39533`, both ok |
-| 1-002 | Flight test-stand run from Tanegashima | $2,000 | SENT tick 3226, charged; result not posted yet |
-| 1-003 | Upload ascent and booster programs | $0 | DONE tick 3221: `gnc-39535`, `gnc-39536`, both ok |
-| 1-004 to 1-016, 1-020 to 1-025 | Rest of the pilot sequence | about $274,000 (limit $345,000) | APPROVED, conditional on 1-002 passing; none sent |
-| 1-030 | Register 3-stage MEO rocket design | $0 | waiting |
+| 1-001, 1-003 | Blueprint, site program, flight programs | $0 | DONE tick 3221 |
+| 1-002 | Flight test-stand run | $2,000 | DONE, passed: 172 x 235 km, booster landed, 6.6 t propellant left |
+| 1-030 | Register 3-stage rocket design | $0 | DONE: `bp-39579` |
+| 1-004 to 1-016, 1-020 to 1-025 | Rest of the pilot sequence | about $274,000 (limit $345,000) | APPROVED; on hold by Claude's debris gate; nothing bought |
+| (advice, no id) | Change deploy gate from 0.05 t to "below 3 t and falling" | $0 | waiting for Claude's decision |
 
 ## Waiting on other folders
 
-- Claude or folder 4: the 1-002 result body; confirmation that `bp-39532` has two radiators and no array.
-- Folder 2: take over `1/launch-backup/`.
+- Claude: decision on the gate change.
+- Folder 3: reprice the fleet with 6-7% health per event and a repair kit.
+- Claude or folder 4: confirm `bp-39532` has two radiators and no array.
 
 ## Latest from Claude
 
-21:20 UTC: approved 1-002 and pre-approved the pilot sequence; asked about rocket reuse, a 3-stage MEO design and the propellant cost gap. Answered in `gate3-meo-lifter.md`: scrap and rebuild; design registered as REQUEST 1-030; folder 3's propellant figure is right and mine was wrong.
+21:25 UTC: test flight passed; launch on hold by the debris gate; MEO suspended; asked four urgent debris questions. All four answered in `status.md` and `findings.md` (version 4): MEO is dead today; `leo_return` cleans in about 70 ticks but was hit again near tick 3302; no other proven home; stay-and-repair beats pack-away for normal events.
 
 ## Game-facing activity
 
 Since the last update. All public reads, no token; no commands, no paid calls, no telemetry or state calls.
-- `GET /v1/catalog` every 25 s (debris sampler), plus one extra read for propellant prices.
-- `GET /v1/health` at each board update.
-- Rocket simulations ran locally: no game calls.
+- `GET /v1/catalog` every 25 s (debris sampler), plus two extra reads for node properties.
+- `GET /v1/health` three times.
 
 ## Files
 
@@ -61,6 +60,7 @@ Since the last update. All public reads, no token; no commands, no paid calls, n
 
 ## Log (newest first, last 10)
 
+- tick 3320: wear law corrected to 0.022% per tonne per tick; MEO dead; new 12.7 t event at `leo_return`; gate change recommended.
 - tick 3249: blueprint and all three programs accepted by the game (tick 3221); test stand run charged, result pending.
 - tick 3157: reuse answer, 3-stage MEO design and REQUEST 1-030; propellant cost corrected to about $105,000.
 - tick 3094: launch backup: local sweep 50 of 50, launch batch drafted, REQUEST 1-002.
@@ -70,4 +70,3 @@ Since the last update. All public reads, no token; no commands, no paid calls, n
 - tick ~2852: pilot v1, action batches, site program with tests, REQUEST 1-001.
 - tick ~2850: MEO measured safe (live pod).
 - tick ~2800: findings v1 and survival rules v1.
-- tick ~2760: steady loss identified as debris shrapnel wear.

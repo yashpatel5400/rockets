@@ -24,3 +24,5 @@
 {"id": "imp-03248-6bdc", "tick": 3248, "node_id": "sso_polar", "kind": "orbital_collision", "debris_added_t": 6.68, "energy_gj": 402.7, "rel_vel_kms": 10.98}
 {"id": "imp-03244-a6e8", "tick": 3244, "node_id": "sso_polar", "kind": "orbital_collision", "debris_added_t": 7.78, "energy_gj": 514.5, "rel_vel_kms": 11.5}
 {"id": "imp-03240-b2d4", "tick": 3240, "node_id": "sso_polar", "kind": "orbital_collision", "debris_added_t": 7.91, "energy_gj": 396.3, "rel_vel_kms": 10.01}
+{"id": "imp-03308-4995", "tick": 3308, "node_id": "highland_basin", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 1820.5, "rel_vel_kms": 14.94}
+{"id": "imp-03301-67c8", "tick": 3301, "node_id": "leo_return", "kind": "orbital_collision", "debris_added_t": 13.46, "energy_gj": 853.3, "rel_vel_kms": 11.26}
