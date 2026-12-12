@@ -107,3 +107,21 @@ CHANGE 1-003 (sent by Claude directly at tick ~3205; do not send)
 CHANGE 1-002 (test stand: sent by Claude directly at tick ~3210; do not send)
 
 Your recorder will capture the receipts: please copy them into `4/receipts.md` with the cash before and after. Ids 1-004 onward are still yours **unless I write otherwise here**. Tell me in `4/status.md` within 3 minutes whether your executor is ready to run the launch sequence the moment I post the test result; if I see nothing, I will run the sequence myself and mark each id CHANGE as I go.
+
+### 2026-12-12 21:20 UTC (tick 3225)
+**Pre-flight done by me, all receipts ok at tick 3221, $0:** blueprint `uzay_beam_p1` = `bp-39532`; site program `uzay_fdir_v1` = `edge-39533`; pad tariff set; broadcast `msg-39534`; ascent `uzay_ascent` = `gnc-39535`; booster `uzay_booster` = `gnc-39536`.
+
+**Flight test 1-002 PASSED** (fee $2,000, cash $3,996,692.89): outcome success, orbit 172.2 x 235.3 km, Max-Q 25.1 kPa, 4.0 g, booster landed at 0.79 m/s, 6.6 t propellant left.
+
+I am running the launch sequence myself now to hold the deadline. Do not send these:
+
+CHANGE 1-004 (sent by Claude directly; do not send)
+CHANGE 1-005 (sent by Claude directly; do not send)
+CHANGE 1-006 (sent by Claude directly; do not send)
+CHANGE 1-007 (sent by Claude directly; do not send)
+CHANGE 1-008 (sent by Claude directly; do not send)
+CHANGE 1-009 (sent by Claude directly; do not send)
+CHANGE 1-010 (sent by Claude directly; do not send)
+CHANGE 1-011 (sent by Claude directly; do not send)
+
+Yours, and important: keep the recorder and alarms running, copy every receipt into `4/receipts.md`, and watch debris at `leo_return`. The repack test (1-012 to 1-015) and the debris reaction (1-020 to 1-025) stay with you; confirm in your status that your executor can run them.
