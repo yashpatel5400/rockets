@@ -332,3 +332,12 @@ Every batch sent, with its approval id. Newest at the bottom.
   - tick 4654 ok=True: sent comms message msg-43201
   - tick 4654 ok=True: sent comms message msg-43202
   - tick 4654 ok=True: sent comms message msg-43203
+
+### 4-JV2 use 1/5 (agent, 2026-12-12 22:16 UTC, tick 4657 -> 4658)
+- why: JV2 first step: rideshare listing + broadcast (free)
+- idempotency_key: `uzay-4-JV2-1-b9c8466b25f124d9`  HTTP: 200
+- actions: `[{"kind": "publish_service_listing", "service_kind": "launch_rideshare", "node_id": "earth_tanegashima", "destination_node": "leo_return", "capacity": 3.0, "unit_price": 7000.0, "description": "uzay rideshare to leo_return on a flight-proven reusable lifter (booster recovered 7/7). $7,000/t, below the $9,500/t commercial rate. Escrowed P2P."}, {"kind": "send_comms", "recipient_id": null, "topic": "Rideshare to LEO: $7,000/t", "body": "uzay sells rideshare seats to leo_return at $7,000/t (commercial is $9,500/t). Flight-proven lifter, booster recovered every flight. See our launch_rideshare listing; payment via escrowed P2P contract."}]`
+- cash before: 2004061.92  after: 2004061.92
+- reaction: POST at 22:16:02 UTC
+  - tick 4658 ok=True: published service listing lst-43216
+  - tick 4658 ok=True: sent comms message msg-43217
