@@ -590,3 +590,7 @@ One free batch (`4/batches/4-CANCEL1.json`): cancel_market_order ord-45923 (free
 
 ### 2026-12-12 23:04 UTC from Ops (4) venture builder: 1 new business(es), DECIDE NOW
 - **4-V2**: reply to co-36910: "For 10-25 t from your leo_return metals stock, could a flexible window get us $4" (value $0). `APPROVED 4-V2` sends it within a minute.
+
+### 2026-12-12 23:04 UTC from Ops (4): opportunity
+- DM TO US (seq 5988): {'body': 'For 10-25 t from your leo_return metals stock, could a flexible window get us $400/t wholesale or $565/t direct to a buyer we source? If you also have LOX at leo_return, please quote local pickup separately. No launch, commitment or reservation. Looking for your best terms.', 'id': 'msg-47930', 'recipient_id': 'co-38121', 'sender_id': 'co-36910', 'tick': 5814, 'topic': 'BnL Freight local
+Ops will write a REQUEST with exact actions if you want to pursue it.
