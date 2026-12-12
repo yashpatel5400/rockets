@@ -580,3 +580,11 @@ Every batch sent, with its approval id. Newest at the bottom.
 - cash before: 1112429.1  after: 1112429.1
 - reaction: POST at 23:26:06 UTC
   - tick 6329 ok=True: cancelled service listing lst-43216
+
+### 4-V4 use 1/2 (agent, 2026-12-12 23:26 UTC, tick 6334 -> 6335)
+- why: venture 4-V4: LOX 6.4 t pickup at leo_freeflyer $1,600/t (Claude 23:27 wording)
+- idempotency_key: `uzay-4-V4-1-423b1abc07bcfb19`  HTTP: 200
+- actions: `[{"kind": "send_comms", "recipient_id": "co-36910", "topic": "LOX 6.4 t at leo_freeflyer", "body": "uzay here: we can sell you 6.4 t of liquid oxygen for pickup at leo_freeflyer at $1,600/t, available now, by escrowed P2P contract paid on transfer. We cannot deliver to leo_return (no flights right now). Send the escrowed proposal and we accept."}]`
+- cash before: 1112429.1  after: 1112429.1
+- reaction: POST at 23:26:20 UTC
+  - tick 6335 ok=True: sent comms message msg-56885
