@@ -615,3 +615,6 @@ Details: `4/leaders.md`.
 
 ### 2026-12-12 23:06 UTC from Ops (4) venture builder: 1 new business(es), DECIDE NOW
 - **4-V3**: sell 17.92 t structural_parts into a $4,798/t bid at leo_return (value $85,980). `APPROVED 4-V3` sends it within a minute.
+
+### 2026-12-12 23:08 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-ENT1: waiting 1377 ticks. Please write APPROVED / DENIED 4-ENT1 in 4/from-claude.md.

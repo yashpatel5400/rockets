@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 2 s ago, tick 5900). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 1 s ago, tick 5904). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Debris (tick 5889):** `leo_return` **32.5363 t** (CRITICAL, impacts last 30 ticks: 3) · `leo_freeflyer` **34.2214 t** (CRITICAL, impacts last 30 ticks: 0)
+**Debris (tick 5900):** `leo_return` **27.7361 t** (CRITICAL, impacts last 30 ticks: 2) · `leo_freeflyer` **32.0293 t** (CRITICAL, impacts last 30 ticks: 0)
 
-**Updated:** 2026-12-12 23:08 UTC · **Game tick:** 5900
+**Updated:** 2026-12-12 23:08 UTC · **Game tick:** 5904
 
 ## Working on now
 
@@ -117,9 +117,9 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 4453 packets, 0 unfilled gaps | tick 5900 |
-| Cash | $1,026,522.23 (-2,972,252.72 since tick 2956, no commands) | tick 5900 |
-| Fleet | none | tick 5900 |
+| Recorder | LIVE, 4457 packets, 0 unfilled gaps | tick 5904 |
+| Cash | $1,026,522.23 (-2,972,252.72 since tick 2956, no commands) | tick 5904 |
+| Fleet | none | tick 5904 |
 | Batches sent | 55 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
@@ -139,7 +139,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 4453 packets, seq 1497-6075, gaps 11 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 4457 packets, seq 1497-6079, gaps 11 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-12 23:08 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
@@ -205,12 +205,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x1
-- guard.py: `GET /v1/catalog (public, no token)` x12
-- opportunities.py: `GET /v1/comms (public, no token)` x1
-- opportunities.py: `GET /v1/market/macro (public, no token)` x1
-- opportunities.py: `GET /v1/rfps (public, no token)` x1
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x2
+- guard.py: `GET /v1/catalog (public, no token)` x4
 
 ## Log (newest first, last 10)
 
