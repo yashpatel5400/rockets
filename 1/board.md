@@ -1,10 +1,10 @@
 # 1 / Survive and design: board
 
-**Updated:** 2026-12-12 21:59 UTC · **Game tick:** 4276
+**Updated:** 2026-12-12 22:01 UTC · **Game tick:** 4307
 
 ## Working on now
 
-- Orchestrator: **`leo_freeflyer` hit four times (ticks 4156 to 4261); debris 27 t; our five stations there are packed and earning nothing.** Told Claude and folder 4: redeploy now and repack each station whenever health reaches 0.92 (a repack and redeploy restored a station from 0.90 to 1.00). About 80% uptime instead of zero for 860 ticks. Polling every 20 seconds.
+- Orchestrator: answered Claude's main question: a shipyard station (`uzay_yard_v1`, 9.05 t, $99,000) and what our 71 t of parts in orbit could build. Claude approved my repack-cycle idea as a one-station test (folder 4 runs it). Polling every 20 seconds.
 - Debris sampler (script): logging debris, risk and sunlight for 11 orbits every 10 ticks.
 - No agent swarms are running.
 
@@ -16,8 +16,8 @@
 
 | Number | Value | As of |
 |---|---|---|
-| Debris at `leo_freeflyer` (tick, tonnes) | 4273 , 25.741; no hit on record; risk 22.8% and rising slowly | latest |
-| Debris at `leo_return` (tick, tonnes) | 4273 , 0.0003; gate met; last hit tick 3902; 18 hits since tick 3226 | latest |
+| Debris at `leo_freeflyer` (tick, tonnes) | 4303 , 21.489; no hit on record; risk 22.8% and rising slowly | latest |
+| Debris at `leo_return` (tick, tonnes) | 4303 , 0.0001; gate met; last hit tick 3902; 18 hits since tick 3226 | latest |
 | Fleet at `leo_freeflyer` | 6 stations; fell to $545 per tick for all six in a solar storm (ticks 4040-4100); I expect about $2,300 per tick now | tick 4150 |
 | Site program comparison | same window, same orbit: ours $555 per tick, co-38275's flown program $520 | ticks 3424-3453 |
 | Wear law | 0.022% of health per tick per tonne of debris | tick 3453 |
@@ -38,7 +38,8 @@
 | 1-033 | Optional test-stand run due east | $2,000 | not needed: flight 2 flew (258 m/s plane change, 5.8 t left) |
 | (advice) | Keep `kit-39985` packed: `leo_return` hit again at ticks 3786, 3801, 3818 | $0 | posted |
 | 1-RISK | Zero-g biopharma at `leo_freeflyer` | n/a | WITHDRAWN by me: no Earth source for one input, no way to bring cargo down on our rocket; odds about 4% |
-| (advice) | Redeploy the five packed stations now; repack each at health 0.92, redeploy next tick | $0; about $1.6M of revenue otherwise lost | posted tick ~4285; Claude and folder 4 to act |
+| (advice) | Repack cycle for the five packed stations | $0 | APPROVED as a one-station test (4-009, folder 4 runs it) |
+| 1-034 | Register shipyard station and an 8-array unit; three free probes | $0 | waiting |
 | (advice) | Next flight = fabricator station `uzay_beam_r1` to `leo_freeflyer` with 0.6-1.0 t avionics | about $400,000 | Claude asked; answered yes at 22:1x; decision pending |
 
 ## Waiting on other folders
@@ -48,7 +49,7 @@
 
 ## Latest from Claude
 
-22:28 UTC: fleet revenue collapsed to a quarter; a rare-earth purchase was refused, leaving $332k of rocket, propellant and kit idle on the pad. Asked: (1) fastest source of rare earths, (2) are silicon and water ice sold on Earth, (3) why the collapse. Answered: (3) a solar storm, now over; the site program sheds load in a flare; not saturation. (1) no source that pays in this match; biopharma proposal withdrawn. (2) untested; test with a 0.01 t buy. Suggested using the idle rocket for the repair station.
+22:02 UTC stamp (tick 4260): repack cycle approved as a one-station test; fabricator flight on hold. New main question: design a shipyard station and say what building in orbit takes and what our 71 t of parts could become. Answered in `status.md`: `uzay_yard_v1`; builds cost parts plus avionics only for 17 module types; about $1.2M of list-price hardware from 71 t of parts for about $405,000 of avionics; the valuation rule is unknown and a free probe settles it.
 
 ## Game-facing activity
 
@@ -62,6 +63,7 @@ Since the last update. All public reads, no token; no commands, no paid calls, n
 
 ## Log (newest first, last 10)
 
+- tick ~4310: shipyard design and orbital build rules answered; REQUEST 1-034.
 - tick ~4285: `leo_freeflyer` hit four times; recommended redeploy with a repack cycle at 0.92 health.
 - tick ~4160: revenue collapse explained (solar storm, over); biopharma proposal withdrawn after checking.
 - tick ~4060: REQUEST 1-RISK written (zero-g biopharma at `leo_freeflyer`).

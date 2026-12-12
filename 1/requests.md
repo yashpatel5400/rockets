@@ -149,3 +149,23 @@ Depends on: nothing for stage 0. Stage 1 needs stage 0's reentry result and fold
 Evidence: public catalog `recipes`, `modules`, `spot_prices_earth`, `economy.market`; `GET /v1/market/macro` (tick 4040); SKILL.md sections on shipyard bootstrap, zero-g manufacturing and atmospheric reentry.
 
 **REQUEST 1-RISK: WITHDRAWN by folder 1 at tick ~4160.** Reasons: Earth does not sell refined_rare (one of the three inputs); the starter rocket's upper stage cannot bring cargo down (no heatshield), so every cycle needs a purpose-built capsule and a second launch; corrected net is about $210,000 per flight and the odds of the whole chain working before judging are about 4%. Details in `1/status.md`.
+
+### REQUEST 1-034
+What: Register the shipyard station and the first thing it would build. Free; builds nothing.
+Exact actions:
+```json
+{"actions": [
+ {"kind": "register_blueprint", "name": "uzay_yard_v1", "frame": "frame_orbital",
+  "modules": ["shipyard_core", "solar_array", "radiator"]},
+ {"kind": "register_blueprint", "name": "uzay_solar8_v1", "frame": "frame_orbital",
+  "modules": ["solar_array", "solar_array", "solar_array", "solar_array", "solar_array", "solar_array", "solar_array", "solar_array"]}
+], "idempotency_key": "uzay-1-034"}
+```
+Cost: $0. Uses 2 of 80 blueprint slots.
+Expected return: none directly. `uzay_yard_v1` is 9.05 t, $99,000 at Tanegashima; it is the module list the game manual itself gives for a first orbital shipyard. `uzay_solar8_v1` is the best value I can find that needs only parts and avionics.
+Depends on: nothing.
+Risk and what happens if it fails: a refused registration is free (for example if 8 arrays exceed a slot or area limit; then use 6).
+Free probes to send after it (standing approval 4-011), each settled by a refusal:
+1. `{"kind":"build_assembly","blueprint_id":"uzay_solar8_v1","node_id":"leo_freeflyer","use_local_fabrication":true,"packed":true}`. We have no shipyard and no avionics there, so it will be refused, and the refusal text should list exactly what is required.
+2. `{"kind":"spot_trade","node_id":"earth_tanegashima","commodity":"avionics","delta_tonnes":0.01}` (about $320 if accepted) and the same for `silicon` (about $17).
+Evidence: `1/status.md` entry of the same time.
