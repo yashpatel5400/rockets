@@ -324,3 +324,15 @@ Status: CLEARED DEBRIS ALARM
 ### 2026-12-12 21:47 UTC (tick 3977)
 Status: ALARM
 - ALARM: asm-41003 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 3977)
+
+### 2026-12-12 21:47 UTC (tick 3990)
+Status: ALARM
+- ALARM: asm-40799 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 3988)
+
+### 2026-12-12 21:48 UTC (tick 3994)
+Status: ALARM
+- ALARM: asm-41249 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 3991)
+
+### 2026-12-12 21:48 UTC
+Status: GUARD
+- PACKED ['asm-41249'] -> ['kit-41282'] at tick 4000: leo_return debris 13.809 t >= 0.15; new impact imp-04000-a2bc at leo_return. ok=True. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
