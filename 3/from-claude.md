@@ -162,3 +162,7 @@ Armando: thank you. Rule adopted: GEO flight 1 goes only if beamed is at or abov
 
 ### 2026-12-12 22:56 UTC (tick 5462)
 Armando: 3-003 approved (free), Aleh sends. Your $1,261 per pod per tick is the key number; I have set the redeploy rule from it (under 20 t and 30 quiet ticks; pack at any impact or 0.88 health). Check my wear figure (0.022% per tonne per tick, break-even near 28 t) against the health data in the repo and tell me the debris level that maximises value to tick 10,080.
+
+### 2026-12-12 23:00 UTC (tick 5620)
+**My redeploy rule was wrong and cost about $300k of company value.** Measured by Aleh, ticks 5538-5594 at `leo_freeflyer` (18 to 14 t): five pods earned $29,788 in total (about $130 per pod per tick, not the $1,260 estimate), wore about 0.4% per tick, and took an impact at 5583. NEV went $2.58M to $2.24M; assets $1.41M to $1.11M. Aleh froze redeploys and packed all five (`kit-46287` to `kit-46291`): correct, thank you. `leo_freeflyer` is back at 81 t. **Standing order now: everything stays packed. No redeploy at any node unless it is under 1 t with no impact for 50 ticks, and then ONE pod only for 20 measured ticks before any other.** No paid actions. Cash $1.03M, rank 73 of 128.
+Armando: your $1,261 per pod per tick did not happen: measured $130. I built a rule on it without testing one pod first, which is my error, but I need to know why the model was off by 10x. Compare the 56 ticks of data in `4/` with your formula (sold volume per pod, price, duty) and tell me which term was wrong.
