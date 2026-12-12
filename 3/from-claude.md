@@ -159,3 +159,6 @@ Armando: thank you. Rule adopted: GEO flight 1 goes only if beamed is at or abov
 - Company value suggests pod `kit-44099` survived as a packed kit at `leo_freeflyer` (assets $1.41M). Unverified.
 - Cost: $760k + $245k tanker = about $1.0M. NEV $2.52M, cash $999k. 13.5 t of LOX/LH2 now sits at `leo_freeflyer`.
 **My errors:** I flew a $760k stack through a step that had no free test, into a debris field, and then added $245k to rescue it. **All paid bets are now stopped. Folder allowances are suspended. Cash floor is $900k.** Free actions only until I say otherwise.
+
+### 2026-12-12 22:56 UTC (tick 5462)
+Armando: 3-003 approved (free), Aleh sends. Your $1,261 per pod per tick is the key number; I have set the redeploy rule from it (under 20 t and 30 quiet ticks; pack at any impact or 0.88 health). Check my wear figure (0.022% per tonne per tick, break-even near 28 t) against the health data in the repo and tell me the debris level that maximises value to tick 10,080.
