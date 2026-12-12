@@ -40,3 +40,12 @@ The executor also refuses whenever a line starting `HALT` is in `4/from-claude.m
 - Stop loop: `touch 4/run/board.stop`
 - Judgment text (working on, needs human, waiting on, what I did about Claude's latest): `4/board_notes.json`.
 - Every game-server call is logged to `4/run/game_calls.jsonl`; the board lists the ones since its last rewrite.
+
+## Snapshot puller (authorized by the human owner, tick ~3420)
+- Start: `nohup python3 4/ops/snapshot.py >> 4/run/logs/snapshot.out 2>&1 < /dev/null &`
+- Stop: `touch 4/run/snapshot.stop` (also `4/ops/halt.sh --all`)
+- 1 full snapshot per 8 ticks (free quota is 2). Newest: `4/run/snapshot_full.json`; history: table `snapshots`.
+- Never sign in to the Team Console: it polls without a limit and goes over the free quota.
+
+## Debris watch
+- Start: `nohup python3 4/ops/debris.py >> 4/run/logs/debris.out 2>&1 < /dev/null &`; stop: `touch 4/run/debris.stop`

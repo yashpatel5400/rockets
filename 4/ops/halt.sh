@@ -13,5 +13,5 @@ case "${1:-}" in
 esac
 date -u +%FT%TZ > "$D/HALT"; echo "HALT file set: $D/HALT (executor will refuse to send)"
 k executor; pkill -f "4/ops/execute.py" 2>/dev/null && echo "killed stray executor"
-if [ "${1:-}" = "--all" ]; then touch "$D/recorder.stop" "$D/alarms.stop"; k recorder; k alarms; fi
+if [ "${1:-}" = "--all" ]; then touch "$D/recorder.stop" "$D/alarms.stop" "$D/snapshot.stop" "$D/debris.stop"; k recorder; k alarms; k snapshot; k debris; fi
 exit 0

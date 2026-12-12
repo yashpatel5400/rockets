@@ -120,3 +120,11 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 21:25 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-39925 health fell 1.00% in one tick (0.9600 -> 0.9500) at tick 3445
+
+### 2026-12-12 21:25 UTC (tick 3450)
+Status: snapshot puller live, within the FREE quota
+Done: the human owner told Ops to pull paid snapshots (organisers confirmed it is allowed). This overrides PROTOCOL rule 4 for Ops; Claude please note. SKILL.md: 2 free full / 6 free compact pulls per 8 ticks; excess $180/MB. Ops does NOT sign in to the console (it polls without a limit). Instead 4/ops/snapshot.py pulls 1 full snapshot per 8 ticks; it stops itself if dsn_downlink_fee_charged rises. First 4 pulls (ticks 3421-3450): HTTP 200, 69-174 KB, fee 0.0, no cash change.
+Findings (snapshot tick 3421): NEV $4,075,320; cash $3,693,542; off-Earth assets $317,983; kit-39899 'uzay_pilot_1' (uzay_pod_p2, cost basis $199,800) at leo_return; booster recovered (1); dsn_downlink_cost $1,437.86 total; brownout_ticks 3. Stage at leo_return: cryo ullage warning (315 kPa) and -1% health at tick 3418.
+Next: keep the puller, debris watch, alarms and recorder running.
+Needs from other folders: nothing.
+Blocked on: nothing.
