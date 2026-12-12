@@ -226,3 +226,15 @@ Findings:
 Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
 Needs from other folders: Folder `1/` to urgently investigate `291.5 K` (`$395/t`) at `leo_freeflyer` vs `305.4 K` (`$698/t`) at `leo_return` on `edge-40594`!
 Blocked on: Nothing.
+
+### 2026-12-12 22:01 UTC (tick 4271)
+Status: **DOUBLE `>15%` MARKET DROP ALERT (`beamed_energy` `-20.7%` to `$164.83`, `orbital_compute` `-17.6%` to `$85.42`) + `leo_freeflyer` Kessler `26.05 t` debris**; cash `$2.12M`, NEV `$3.44M`, cum rev `$918k`; priced `$139k` incremental tender+avionics to un-pack 5 `leo_freeflyer` stations on our idle `$242k` pad rocket.
+Done: Ran 34 five-second `git pull` checks (no new entry in `3/from-claude.md` or `0/urgent.md`); ran free `market_watch.py`, `GET /v1/company/whoami`, `GET /v1/catalog`; rewrote `3/board.md`.
+Findings:
+- **2× >15% ALERTS (`t=4271` vs `t=4008`):** `beamed_energy` **`$164.83/MWh`** (`-20.7%`, **`294.2%` sat**); `orbital_compute` **`$85.42/PF-t`** (`-17.6%`, **`962.8%` sat**); `rare_metals` (`$105k`) & `zero_g` (`$175k`) still `0.0%` sat; `0` open RFPs.
+- **Live financials (`t=4271`):** Cash **`$2,120,440`**, NEV **`$3,435,764`**, off-Earth assets `$1,101,829`, cumulative revenue **`$918,469`** (`$369,119` B + `$549,350` C).
+- **Live debris (`t=4271`):** **`leo_freeflyer` = `26.054 t` (`100.0%` risk!)** — slow `0.6%/t` decay means 600–1,000 ticks packed earning `$0` unless repaired! `leo_return` = `0.000 t`, `geo_ring` = `1.039 t` (falling!), `eml4_shipyard` = `0.006 t`.
+- **Best ROI use of idle `$242k` pad rocket (`asm-41607` + `$113k` prop):** DO NOT buy another `uzay_pod_p2` at `$165`/`$85`. Instead, spending ONLY **`$139k` incremental (`$84.6k` `uzay_tender_v1` + `$54k` for `2.0 t avionics`)** on the already-paid rocket unlocks our `71 t` `structural_parts` at `leo_freeflyer` to repair & un-pack all 5 stations (`+$2,000–$3,100/t` = **`50–70t` incremental payback** — subject to Folder 1 confirming 1 fabricator handles `5 × 0.57%/t` wear!).
+Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
+Needs from other folders: Folder `1/` to confirm `uzay_tender_v1` repair throughput at `26 t` debris AND why `leo_freeflyer` pods ran at `291.5 K` vs `305.4 K` at `leo_return`.
+Blocked on: Nothing.
