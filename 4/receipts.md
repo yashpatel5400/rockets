@@ -386,3 +386,12 @@ Every batch sent, with its approval id. Newest at the bottom.
 - cash before: 2004181.92  after: 2004181.92
 - reaction: POST at 22:26:03 UTC
   - tick 4891 ok=True: compiled & uploaded Ascent flight software 'uzay_ascent_3s_v1' (gnc-43801)
+
+### 4-003 use 9/1000 (agent, 2026-12-12 22:35 UTC, tick 5104 -> 5105)
+- why: leo_return debris 94.687 t >= 0.15
+- idempotency_key: `uzay-4-003-9-176cd2f9047d55a1`  HTTP: 200
+- actions: `[{"kind": "set_policy", "assembly_id": "asm-44369", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-44369"}]`
+- cash before: 1244148.92  after: 1244148.92
+- reaction: POST at 22:34:59 UTC
+  - tick 5105 ok=True: updated policy on asm-44369
+  - tick 5105 ok=True: repacked 'uzay_probe_1' (asm-44369) into kit kit-44370 (9.8t) at leo_return
