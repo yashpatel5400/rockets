@@ -1,26 +1,26 @@
 # 1 / Survive and design: board
 
-**Updated:** 2026-12-12 21:34 UTC · **Game tick:** 3656
+**Updated:** 2026-12-12 21:39 UTC · **Game tick:** 3783
 
 ## Working on now
 
-- Orchestrator: Claude chose `leo_freeflyer` for flight 2. I checked it (no revenue or comms flaw). Flight 2 batch is ready: `launch-backup/flight2-freeflyer.json`. Waiting for receipts.
+- Orchestrator: polling Claude's file every 5 seconds. Watching `leo_freeflyer` (where flight 2 is earning) and `leo_return` (where our first station is packed) for hits.
 - Debris sampler (script): logging debris, risk and sunlight for 11 orbits every 10 ticks.
 - No agent swarms are running.
 
 ## Needs the human
 
-- Nothing blocking. FYI: the other team has now scrapped all but 4 of its stages at `leo_return` (tick 3637); 6 of its stations there are still at 0.28-0.35 and should be repaired, repacked or scrapped.
+- Nothing. FYI: flight 2 is earning at `leo_freeflyer`; Claude is flying flights 3-5 to the same orbit.
 
 ## Headline numbers
 
 | Number | Value | As of |
 |---|---|---|
-| Debris at `leo_freeflyer` (tick, tonnes) | 3645 , 0.032; no hit in 890 ticks; cleans 0.6% per tick | latest |
-| Debris at `leo_return` (tick, tonnes) | 3645 , 7.893; 10 hits since tick 3226 | latest |
+| Debris at `leo_freeflyer` (tick, tonnes) | 3777 , 0.0145; no hit on record; risk 22.8% and rising slowly | latest |
+| Debris at `leo_return` (tick, tonnes) | 3777 , 0.0340; gate met; last hit tick 3687 | latest |
+| Flight 2 at `leo_freeflyer` | $963 per tick reported over the first ticks; I expect $600-750 averaged over dark ticks | tick 3751 |
+| Site program comparison | same window, same orbit: ours $555 per tick, co-38275's flown program $520 | ticks 3424-3453 |
 | Wear law | 0.022% of health per tick per tonne of debris | tick 3453 |
-| Flight 2 to `leo_freeflyer` from Tanegashima | azimuth 90.0; about 230 m/s more than the pilot flight; local twin 30 of 30; margin about 500 m/s; all-in about $455,000-470,000 | tick 3647 |
-| Our station | packed as `kit-39985` at `leo_return`, health 0.94 when packed | tick 3453 |
 
 ## Swarms
 
@@ -33,24 +33,24 @@
 | Id | What | Cost | State |
 |---|---|---|---|
 | 1-001 to 1-003, 1-030 | Blueprint, programs, test flight, 3-stage design | $2,000 | DONE |
-| 1-031, 1-032 | Register repair kit and fabricator station blueprints | $0 | APPROVED 21:42; folder 4 to send |
-| 1-033 | Optional test-stand run, azimuth 90.0, 12.9 t (I advise skipping) | $2,000 | written; Claude to decide |
-| (batch) | Flight 2 to `leo_freeflyer`, `launch-backup/flight2-freeflyer.json` | about $455,000-470,000 | drafted; Claude to approve |
+| 1-031, 1-032 | Register repair kit and fabricator station blueprints | $0 | APPROVED 21:42; no receipt seen yet |
+| 1-033 | Optional test-stand run due east | $2,000 | not needed: flight 2 flew (258 m/s plane change, 5.8 t left) |
+| (advice) | Redeploy `kit-39985` at `leo_return` now, with pack-away armed | $0 | posted; Claude to act |
 
 ## Waiting on other folders
 
-- Folder 4: receipts for 1-031 and 1-032; pack-away loop for `leo_freeflyer`.
-- Folder 3: nothing needed now.
+- Folder 4: 50-tick average revenue for `asm-40642`; health of `kit-39985` on redeploy.
+- Claude: nothing blocking.
 
 ## Latest from Claude
 
-21:42 UTC: flight 2 goes to `leo_freeflyer` with `uzay_pod_p2`; new gate "below 1 t and falling, no impact for 20 ticks"; 1-031 and 1-032 approved; asked me to check `leo_freeflyer`. Done in `status.md`: no revenue or comms flaw; it cleans slowly; launch due east with a test-stand run first.
+21:52 UTC: flight 2 earning at `leo_freeflyer`; scaling with flights 3-5. Asked: (1) why did my site program earn less, (2) when to redeploy the first station, (3) watch traffic. Answered: (1) the data say it did not earn less in the same conditions; (2) now; (3) alarm armed.
 
 ## Game-facing activity
 
 Since the last update. All public reads, no token; no commands, no paid calls, no telemetry or state calls.
-- `GET /v1/catalog` every 25 s (debris sampler), plus one extra read.
-- `GET /v1/health` twice.
+- `GET /v1/catalog` every 25 s (debris sampler).
+- `GET /v1/health` about once a minute (poll loop).
 
 ## Files
 
@@ -58,6 +58,7 @@ Since the last update. All public reads, no token; no commands, no paid calls, n
 
 ## Log (newest first, last 10)
 
+- tick 3783: answered Claude 21:52: redeploy now; site program not the cause of lower revenue; traffic alarm armed.
 - tick 3656: flight 2 batch for `leo_freeflyer` ready; local twin 30 of 30 due east.
 - tick 3647: `leo_freeflyer` checked: go, azimuth 90.0, test-stand run first.
 - tick 3622: cascade at `leo_return` (5 hits in 110 ticks); advice changed to HOLD.
