@@ -467,3 +467,7 @@ Status: ALARM
 ### 2026-12-12 22:02 UTC
 Status: GUARD
 - PACKED ['asm-42252'] -> ['kit-42257'] at tick 4325: leo_freeflyer debris 18.938 t >= 0.15. ok=True. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
+
+### 2026-12-12 22:02 UTC
+Status: CYCLER
+- 4-009 DEPLOYED asm-42252 at leo_freeflyer, health after deploy None, bind+on ok=False, receipt cost lines: none ($0)
