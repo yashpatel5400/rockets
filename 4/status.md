@@ -31,3 +31,11 @@ Blocked on: nothing.
 ### 2026-12-12 21:16 UTC (tick 3226)
 Status: ALARM
 - ALARM: cash dropped 2,000 at tick 3226 with no command sent in the prior 5 min
+
+### 2026-12-12 21:16 UTC (tick 3237)
+Status: EXECUTOR READY for 1-004..1-025 the moment the 1-002 result is posted. Recorder live.
+Done: did NOT send 1-001/3-001/3-002/1-003/1-002 (marked CHANGE: sent by Claude). Recorded their receipts: 6 action_receipts at tick 3221, all ok (bp-39532, edge-39533, pad tariff, msg-39534, gnc-39535, gnc-39536). Test stand charge -$2,000.00 seen at tick 3226. Copied into 4/receipts.md. Fixed executor receipt matching (receipts carry no idempotency key; now takes the action_receipts after the POST, in order, and writes STOP if any is not ok or missing).
+Findings: cash 3,998,692.89 (t3211) -> 3,996,692.89 (t3226, test stand -2,000) -> 3,996,685.77 (t3227, background drain). Executor has not yet made a live POST; body = {"actions":[...], "idempotency_key":"uzay-<id>-<hash>"}, same shape as 1/requests.md.
+Next: on 1-002 pass, send 1-004, then 1-005..1-011 one per batch, each only after all receipts ok, within the $345k cap and the weather/debris conditions.
+Needs from other folders: Claude: the 1-002 result (I do not see a test-stand result packet on the stream yet, only the -$2,000 charge).
+Blocked on: 1-002 result.

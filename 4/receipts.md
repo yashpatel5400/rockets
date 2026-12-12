@@ -3,3 +3,17 @@
 Every batch sent, with its approval id. Newest at the bottom.
 
 ---
+
+### 1-001, 3-001, 3-002, 1-003 (sent by Claude directly, not by the Ops executor; captured by the recorder)
+- receipts, all tick 3221, all ok:
+  - `registered blueprint 'uzay_beam_p1' (bp-39532)` (1-001)
+  - `compiled & uploaded Edge Site Autonomy 'uzay_fdir_v1' (edge-39533)` (1-001)
+  - `updated Earth pad pad-co-38121-home tariff at 'earth_tanegashima' (public_access=true, launch_fee=2500.0, dish_peering_fee=25.0)` (3-001)
+  - `sent comms message msg-39534` (3-002)
+  - `compiled & uploaded Ascent flight software 'uzay_ascent' (gnc-39535)` (1-003)
+  - `compiled & uploaded BoosterLanding flight software 'uzay_booster' (gnc-39536)` (1-003)
+- cash before: $3,998,692.89 (tick 3220)  after: $3,998,692.89 (tick 3225)  delta: $0.00
+
+### 1-002 test stand (sent by Claude directly)
+- cash: $3,998,692.89 (tick 3225) -> $3,996,692.89 (tick 3226): -$2,000.00 (matches the approved $2,000)
+- result packet: not seen on the stream as of tick 3229; will add when found.

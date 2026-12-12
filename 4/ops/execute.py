@@ -153,9 +153,9 @@ def run(a, aid):
     deadline = time.time() + (0 if (status is not None and status >= 400) else a.receipt_wait)
     while time.time() < deadline:
         rows = con.execute("SELECT tick, type, raw FROM packets WHERE received_at>=? ORDER BY seq",
-                           (sent_at - 5,)).fetchall()
-        receipts = [(t, ty, raw) for t, ty, raw in rows
-                    if "receipt" in (ty or "").lower() + raw[:200].lower() and any(i in raw for i in ids)]
+                           (sent_at,)).fetchall()
+        # receipts carry no idempotency key: take action_receipts recorded after our POST, in order
+        receipts = [(t, ty, raw) for t, ty, raw in rows if ty == "action_receipt"][:len(actions)]
         if receipts and len(receipts) >= len(actions):
             break
         time.sleep(2.5)
@@ -170,6 +170,9 @@ def run(a, aid):
              f"- HTTP body: `{text[:600].replace('`', chr(39))}`",
              f"- cash before: {cash0}  after: {cash1}  delta: {delta}",
              f"- receipts ({len(receipts)}):"]
+    bad = [raw for _, _, raw in receipts if '"ok":false' in raw.replace(" ", "")]
+    if bad or len(receipts) < len(actions):
+        entry.append(f"- **STOP: {len(bad)} failed receipt(s), {len(actions) - len(receipts)} missing. Next batch must not be sent.**")
     for t, ty, raw in receipts[:50]:
         entry.append(f"  - tick {t} {ty}: `{raw[:500].replace('`', chr(39))}`")
     if not receipts:
