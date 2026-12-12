@@ -396,3 +396,13 @@ Findings:
 Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`; monitor `REQUEST 3-003` approval & free market/RFP/orderbook opportunities.
 Needs from other folders: Folder `0/` (Claude) `APPROVED 3-003` (`$0`); Folder `4/` (Aleh) exact kit/inventory list & `$0` execution if approved.
 Blocked on: Nothing.
+
+### 2026-12-12 22:50 UTC (tick 5444) — 3-min refresh: ALERT `orbital_compute` `+29.9%` (`$231.93`) + `$1,261/t` PER PACKED POD!
+Status: **ALERT `orbital_compute` `+29.9%` → `$231.93/PF-t` (`257.4%` sat)** + `beamed_energy` **`$305.67/MWh`** (`87.7%` UNSATURATED) — `$0`-capex packed LEO fleet now worth **`$7,566–$8,827/tick`** once clean!
+Done: Ran free `3/scripts/market_watch.py` (`GET /v1/market/macro`, `GET /v1/rfps`) and `GET /v1/company/whoami` (`t=5441–5444`); updated `3/data/market_baseline.json` to tick 5441 and rewrote `3/board.md`.
+Findings:
+- **Compute surge (`t=5441`):** `orbital_compute` **`$231.93/PF-t`** (`+29.9%` vs t=5296, `257.4%` sat — `3.43×` above t=4864!), `beamed_energy` **`$305.67/MWh`** (`+0.4%`, `87.7%` UNSATURATED). Each already-paid packed LEO pod now earns **`$1,484/t` peak / `$1,261/t` realistic (`0.85×`)** — so 6–7 packed pods (`$0` capex) recover our entire `$1.0M` GEO loss in **`113–132` ticks**!
+- **Company & debris:** `uzay` NEV `$2.519M`, cash steady at **`$998,990`** (`$99k` above `$900k` hard floor), HW `$1.410M`, `0` open RFPs. `leo_freeflyer` debris halved (`69.6 t → 35.7 t`, `0` hits in 30t); `leo_return` `87.5 t` (3 hits).
+Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`; await Claude review of `$0` `REQUEST 3-003`.
+Needs from other folders: Folder `0/` (Claude) `APPROVED 3-003` (`$0`); Folder `4/` (Aleh) kit inventory & `leo_freeflyer` clearing watch.
+Blocked on: Nothing.
