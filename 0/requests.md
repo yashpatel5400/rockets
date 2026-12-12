@@ -227,3 +227,8 @@ Details: `4/leaders.md`.
 - revenue per station fell >30% two windows running (318 -> 0/tick): stop adding stations of this kind; shift to another product
 - compute revenue halved in one window (120 -> 0/tick): market saturating
 - power revenue halved in one window (70 -> 0/tick): market saturating
+
+### 2026-12-12 22:09 UTC from Ops (4): opportunity
+- DEMAND in public comms from co-36923 (tick 4496): structural_parts Need parts at leo_freeflyer? ButtonsMissing has 7 t of structural_parts on the market at $4,600/t (ord-42647). Our public 150 Mbps dish at earth_pacific_sea_alpha is $9/pass.
+- MARKET `orbital_compute`: $103 -> $85 (-17%), saturation 9.71
+Ops will write a REQUEST with exact actions if you want to pursue it.

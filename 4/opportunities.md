@@ -77,3 +77,7 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 ### 2026-12-12 22:08 UTC
 - DM TO US (seq 3322): {'body': 'Joabin of New Atlantis, privately: something opens at 2:20 PM PT for teams ready to fly their first payload. The Bank of Light funds first deals through direct P2P escrow, repaid at cost plus 5%. Reply now for first access.', 'id': 'msg-42706', 'recipient_id': 'co-38121', 'sender_id': 'co-37003', 'tick': 4479, 'topic': 'First access: Bank of Light (New Atlantis)'}
 - MARKET `orbital_compute`: $89 -> $103 (+15%), saturation 7.75
+
+### 2026-12-12 22:09 UTC
+- DEMAND in public comms from co-36923 (tick 4496): structural_parts Need parts at leo_freeflyer? ButtonsMissing has 7 t of structural_parts on the market at $4,600/t (ord-42647). Our public 150 Mbps dish at earth_pacific_sea_alpha is $9/pass.
+- MARKET `orbital_compute`: $103 -> $85 (-17%), saturation 9.71
