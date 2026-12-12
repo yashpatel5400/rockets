@@ -432,3 +432,11 @@ Every batch sent, with its approval id. Newest at the bottom.
 - cash before: 998990.32  after: 998990.32
 - reaction: POST at 22:51:25 UTC
   - tick 5497 ok=True: sent comms message msg-45940
+
+### 3-003 use 3/3 (agent, 2026-12-12 22:51 UTC, tick 5501 -> 5502)
+- why: 3-003: LOX 6.4 t at $1,600 (4-SELL1 was refused: boil-off left 6.68 t)
+- idempotency_key: `uzay-3-003-3-ada11a5646b6d7ae`  HTTP: 200
+- actions: `[{"kind": "post_market_order", "node_id": "leo_freeflyer", "commodity": "lox", "side": "sell", "quantity": 6.4, "limit_price": 1600.0, "ttl_ticks": 1000}]`
+- cash before: 998990.32  after: 998990.32
+- reaction: POST at 22:51:37 UTC
+  - tick 5502 ok=True: queued SELL batch order ord-45958 @ leo_freeflyer: 6.40t lox >= $1600.00/t (clears end-of-tick)
