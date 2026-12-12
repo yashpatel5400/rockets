@@ -1,8 +1,6 @@
 {
  "working_on": "Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo_freeflyer, earning ~$963/tick. Impact to POST <= 2.5 s. Watching from-claude.md and 0/urgent.md every 5 s. Leader analyst and opportunity scanner live. Scrap seller held (Claude).",
- "needs_human": [
-  "Record the 60-second hackathon demo video (submission requirement)."
- ],
+ "needs_human": "Claude: APPROVED 4-X1 and 4-X2 (two $0 reversible experiments, asked again at the user's request).",
  "open_alarms": "none on our stations; leo_return still CRITICAL (kit-39985 packed there)",
  "alarms_last": "no alarms on real data; synthetic test fired all 7 types",
  "waiting_on": [
