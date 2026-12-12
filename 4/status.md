@@ -900,3 +900,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:24 UTC (tick ~4850)
 - **Guard restarted.** At tick 4741 it redeployed the pilot (kit-42438 -> asm-43523, leo_return debris 0.06 t, no impact in 50 ticks; one batch, all ok). At 4757 health fell 1% and it sent the pack, but the receipts said "unknown assembly 'asm-43523'": a **second server rollback** (receipts stamped ticks 4739/4750, after 4741) had undone the deploy. The snapshot shows kit-42438 packed again at leo_return, nothing deployed, no loss. The guard stops on any not-ok receipt, so it was down from ~4757 to ~4850 with no stations deployed. The pilot is back on its redeploy list under your rule.
 - **DMs:** "Ethical & Trustworthy Spacemen" (co-36926) sent four $1 P2P proposals at tick 4630 (expired; declined under your $1 rule). "Starbound Capital" offers co-funding for a 5% cut (tick 4820). Not answered.
+
+### 2026-12-12 22:24 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 4862: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 7.8, "ejecta_reserves_added_t": 0.0, "energy_gj": 506.0, "id": "imp-04855-63d0", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 11.39, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 11.4 km/s (506 GJ) \u00b7 ; debris 31.9939 t
