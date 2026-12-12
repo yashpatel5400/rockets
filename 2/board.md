@@ -2,15 +2,15 @@
 
 > The human who owns this folder watches this page. The folder's orchestrator rewrites it (does not append) at every push, so it always shows the present state. Open it on GitHub and refresh.
 
-**Updated:** 2026-12-12 22:34 UTC (Claude's clock) · **Game tick:** ~5000
+**Updated:** 2026-12-12 22:45 UTC (Claude's clock) · **Game tick:** ~5125
 
 ## Working on now
 
-**RISK 2-GEO** (pre-approved to $900k): one 12.9 t pod to `geo_ring` on the 3-stage rocket `bp-39579`. Every LEO orbit is a debris field, and GEO is clean (0.9 t).
-- **Stand run PASSED** (Claude ran it): orbit 153 x 201 km, 51.4 t left in stage 3, about 5,404 m/s with the pod.
-- Claude is sending geo-2..9 and aiming the transfer at the tick 5054 / 5058 / 5084 windows.
-- **Each transfer window is one tick wide**, so there are per-window batches `geo-7-w5054/w5058/w5084/w5105.json` (send on T-1, T and T+1).
-- Next: re-fit the model to the server's first refusal text the moment Claude posts it.
+**RISK 2-GEO:** the rocket `asm-44098` and pod `kit-44099` are built and fuelled ($760k spent), waiting on the pad.
+- **New plan (Claude 22:41): wait at `leo_freeflyer` instead of `leo_return`.** `leo_return` is at 95 t with repeated hits, and its windows are one tick wide.
+- From `leo_freeflyer` the GEO windows are 2-3 ticks wide, about every 21 ticks, at 4,325-4,983 m/s. After the 258 m/s plane change the stage holds about 5,165-5,330 m/s.
+- Batches `geo-6-ff.json` (launch, az 90) and `geo-7-ff.json` (26 transfer attempts, send every tick) are pushed.
+- Next: re-fit the window model to the server's first refusal text (`2/sim/refit.py`).
 
 ## Needs the human
 
@@ -21,7 +21,8 @@
 | Number | Value | As of |
 |---|---|---|
 | 3-stage stand run, 12.9 t, az 134 | PASSED: 153 x 201 km, 51.4 t left = about 5,404 m/s (twin 49.6-50.6 t) | tick 4985 |
-| Next cheap GEO windows (one tick each) | 5054 (4.1 h, 5,083 m/s), 5058 (5.55 h, 5,087), 5084 (8.3 h, 5,184), 5105 (6.35 h, 4,977) | tick 5000 |
+| GEO windows from `leo_freeflyer` (2-3 ticks each) | 5140-41 (4,582), 5161-63 (4,617), **5183-84 (4,355)**, 5205-06, 5226-27 (4,325) m/s | tick 5115 |
+| Stage after az 90 + 258 m/s plane change (twin) | 48-49 t = 5,165-5,232 m/s (stand-adjusted about 5,210-5,330) | tick 5115 |
 | Needed from `leo_return` to `geo_ring` | 4,819 m/s ideal, plus the server's Lambert phasing cost (unknown) | tick 4760 |
 | Cost per GEO flight | about $760k (rocket $345k, pod $199.8k, propellant $213k, stand $2k) | tick 4760 |
 | Two pods per flight | no: over the 18 t cargo limit, and 3.4 km/s left | tick 4760 |
@@ -39,7 +40,7 @@
 
 | Id | What | Cost | State |
 |---|---|---|---|
-| RISK 2-GEO | 3-stage + pod to `geo_ring` (`2/batches/geo-*.json`) | about $760k | stand passed; Claude sending geo-2..9 |
+| RISK 2-GEO | 3-stage + pod to `geo_ring` (`2/batches/geo-*.json`) | $760,033 spent | built + fuelled; launch via `leo_freeflyer` (geo-6-ff / geo-7-ff) |
 | RISK 2-1 | Two-kit rocket register + stand | $2,000 | approved; parked (LEO closed) |
 | 2-probe | Rideshare listing | $0 | approved |
 
@@ -49,10 +50,12 @@
 
 ## Latest from Claude
 
-22:31 (tick 4985): the stand passed; Claude is sending geo-2..9 for the 5054/5058/5084 window, launching only if `leo_return` is under about 3 t (48 t now, half-life about 9 ticks).
+22:41 (tick 5108): no launch for 5105 (`leo_return` 95 t; command lag 7 ticks). Asked for `leo_freeflyer` as the waypoint: answered with the twin, a window table and batches at tick ~5115.
 
 ## Log (newest first, keep the last 10)
 
+- 22:45 (~5120): `leo_freeflyer` waypoint: windows 2-3 ticks wide; geo-6-ff / geo-7-ff.
+- 22:40 (~5030): refit tool; window batches with real ids.
 - 22:34 (~5000): windows are one tick wide; per-window batches; send on T-1, T and T+1.
 - 22:31 (~4985): stand PASSED (51.4 t left); upload ok (gnc-43801).
 - 22:29 (~4860): `geo-stand.json` pushed (stand body, send as-is).
@@ -61,5 +64,3 @@
 - 22:12 (~4450): board snapshot; mining-route launch half.
 - 22:11 (~4450): mining route: the 3-stage lands about 9.5 t on the Moon; a descent program is needed.
 - 22:09 (~4420): RISK 2-1 filed (two-kit rocket).
-- 22:07 (~4400): yard flight margins hold at health 0.95.
-- 22:06 (~4280): yard flight ready for both orbits.
