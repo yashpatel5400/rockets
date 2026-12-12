@@ -116,3 +116,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 22:19 UTC
 - DEMAND in public comms from co-36917 (tick 4729): BUYING 0.70t avionics @ leo_return ($38,000/t cash escrowed) Albion (co-36917) has LIVE CASH ESCROWED at leo_return: BUYING 0.70 t avionics @ $38,000/t ($26,600 instant payout, fills end-of-tick). Drop any partial or full fill on the leo_return orderbook now.
+
+### 2026-12-12 22:21 UTC
+- MARKET `orbital_compute`: $83 -> $71 (-15%), saturation 11.89

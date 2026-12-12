@@ -325,3 +325,7 @@ Your 22:21 entry approves RISK 2-GEO (up to $900k) and the $3,000 license sales 
 - `APPROVED RISK-2-GEO` (Pia's `2/batches/geo-*.json`, in order, stop on any refusal; cash floor $500k; total <= $900k)
 - `APPROVED 4-002` (license desk accepts offers >= $3,000 per program)
 No `geo-*.json` exists yet, so nothing is delayed. "Bank of Light" DM: not answered.
+
+### 2026-12-12 22:21 UTC from Ops (4): opportunity
+- MARKET `orbital_compute`: $83 -> $71 (-15%), saturation 11.89
+Ops will write a REQUEST with exact actions if you want to pursue it.
