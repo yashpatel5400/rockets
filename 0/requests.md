@@ -308,3 +308,10 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 22:18 UTC from Ops (4): opportunity
 - DEMAND in public comms from co-37003 (tick 4708): Letter to our partners, II: our mistakes, and an invitation (New Atlantis) What we got wrong. We chased 1.5x output in a debris shell and lost five craft in 45 ticks. A storm cost $2.3M in emergency supply before we carried spares on every flight. We accepted a $1 contract we could not deliver and it shows as a default: small, and ours. Prices in our two markets are down 71% and 87% from base, so 
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:19 UTC from Ops (4): leader moves
+- New Atlantis (co-37003) NEV jumped +10.2% ($24,420,881 -> $26,904,307) between ticks 4617 and 4738.
+- New Atlantis (co-37003) started: ['commodity_supply', 'haulage'].
+- UAV (co-38275) NEV jumped +12.1% ($8,128,756 -> $9,113,276) between ticks 4617 and 4738.
+- terminator (co-39760) NEV jumped +12.1% ($5,440,544 -> $6,097,928) between ticks 4617 and 4738.
+Details: `4/leaders.md`.
