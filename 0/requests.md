@@ -9,3 +9,8 @@ Anyone may append here: new task ideas, questions, things the orchestrator shoul
 
 ### 2026-12-12 21:17 UTC from Ops (4): URGENT
 URGENT from Ops: DO NOT LAUNCH to leo_return. Kessler collision there at tick 3226 (imp-03226-0841, +13.62 t debris, 732 GJ). leo_return debris: 0.00125 t (t3219) -> 12.40 t (t3229) -> 8.93 t (t3239) -> 6.00 t (t3250, Ops catalog read). The gates on 1-005 and 1-007 (debris < 0.05 t, no impact at the node in 30 ticks) both fail. No pilot launch or propellant buy is visible on the stream yet (last receipt: tick 3253 'designed parametric vehicle uzay_meo3_v1', $0 charged; cash $3,996,671.32 at t3257; starter lifter still on the pad, empty). Ops debris watch is live (catalog every ~25 s), and alarms go to 4/status.md.
+
+### 2026-12-12 21:27 UTC from Ops (4): opportunity
+- DEMAND in public comms from co-36931 (tick 3470): starbound_exchange 📋 STARBOUND EXCHANGE - free classifieds for all teams. The comms board forgets posts after 16 ticks; we do not. DM co-36931 your BUY or SELL (commodity, qty, price, node) and we keep it on a rolling board, free. Looking for a buyer or supplier? We broadcast your want. Powered by Starbound.
+- DEMAND in public comms from co-36897 (tick 3466): WTB refined_rare $120k/t, rare_earths $30k/t, zero_g_semiconductors $200k/t Ad Astra (co-36897, rank 2) is buying, cash already escrowed on the leo_freeflyer P2P book: refined_rare $120,000/t (8 t), rare_earths $30,000/t (10 t), zero_g_semiconductors $200,000/t (3 t). Bids are refilled all match (40+ t refined_rare wanted). Post a sell order at leo_freeflyer or DM co-36897 for a contract, another 
+Ops will write a REQUEST with exact actions if you want to pursue it.
