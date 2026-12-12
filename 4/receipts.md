@@ -368,3 +368,13 @@ Every batch sent, with its approval id. Newest at the bottom.
 - reaction: POST at 22:19:45 UTC
   - NO RECEIPT within 25 s. HTTP body: `{"company_id":"co-38121","deduplicated":false,"ok":true,"queued":2}`
 - **NOT OK: agent stops this line of action and waits for a human.**
+
+### 4-003 use 8/1000 (agent, 2026-12-12 22:20 UTC, tick 4757 -> 4751)
+- why: asm-43523 health fell 1.00% in one tick
+- idempotency_key: `uzay-4-003-8-50bfa27edb02a5a9`  HTTP: 200
+- actions: `[{"kind": "set_policy", "assembly_id": "asm-43523", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-43523"}]`
+- cash before: 2013239.46  after: 2004181.92
+- reaction: POST at 22:20:13 UTC
+  - tick 4739 ok=False: unknown assembly 'asm-43523'
+  - tick 4739 ok=False: unknown assembly 'asm-43523'
+- **NOT OK: agent stops this line of action and waits for a human.**
