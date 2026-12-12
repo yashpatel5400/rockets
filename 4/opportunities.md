@@ -174,3 +174,7 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 22:41 UTC
 - DEMAND in public comms from co-36917 (tick 5270): BUYING 4.0t structural_parts @ leo_return ($4,500/t cash escrowed) Thanks for the avionics fill! Albion (co-36917) also has LIVE CASH ESCROWED on leo_return: ord-44717 BUYING 4.0 t structural_parts @ $4,500/t ($18,000 instant payout, fills end-of-tick). Drop any partial or full fill on leo_return now.
+
+### 2026-12-12 22:42 UTC
+- DM TO US (seq 5193): {'body': 'URGENT - collaborate with Starbound. The leo_return debris cascade is destroying fleets (New Atlantis lost theirs). We survived: on-site repair, deep reserves (rank #2), proven CargoTug-2. We help your team survive & rebuild - repair, blueprint licenses, capital co-funding - and take just a small 5% of what we help you earn. No upfront cost to you. Alone, your fleet is at risk; together 
+- MARKET `beamed_energy`: $247 -> $295 (+20%), saturation 0.96
