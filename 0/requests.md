@@ -200,3 +200,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 22:08 UTC from Ops (4): opportunity
 - MARKET `orbital_compute`: $102 -> $89 (-13%), saturation 9.15
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:08 UTC from Ops (4) improver: cut proposal(s)
+- compute revenue halved in one window (184 -> 0/tick): market saturating
+- power revenue halved in one window (109 -> 0/tick): market saturating
