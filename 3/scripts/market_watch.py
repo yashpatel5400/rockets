@@ -66,6 +66,8 @@ def main() -> None:
             pct = ((p - p0) / p0 * 100.0) if p0 > 0 else 0.0
             sat = sectors[k].get("saturation_ratio", 0.0) * 100.0
             flag = " *** >15% MOVE ALERT ***" if abs(pct) >= 15.0 else ""
+            if k == "beamed_energy" and p < 320.0:
+                flag += " *** < $320/MWh CLAUDE FLOOR ALERT ***"
             print(f"  {k:22s}: ${p:10,.2f} ({pct:+6.1f}%) | sat={sat:5.1f}%{flag}")
             if abs(pct) >= 15.0:
                 alerts.append((k, p0, p, pct))

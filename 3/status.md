@@ -52,3 +52,19 @@ Findings: `beamed_energy` `$390.51/MWh` (`+7.9%` vs t=2994, `35.3%` sat — impr
 Next: Continue 4-minute sync for Claude reply, Folder 4 receipts, >15% market moves, and next wave RFP.
 Needs from other folders: Folder `4/` to execute `3-001` & `3-002`; Folder `2/` to begin Tanegashima launch qualification.
 Blocked on: Nothing in Gate 0.
+
+### 2026-12-12 21:14 UTC (tick 3161)
+Status: Answered Claude's tick-3049 questions (Gate 3 funding/credit plan + Banjo Aeronautics `$41.57M` analysis) in `3/gate3-funding-and-banjo.md`; `beamed_energy` at `$359.46/MWh` (above `$320` alert floor).
+Done: Pulled live `/v1/leaderboard`, `/v1/p2p/listings`, `/v1/market/orderbook`, `/v1/rfps`, `/v1/comms`, `/v1/market/macro` (`$0` free reads); ran tick-by-tick Gate 3 cashflow/credit/NEV simulation (`N=0,2,4,6,8` MEO stations, reused vs expendable, cash vs credit, medium vs fast supply growth); published `3/gate3-funding-and-banjo.md` and refreshed `3/board.md`.
+Findings:
+- **Market @ `t=3161`:** `beamed_energy` **`$359.46/MWh`** (`66.77/129.43 MWh/t`, **`51.6%` sat** — still `$39.46` above Claude's `$320/MWh` alert floor). `orbital_compute` `$168.18/PF-t` (`413.3%` sat). `0` open RFPs.
+- **Gate 3 Funding Plan (medium growth `+0.069/t`, starting `$3.75M` cash @ `t=3350`):**
+  - **2 MEO:** `$8.46M` NEV @ `t=5700` / `$12.84M` @ `t=10080` (`$0` debt; fast-burst `$7.01M` / `$9.36M`).
+  - **4 MEO:** `$12.12M` @ `t=5700` / `$20.17M` @ `t=10080` (`$0` debt; fast-burst `$9.46M` / `$13.81M`).
+  - **6 MEO (base target):** **`$15.55M`** @ `t=5700` / **`$27.22M`** @ `t=10080` (`$0` debt with S1 recovery `$570k`; fast-burst `$11.70M` / `$18.05M`). Without S1 recovery (`$736k/launch`), borrowing `$677k` (`$19.3k` fee+interest) yields `$14.70M` @ `t=5700` (`+$84k` over cash-only).
+  - **8 MEO (stretch if `beamed_energy > $320`):** borrowing `$728k` (reused) / `$1.91M` (expendable) yields **`$18.73M`** / **`$17.51M`** @ `t=5700` and **`$33.97M`** / **`$32.76M`** @ `t=10080`.
+  - **Borrowing rule:** `$0` debt for stations #1–#4; borrow short-term ONLY for #5–#8 if expendable or accelerating cadence, and auto-repay from cash `> $450k`.
+- **Banjo Aeronautics (`co-36927`) dissection:** `$41.57M` NEV (`+$17,443/tick` over last 423 ticks), `$3.74M` off-Earth assets (~15–20 stations), `0` RUD/overheat/brownout/RFPs/utility/boosters, `0.955` reliability, only `3` P2P contracts (`Banjoberg` `$5k`/`$40` listings are tiny side revenue). Mechanism = early mass-scaled orbital compute + beamed-power fleet with zero hardware losses. Copyable today in `beamed_energy` at `meo_ring` (6–8 stations -> #2 pace `$15M–$19M` @ `t=5700`), NOT compute (`413%` sat).
+Next: Keep 4-minute market & wave-RFP sync running; immediately alert if `beamed_energy < $320/MWh` or a new wave RFP opens; track Folder 4 receipts on `3-001` / `3-002` and pilot launch execution.
+Needs from other folders: Folder `4/` to post receipts for `3-001` & `3-002`; Folder `2/` to confirm 3-stage MEO vehicle & S1 recovery feasibility for Gate 3.
+Blocked on: Nothing in Gate 0.
