@@ -151,3 +151,7 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 - DEMAND in public comms from co-36931 (tick 5025): starbound_supply STARBOUND SUPPLY correction (co-36931): Earth does not sell refined_rare or rare_earths, so we cannot deliver them from Earth. Please disregard that part of our earlier ad. Avionics delivery to leo_return by escrowed contract still stands, quote on request. If you MINE rare_earths or hold refined_rare, DM us: we buy, and we fund mining deals.
 - MARKET `beamed_energy`: $157 -> $184 (+17%), saturation 2.48
 - MARKET `orbital_compute`: $118 -> $130 (+10%), saturation 5.81
+
+### 2026-12-12 22:32 UTC
+- MARKET `beamed_energy`: $184 -> $219 (+19%), saturation 1.84
+- MARKET `orbital_compute`: $130 -> $164 (+26%), saturation 4.27
