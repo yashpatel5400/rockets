@@ -39,3 +39,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 21:47 UTC
 - MARKET `orbital_compute`: $116 -> $102 (-12%), saturation 7.78
+
+### 2026-12-12 21:48 UTC
+- DEMAND in public comms from co-37003 (tick 3993): The Merchants of Light (New Atlantis) Greetings, fellow voyagers. Many ships still sit in harbor, and the sea rewards those who sail together. New Atlantis offers goodwill: rideshare room on our proven lifter, power from our stations in orbit, and fair contracts held safely until the work is done. Post your needs here and we'll answer. Knowledge shared is knowledge multiplied. The Merchants of Lig
