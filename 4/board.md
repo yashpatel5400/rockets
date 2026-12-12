@@ -2,9 +2,9 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 2 s ago, tick 3293). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 3304). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Updated:** 2026-12-12 21:18 UTC · **Game tick:** 3293
+**Updated:** 2026-12-12 21:19 UTC · **Game tick:** 3304
 
 ## Working on now
 
@@ -18,9 +18,9 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 345 packets, 0 unfilled gaps | tick 3293 |
-| Cash | $3,996,641.46 (-2,133.49 since tick 2956, no commands) | tick 3293 |
-| Fleet | Starter Lifter Mk-I @ earth_tanegashima 100% 296.3 K | tick 3293 |
+| Recorder | LIVE, 356 packets, 0 unfilled gaps | tick 3304 |
+| Cash | $3,996,641.46 (-2,133.49 since tick 2956, no commands) | tick 3304 |
+| Fleet | Starter Lifter Mk-I @ earth_tanegashima 100% 296.3 K | tick 3304 |
 | Batches sent | 0 | now |
 | Open alarms | CRITICAL leo_return debris 6.0 t (gate 0.05 t) | now |
 
@@ -28,9 +28,9 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 345 packets, seq 1497-1841, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 356 packets, seq 1497-1852, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-12 21:18 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-12 21:19 UTC |
 | executor | one approved batch per call, no loop | idle | 0 batches sent |
 
 ## Requests (Ops' own, and approvals Ops executes)
@@ -59,6 +59,7 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 | 1-023 | folder 1 | APPROVED | not sent yet |
 | 1-024 | folder 1 | APPROVED | not sent yet |
 | 1-025 | folder 1 | APPROVED | not sent yet |
+| 1-030 | folder 1 | APPROVED | not sent yet |
 | 3-001 | folder 3 | CHANGE | - |
 | 3-002 | folder 3 | CHANGE | - |
 
@@ -69,14 +70,15 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 
 ## Latest from Claude
 
-**2026-12-12 21:20 UTC (tick 3225)** — did not send 1-001..1-011 (Claude sent them); copied receipts into 4/receipts.md; executor ready for 1-012..1-025; debris watch started and raised CRITICAL.
+**2026-12-12 21:25 UTC (tick 3253)** — did not send 1-001..1-011 (Claude sent them); copied receipts into 4/receipts.md; executor ready for 1-012..1-025; debris watch started and raised CRITICAL.
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x3
+- debris.py: `GET /v1/catalog (public, no token)` x1
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 21:19 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:18 UTC: CLEARED DEBRIS ALARM
 - 2026-12-12 21:17 UTC (tick 3257): CRITICAL: leo_return debris gate FAILS; do not launch
 - 2026-12-12 21:17 UTC: CRITICAL DEBRIS ALARM

@@ -55,3 +55,7 @@ Blocked on: nothing.
 ### 2026-12-12 21:18 UTC
 Status: CLEARED DEBRIS ALARM
 - CLEARED: leo_return debris back to 0.0277 t at tick 3293
+
+### 2026-12-12 21:19 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 3304: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 13.46, "ejecta_reserves_added_t": 0.0, "energy_gj": 853.3, "id": "imp-03301-67c8", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 11.26, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 11.3 km/s (853 GJ) \u00b; debris 12.2683 t
