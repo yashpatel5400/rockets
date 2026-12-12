@@ -995,3 +995,7 @@ Status: CRITICAL DEBRIS ALARM
 
 ### 2026-12-12 22:31 UTC (tick ~5027): GEO rocket exempt from the guard
 - `asm-44098` (label `uzay_geo_lifter_1`, now on the pad) is exempt from every guard action for the rest of the match (4/run/guard_exempt.json, read each loop; no restart needed). The pod `kit-44099` is a kit, so the guard cannot touch it. Once `uzay_geo_pod_1d` is deployed at `geo_ring`, the guard covers it automatically (pack on any impact there or a 0.5% one-tick drop). Geo runner stays off.
+
+### 2026-12-12 22:32 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 5033: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 7.1, "ejecta_reserves_added_t": 0.0, "energy_gj": 345.8, "id": "imp-05030-4fae", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 9.87, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 9.9 km/s (346 GJ) \u00b7 +7; debris 106.6975 t
