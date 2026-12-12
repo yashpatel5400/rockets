@@ -1943,3 +1943,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 23:38 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_return, tick 6617: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 3.33, "ejecta_reserves_added_t": 0.0, "energy_gj": 40.0, "id": "imp-06617-360d", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 10.45, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 10.4 km/s (40 GJ) \u00b7 +3.3t ; debris 14.5524 t
+
+### 2026-12-12 23:38 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 6628: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 3.05, "ejecta_reserves_added_t": 0.0, "energy_gj": 28.5, "id": "imp-06626-f298", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 9.21, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 9.2 km/s (28 GJ) \u00b7 +3.0t sh; debris 13.9144 t
