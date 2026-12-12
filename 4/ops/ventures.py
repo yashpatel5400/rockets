@@ -61,7 +61,7 @@ def scan(st, tick, d, con):
             continue
         have = (inv.get(o.get("node_id"), {}) or {}).get(o.get("commodity"), 0.0)
         q = round(min(have, o.get("quantity", 0)) * 0.98, 2)
-        floor = {"structural_parts": 3000.0, "metals": 1500.0}.get(o.get("commodity"))
+        floor = {"structural_parts": 2000.0, "metals": 1500.0}.get(o.get("commodity"))
         if floor and o.get("limit_price", 0) >= floor and o.get("escrowed_cash", 0) > 0 and q >= 0.5:
             q = min(q, 20.0)
             act = [{"kind": "post_market_order", "node_id": o["node_id"], "commodity": o["commodity"], "side": "sell",

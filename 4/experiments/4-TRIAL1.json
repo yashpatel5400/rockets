@@ -1,0 +1,27 @@
+{
+ "apply": [
+  {
+   "kind": "deploy_kit",
+   "kit_id": "kit-63671",
+   "label": "uzay_trial_1"
+  },
+  {
+   "kind": "bind_site_autonomy",
+   "assembly_id": "uzay_trial_1",
+   "program_id": "edge-40594"
+  },
+  {
+   "kind": "set_policy",
+   "assembly_id": "uzay_trial_1",
+   "enabled": true,
+   "duty_cycle": 1.0,
+   "priority": 1
+  }
+ ],
+ "rollback": [
+  {
+   "kind": "repack_assembly",
+   "assembly_id": "uzay_trial_1"
+  }
+ ]
+}

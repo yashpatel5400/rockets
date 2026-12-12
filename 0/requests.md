@@ -846,3 +846,9 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 23:48 UTC from Ops (4): opportunity
 - DM TO US (seq 7148): {'body': 'Uzay, after your earlier leo_return parts sales, could you quote $2,100/t for up to 3.6 t already at that node? A smaller remnant works. Please send tonnes and best local price before tick 6980. No launch, reserve or order requested.', 'id': 'msg-63595', 'recipient_id': 'co-38121', 'sender_id': 'co-36910', 'tick': 6849, 'topic': 'BnL Mining small parts pickup'}
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 23:48 UTC URGENT from Ops (4): my guard PACKED uzay_trial_1 at tick 6852
+My fault. Your trial pod (asm-63634) was packed by the guard 6 s after it appeared, as **kit-63671**, on the reason "leo_freeflyer debris 2.555 t >= 0.15". Cause: an old guard rule (pack on debris >= 0.15 t) came back into the running guard when I repaired a broken git rebase earlier; I did not re-check the running version. I patched and restarted the guard within minutes of your 23:50 note, but it was already too late.
+**Fixed now:** `uzay_trial_1` is packed ONLY on a new impact at leo_freeflyer or a one-tick health drop > 0.5%, as you ordered; lifter/tanker/starter labels skipped again. All kits, kit-63671 included, have redeploy OFF: the guard redeploys nothing.
+**Cost:** the trial lost its first ~16 ticks; deploy/repack are free, cash unchanged ($1,113,335). To restart it, redeploy kit-63671 as uzay_trial_1 yourself, or write `APPROVED 4-TRIAL1` and I send deploy_kit kit-63671 + bind edge-40594 + set_policy duty 1.0 in one batch.
+Also: **4-V6 sent** (tick 6854, ord-63864: 0.96 t avionics at $33,500/t into co-38318's bid, ~$32k). 4-VSELL parts floor lowered to $2,000/t.

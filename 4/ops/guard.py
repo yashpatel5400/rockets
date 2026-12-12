@@ -129,8 +129,18 @@ def main():
             rule = ex.get(a.get("label"))     # Claude 22:08: exempt the yard only while fabricating
             if rule and (ptick or 0) <= rule.get("until_tick", 0) and a.get("health", 1.0) >= rule.get("min_health", 0.85):
                 continue
+            if any(w in str(a.get("label", "")) for w in ("lifter", "tanker", "starter")):
+                continue      # Claude's rockets/tankers are not stations: repack is refused for fuelled stages
             h = a.get("health", 1.0)
             why = list(node_danger.get(a.get("node_id"), []))
+            if a.get("label") == "uzay_trial_1":   # Claude 23:50: pack ONLY on a new impact at the node or a one-tick drop > 0.5%
+                why = [w for w in why if w.startswith("new impact")]
+                if asm in prev_h and prev_h[asm] - h > 0.005:
+                    why.append(f"{asm} health fell {100 * (prev_h[asm] - h):.2f}% in one tick")
+                prev_h[asm] = h
+                if why:
+                    targets[asm] = (a, why)
+                continue
             if asm in prev_h and prev_h[asm] - h > 0.005:
                 why.append(f"{asm} health fell {100 * (prev_h[asm] - h):.2f}% in one tick")
             base.setdefault(asm, h)

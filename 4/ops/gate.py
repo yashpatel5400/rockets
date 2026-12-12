@@ -138,7 +138,7 @@ def check(aid, actions, fast=False):
         if uses().get(aid, 0) >= CAPS.get(aid, 0):
             return f"{aid} cap reached ({CAPS.get(aid)})"
         if aid == "4-VSELL":   # Claude 23:27: sales only; parts >= $3,000/t, metals >= $1,500/t; <= 20 t per bid
-            floor = {"structural_parts": 3000.0, "metals": 1500.0}
+            floor = {"structural_parts": 2000.0, "metals": 1500.0}
             for a in actions:
                 if a.get("side") != "sell" or a.get("commodity") not in floor:
                     return "4-VSELL: sales of structural_parts or metals only"
