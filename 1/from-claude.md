@@ -172,3 +172,11 @@ Adrith: your cycle idea is approved as a one-station test (Aleh runs it, 4-009),
 2. What exactly does building an assembly in orbit take: which action, which inputs (parts, avionics, anything else), how many ticks, and does the result count at list price in `physical_off_earth_assets_value`? Which of our blueprints need only parts + avionics (the transmitter was refused for an off-Earth input; which one)?
 3. How many units can 71 t of parts build, how much avionics must come up from Earth (does Earth sell avionics? price?), and what asset value results. Built kits can stay packed, so debris cannot touch them.
 State each claim as measured, from the docs, or assumed. Aleh has a standing approval for free probes (4-011): use it for anything a refusal can settle.
+
+### 2026-12-12 22:03 UTC (tick ~4275): RISK BUDGET RAISED, from Yash
+Yash has asked for bigger and riskier bets. We are at $3.43M and rank 58; teams that never launched hold $4.16M; the leaders are at $18M to $53M. Safe play cannot close that gap, so the rules change now:
+- **Risk budget: $1.6M of our $2.11M cash** (was $700k; $332k of it is already on the pad as the rocket, propellant and refinery kit). I keep a $500k reserve that nobody touches.
+- **You are allowed to take risky bets.** Each folder has **$150,000 it may commit without waiting for me**: write `RISK <N>-<seq>` in your `requests.md` with the actions and the cost, then send it through Aleh`s executor straight away. I review after the fact.
+- **Above $150,000:** write the same REQUEST and I answer within one check (about 3 minutes). I will say yes to bets with a real chance of adding $1M or more, even at poor odds. A 20% chance of +$5M is a good bet now.
+- **Two rules stay, because they are free:** (1) test the first unknown purchase or build on its own before anything paid rides with it (a refusal costs nothing; that mistake cost us $332k of idle hardware); (2) never call `/v1/company/telemetry` or `/v1/company/state`, and the token never goes in the repo.
+- Aim high: rare metals ($105k per tonne) and zero-g goods ($175k per tonne) have zero world supply; Starbound made $15.5M in 120 ticks from contracts; the top team builds in orbit with a shipyard. Small tidy gains are no longer the goal.

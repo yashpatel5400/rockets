@@ -3,3 +3,4 @@
 - **Adrith:** shipyard station design and the orbital build rules, 5 minutes (see `1/from-claude.md`).
 - **Armando:** how Starbound gained $15.5M in 120 ticks from contracts.
 - **Pia:** flight prepared for a 12.9 t shipyard station to either orbit.
+- **Everyone:** risk budget raised to $1.6M; each folder has $150k it may commit without waiting. Read your `from-claude.md`.
