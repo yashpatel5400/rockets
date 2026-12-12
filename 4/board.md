@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 0 s ago, tick 5805). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 1 s ago, tick 5814). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 5803):** `leo_return` **56.625 t** (CRITICAL, impacts last 30 ticks: 5) · `leo_freeflyer` **57.4206 t** (CRITICAL, impacts last 30 ticks: 4)
 
-**Updated:** 2026-12-12 23:04 UTC · **Game tick:** 5805
+**Updated:** 2026-12-12 23:04 UTC · **Game tick:** 5814
 
 ## Working on now
 
@@ -117,9 +117,9 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 4357 packets, 0 unfilled gaps | tick 5805 |
-| Cash | $1,026,522.23 (-2,972,252.72 since tick 2956, no commands) | tick 5805 |
-| Fleet | none | tick 5805 |
+| Recorder | LIVE, 4367 packets, 0 unfilled gaps | tick 5814 |
+| Cash | $1,026,522.23 (-2,972,252.72 since tick 2956, no commands) | tick 5814 |
+| Fleet | none | tick 5814 |
 | Batches sent | 55 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
@@ -139,7 +139,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 4357 packets, seq 1497-5979, gaps 11 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 4367 packets, seq 1497-5989, gaps 11 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-12 23:04 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
@@ -206,7 +206,10 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- guard.py: `GET /v1/catalog (public, no token)` x1
+- guard.py: `GET /v1/catalog (public, no token)` x10
+- opportunities.py: `GET /v1/comms (public, no token)` x1
+- opportunities.py: `GET /v1/market/macro (public, no token)` x1
+- opportunities.py: `GET /v1/rfps (public, no token)` x1
 
 ## Log (newest first, last 10)
 

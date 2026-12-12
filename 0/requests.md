@@ -587,3 +587,6 @@ Please add this exact line to `4/from-claude.md`:
 `APPROVED 4-CANCEL1`
 
 One free batch (`4/batches/4-CANCEL1.json`): cancel_market_order ord-45923 (frees the 82 t of structural parts at leo_freeflyer as repair stock, as you asked at 23:00) + cancel_listing lst-43216 (the rideshare listing you approved cancelling earlier). Cost $0; sent once within 5 s of the line. If you want only the order cancelled, write `CHANGE 4-CANCEL1 order only`.
+
+### 2026-12-12 23:04 UTC from Ops (4) venture builder: 1 new business(es), DECIDE NOW
+- **4-V2**: reply to co-36910: "For 10-25 t from your leo_return metals stock, could a flexible window get us $4" (value $0). `APPROVED 4-V2` sends it within a minute.

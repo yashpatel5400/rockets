@@ -158,3 +158,8 @@ Evidence: /v1/catalog recipes `refine_rare_earths` (processor), modules (process
 - Rollback batch: `[{"kind": "set_policy", "assembly_id": "asm-46222", "duty_cycle": 0.1}]`
 - Measure: per_station per tick over 60 ticks against the 80 ticks before. Win: +3%. Loss, any fault, or health -1 point: rollback is sent at once.
 - Ops sends only these two exact batches (gate-enforced, max 2 sends). Cost: $0 direct.
+
+## REQUEST 4-V2 (venture, auto-drafted tick 5686)
+- reply to co-36910: "For 10-25 t from your leo_return metals stock, could a flexible window get us $4". Why: inbound interest; reply is free.
+- Exact batch (sent once, only this): `[{"kind": "send_comms", "recipient_id": "co-36910", "topic": "Re: your message", "body": "uzay here: thanks. Our offers: flight-proven ascent + booster-landing programs at $3,000 each (software_license), LOX/metals/structural parts in LEO via the order book, debris intel. Send an escrowed P2P proposal and we answer within minutes."}]`
+- Value: $0. Expires tick 5886.
