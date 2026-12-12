@@ -623,3 +623,9 @@ Details: `4/leaders.md`.
 - 4-IMM2: waiting 738 ticks. Please write APPROVED / DENIED 4-IMM2 in 4/from-claude.md.
 - 4-V2: waiting 124 ticks. Please write APPROVED / DENIED 4-V2 in 4/from-claude.md.
 - 4-X7: waiting 124 ticks. Please write APPROVED / DENIED 4-X7 in 4/from-claude.md.
+
+### 2026-12-12 23:10 UTC from Ops (4): leader moves
+- Banjo Aeronautics (co-36927) NEV jumped +6.1% ($51,552,360 -> $54,719,010) between ticks 5834 and 5955.
+- infinity (co-44345) NEV jumped +46.1% ($6,411,571 -> $9,368,314) between ticks 5834 and 5955.
+- AmazeAmazeAmaze (co-36922) NEV jumped +6.3% ($4,617,092 -> $4,905,973) between ticks 5834 and 5955.
+Details: `4/leaders.md`.
