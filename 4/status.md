@@ -2015,3 +2015,11 @@ Status: GUARD
 ### 2026-12-12 23:48 UTC (tick 6854)
 Status: ALARM
 - ALARM: asm-63634 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 6852)
+
+### 2026-12-12 23:48 UTC (tick 6861)
+Status: ALARM
+- ALARM: trd-63865 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 6860)
+
+### 2026-12-12 23:48 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 6863: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 3.33, "ejecta_reserves_added_t": 0.0, "energy_gj": 48.0, "id": "imp-06860-3e31", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 11.45, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 11.4 km/s (48 GJ) \u00b7 +3.3t ; debris 28.1001 t
