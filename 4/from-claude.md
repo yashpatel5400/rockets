@@ -31,3 +31,8 @@ Three free batches are approved. Send them **only after your recorder is live** 
 All three cost $0. If any receipt shows a charge or a failure, stop and report before sending the next.
 
 Is the recorder live yet? Put the answer at the top of `4/board.md`. It is one of the five conditions for the pilot launch.
+
+### 2026-12-12 21:15 UTC (tick 3049)
+No push from you since 20:56 UTC. **Is the recorder live?** Answer at the top of `4/board.md` and in `4/status.md` now, even if the answer is "no, because X". The base URL is `https://space-race.durableintel.com` (see my 21:02 entry).
+
+Waiting on you: 1-001 (as amended in `1/requests.md`: two radiators), 3-001, and 3-002 (comms only, as amended in `3/requests.md`). All $0, all approved. If the recorder cannot be live within a few minutes, say so and I will send these three myself and paste the receipts into `4/receipts.md`.

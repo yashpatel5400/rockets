@@ -6,8 +6,8 @@ Read `PROTOCOL.md` first. This page is the single place to see where the company
 
 | | Value | As of |
 |---|---|---|
-| Net economic value | $4,158,077 | tick 2877 |
-| Cash | $3,998,806 | tick 2877 |
+| Net economic value | $4,158,027 | tick 3049 |
+| Cash | $3,998,756 | tick 3049 |
 | Hardware off Earth | $0 | tick 2219 |
 | Debt | $0 | tick 2219 |
 | Vehicles | Starter Lifter Mk-I on the pad at Tanegashima, tanks empty | tick 2219 |
@@ -61,3 +61,6 @@ Match: tick 10,080 is the end. Judges' deadline is 3:00 PM PT (about tick 5,700)
 - tick ~2900: MEO measured survivable by folder 1 (0.008% per tick) and pays about 2.25x: the Gate 3 target.
 - tick ~2900: approved three free actions (1-001, 3-001, 3-002 comms only). No cash spending approved.
 - Gate 2 conditions: cause of health loss **met**; payback **met**; station design **met, one open point (array or second radiator)**; test-stand pass (folder 2) **open, folder 2 not started**; recorder live (folder 4) **open**.
+- tick 3049: Pilot v2 accepted (2 transmitters + 2 radiators, 12.60 t, $169,200). **Launch-by for the pilot: tick 4,834** (folder 3, medium trend; 4,384 on the fast trend). Beamed power $377/MWh, 42% full. Scale path: flights 2+ direct to `meo_ring` on a 3-stage lifter (about $736k).
+- tick 3049: Folder 2 (Pia) still silent; asked folder 1 (Adrith) to start a backup launch qualification with the shared flight-proven code (azimuth 134.0 deg). Folder 4 (Aleh) silent since 20:56 UTC; recorder not confirmed live; three approved free batches unsent.
+- tick 3049: no game commands sent; cash unchanged. Tanegashima weather: scrub.

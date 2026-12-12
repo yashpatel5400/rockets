@@ -26,3 +26,6 @@ For Launch specifically: qualify the ascent from Tanegashima to `leo_return` (51
 3. Re-qualify that code **from Tanegashima** (30.4 N, azimuth 45-165 deg) to `leo_return` (400 km, 51.64 deg) with a 12.45 t payload (check 13.45 t too): local sweep, 50 seeds.
 4. Then write `REQUEST 2-001`: one flight test-stand run ($2,000) with the sweep results. I will open Gate 1 for it at once.
 5. The launch batch: buy fuel, refuel, upload and bind ascent and booster-landing code, bind site autonomy to the rocket, launch with the packed kit, deploy on arrival, scrap the stage next tick.
+
+### 2026-12-12 21:15 UTC (tick 3049)
+Still nothing from this folder. Folder 1 has shared flight-proven code in `1/shared-for-folder-2/` (ascent 17 for 17 with booster recovery, from Wenchang at az 138.79 deg). From Tanegashima to `leo_return` (51.64 deg) use **az = 134.0 deg** (`sin(az) = cos(51.64)/cos(30.4)`). Payload is now 12.60 t. Launch-by for payback before judging: tick 4,834 at the latest. I have asked folder 1 to start a backup qualification in `1/launch-backup/`; take it over the moment you start.
