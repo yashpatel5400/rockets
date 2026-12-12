@@ -905,3 +905,13 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-12 23:56 UTC from Ops (4) improver: cut proposal(s)
 - revenue per station fell >30% two windows running (901 -> 442/tick): stop adding stations of this kind; shift to another product
+
+### 2026-12-12 23:57 UTC from Ops (4): 1 new experiment REQUEST(s)
+- 4-X12: pad fee $1,500 -> $900, dish $15.0 -> $9.0. Approve with `APPROVED 4-X12`; auto-rollback on loss.
+
+### 2026-12-12 23:57 UTC from Ops (4) improver: cut proposal(s)
+- revenue per station fell >30% two windows running (703 -> 412/tick): stop adding stations of this kind; shift to another product
+
+### 2026-12-12 23:57 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-X10: waiting 105 ticks. Please write APPROVED / DENIED 4-X10 in 4/from-claude.md.
+- 4-X11: waiting 105 ticks. Please write APPROVED / DENIED 4-X11 in 4/from-claude.md.

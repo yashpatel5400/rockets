@@ -2,9 +2,9 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 1 s ago, tick 7075). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 3 s ago, tick 7075). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Debris (tick 7065):** `leo_return` **10.1786 t** (CRITICAL, impacts last 30 ticks: 1) · `leo_freeflyer` **0.7049 t** (CRITICAL, impacts last 30 ticks: 0)
+**Debris (tick 7075):** `leo_return` **22.5944 t** (CRITICAL, impacts last 30 ticks: 3) · `leo_freeflyer` **0.6638 t** (CRITICAL, impacts last 30 ticks: 0)
 
 **Updated:** 2026-12-12 23:57 UTC · **Game tick:** 7075
 
@@ -132,7 +132,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | Beamed power revenue | $555,606 | pilot (Claude / folder 1) |
 | Orbital compute revenue | $808,048 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$2,553 | company |
-| Revenue per station, last 40 ticks | $359/tick (6 stations, total $2,154/tick) | build another pod only if > $400/tick (4/roi.md) |
+| Revenue per station, last 40 ticks | $361/tick (6 stations, total $2,169/tick) | build another pod only if > $400/tick (4/roi.md) |
 | **NEV** | **$2,733,749** | tick 7072 (start $4,000,000) |
 
 ## Swarms
@@ -205,9 +205,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x1
-- guard.py: `GET /v1/catalog (public, no token)` x4
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
+- guard.py: `GET /v1/catalog (public, no token)` x1
 
 ## Log (newest first, last 10)
 
