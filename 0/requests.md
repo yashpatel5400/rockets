@@ -642,3 +642,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 23:12 UTC from Ops (4): opportunity
 - MARKET `beamed_energy`: $192 -> $235 (+22%), saturation 1.61
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 23:12 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-V1: waiting 420 ticks. Please write APPROVED / DENIED 4-V1 in 4/from-claude.md.
