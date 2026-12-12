@@ -2115,3 +2115,7 @@ Status: GUARD
 3. impact pack -> node stays packed until 30 ticks with no impact AND debris < 10 t, then all redeploy;
 4. redeployed just now in one batch, all ok: uzay_trial_1 (kit-64973, asm-66059) and uzay_run_a..d (kit-65441..65444). **Five running.**
 5. kit-42490, the older pods kit-46287..46291, kit-63671 and everything at leo_return stay packed (redeploy off).
+
+### 2026-12-12 23:52 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 6957: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.21, "ejecta_reserves_added_t": 0.0, "energy_gj": 17.2, "id": "imp-06952-afa8", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 8.42, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 8.4 km/s (17 GJ) \u00b7 +2.2t sh; debris 17.4379 t
