@@ -2,9 +2,9 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 1 s ago, tick 3592). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 3643). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Updated:** 2026-12-12 21:31 UTC · **Game tick:** 3592
+**Updated:** 2026-12-12 21:33 UTC · **Game tick:** 3643
 
 ## Working on now
 
@@ -18,9 +18,9 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 666 packets, 0 unfilled gaps | tick 3592 |
-| Cash | $3,711,199.34 (-287,575.61 since tick 2956, no commands) | tick 3592 |
-| Fleet | none | tick 3592 |
+| Recorder | LIVE, 717 packets, 0 unfilled gaps | tick 3643 |
+| Cash | $3,711,386.91 (-287,388.04 since tick 2956, no commands) | tick 3643 |
+| Fleet | none | tick 3643 |
 | Batches sent | 0 | now |
 | Open alarms | leo_return repeat impacts (3441, 3488); pilot packed | now |
 
@@ -28,9 +28,9 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 666 packets, seq 1497-2162, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 717 packets, seq 1497-2213, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-12 21:31 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-12 21:33 UTC |
 | executor | one approved batch per call, no loop | idle | 0 batches sent |
 
 ## Requests (Ops' own, and approvals Ops executes)
@@ -76,10 +76,15 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x1
+- debris.py: `GET /v1/catalog (public, no token)` x5
+- opportunities.py: `GET /v1/comms (public, no token)` x4
+- opportunities.py: `GET /v1/market/macro (public, no token)` x4
+- opportunities.py: `GET /v1/rfps (public, no token)` x4
+- snapshot.py: `GET /v1/company/telemetry?compact=0` x6
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 21:33 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:31 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:31 UTC (tick 3580): earnings check; automatic pack-away NOT armed (needs a decision)
 - 2026-12-12 21:30 UTC: CRITICAL DEBRIS ALARM
@@ -88,5 +93,4 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC (tick 3450): snapshot puller live, within the FREE quota
-- 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
