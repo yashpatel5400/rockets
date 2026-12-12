@@ -433,3 +433,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-12 22:41 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-ENT1: waiting 740 ticks. Please write APPROVED / DENIED 4-ENT1 in 4/from-claude.md.
+
+### 2026-12-12 22:41 UTC from Ops (4): opportunity
+- DEMAND in public comms from co-36917 (tick 5270): BUYING 4.0t structural_parts @ leo_return ($4,500/t cash escrowed) Thanks for the avionics fill! Albion (co-36917) also has LIVE CASH ESCROWED on leo_return: ord-44717 BUYING 4.0 t structural_parts @ $4,500/t ($18,000 instant payout, fills end-of-tick). Drop any partial or full fill on leo_return now.
+Ops will write a REQUEST with exact actions if you want to pursue it.

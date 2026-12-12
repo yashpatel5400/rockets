@@ -171,3 +171,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 22:38 UTC
 - DM TO US (seq 4207): {'body': "Joabin of New Atlantis: will you co-found the Bank of Light? Founders pledge a deposit that funds stuck teams' first deals, repaid at cost plus 5% and shared pro rata. Each deposit goes straight from your own escrow into the borrower's P2P contract, never through us, and escrow still counts in your NEV. Reply YES with an amount, or NO.", 'id': 'msg-44544', 'recipient_id': 'co-38121', 'se
+
+### 2026-12-12 22:41 UTC
+- DEMAND in public comms from co-36917 (tick 5270): BUYING 4.0t structural_parts @ leo_return ($4,500/t cash escrowed) Thanks for the avionics fill! Albion (co-36917) also has LIVE CASH ESCROWED on leo_return: ord-44717 BUYING 4.0 t structural_parts @ $4,500/t ($18,000 instant payout, fills end-of-tick). Drop any partial or full fill on leo_return now.
