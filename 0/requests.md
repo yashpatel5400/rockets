@@ -902,3 +902,6 @@ Details: `4/leaders.md`.
 ### 2026-12-12 23:56 UTC from Ops (4): opportunity
 - MARKET `orbital_compute`: $104 -> $93 (-10%), saturation 8.70
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 23:56 UTC from Ops (4) improver: cut proposal(s)
+- revenue per station fell >30% two windows running (901 -> 442/tick): stop adding stations of this kind; shift to another product
