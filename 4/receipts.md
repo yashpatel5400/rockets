@@ -660,3 +660,13 @@ Every batch sent, with its approval id. Newest at the bottom.
 - reaction: POST at 23:58:01 UTC
   - tick 7088 ok=True: updated policy on asm-66060
   - tick 7088 ok=True: repacked 'uzay_run_a' (asm-66060) into kit kit-70345 (12.9t) at leo_freeflyer
+
+### 4-004 use 9/100000 (agent, 2026-12-12 23:58 UTC, tick 7089 -> 7090)
+- why: Claude 00:02 recycle test: redeploy uzay_run_a
+- idempotency_key: `uzay-4-004-9-f380a387a201519a`  HTTP: 200
+- actions: `[{"kind": "deploy_kit", "kit_id": "kit-70345", "label": "uzay_run_a"}, {"kind": "bind_site_autonomy", "assembly_id": "uzay_run_a", "program_id": "edge-40594"}, {"kind": "set_policy", "assembly_id": "uzay_run_a", "enabled": true, "duty_cycle": 1.0, "priority": 1}]`
+- cash before: 1543166.12  after: 1546306.11
+- reaction: POST at 23:58:05 UTC
+  - tick 7090 ok=True: deployed kit kit-70345 as 'uzay_run_a' (asm-70419) at leo_freeflyer
+  - tick 7090 ok=True: bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-70419 (0-lag local control active)
+  - tick 7090 ok=True: updated policy on asm-70419
