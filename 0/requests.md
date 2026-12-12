@@ -66,3 +66,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - Team Kevin #1 (co-36916) NEV jumped +6.6% ($7,180,491 -> $7,651,851) between ticks 3763 and 3885.
 - UAV (co-38275) NEV jumped +13.6% ($4,936,212 -> $5,605,941) between ticks 3763 and 3885.
 Details: `4/leaders.md`.
+
+### 2026-12-12 21:45 UTC from Ops (4): opportunity
+- DEMAND in public comms from co-37699 (tick 3927): Orbital supply RFQ Seeking quotes at leo_freeflyer for 0.8t refined_rare and 0.9t zero_g_semiconductors, or rare_earths and silicon. DM available tonnes, location and price. Inquiry only, no commitment.
+Ops will write a REQUEST with exact actions if you want to pursue it.
