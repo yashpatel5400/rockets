@@ -17,3 +17,12 @@ Every batch sent, with its approval id. Newest at the bottom.
 ### 1-002 test stand (sent by Claude directly)
 - cash: $3,998,692.89 (tick 3225) -> $3,996,692.89 (tick 3226): -$2,000.00 (matches the approved $2,000)
 - result packet: not seen on the stream as of tick 3229; will add when found.
+
+### 1-031  (2026-12-12 21:36 UTC, tick 3702 -> 3705)
+- idempotency_key: `uzay-1-031-2110960674705ca8ba38`
+- actions: 1  batch file: `4/batches/1-031.json`
+- HTTP: 200 (queued)
+- HTTP body: `{"company_id":"co-38121","deduplicated":false,"ok":true,"queued":1}`
+- cash before: 3711441.54  after: 3711441.54  delta: 0.0
+- receipts (1):
+  - tick 3703 action_receipt: `{"seq":2273,"tick":3703,"kind":"action_receipt","data":{"created_id":"bp-40528","ok":true,"summary":"registered blueprint 'uzay_tender_v1' (bp-40528)","tick":3703}}`
