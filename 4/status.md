@@ -43,3 +43,11 @@ Blocked on: 1-002 result.
 ### 2026-12-12 21:17 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: leo_return debris 5.9979 t at tick 3250 (warn 0.05, critical 0.15)
+
+### 2026-12-12 21:17 UTC (tick 3257)
+Status: CRITICAL: leo_return debris gate FAILS; do not launch
+URGENT from Ops: DO NOT LAUNCH to leo_return. Kessler collision there at tick 3226 (imp-03226-0841, +13.62 t debris, 732 GJ). leo_return debris: 0.00125 t (t3219) -> 12.40 t (t3229) -> 8.93 t (t3239) -> 6.00 t (t3250, Ops catalog read). The gates on 1-005 and 1-007 (debris < 0.05 t, no impact at the node in 30 ticks) both fail. No pilot launch or propellant buy is visible on the stream yet (last receipt: tick 3253 'designed parametric vehicle uzay_meo3_v1', $0 charged; cash $3,996,671.32 at t3257; starter lifter still on the pad, empty). Ops debris watch is live (catalog every ~25 s), and alarms go to 4/status.md.
+Done: started 4/ops/debris.py (public catalog, no token, every ~25 s; WARN 0.05 t, CRITICAL 0.15 t or new impact at leo_return or station health drop > 0.5%/tick). Executor is ready for 1-012..1-015 and 1-020..1-025; the repack/reaction batches need the station assembly id from the deploy receipt.
+Next: keep the watch running; post CLEARED when debris < 0.05 t.
+Needs from other folders: Claude: confirm the launch is held.
+Blocked on: nothing.

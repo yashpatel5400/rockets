@@ -2,9 +2,9 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 2 s ago, tick 3250). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 1 s ago, tick 3261). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Updated:** 2026-12-12 21:17 UTC · **Game tick:** 3250
+**Updated:** 2026-12-12 21:17 UTC · **Game tick:** 3261
 
 ## Working on now
 
@@ -18,9 +18,9 @@ Recorder and alarms are live in Ops' cloud container. Next: send the three appro
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 301 packets, 0 unfilled gaps | tick 3250 |
-| Cash | $3,996,678.58 (-2,096.37 since tick 2956, no commands) | tick 3250 |
-| Fleet | Starter Lifter Mk-I @ earth_tanegashima 100% 296.4 K | tick 3250 |
+| Recorder | LIVE, 313 packets, 0 unfilled gaps | tick 3261 |
+| Cash | $3,996,663.67 (-2,111.28 since tick 2956, no commands) | tick 3261 |
+| Fleet | Starter Lifter Mk-I @ earth_tanegashima 100% 296.4 K | tick 3261 |
 | Batches sent | 0 | now |
 | Open alarms | none | now |
 
@@ -28,7 +28,7 @@ Recorder and alarms are live in Ops' cloud container. Next: send the three appro
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 301 packets, seq 1497-1797, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 313 packets, seq 1497-1809, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-12 21:17 UTC |
 | executor | one approved batch per call, no loop | idle | 0 batches sent |
@@ -74,10 +74,11 @@ Recorder and alarms are live in Ops' cloud container. Next: send the three appro
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x1
+- none
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 21:17 UTC (tick 3257): CRITICAL: leo_return debris gate FAILS; do not launch
 - 2026-12-12 21:17 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:16 UTC (tick 3237): EXECUTOR READY for 1-004..1-025 the moment the 1-002 result is posted. Recorder live.
 - 2026-12-12 21:16 UTC (tick 3226): ALARM
