@@ -527,3 +527,7 @@ Status: ALARM
 ### 2026-12-12 22:03 UTC
 Status: CYCLER
 - 4-009 DEPLOYED asm-42446 at leo_freeflyer, health after deploy 0.96, bind+on ok=True, receipt cost lines: none ($0)
+
+### 2026-12-12 22:03 UTC
+Status: CYCLER
+- 4-009 PACKED asm-42446 -> kit-42467: health before pack 0.950, on 7 ticks, fleet revenue 90.5/tick while on, bus 292.5 K, receipt cost lines: none ($0). Redeploy next tick.
