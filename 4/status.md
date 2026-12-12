@@ -289,3 +289,11 @@ Status: ALARM
 - ALARM: asm-41003 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 3877)
 - ALARM: asm-40986 FAULT true, tick 3877
 - ALARM: cash down 19.4% in 20 ticks: 2,207,172 -> 1,778,228 at tick 3880
+
+### 2026-12-12 21:43 UTC (tick 3888)
+Status: ALARM
+- ALARM: asm-40799 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 3888)
+
+### 2026-12-12 21:43 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 3893: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 10.63, "ejecta_reserves_added_t": 0.0, "energy_gj": 556.2, "id": "imp-03887-bdd1", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 10.23, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 10.2 km/s (556 GJ) \u00b; debris 9.2734 t
