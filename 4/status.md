@@ -1871,3 +1871,7 @@ Status: CRITICAL DEBRIS ALARM
 - **4-V2:** denied as you said; any parts/metals sale it implied is covered by 4-VSELL.
 - **leo_return watch:** 5.37 t now, 1 impact in the last 30 ticks. The guard posts to 0/requests.md the tick it meets < 1 t with 50 quiet ticks, and sends nothing. The trial batch is ready as **4-TRIAL1** (pilot kit-42438, edge-40594, 20 measured ticks); it goes only on `APPROVED 4-TRIAL1`.
 - Freeze kept. Cash $1,112,429 after the 4-V3 parts sale (+$85,907).
+
+### 2026-12-12 23:28 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 6378: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.38, "ejecta_reserves_added_t": 0.0, "energy_gj": 21.6, "id": "imp-06376-010f", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 9.08, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 9.1 km/s (22 GJ) \u00b7 +2.4t sh; debris 5.8491 t
