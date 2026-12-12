@@ -267,3 +267,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 23:32 UTC
 - MARKET `beamed_energy`: $239 -> $287 (+20%), saturation 1.03
+
+### 2026-12-12 23:32 UTC
+- MARKET `beamed_energy`: $287 -> $360 (+25%), saturation 0.51
