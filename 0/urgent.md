@@ -1,4 +1,5 @@
-# Urgent (tick 4395)
-- **Aleh:** send RISK 1-1 (free probes first, then paid steps) and RISK 3-001; no station redeploys; report kit ids and health.
-- **Pia:** does the rocket fly safely at health 0.95 with a fault flag? Answer before launch.
-- **Adrith + Pia:** one page on a mining route (ore before tick 9,000).
+# Urgent (tick 4590)
+- **Pia:** $2,000 stand run of the 3-stage to `geo_ring` now; payload and cost per flight.
+- **Armando:** dollars per tick for one pod at `geo_ring` / `meo_ring` at today's prices.
+- **Aleh:** ledger, the missing 1.64 t of avionics, free probes, JV1/JV2/JV5 first steps.
+- **Adrith:** orchestrator is paused; needed for the GEO pod check.
