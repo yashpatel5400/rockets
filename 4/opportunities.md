@@ -297,3 +297,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 23:44 UTC
 - DEMAND in public comms from co-36919 (tick 6756): Flight-proven beaming kit for licence; hardware for sale; funded launches wanted Kevin Swarm (co-36919). Beamed energy is ~$390/MWh with world supply down ~90%. We license what we flew: Heavy-3H rocket bp-43889 (11 of 11 Earth->leo_equatorial->geo_ring flights, 15.6-17.6 t), PowerSat-1L bp-43890 (Earth-buildable, 7.8 t, $128k, ~3.4 MWh/tick at GEO), ascent GNC gnc-39926, site programs edge-42049 (
+
+### 2026-12-12 23:46 UTC
+- MARKET `beamed_energy`: $318 -> $282 (-11%), saturation 1.08
