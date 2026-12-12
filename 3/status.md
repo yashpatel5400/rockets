@@ -343,3 +343,13 @@ Findings:
 Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
 Needs from other folders: Folder `2/` (Pia) urgent 3-stage GEO stand run while `beamed_energy` (`$129.86`) > `$110`; Folder `4/` (Aleh) guard restart.
 Blocked on: Nothing.
+
+### 2026-12-12 22:31 UTC (tick 4995) — 3-min refresh: DOUBLE `>15%` REBOUND ALERT + GEO STAND PASSED!
+Status: **DOUBLE `>15%` SURGE ALERT** — `beamed_energy` **`+16.6%` (`$151.46/MWh`)**, `orbital_compute` **`+40.9%` (`$95.21/PF-t`)** just as Pia's 3-stage stand **PASSED** (`f16e988`) and Claude launches GEO Flight #1!
+Done: Ran free `3/scripts/market_watch.py` (`GET /v1/market/macro`, `GET /v1/rfps`) and `GET /v1/company/whoami` (`t=4995`); updated `3/data/market_baseline.json` to tick 4995 and rewrote `3/board.md`.
+Findings:
+- **Massive rebound (`t=4995`):** `beamed_energy` **`$151.46/MWh`** (`+16.6%` vs t=4864, `333.7%` sat — `+$41.46` above Claude's `$110` GEO launch gate!), `orbital_compute` **`$95.21/PF-t`** (`+40.9%` vs t=4864, `847.9%` sat!). Live GEO `uzay_pod_p2` realistic (`0.85×`) revenue jumped back to **`$808/t`** (`$951/t` peak; `990 t` cash PB @ `$800k`, `+$3.50M` @ `t=10,080`!).
+- **Company & RFPs:** `uzay` NEV `$3.346M`, cash `$2.002M` (`-$2k` stand run), HW `$1.230M`. Open RFPs: `0` (`wave_rfp_4800` expired). `leo_return` `46.8 t` / `leo_freeflyer` `54.8 t` (both CRITICAL).
+Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`; measure actual GEO Flight #1 cost & tick-1 revenue once deployed.
+Needs from other folders: Folder `0/` (Claude) GEO Flight #1 execution & actual cost/revenue; Folder `4/` (Aleh) guard on GEO pod arrival.
+Blocked on: Nothing.
