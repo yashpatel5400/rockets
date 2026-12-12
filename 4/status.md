@@ -1031,3 +1031,7 @@ Status: GUARD
 ### 2026-12-12 22:35 UTC (tick 5107)
 Status: ALARM
 - ALARM: asm-44369 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 5104)
+
+### 2026-12-12 22:35 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 5112: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 8.61, "ejecta_reserves_added_t": 0.0, "energy_gj": 458.5, "id": "imp-05111-f795", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 10.32, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 10.3 km/s (458 GJ) \u00b7; debris 100.1094 t
