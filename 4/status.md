@@ -59,3 +59,7 @@ Status: CLEARED DEBRIS ALARM
 ### 2026-12-12 21:19 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_return, tick 3304: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 13.46, "ejecta_reserves_added_t": 0.0, "energy_gj": 853.3, "id": "imp-03301-67c8", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 11.26, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 11.3 km/s (853 GJ) \u00b; debris 12.2683 t
+
+### 2026-12-12 21:21 UTC
+Status: WARN DEBRIS ALARM
+- WARN: leo_return debris 0.0824 t at tick 3366 (warn 0.05, critical 0.15)
