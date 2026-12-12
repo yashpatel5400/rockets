@@ -32,6 +32,17 @@ STOP = RUN / "guard.stop"
 URL = "https://space-race.durableintel.com/v1/catalog"
 
 
+def catalog_all():
+    req = urllib.request.Request(URL, headers={"Accept-Encoding": "gzip", "User-Agent": "uzay-ops-guard"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        raw = r.read()
+        if r.headers.get("Content-Encoding") == "gzip":
+            raw = gzip.decompress(raw)
+    log_call("GET", "/v1/catalog (public, no token)", 200)
+    c = json.loads(raw)
+    return c.get("tick"), {n.get("id"): float(n.get("orbital_debris_t", 0.0)) for n in c.get("nodes", [])}, c.get("recent_impacts", [])
+
+
 def catalog(node):
     req = urllib.request.Request(URL, headers={"Accept-Encoding": "gzip", "User-Agent": "uzay-ops-guard"})
     with urllib.request.urlopen(req, timeout=20) as r:
@@ -56,96 +67,104 @@ def stop(text):
     STOP.touch()
 
 
+def stations(con):
+    """Every deployed assembly of ours off Earth (not in transit): {assembly_id: pulse dict}."""
+    row = con.execute("SELECT tick, raw FROM packets WHERE type='telemetry_pulse' ORDER BY seq DESC LIMIT 1").fetchone()
+    if not row:
+        return None, {}
+    out = {a["assembly_id"]: a for a in json.loads(row[1])["data"].get("assemblies", [])
+           if not str(a.get("node_id", "earth")).startswith("earth") and not a.get("in_transit")}
+    return row[0], out
+
+
 def main():
     (RUN / "guard.pid").write_text(str(os.getpid()))
     con = db()
     seen_imp = None
     last_cat = 0.0
-    tick = debris = None
-    safe_since = None         # tick of first safe sample in the current safe run
-    last_impact_tick = -10 ** 9
-    prev_h = None
-    waiting_deploy = False
-    base = None              # station health when the guard first saw it
+    ctick, debris, imps = None, {}, []
+    prev_h, base = {}, {}
+    safe_since = None
     while not STOP.exists():
         cfg = json.loads(CFG.read_text()) if CFG.exists() else {}
-        node = cfg.get("node", "leo_return")
-        if time.time() - last_cat > 10:
+        ptick, sts = stations(con)
+        period = 2.0 if sts else 10.0
+        new = []
+        if time.time() - last_cat >= period:
             try:
-                tick, debris, imps = catalog(node)
+                ctick, debris, imps = catalog_all()
                 ids = {i["id"] for i in imps}
                 new = [] if seen_imp is None else [i for i in imps if i["id"] not in seen_imp]
                 seen_imp = (seen_imp or set()) | ids
-                if imps:
-                    last_impact_tick = max(last_impact_tick, max(i.get("tick", 0) for i in imps))
                 last_cat = time.time()
             except Exception as e:
                 print(utc(), "catalog failed", repr(e), flush=True)
-                new = []
-        else:
-            new = []
-        # station state from the newest pulse
-        row = con.execute("SELECT tick, raw FROM packets WHERE type='telemetry_pulse' ORDER BY seq DESC LIMIT 1").fetchone()
-        st = None
-        if row:
-            for a in json.loads(row[1])["data"].get("assemblies", []):
-                if a.get("assembly_id") == cfg.get("assembly_id") or (
-                        a.get("label") == cfg.get("label") and a.get("node_id") == node and not a.get("in_transit")):
-                    st = a
-        # --- PACK ---
-        if st and cfg.get("assembly_id"):
-            h = st.get("health", 1.0)
+        # --- PACK: any station of ours, on any node ---
+        for asm, a in sts.items():
+            node, h = a.get("node_id"), a.get("health", 1.0)
             danger = []
-            if new:
-                danger.append(f"new impact at {node}: {[i['id'] for i in new]}")
-            if debris is not None and debris >= 0.15:
-                danger.append(f"debris {debris:.3f} t >= 0.15")
-            if prev_h is not None and prev_h - h > 0.005:
-                danger.append(f"health fell {100 * (prev_h - h):.2f}% in one tick")
-            base = base if base is not None else h
-            if h < base - 0.03:
-                danger.append(f"health {h:.3f} is > 3 points below {base:.3f} at first sight")
-            prev_h = h
-            if danger:
-                asm = st["assembly_id"]
-                ok, datas, created = gate.send("4-003", [
-                    {"kind": "set_policy", "assembly_id": asm, "enabled": False, "duty_cycle": 0.0},
-                    {"kind": "repack_assembly", "assembly_id": asm}], "; ".join(danger))
-                if not ok:
+            hits = [i["id"] for i in new if i.get("node_id") == node]
+            if hits:
+                danger.append(f"new impact at {node}: {hits}")
+            if debris.get(node, 0.0) >= 0.15:
+                danger.append(f"{node} debris {debris[node]:.3f} t >= 0.15")
+            if asm in prev_h and prev_h[asm] - h > 0.005:
+                danger.append(f"health fell {100 * (prev_h[asm] - h):.2f}% in one tick")
+            base.setdefault(asm, h)
+            if h < base[asm] - 0.03:
+                danger.append(f"health {h:.3f} > 3 points below {base[asm]:.3f}")
+            prev_h[asm] = h
+            if not danger:
+                continue
+            t0 = time.time()
+            ok, datas, created = gate.send("4-003", [
+                {"kind": "set_policy", "assembly_id": asm, "enabled": False, "duty_cycle": 0.0},
+                {"kind": "repack_assembly", "assembly_id": asm}], "; ".join(danger), fast=True,
+                dry_run=bool(cfg.get("dry_run")))
+            if cfg.get("dry_run"):
+                print(utc(), f"DRY RUN decision-to-send {time.time() - t0:.2f} s for {asm}", flush=True)
+                continue
+            if not ok:
+                if datas:
                     stop(f"pack-away for {asm} not ok: {datas}")
-                    continue
-                kit = next((c for c in created if c and str(c).startswith("kit-")), None)
-                cfg.update({"assembly_id": None, "kit_id": kit or cfg.get("kit_id"), "redeploy": False})
-                CFG.write_text(json.dumps(cfg))   # redeploy needs a fresh go-ahead after every pack-away
-                note(f"PACKED {asm} into {kit} at tick {row[0]} because {'; '.join(danger)}. Redeploy disarmed until Claude says go.")
-                prev_h = None
-                base = None
-        # --- REDEPLOY ---
-        if not st and cfg.get("redeploy") and cfg.get("kit_id") and tick is not None and debris is not None:
-            if debris < 0.05 and tick - last_impact_tick > 30:
-                safe_since = safe_since if safe_since is not None else tick
+                continue   # not approved / cap / halt: gate already logged why; keep watching
+            kit = next((c for c in created if c and str(c).startswith("kit-")), None)
+            cfg.update({"kit_id": kit or cfg.get("kit_id"), "node": node, "redeploy": False})
+            CFG.write_text(json.dumps(cfg))
+            prev_h.pop(asm, None)
+            base.pop(asm, None)
+            note(f"PACKED {asm} into {kit} at {node}, tick {ptick}, because {'; '.join(danger)}. Redeploy disarmed until Claude says go.")
+        # --- REDEPLOY: only the configured kit, only after Claude's go (cfg.redeploy) ---
+        node = cfg.get("node", "leo_return")
+        if cfg.get("redeploy") and cfg.get("kit_id") and ctick is not None:
+            recent = [i for i in imps if i.get("node_id") == node and i.get("tick", 0) > ctick - 30]
+            if debris.get(node, 1.0) < 0.05 and not recent:
+                safe_since = safe_since if safe_since is not None else ctick
             else:
                 safe_since = None
-            if safe_since is not None and tick - safe_since >= 10 and not waiting_deploy:
+            if safe_since is not None and ctick - safe_since >= 10:
                 ok, datas, created = gate.send("4-004", [
                     {"kind": "deploy_kit", "kit_id": cfg["kit_id"], "label": cfg.get("label", "uzay_pilot_1")}],
-                    f"debris {debris:.4f} t < 0.05 for {tick - safe_since} ticks, last impact tick {last_impact_tick}")
+                    f"{node} debris {debris.get(node):.4f} t < 0.05 for {ctick - safe_since} ticks, no impact in 30")
                 asm = next((c for c in created if c and str(c).startswith("asm-")), None)
                 if not ok or not asm:
-                    stop(f"deploy of {cfg['kit_id']} not ok: {datas}")
+                    if datas:
+                        stop(f"deploy of {cfg['kit_id']} not ok: {datas}")
+                    safe_since = None
+                    time.sleep(2)
                     continue
                 ok2, datas2, _ = gate.send("4-004", [
                     {"kind": "bind_site_autonomy", "assembly_id": asm, "program_id": cfg.get("program_id", "edge-39533")},
                     {"kind": "set_policy", "assembly_id": asm, "enabled": True, "duty_cycle": 1.0, "priority": 1}],
-                    f"bind and switch on {asm}")
-                cfg.update({"assembly_id": asm, "kit_id": None})
+                    f"bind and switch on {asm}", fast=True)
+                cfg.update({"kit_id": None, "redeploy": False})
                 CFG.write_text(json.dumps(cfg))
                 if not ok2:
                     stop(f"bind/switch-on of {asm} not ok: {datas2}")
                     continue
                 note(f"REDEPLOYED {asm} at {node}; bound {cfg.get('program_id')}, policy on duty 1.0.")
                 safe_since = None
-        time.sleep(2)
+        time.sleep(0.5)
     (RUN / "guard.pid").unlink(missing_ok=True)
 
 

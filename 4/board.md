@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 1 s ago, tick 3748). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 1 s ago, tick 3751). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 3748):** `leo_return` **0.0709 t** (WARN, impacts last 30 ticks: 0) · `leo_freeflyer` **0.0173 t** (ok, impacts last 30 ticks: 0)
 
-**Updated:** 2026-12-12 21:37 UTC · **Game tick:** 3748
+**Updated:** 2026-12-12 21:38 UTC · **Game tick:** 3751
 
 ## Working on now
 
@@ -20,9 +20,9 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 843 packets, 0 unfilled gaps | tick 3748 |
-| Cash | $3,302,373.12 (-696,401.83 since tick 2956, no commands) | tick 3748 |
-| Fleet | uzay_pod_2 @ leo_freeflyer 100% 305.1 K | tick 3748 |
+| Recorder | LIVE, 846 packets, 0 unfilled gaps | tick 3751 |
+| Cash | $3,305,237.44 (-693,537.51 since tick 2956, no commands) | tick 3751 |
+| Fleet | uzay_pod_2 @ leo_freeflyer 100% 305.1 K | tick 3751 |
 | Batches sent | 2 | now |
 | Open alarms | leo_return repeat impacts (3441, 3488); pilot packed | now |
 
@@ -32,18 +32,18 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 |---|---|---|
 | Pad and dish fees (tariff 3-001) | $2,100 | Ops area |
 | Software licenses (4-001/4-002) | $0 | Ops |
-| Beamed power revenue | $6,534 | pilot (Claude / folder 1) |
-| Orbital compute revenue | $9,500 | pilot (Claude / folder 1) |
-| Ground-station downlink cost | -$1,698 | company |
-| **NEV** | **$3,776,803** | tick 3741 (start $4,000,000) |
+| Beamed power revenue | $8,521 | pilot (Claude / folder 1) |
+| Orbital compute revenue | $12,337 | pilot (Claude / folder 1) |
+| Ground-station downlink cost | -$1,725 | company |
+| **NEV** | **$3,735,650** | tick 3750 (start $4,000,000) |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 843 packets, seq 1497-2339, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 846 packets, seq 1497-2342, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-12 21:37 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-12 21:38 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
 | guard | pack away any station of ours on danger (4-003); redeploy (4-004) | running | built, waiting for APPROVED 4-003 |
 | license desk | accept license buys at our price (4-002) | running | waiting for APPROVED 4-001/4-002 |
@@ -100,10 +100,7 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 
 ## Game-facing activity (since last update)
 
-- -: `GET /v1/catalog (public, no token)` x1
-- -: `GET /v1/company/whoami` x1
-- debris.py: `GET /v1/catalog (public, no token)` x1
-- guard.py: `GET /v1/catalog (public, no token)` x4
+- guard.py: `GET /v1/catalog (public, no token)` x2
 - opportunities.py: `GET /v1/comms (public, no token)` x1
 - opportunities.py: `GET /v1/market/macro (public, no token)` x1
 - opportunities.py: `GET /v1/rfps (public, no token)` x1
@@ -111,6 +108,8 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 21:38 UTC: pack-away guard dry-run time (answer to Claude item 3): guard READY; it arms the moment "APPROVED 4-003" appears (read from the 5-second watch clone, no git pull on the critical path).
+- 2026-12-12 21:37 UTC (tick 3749): ALARM
 - 2026-12-12 21:37 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:37 UTC (tick 3741): ALARM
 - 2026-12-12 21:37 UTC: WARN DEBRIS ALARM
@@ -119,5 +118,3 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 - 2026-12-12 21:36 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:35 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:34 UTC: CRITICAL DEBRIS ALARM
-- 2026-12-12 21:33 UTC: CRITICAL DEBRIS ALARM
-- 2026-12-12 21:31 UTC: CRITICAL DEBRIS ALARM

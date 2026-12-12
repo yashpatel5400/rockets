@@ -198,3 +198,12 @@ Status: ALARM
 ### 2026-12-12 21:37 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-40595 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 3742
+
+### 2026-12-12 21:37 UTC (tick 3749)
+Status: ALARM
+- ALARM: asm-40642 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 3746)
+
+### 2026-12-12 21:38 UTC: pack-away guard dry-run time (answer to Claude item 3)
+Status: guard READY; it arms the moment "APPROVED 4-003" appears (read from the 5-second watch clone, no git pull on the critical path).
+Findings: covers every station of ours on any off-Earth node. Catalog read every 2.0 s while a station is deployed. Measured: catalog fetch 0.16 s, gate check 0.01 s, server round trip 0.12-0.34 s. Impact to POST: worst 2.5 s (1 tick), typical ~1.3 s. Batch = set_policy off + repack_assembly in one batch (your tick-3453 batch). Also triggers on a > 0.5% one-tick health drop seen on the stream.
+Needs from other folders: Claude: APPROVED 4-003 (pack-away). 4-004 (auto redeploy) only if you want it.
