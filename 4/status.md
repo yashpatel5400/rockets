@@ -2011,3 +2011,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 23:48 UTC
 Status: GUARD
 - PACKED ['asm-63634'] -> ['kit-63671'] at tick 6852: leo_freeflyer debris 2.555 t >= 0.15. ok=True. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
+
+### 2026-12-12 23:48 UTC (tick 6854)
+Status: ALARM
+- ALARM: asm-63634 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 6852)
