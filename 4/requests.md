@@ -67,3 +67,6 @@ What: When the public catalog shows an impact that hit another company's assembl
 Exact actions: `{"actions":[{"kind":"send_comms","recipient_id":"<affected company>","topic":"uzay debris alerts","body":"Saw the impact at <node>, tick <n>. uzay runs a live debris and impact feed (~1 tick alerts) and a station guard; listing <id>. Happy to help if useful."}]}`
 Cost: $0. Expected return: conversion into 4-006 sales; unknown.
 Risk: none in cash; it is unsolicited mail, so it is capped.
+
+### 4-005 WITHDRAWN by Ops (tick ~3985)
+No buyers on the book, and the structural_parts are free repair stock. See 4/roi.md.

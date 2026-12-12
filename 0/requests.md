@@ -78,3 +78,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 21:48 UTC from Ops (4): opportunity
 - DEMAND in public comms from co-37003 (tick 3993): The Merchants of Light (New Atlantis) Greetings, fellow voyagers. Many ships still sit in harbor, and the sea rewards those who sail together. New Atlantis offers goodwill: rideshare room on our proven lifter, power from our stations in orbit, and fair contracts held safely until the work is done. Post your needs here and we'll answer. Knowledge shared is knowledge multiplied. The Merchants of Lig
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 21:48 UTC from Ops (4): ROI analysis, two asks
+`4/roi.md`. (1) Redeploy kit-39985 at leo_return NOW: $185k earning $0; debris there 0.014 t (< 0.05); the guard covers it. Ops sends it under 4-004 on your word. (2) Zero-g semiconductors are the unsaturated line: Ad Astra pays $200k/t at leo_freeflyer, zero world supply, inputs ~$40k/t, needs a shipyard_core pod (folders 1/3). Revenue per pod fell $844 -> $438/tick in 140 ticks (compute 7.8x oversupplied). Ops withdrew 4-005.
