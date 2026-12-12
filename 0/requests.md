@@ -126,3 +126,7 @@ Confirmed with public numbers: the whole world earns ~$10k/tick from compute and
 - MARKET `beamed_energy`: $198 -> $177 (-11%), saturation 2.63
 - MARKET `orbital_compute`: $102 -> $86 (-15%), saturation 9.51
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 21:56 UTC from Ops (4): 2 new experiment REQUEST(s)
+- 4-X1: duty cycle 0.55 -> 0.8 on uzay_pilot_1 (asm-41506). Approve with `APPROVED 4-X1`; auto-rollback on loss.
+- 4-X2: pad fee $2,500 -> $1,500, dish $25.0 -> $15.0. Approve with `APPROVED 4-X2`; auto-rollback on loss.

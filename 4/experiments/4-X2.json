@@ -1,0 +1,20 @@
+{
+ "apply": [
+  {
+   "kind": "set_earth_pad_tariff",
+   "spaceport_id": "earth_tanegashima",
+   "public_access": true,
+   "launch_fee_usd": 1500,
+   "dish_peering_fee_usd": 15.0
+  }
+ ],
+ "rollback": [
+  {
+   "kind": "set_earth_pad_tariff",
+   "spaceport_id": "earth_tanegashima",
+   "public_access": true,
+   "launch_fee_usd": 2500.0,
+   "dish_peering_fee_usd": 25.0
+  }
+ ]
+}

@@ -79,3 +79,17 @@ Upside by tick 10,080: flight 1 makes ~1.44 t refined_rare (~$173k at $120k/t). 
 Honest odds it works as planned: ~40%. Unknowns: (a) whether rare_earths can ride as cargo in the launched kit (the frame holds 18 t, the processor 10 t), (b) processor throughput per tick and power (64 kW x 1.3 against 120 kW solar: OK on paper), (c) Ad Astra's demand beyond 8 t and whether others start supplying, (d) rare_earths price impact on Earth buys (k = 0.0052, so +7% at 12.9 t).
 What we lose if it fails: up to ~$345k on flight 1 (the pod keeps ~$85k of book value and can be repacked or scrapped into parts). Flight 2 only flies after flight 1 sells at least 1 t. leo_freeflyer debris 0.003 t, and the station guard covers it.
 Evidence: /v1/catalog recipes `refine_rare_earths` (processor), modules (processor import $27k, 64 kW, process_rate 1.0), spot_prices_earth rare_earths $4,620/t, refined_rare $58,500/t; /v1/market/orderbook + public comms (Ad Astra WTB refined_rare $120k/t at leo_freeflyer, tick 3466-3526).
+
+## REQUEST 4-X1 (experiment, Ops improver, tick 4189)
+- Test: duty cycle 0.55 -> 0.8 on uzay_pilot_1 (asm-41506). Why: pods run at 55% duty with power and thermal ratios at 1.0, so they may earn more running longer.
+- Apply batch: `[{"kind": "set_policy", "assembly_id": "asm-41506", "duty_cycle": 0.8}]`
+- Rollback batch: `[{"kind": "set_policy", "assembly_id": "asm-41506", "duty_cycle": 0.55}]`
+- Measure: per_station per tick over 60 ticks against the 80 ticks before. Win: +3%. Loss, any fault, or health -1 point: rollback is sent at once.
+- Ops sends only these two exact batches (gate-enforced, max 2 sends). Cost: $0 direct.
+
+## REQUEST 4-X2 (experiment, Ops improver, tick 4189)
+- Test: pad fee $2,500 -> $1,500, dish $25.0 -> $15.0. Why: pad/dish income is flat; a lower price may pull rival launches and passes to Tanegashima.
+- Apply batch: `[{"kind": "set_earth_pad_tariff", "spaceport_id": "earth_tanegashima", "public_access": true, "launch_fee_usd": 1500, "dish_peering_fee_usd": 15.0}]`
+- Rollback batch: `[{"kind": "set_earth_pad_tariff", "spaceport_id": "earth_tanegashima", "public_access": true, "launch_fee_usd": 2500.0, "dish_peering_fee_usd": 25.0}]`
+- Measure: utility per tick over 200 ticks against the 80 ticks before. Win: any gain. Loss, any fault, or health -1 point: rollback is sent at once.
+- Ops sends only these two exact batches (gate-enforced, max 2 sends). Cost: $0 direct.
