@@ -1027,3 +1027,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:35 UTC
 Status: GUARD
 - PACKED ['asm-44369'] -> ['kit-44370'] at tick 5104: leo_return debris 94.687 t >= 0.15. ok=True. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
+
+### 2026-12-12 22:35 UTC (tick 5107)
+Status: ALARM
+- ALARM: asm-44369 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 5104)
