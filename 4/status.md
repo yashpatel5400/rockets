@@ -491,3 +491,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:03 UTC
 Status: GUARD
 - PACKED ['asm-42343'] -> ['kit-42348'] at tick 4349: leo_freeflyer debris 23.854 t >= 0.15. ok=True. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
+
+### 2026-12-12 22:03 UTC
+Status: CYCLER
+- 4-009 DEPLOYED asm-42343 at leo_freeflyer, health after deploy None, bind+on ok=False, receipt cost lines: none ($0)
