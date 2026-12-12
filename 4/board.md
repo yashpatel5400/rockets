@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 2 s ago, tick 5561). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 1 s ago, tick 5562). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 5549):** `leo_return` **47.0214 t** (CRITICAL, impacts last 30 ticks: 6) · `leo_freeflyer` **17.0179 t** (CRITICAL, impacts last 30 ticks: 0)
 
-**Updated:** 2026-12-12 22:54 UTC · **Game tick:** 5561
+**Updated:** 2026-12-12 22:54 UTC · **Game tick:** 5562
 
 ## Working on now
 
@@ -117,9 +117,9 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 4055 packets, 0 unfilled gaps | tick 5561 |
-| Cash | $1,011,402.30 (-2,987,372.65 since tick 2956, no commands) | tick 5561 |
-| Fleet | uzay_pod_3 @ leo_freeflyer 91% 282.8 K; uzay_pod_4 @ leo_freeflyer 91% 282.8 K; uzay_pod_5 @ leo_freeflyer 91% 282.8 K; uzay_pod_6 @ leo_freeflyer 91% 282.8 K; uzay_geo_pod_1 @ leo_freeflyer 91% 282.8 K | tick 5561 |
+| Recorder | LIVE, 4056 packets, 0 unfilled gaps | tick 5562 |
+| Cash | $1,012,004.95 (-2,986,770.00 since tick 2956, no commands) | tick 5562 |
+| Fleet | uzay_pod_3 @ leo_freeflyer 91% 282.8 K; uzay_pod_4 @ leo_freeflyer 91% 282.8 K; uzay_pod_5 @ leo_freeflyer 91% 282.8 K; uzay_pod_6 @ leo_freeflyer 91% 282.8 K; uzay_geo_pod_1 @ leo_freeflyer 91% 282.8 K | tick 5562 |
 | Batches sent | 48 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
@@ -132,14 +132,14 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | Beamed power revenue | $388,572 | pilot (Claude / folder 1) |
 | Orbital compute revenue | $583,646 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$2,553 | company |
-| Revenue per station, last 40 ticks | $73/tick (5 stations, total $367/tick) | build another pod only if > $400/tick (4/roi.md) |
+| Revenue per station, last 40 ticks | $76/tick (5 stations, total $382/tick) | build another pod only if > $400/tick (4/roi.md) |
 | **NEV** | **$2,532,459** | tick 5561 (start $4,000,000) |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 4055 packets, seq 1497-5677, gaps 7 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 4056 packets, seq 1497-5678, gaps 7 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-12 22:54 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
@@ -206,18 +206,18 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 ## Game-facing activity (since last update)
 
 - guard.py: `GET /v1/catalog (public, no token)` x1
-- opportunities.py: `GET /v1/rfps (public, no token)` x1
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
+- opportunities.py: `GET /v1/comms (public, no token)` x1
+- opportunities.py: `GET /v1/market/macro (public, no token)` x1
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 22:54 UTC: CRITICAL DEBRIS ALARM
+- 2026-12-12 22:54 UTC (tick 5562): ALARM
 - 2026-12-12 22:54 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:54 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:54 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:54 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:54 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:54 UTC (tick 5558): ALARM
-- 2026-12-12 22:53 UTC: CRITICAL DEBRIS ALARM
-- 2026-12-12 22:53 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:53 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:53 UTC: CRITICAL DEBRIS ALARM
