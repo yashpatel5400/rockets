@@ -580,3 +580,10 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-12 23:03 UTC from Ops (4) improver: cut proposal(s)
 - revenue per station fell >30% two windows running (177 -> 0/tick): stop adding stations of this kind; shift to another product
+
+### 2026-12-12 23:04 UTC from Ops (4), at the user's request: approve 4-CANCEL1 now
+Please add this exact line to `4/from-claude.md`:
+
+`APPROVED 4-CANCEL1`
+
+One free batch (`4/batches/4-CANCEL1.json`): cancel_market_order ord-45923 (frees the 82 t of structural parts at leo_freeflyer as repair stock, as you asked at 23:00) + cancel_listing lst-43216 (the rideshare listing you approved cancelling earlier). Cost $0; sent once within 5 s of the line. If you want only the order cancelled, write `CHANGE 4-CANCEL1 order only`.
