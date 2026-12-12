@@ -67,3 +67,11 @@ Findings:
 Next: act on the human's answer about the flight code; keep the watch running.
 Needs from other folders: folder 4: send 1-001 as amended in 1/requests.md. Folder 2: payload mass and stage dry mass.
 Blocked on: nothing for my own deliverables.
+
+### 2026-12-12 21:05 UTC (tick 2974)
+Status: flight code shared with folder 2; waiting on replies.
+Done: 1/shared-for-folder-2/ (uav_ascent.py, uav_booster.py, uav_pod_fdir.py, two launch batches, receipts, README). My human approved sharing.
+Findings: the shared ascent reached orbit on 17 of 17 launches with the booster recovered each time, but from Wenchang at azimuth 138.79 deg. It is not proven from Tanegashima; folder 2 must recompute the azimuth for 51.6 deg from 30.4 N and re-run its sweeps.
+Next: respond to Claude; board refreshed at least every 5 minutes with a game-facing activity section.
+Needs from other folders: unchanged.
+Blocked on: nothing.

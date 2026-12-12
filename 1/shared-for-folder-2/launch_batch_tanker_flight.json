@@ -1,0 +1,202 @@
+[
+ {
+  "tick": 2708,
+  "step": "pod 9 flight 1 step lifter",
+  "actions": [
+   {
+    "kind": "build_assembly",
+    "blueprint_id": "bp_starter_lifter_mk1",
+    "node_id": "earth_wenchang",
+    "label": "uav_lifter_p9f1"
+   }
+  ]
+ },
+ {
+  "tick": 2709,
+  "step": "pod 9 flight 1 step buy",
+  "actions": [
+   {
+    "kind": "spot_trade",
+    "node_id": "earth_wenchang",
+    "commodity": "lox",
+    "delta_tonnes": 426.07
+   },
+   {
+    "kind": "spot_trade",
+    "node_id": "earth_wenchang",
+    "commodity": "lch4",
+    "delta_tonnes": 90.5
+   },
+   {
+    "kind": "spot_trade",
+    "node_id": "earth_wenchang",
+    "commodity": "lh2",
+    "delta_tonnes": 17.93
+   }
+  ]
+ },
+ {
+  "tick": 2710,
+  "step": "pod 9 flight 1 step fuel",
+  "actions": [
+   {
+    "kind": "refuel_assembly",
+    "assembly_id": "asm-38860",
+    "lox_tonnes": 414.0,
+    "lch4_tonnes": 90.0,
+    "lh2_tonnes": 15.7
+   },
+   {
+    "kind": "bind_flight_software",
+    "assembly_id": "asm-38860",
+    "phase": "ascent",
+    "program_id": "uav_ascent"
+   },
+   {
+    "kind": "bind_flight_software",
+    "assembly_id": "asm-38860",
+    "phase": "booster_landing",
+    "program_id": "uav_booster"
+   }
+  ]
+ },
+ {
+  "tick": 2711,
+  "step": "pod 9 flight 1 step launch",
+  "actions": [
+   {
+    "kind": "launch_transit",
+    "assembly_id": "asm-38860",
+    "destination_node": "leo_return",
+    "launch_azimuth_deg": 138.79,
+    "cargo": {
+     "lox": 11.57,
+     "lh2": 1.93
+    }
+   }
+  ]
+ },
+ {
+  "tick": 2713,
+  "step": "pod 9 flight 1 step guard",
+  "actions": [
+   {
+    "kind": "bind_site_autonomy",
+    "assembly_id": "asm-38860",
+    "program_id": "uav_pod_fdir"
+   }
+  ]
+ },
+ {
+  "tick": 2714,
+  "step": "pod 9 flight 1 step consolidate",
+  "actions": [
+   {
+    "kind": "refuel_assembly",
+    "assembly_id": "asm-38855",
+    "from_assembly_id": "asm-38860",
+    "lox_tonnes": 1.31,
+    "lh2_tonnes": 0.22
+   },
+   {
+    "kind": "refuel_assembly",
+    "assembly_id": "asm-38855",
+    "from_assembly_id": "asm-38860",
+    "lox_tonnes": 1.2,
+    "lh2_tonnes": 0.2
+   },
+   {
+    "kind": "refuel_assembly",
+    "assembly_id": "asm-38855",
+    "from_assembly_id": "asm-38860",
+    "lox_tonnes": 0.8,
+    "lh2_tonnes": 0.13
+   },
+   {
+    "kind": "refuel_assembly",
+    "assembly_id": "asm-38855",
+    "from_assembly_id": "asm-38860",
+    "lox_tonnes": 0.4,
+    "lh2_tonnes": 0.07
+   }
+  ]
+ },
+ {
+  "tick": 2716,
+  "step": "pod 9 flight 1 step transit",
+  "actions": [
+   {
+    "kind": "launch_transit",
+    "assembly_id": "asm-38855",
+    "destination_node": "meo_ring",
+    "tof_hours": 6.0,
+    "kits": [
+     "kit-38856"
+    ]
+   },
+   {
+    "kind": "launch_transit",
+    "assembly_id": "asm-38855",
+    "destination_node": "meo_ring",
+    "tof_hours": 8.0,
+    "kits": [
+     "kit-38856"
+    ]
+   },
+   {
+    "kind": "launch_transit",
+    "assembly_id": "asm-38855",
+    "destination_node": "meo_ring",
+    "tof_hours": 10.0,
+    "kits": [
+     "kit-38856"
+    ]
+   },
+   {
+    "kind": "launch_transit",
+    "assembly_id": "asm-38855",
+    "destination_node": "meo_ring",
+    "tof_hours": 12.0,
+    "kits": [
+     "kit-38856"
+    ]
+   },
+   {
+    "kind": "launch_transit",
+    "assembly_id": "asm-38855",
+    "destination_node": "meo_ring",
+    "tof_hours": 7.0,
+    "kits": [
+     "kit-38856"
+    ]
+   },
+   {
+    "kind": "launch_transit",
+    "assembly_id": "asm-38855",
+    "destination_node": "meo_ring",
+    "tof_hours": 16.0,
+    "kits": [
+     "kit-38856"
+    ]
+   },
+   {
+    "kind": "launch_transit",
+    "assembly_id": "asm-38855",
+    "destination_node": "meo_ring",
+    "tof_hours": 5.0,
+    "kits": [
+     "kit-38856"
+    ]
+   },
+   {
+    "kind": "launch_transit",
+    "assembly_id": "asm-38855",
+    "destination_node": "meo_ring",
+    "tof_hours": 3.0,
+    "kits": [
+     "kit-38856"
+    ]
+   }
+  ]
+ }
+]

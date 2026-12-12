@@ -1,0 +1,182 @@
+[
+ {
+  "created_id": "asm-38855",
+  "ok": true,
+  "summary": "built 'uav_lifter_p9f0' (asm-38855) at earth_wenchang for $140750 (reused matched landed Stage-1 booster core)",
+  "tick": 2700
+ },
+ {
+  "created_id": null,
+  "ok": true,
+  "summary": "bought 414.50t lox at earth_wenchang for $92296 ($223/t)",
+  "tick": 2702
+ },
+ {
+  "created_id": null,
+  "ok": true,
+  "summary": "bought 90.50t lch4 at earth_wenchang for $33664 ($372/t)",
+  "tick": 2702
+ },
+ {
+  "created_id": null,
+  "ok": true,
+  "summary": "bought 16.00t lh2 at earth_wenchang for $10376 ($648/t)",
+  "tick": 2702
+ },
+ {
+  "created_id": null,
+  "ok": true,
+  "summary": "refueled asm-38855 at earth_wenchang: onboard now 519.70t total (LOX 414.0, LH2 15.7, LCH4 90.0, RP1 0.0, Xe 0.0) / 520.0t cap",
+  "tick": 2703
+ },
+ {
+  "created_id": "trn-38859",
+  "ok": true,
+  "summary": "ORBIT ACHIEVED (flt-38857): Orbit achieved at T+671.0s: 159.4 x 504.7 km (Max-Q 21.3 kPa, peak 3.6g, \u0394v 10536 m/s) | az=138.8\u00b0, inc=51.6\u00b0 (plane-change \u0394v=0 m/s) | payload 12.9t, fuel rem 1.8t | STAGE-1 BOOSTER CORE RECOVERED",
+  "tick": 2704
+ },
+ {
+  "created_id": "asm-38860",
+  "ok": true,
+  "summary": "built 'uav_lifter_p9f1' (asm-38860) at earth_wenchang for $145286 (reused matched landed Stage-1 booster core)",
+  "tick": 2709
+ },
+ {
+  "created_id": null,
+  "ok": true,
+  "summary": "bought 426.07t lox at earth_wenchang for $104096 ($244/t)",
+  "tick": 2710
+ },
+ {
+  "created_id": null,
+  "ok": true,
+  "summary": "bought 90.50t lch4 at earth_wenchang for $34332 ($379/t)",
+  "tick": 2710
+ },
+ {
+  "created_id": null,
+  "ok": true,
+  "summary": "bought 17.93t lh2 at earth_wenchang for $11671 ($651/t)",
+  "tick": 2710
+ },
+ {
+  "created_id": null,
+  "ok": true,
+  "summary": "refueled asm-38860 at earth_wenchang: onboard now 519.70t total (LOX 414.0, LH2 15.7, LCH4 90.0, RP1 0.0, Xe 0.0) / 520.0t cap",
+  "tick": 2711
+ },
+ {
+  "created_id": "trn-38863",
+  "ok": true,
+  "summary": "ORBIT ACHIEVED (flt-38861): Orbit achieved at T+666.5s: 160.2 x 440.3 km (Max-Q 21.4 kPa, peak 3.5g, \u0394v 10483 m/s) | az=138.8\u00b0, inc=51.6\u00b0 (plane-change \u0394v=0 m/s) | payload 13.5t, fuel rem 1.6t | STAGE-1 BOOSTER CORE RECOVERED",
+  "tick": 2712
+ },
+ {
+  "created_id": "asm-38869",
+  "ok": true,
+  "summary": "built 'uav_lifter_p9f2' (asm-38869) at earth_wenchang for $149822 (reused matched landed Stage-1 booster core)",
+  "tick": 2718
+ },
+ {
+  "created_id": null,
+  "ok": true,
+  "summary": "bought 426.07t lox at earth_wenchang for $113839 ($267/t)",
+  "tick": 2719
+ },
+ {
+  "created_id": null,
+  "ok": true,
+  "summary": "bought 90.50t lch4 at earth_wenchang for $34966 ($386/t)",
+  "tick": 2719
+ },
+ {
+  "created_id": null,
+  "ok": true,
+  "summary": "bought 17.93t lh2 at earth_wenchang for $11714 ($653/t)",
+  "tick": 2719
+ },
+ {
+  "created_id": null,
+  "ok": true,
+  "summary": "refueled asm-38869 at earth_wenchang: onboard now 519.70t total (LOX 414.0, LH2 15.7, LCH4 90.0, RP1 0.0, Xe 0.0) / 520.0t cap",
+  "tick": 2720
+ },
+ {
+  "created_id": "trn-38874",
+  "ok": true,
+  "summary": "ORBIT ACHIEVED (flt-38872): Orbit achieved at T+668.5s: 158.1 x 439.6 km (Max-Q 22.7 kPa, peak 3.5g, \u0394v 10502 m/s) | az=138.8\u00b0, inc=51.6\u00b0 (plane-change \u0394v=0 m/s) | payload 13.5t, fuel rem 1.5t | STAGE-1 BOOSTER CORE RECOVERED",
+  "tick": 2723
+ },
+ {
+  "created_id": "asm-38894",
+  "ok": true,
+  "summary": "built 'uav_lifter_p9f3' (asm-38894) at earth_wenchang for $151334 (reused matched landed Stage-1 booster core)",
+  "tick": 2729
+ },
+ {
+  "created_id": null,
+  "ok": true,
+  "summary": "bought 426.07t lox at earth_wenchang for $123553 ($290/t)",
+  "tick": 2730
+ },
+ {
+  "created_id": null,
+  "ok": true,
+  "summary": "bought 90.50t lch4 at earth_wenchang for $35538 ($393/t)",
+  "tick": 2730
+ },
+ {
+  "created_id": null,
+  "ok": true,
+  "summary": "bought 17.93t lh2 at earth_wenchang for $11752 ($655/t)",
+  "tick": 2730
+ },
+ {
+  "created_id": null,
+  "ok": true,
+  "summary": "refueled asm-38894 at earth_wenchang: onboard now 519.70t total (LOX 414.0, LH2 15.7, LCH4 90.0, RP1 0.0, Xe 0.0) / 520.0t cap",
+  "tick": 2731
+ },
+ {
+  "created_id": "trn-38903",
+  "ok": true,
+  "summary": "ORBIT ACHIEVED (flt-38901): Orbit achieved at T+676.5s: 155.5 x 559.9 km (Max-Q 22.3 kPa, peak 3.6g, \u0394v 10580 m/s) | az=138.8\u00b0, inc=51.6\u00b0 (plane-change \u0394v=0 m/s) | payload 13.5t, fuel rem 1.0t | STAGE-1 BOOSTER CORE RECOVERED",
+  "tick": 2732
+ },
+ {
+  "created_id": "asm-38922",
+  "ok": true,
+  "summary": "built 'uav_lifter_p9f4' (asm-38922) at earth_wenchang for $151334 (reused matched landed Stage-1 booster core)",
+  "tick": 2738
+ },
+ {
+  "created_id": null,
+  "ok": true,
+  "summary": "bought 426.07t lox at earth_wenchang for $134523 ($316/t)",
+  "tick": 2739
+ },
+ {
+  "created_id": null,
+  "ok": true,
+  "summary": "bought 90.50t lch4 at earth_wenchang for $36141 ($399/t)",
+  "tick": 2739
+ },
+ {
+  "created_id": null,
+  "ok": true,
+  "summary": "bought 17.93t lh2 at earth_wenchang for $11792 ($658/t)",
+  "tick": 2739
+ },
+ {
+  "created_id": null,
+  "ok": true,
+  "summary": "refueled asm-38922 at earth_wenchang: onboard now 519.70t total (LOX 414.0, LH2 15.7, LCH4 90.0, RP1 0.0, Xe 0.0) / 520.0t cap",
+  "tick": 2740
+ },
+ {
+  "created_id": "trn-38928",
+  "ok": true,
+  "summary": "ORBIT ACHIEVED (flt-38926): Orbit achieved at T+678.0s: 157.1 x 584.1 km (Max-Q 22.4 kPa, peak 3.6g, \u0394v 10598 m/s) | az=138.8\u00b0, inc=51.6\u00b0 (plane-change \u0394v=0 m/s) | payload 13.5t, fuel rem 0.8t | STAGE-1 BOOSTER CORE RECOVERED",
+  "tick": 2741
+ }
+]

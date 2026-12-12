@@ -1,0 +1,126 @@
+[
+ {
+  "tick": 2699,
+  "step": "pod 9 flight 0 step lifter",
+  "actions": [
+   {
+    "kind": "build_assembly",
+    "blueprint_id": "bp_starter_lifter_mk1",
+    "node_id": "earth_wenchang",
+    "label": "uav_lifter_p9f0"
+   }
+  ]
+ },
+ {
+  "tick": 2700,
+  "step": "pod 9 flight 0 step kit",
+  "actions": [
+   {
+    "kind": "build_assembly",
+    "blueprint_id": "uav_pod_a",
+    "node_id": "earth_wenchang",
+    "packed": true,
+    "label": "uav_kit_9"
+   }
+  ]
+ },
+ {
+  "tick": 2701,
+  "step": "pod 9 flight 0 step buy",
+  "actions": [
+   {
+    "kind": "spot_trade",
+    "node_id": "earth_wenchang",
+    "commodity": "lox",
+    "delta_tonnes": 414.5
+   },
+   {
+    "kind": "spot_trade",
+    "node_id": "earth_wenchang",
+    "commodity": "lch4",
+    "delta_tonnes": 90.5
+   },
+   {
+    "kind": "spot_trade",
+    "node_id": "earth_wenchang",
+    "commodity": "lh2",
+    "delta_tonnes": 16.0
+   }
+  ]
+ },
+ {
+  "tick": 2702,
+  "step": "pod 9 flight 0 step fuel",
+  "actions": [
+   {
+    "kind": "refuel_assembly",
+    "assembly_id": "asm-38855",
+    "lox_tonnes": 414.0,
+    "lch4_tonnes": 90.0,
+    "lh2_tonnes": 15.7
+   },
+   {
+    "kind": "bind_flight_software",
+    "assembly_id": "asm-38855",
+    "phase": "ascent",
+    "program_id": "uav_ascent"
+   },
+   {
+    "kind": "bind_flight_software",
+    "assembly_id": "asm-38855",
+    "phase": "booster_landing",
+    "program_id": "uav_booster"
+   }
+  ]
+ },
+ {
+  "tick": 2703,
+  "step": "pod 9 flight 0 step launch",
+  "actions": [
+   {
+    "kind": "launch_transit",
+    "assembly_id": "asm-38855",
+    "destination_node": "leo_return",
+    "launch_azimuth_deg": 138.79,
+    "kits": [
+     "kit-38856"
+    ]
+   }
+  ]
+ },
+ {
+  "tick": 2705,
+  "step": "pod 9 flight 0 step guard",
+  "actions": [
+   {
+    "kind": "bind_site_autonomy",
+    "assembly_id": "asm-38855",
+    "program_id": "uav_pod_fdir"
+   }
+  ]
+ },
+ {
+  "tick": 2707,
+  "step": "pod 9 flight 0 step transit",
+  "actions": [
+   {
+    "kind": "launch_transit",
+    "assembly_id": "asm-38855",
+    "destination_node": "meo_ring",
+    "tof_hours": 6.0,
+    "kits": [
+     "kit-38856"
+    ]
+   },
+   {
+    "kind": "launch_transit",
+    "assembly_id": "asm-38855",
+    "destination_node": "geo_ring",
+    "tof_hours": 5.3,
+    "kits": [
+     "kit-38856"
+    ]
+   }
+  ]
+ }
+]
