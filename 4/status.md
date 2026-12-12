@@ -225,3 +225,14 @@ Status: ALARM
 ### 2026-12-12 21:39 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_return, tick 3790: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 11.83, "ejecta_reserves_added_t": 0.0, "energy_gj": 535.0, "id": "imp-03786-a693", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 9.51, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 9.5 km/s (535 GJ) \u00b7 ; debris 10.4146 t
+
+### 2026-12-12 21:39 UTC (tick 3790)
+Status: ALARM
+- ALARM: asm-40770 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 3786)
+- ALARM: EVENT subsystem_fault at tick 3787: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [cryo_ullage] on uzay_lifter_3 (asm-40770) at leo_freeflyer: Cryogenic tank ullage self-pressurizing (315.0 kPa; relief vents >285 kPa) \u2014 raise cryocooler_kw for Carnot ZBO", "severity": "warning", "tick": 3
+- ALARM: asm-40770 FAULT true, tick 3787
+- ALARM: asm-40799 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 3788)
+
+### 2026-12-12 21:40 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 3801: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 8.38, "ejecta_reserves_added_t": 0.0, "energy_gj": 472.6, "id": "imp-03801-7d1e", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 10.62, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 10.6 km/s (473 GJ) \u00b7; debris 15.5046 t
