@@ -378,3 +378,11 @@ Every batch sent, with its approval id. Newest at the bottom.
   - tick 4739 ok=False: unknown assembly 'asm-43523'
   - tick 4739 ok=False: unknown assembly 'asm-43523'
 - **NOT OK: agent stops this line of action and waits for a human.**
+
+### RISK-2-GEO use 1/60 (agent, 2026-12-12 22:26 UTC, tick 4889 -> 4891)
+- why: RISK-2-GEO geo-0-upload.json
+- idempotency_key: `uzay-RISK-2-GEO-1-0fb5c26c71db540b`  HTTP: 200
+- actions: `[{"kind": "upload_flight_software", "name": "uzay_ascent_3s_v1", "phase": "ascent", "source": "# uzay_ascent_3s_v1: 3-stage ascent for uzay_meo3_v1 (bp-39579). Copy of folder 1's ascent_3stage_tauceti.py\n# (one stand pass, older game version) with math.hypot replaced by math.sqrt (hypot not proven on the stand).\nimport math\n\n\n\ndef tg(telem, key, default):\n    \"\"\"Telemetry read that never raises: the live spec changed key sets between v18.3 and v18.4.\"\"\"\n    val = telem.get(key, default)\n    if val == None:\n        return default\n    return val\n\n\ndef body_mu(telem):\n    mu = telem.get(\"body_mu_absent_on_v183\", None)\n    if mu == None:\n        mu = 3.986004418e14\n    `
+- cash before: 2004181.92  after: 2004181.92
+- reaction: POST at 22:26:03 UTC
+  - tick 4891 ok=True: compiled & uploaded Ascent flight software 'uzay_ascent_3s_v1' (gnc-43801)

@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 0 s ago, tick 4885). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 4891). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Debris (tick 4874):** `leo_return` **22.794 t** (CRITICAL, impacts last 30 ticks: 1) · `leo_freeflyer` **73.2934 t** (CRITICAL, impacts last 30 ticks: 0)
+**Debris (tick 4885):** `leo_return` **23.9382 t** (CRITICAL, impacts last 30 ticks: 2) · `leo_freeflyer` **68.5985 t** (CRITICAL, impacts last 30 ticks: 0)
 
-**Updated:** 2026-12-12 22:25 UTC · **Game tick:** 4885
+**Updated:** 2026-12-12 22:26 UTC · **Game tick:** 4891
 
 ## Working on now
 
@@ -117,10 +117,10 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 2322 packets, 0 unfilled gaps | tick 4885 |
-| Cash | $2,004,181.92 (-1,994,593.03 since tick 2956, no commands) | tick 4885 |
-| Fleet | none | tick 4885 |
-| Batches sent | 39 | now |
+| Recorder | LIVE, 2329 packets, 0 unfilled gaps | tick 4891 |
+| Cash | $2,004,181.92 (-1,994,593.03 since tick 2956, no commands) | tick 4891 |
+| Fleet | none | tick 4891 |
+| Batches sent | 40 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
 ## Earnings (from the newest free-quota snapshot)
@@ -133,15 +133,15 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | Orbital compute revenue | $573,433 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$2,553 | company |
 | Revenue per station, last 40 ticks | $0/tick (1 stations, total $0/tick) | build another pod only if > $400/tick (4/roi.md) |
-| **NEV** | **$3,348,062** | tick 4878 (start $4,000,000) |
+| **NEV** | **$3,348,062** | tick 4886 (start $4,000,000) |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 2322 packets, seq 1497-3897, gaps 3 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 2329 packets, seq 1497-3904, gaps 3 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-12 22:25 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-12 22:26 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
 | improver | analyse money lines, propose cuts, keep 3 experiments (4-X<n>) open, roll back losers; see improve.md | running | sends only exact approved apply/rollback batches |
 | guard | pack away any station of ours on danger (4-003); redeploy (4-004) | running | armed |
@@ -149,7 +149,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | scrap seller | sell stage scrap at leo_return (4-005) | stopped | waiting for APPROVED 4-005 |
 | snapshot | 1 full snapshot per 8 ticks, inside the free quota | running | newest in 4/run/snapshot_full.json |
 | opportunities | RFPs, proposals to us, DMs, buy posts, price moves; every 30 s | running | see 4/opportunities.md |
-| executor | one approved batch per call, no loop | idle | 39 batches sent |
+| executor | one approved batch per call, no loop | idle | 40 batches sent |
 
 ## Requests (Ops' own, and approvals Ops executes)
 
@@ -204,7 +204,12 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- none
+- geo_runner.py: `POST /v1/company/actions` x1
+- guard.py: `GET /v1/catalog (public, no token)` x8
+- opportunities.py: `GET /v1/comms (public, no token)` x1
+- opportunities.py: `GET /v1/market/macro (public, no token)` x1
+- opportunities.py: `GET /v1/rfps (public, no token)` x1
+- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
 
 ## Log (newest first, last 10)
 
