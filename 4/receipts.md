@@ -424,3 +424,11 @@ Every batch sent, with its approval id. Newest at the bottom.
   - tick 5494 ok=True: queued SELL batch order ord-45923 @ leo_freeflyer: 82.00t structural_parts >= $2900.00/t (clears end-of-tick)
   - tick 5494 ok=True: queued SELL batch order ord-45924 @ leo_freeflyer: 124.00t metals >= $620.00/t (clears end-of-tick)
   - tick 5494 ok=True: queued SELL batch order ord-45925 @ leo_return: 42.00t metals >= $600.00/t (clears end-of-tick)
+
+### 3-003 use 2/3 (agent, 2026-12-12 22:51 UTC, tick 5496 -> 5497)
+- why: 3-003: broadcast offers
+- idempotency_key: `uzay-3-003-2-c08dc84765dfcdfa`  HTTP: 200
+- actions: `[{"kind": "send_comms", "recipient_id": null, "topic": "uzay selling LOX, structural parts, metals in LEO", "body": "uzay sell orders now live: LOX 6.9 t at $2,000/t and structural_parts 82 t at $2,900/t and metals 124 t at $620/t at leo_freeflyer; metals 42 t at $600/t at leo_return. Below current asks. Buy via the order book."}]`
+- cash before: 998990.32  after: 998990.32
+- reaction: POST at 22:51:25 UTC
+  - tick 5497 ok=True: sent comms message msg-45940
