@@ -35,10 +35,10 @@ Match: tick 10,080 is the end. Judges' deadline is 3:00 PM PT (about tick 5,700)
 
 | Folder | Owns | State |
 |---|---|---|
-| `1/` Survive and design | Why hardware dies in orbit, survival rules, station design | **active**; found the cause of orbital health loss (debris shrapnel wear); survival rules v1 pushed; station design next |
-| `2/` Launch | Flight code from Tanegashima, booster recovery, test stand | **NOT STARTED: now the bottleneck** |
-| `3/` Economics and deals | Revenue line, payback, contracts, other teams' services | **active**; pilot costed at about $274k all-in, payback about 550 ticks; insurance verdict: off; two free requests |
-| `4/` Ops | Recorder, alarms, the only command sender, kill switch | **active**; recorder, gated executor, alarms and kill switch built and tested locally; recorder not yet live (was waiting for the API URL, now given) |
+| `1/` Survive and design (Adrith) | Why hardware dies in orbit, survival rules, station design | **active**; found the cause of orbital health loss (debris shrapnel wear); survival rules v1 pushed; station design next |
+| `2/` Launch (Pia) | Flight code from Tanegashima, booster recovery, test stand | **NOT STARTED: now the bottleneck** |
+| `3/` Economics and deals (Armando) | Revenue line, payback, contracts, other teams' services | **active**; pilot costed at about $274k all-in, payback about 550 ticks; insurance verdict: off; two free requests |
+| `4/` Ops (Aleh) | Recorder, alarms, the only command sender, kill switch | **active**; recorder, gated executor, alarms and kill switch built and tested locally; recorder not yet live (was waiting for the API URL, now given) |
 
 ## Approvals log
 
