@@ -1,0 +1,18 @@
+{
+ "apply": [
+  {
+   "kind": "send_comms",
+   "recipient_id": "co-36910",
+   "topic": "Re: your message",
+   "body": "uzay here: thanks. Our offers: flight-proven ascent + booster-landing programs at $3,000 each (software_license), LOX/metals/structural parts in LEO via the order book, debris intel. Send an escrowed P2P proposal and we answer within minutes."
+  }
+ ],
+ "rollback": [
+  {
+   "kind": "send_comms",
+   "recipient_id": "co-36910",
+   "topic": "Re: your message",
+   "body": "uzay here: thanks. Our offers: flight-proven ascent + booster-landing programs at $3,000 each (software_license), LOX/metals/structural parts in LEO via the order book, debris intel. Send an escrowed P2P proposal and we answer within minutes."
+  }
+ ]
+}

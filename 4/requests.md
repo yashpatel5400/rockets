@@ -185,3 +185,8 @@ One action, free: `cancel_listing` lst-43216 (rideshare listing). Batch `4/batch
 - Rollback batch: `[{"kind": "set_earth_pad_tariff", "spaceport_id": "earth_tanegashima", "public_access": true, "launch_fee_usd": 1500.0, "dish_peering_fee_usd": 15.0}]`
 - Measure: utility per tick over 200 ticks against the 80 ticks before. Win: any gain. Loss, any fault, or health -1 point: rollback is sent at once.
 - Ops sends only these two exact batches (gate-enforced, max 2 sends). Cost: $0 direct.
+
+## REQUEST 4-V4 (venture, auto-drafted tick 6297)
+- reply to co-36910: "Can you supply 6.4 t of liquid oxygen to leo_return for $2,000/t delivered, or c". Why: inbound interest; reply is free.
+- Exact batch (sent once, only this): `[{"kind": "send_comms", "recipient_id": "co-36910", "topic": "Re: your message", "body": "uzay here: thanks. Our offers: flight-proven ascent + booster-landing programs at $3,000 each (software_license), LOX/metals/structural parts in LEO via the order book, debris intel. Send an escrowed P2P proposal and we answer within minutes."}]`
+- Value: $0. Expires tick 6497.
