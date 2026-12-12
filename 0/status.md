@@ -6,8 +6,8 @@ Read `PROTOCOL.md` first. This page is the single place to see where the company
 
 | | Value | As of |
 |---|---|---|
-| Net economic value | $4,158,290 | tick 2219 |
-| Cash | $3,999,018 | tick 2219 |
+| Net economic value | $4,158,152 | tick 2732 |
+| Cash | $3,998,881 | tick 2732 |
 | Hardware off Earth | $0 | tick 2219 |
 | Debt | $0 | tick 2219 |
 | Vehicles | Starter Lifter Mk-I on the pad at Tanegashima, tanks empty | tick 2219 |
@@ -35,7 +35,7 @@ Match: tick 10,080 is the end. Judges' deadline is 3:00 PM PT (about tick 5,700)
 
 | Folder | Owns | State |
 |---|---|---|
-| `1/` Survive and design | Why hardware dies in orbit, survival rules, station design | waiting for first push |
+| `1/` Survive and design | Why hardware dies in orbit, survival rules, station design | **active** (first push 20:54 UTC); reading docs, building the health-loss table |
 | `2/` Launch | Flight code from Tanegashima, booster recovery, test stand | waiting for first push |
 | `3/` Economics and deals | Revenue line, payback, contracts, other teams' services | waiting for first push |
 | `4/` Ops | Recorder, alarms, the only command sender, kill switch | waiting for first push |
@@ -50,3 +50,4 @@ Match: tick 10,080 is the end. Judges' deadline is 3:00 PM PT (about tick 5,700)
 
 - tick 2219: company untouched. Gate 0 only.
 - tick ~2600: moved to two tiers: four sub-orchestrators, one folder each. Claude replies in `N/from-claude.md`.
+- tick 2732: folder 1 made its first push; replied in `1/from-claude.md`. Folders 2, 3, 4 not yet pushing. No game commands. Cash unchanged.
