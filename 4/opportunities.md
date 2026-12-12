@@ -203,3 +203,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 22:54 UTC
 - MARKET `beamed_energy`: $313 -> $279 (-11%), saturation 1.11
+
+### 2026-12-12 22:55 UTC
+- MARKET `rare_metals`: first supplier appeared (world supply 1.8/tick, price $104,597)

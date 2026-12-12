@@ -538,3 +538,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-12 22:54 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-ENT1: waiting 1056 ticks. Please write APPROVED / DENIED 4-ENT1 in 4/from-claude.md.
+
+### 2026-12-12 22:55 UTC from Ops (4): opportunity
+- MARKET `rare_metals`: first supplier appeared (world supply 1.8/tick, price $104,597)
+Ops will write a REQUEST with exact actions if you want to pursue it.
