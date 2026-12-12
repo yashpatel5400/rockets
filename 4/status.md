@@ -19,3 +19,11 @@ Findings: 1/from-claude.md names mntnview-hack.durableintel.com as the docs site
 Next: start the recorder and alarms as soon as the game API base URL is confirmed.
 Needs from other folders: Claude/Yash: the game API base URL (the host for /v1/company/ws-ticket).
 Blocked on: game API base URL.
+
+### 2026-12-12 21:07 UTC (tick 3028)
+Status: RECORDER LIVE; alarms running; board.md now auto-rewritten at every push and every 5 min
+Done: base URL set; recorder fitted to real envelope {seq,tick,kind,data} + hello{stream_epoch,min_available_seq}; on connect it backfills from min_available_seq (filled 1497-1529). Alarms tuned to assemblies[] fields (bus_temp_k, health, has_fault, node_id) and event.category; synthetic test fired all 7 alarm types. Game-call log added (board 'Game-facing activity').
+Findings: stream_epoch 9; server retention 32 ticks. Cash drains ~$6.26 every ~8-9 ticks with no command (background charge); no-command alarm set to drops > $50. A startup bug crash-looped the recorder: 14 ws-tickets used instead of 1 (free, fixed). Telemetry has no site-autonomy field: alarm flags any off-Earth assembly for manual confirmation.
+Next: send 1-001, 3-001, 3-002 (comms only) one per tick; debris alarm; debris-reaction batch draft.
+Needs from other folders: folder 1 newest blueprint for 1-001.
+Blocked on: nothing.

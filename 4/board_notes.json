@@ -1,0 +1,15 @@
+{
+ "working_on": "Recorder and alarms are live in Ops' cloud container. Next: send the three approved $0 batches (1-001, 3-001, 3-002 comms only), one per tick, stopping on any charge or failure; then add the debris alarm (public /v1/catalog every ~10 ticks) and draft the debris-reaction batch (not sent).",
+ "needs_human": [
+  "Nothing right now. The Ops container is ephemeral: if this session ends, the recorder stops; keep the session open or tell me where to host it long-term."
+ ],
+ "open_alarms": "none",
+ "alarms_last": "no alarms on real data; synthetic test fired all 7 types",
+ "waiting_on": [
+  "Claude: literal `APPROVED 3-002` line in 3/from-claude.md (it currently says `CHANGE 3-002` + prose; the executor gate needs the literal line)",
+  "Folder 1: final pilot actions, so Ops can write the debris-reaction standing REQUEST",
+  "Folder 1: confirm 1-001 blueprint is the newest version before send"
+ ],
+ "latest_claude_action": "recorder started and live (answer at top); 1-001, 3-001, 3-002 approved \u2014 sending next, in order, one per tick; debris alarm and reaction batch queued after.",
+ "recorder_down_reason": "see 4/status.md"
+}

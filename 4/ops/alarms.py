@@ -21,13 +21,16 @@ STATUS = FOLDER / "status.md"
 STATE = RUN / "alarms_state.json"
 PID = RUN / "alarms.pid"
 
-ID_KEYS = ("vehicle_id", "asset_id", "station_id", "id")
-TEMP_KEYS = ("temperature_k", "temp_k", "hull_temp_k", "thermal_k", "temperature", "temp")
+ID_KEYS = ("assembly_id", "vehicle_id", "asset_id", "station_id", "id")
+TEMP_KEYS = ("bus_temp_k", "temperature_k", "temp_k", "hull_temp_k", "thermal_k", "temperature", "temp")
 HEALTH_KEYS = ("health", "health_pct", "integrity", "hp_pct")
-FAULT_KEYS = ("fault", "faults", "fault_flags", "fault_flag")
-EVENT_WORDS = ("collision", "debris", "thermal", "overheat", "shatter", "breakup", "destroyed")
+FAULT_KEYS = ("has_fault", "fault", "faults", "fault_flags", "fault_flag")
+EVENT_WORDS = ("impact", "thermal_runaway", "subsystem_fault", "fault", "collision", "debris", "thermal", "overheat", "shatter", "breakup", "destroyed")
 OFF_EARTH_WORDS = ("orbit", "leo", "meo", "geo", "heo", "lunar", "moon", "lagrange", "l1", "l2", "transfer")
 LOC_KEYS = ("location", "node", "status", "state", "phase", "regime", "orbit", "site", "body")
+
+
+CASHDROP_MIN = 50.0   # background drain is ~$6.26 per ~8 ticks with no command; ignore below this
 
 
 def num(v):
@@ -54,7 +57,7 @@ def scan(window_start):
         if any(w in tl for w in EVENT_WORDS):
             out.append((f"event:{typ}:{tick}", f"EVENT {typ} at tick {tick}: {json.dumps(pkt)[:300]}", tick))
         for d in walk(pkt):
-            et = str(d.get("event") or d.get("type") or d.get("kind") or "").lower()
+            et = str(d.get("category") or d.get("event") or d.get("type") or "").lower()
             if et and any(w in et for w in EVENT_WORDS) and d is not pkt:
                 out.append((f"event:{et}:{tick}:{vid(d)}", f"EVENT {et} at tick {tick}: {json.dumps(d)[:300]}", tick))
             v = vid(d)
@@ -76,6 +79,9 @@ def scan(window_start):
                 f = d.get(k)
                 if f and f not in ("none", "ok", "nominal") and f != [] and f != {}:
                     out.append((f"fault:{v}:{json.dumps(f)[:60]}", f"{v} FAULT {json.dumps(f)[:200]}, tick {tick}", tick))
+            if "node_id" in d and not d.get("in_transit") and not str(d["node_id"]).startswith("earth") \
+                    and not any("autonomy" in k.lower() or "site_program" in k.lower() for k in d):
+                out.append((f"noauto-unknown:{v}", f"{v} off Earth at {d['node_id']}: telemetry has no autonomy field; confirm site program is bound (tick {tick})", tick))
             locs = " ".join(str(d.get(k, "")).lower() for k in LOC_KEYS)
             off_earth = d.get("off_earth") is True or any(w in locs.split() or f"_{w}" in locs or f"{w}_" in locs
                                                           for w in OFF_EARTH_WORDS)
@@ -92,7 +98,7 @@ def scan(window_start):
             hi = max(p[2] for p in past)
             if hi > 0 and (hi - c) / hi > 0.03:
                 out.append((f"cash3:{tk // 20}", f"cash down {100 * (hi - c) / hi:.1f}% in 20 ticks: {hi:,.0f} -> {c:,.0f} at tick {tk}", tk))
-        if i and c < cash_series[i - 1][2] - 0.5:
+        if i and c < cash_series[i - 1][2] - CASHDROP_MIN:
             if not any(ts - 300 <= s <= ts for s in sends):
                 out.append((f"cashdrop:{tk}", f"cash dropped {cash_series[i - 1][2] - c:,.0f} at tick {tk} with no command sent in the prior 5 min", tk))
     con.close()
@@ -122,7 +128,8 @@ def main():
                 state["seen"][k] = tick if tick is not None else 0
                 pending.append(text)
         if pending:
-            entry = (f"\n### {utc()} (tick {max((t for _, _, t in []), default='?')})\n"
+            latest = db(readonly=True).execute("SELECT MAX(tick) FROM packets").fetchone()[0]
+            entry = (f"\n### {utc()} (tick {latest})\n"
                      "Status: ALARM\n" + "".join(f"- ALARM: {p}\n" for p in pending))
             append(STATUS, entry)
             print(entry, flush=True)

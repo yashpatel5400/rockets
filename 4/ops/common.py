@@ -7,6 +7,7 @@ import os
 import re
 import sqlite3
 import subprocess
+import sys
 import time
 from pathlib import Path
 
@@ -184,6 +185,12 @@ def git_push(paths, message):
         rp = Path(p).resolve()
         if FOLDER not in rp.parents and rp != FOLDER:
             raise ValueError(f"refusing to commit outside 4/: {p}")
+    try:  # board.md is rewritten at every push
+        import board
+        board.render()
+        paths = list(paths) + [FOLDER / "board.md"]
+    except Exception as e:
+        print(f"board render failed: {e!r}", file=sys.stderr)
     git("add", *[str(p) for p in paths], check=False)
     c = git("commit", "-m", message, check=False)
     ok, txt = git_pull()
@@ -195,6 +202,16 @@ def git_push(paths, message):
         time.sleep(2 * 2 ** i)
         git_pull()
     return False, txt
+
+
+CALLS = RUN / "game_calls.jsonl"
+
+
+def log_call(method, endpoint, result=""):
+    """Record every call to the game server (for board.md 'Game-facing activity')."""
+    with open(CALLS, "a") as f:
+        f.write(json.dumps({"t": time.time(), "who": os.path.basename(sys.argv[0]),
+                            "method": method, "endpoint": endpoint, "result": str(result)[:80]}) + "\n")
 
 
 def append(path, text):

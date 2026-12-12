@@ -27,7 +27,7 @@ import requests
 
 sys.path.insert(0, os.path.dirname(__file__))
 from common import (FOLDER, REPO, RUN, append, auth_headers, db, git_pull,  # noqa: E402
-                    git_push, halt_reason, latest_cash, latest_tick, load_env, utc)
+                    git_push, halt_reason, log_call, latest_cash, latest_tick, load_env, utc)
 
 RECEIPTS = FOLDER / "receipts.md"
 USED = RUN / "used_approvals.json"
@@ -129,10 +129,12 @@ def run(a, aid):
         r = requests.post(f"{env['SR_BASE_URL']}/v1/company/actions", json=body, timeout=30,
                           headers={**auth_headers(env), "Idempotency-Key": idem})
         status, text = r.status_code, r.text[:4000]
+        log_call("POST", "/v1/company/actions", f"{aid} {status}")
         outcome = "queued" if r.status_code == 200 else f"http_{r.status_code}"
     except requests.RequestException as e:
         # unclear network result: DO NOT retry (could double-spend / double test-stand)
         text, outcome = repr(e)[:1000], "unclear_network_error_no_retry"
+        log_call("POST", "/v1/company/actions", f"{aid} network error")
     con.execute("INSERT OR REPLACE INTO sends VALUES(?,?,?,?,?,?,?)",
                 (aid, idem, sent_at, latest_tick(con), status, text, outcome))
     con.commit()
