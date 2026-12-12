@@ -614,3 +614,18 @@ Every batch sent, with its approval id. Newest at the bottom.
 - reaction: POST at 23:49:59 UTC
   - tick 6896 ok=True: updated policy on asm-64621
   - tick 6896 ok=True: repacked 'uzay_trial_1' (asm-64621) into kit kit-64973 (12.9t) at leo_freeflyer
+
+### 4-003 use 17/1000 (agent, 2026-12-12 23:51 UTC, tick 6918 -> 6919)
+- why: asm-65141 health fell 1.00% in one tick; asm-65142 health fell 1.00% in one tick; asm-65143 health fell 1.00% in one tick; asm-65144 health fell 1.00% in one tick
+- idempotency_key: `uzay-4-003-17-16cbed7e69f3d542`  HTTP: 200
+- actions: `[{"kind": "set_policy", "assembly_id": "asm-65141", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-65141"}, {"kind": "set_policy", "assembly_id": "asm-65142", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-65142"}, {"kind": "set_policy", "assembly_id": "asm-65143", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-65143"}, {"kind": "set_policy", "assembly_id": "asm-65144", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-65144"}]`
+- cash before: 1174515.91  after: 1174515.91
+- reaction: POST at 23:50:57 UTC
+  - tick 6919 ok=True: updated policy on asm-65141
+  - tick 6919 ok=True: repacked 'uzay_run_a' (asm-65141) into kit kit-65441 (12.9t) at leo_freeflyer
+  - tick 6919 ok=True: updated policy on asm-65142
+  - tick 6919 ok=True: repacked 'uzay_run_b' (asm-65142) into kit kit-65442 (12.9t) at leo_freeflyer
+  - tick 6919 ok=True: updated policy on asm-65143
+  - tick 6919 ok=True: repacked 'uzay_run_c' (asm-65143) into kit kit-65443 (12.9t) at leo_freeflyer
+  - tick 6919 ok=True: updated policy on asm-65144
+  - tick 6919 ok=True: repacked 'uzay_run_d' (asm-65144) into kit kit-65444 (12.9t) at leo_freeflyer
