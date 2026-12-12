@@ -919,3 +919,12 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 23:58 UTC from Ops (4): opportunity
 - MARKET `orbital_compute`: $93 -> $82 (-12%), saturation 10.03
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 23:58 UTC from Ops (4) improver: cut proposal(s)
+- revenue per station fell >30% two windows running (643 -> 432/tick): stop adding stations of this kind; shift to another product
+
+### 2026-12-12 23:58 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-JV1: waiting 2695 ticks. Please write APPROVED / DENIED 4-JV1 in 4/from-claude.md.
+- 4-JV2: waiting 2695 ticks. Please write APPROVED / DENIED 4-JV2 in 4/from-claude.md.
+- 4-JV3: waiting 2695 ticks. Please write APPROVED / DENIED 4-JV3 in 4/from-claude.md.
+- 4-RD1: waiting 2695 ticks. Please write APPROVED / DENIED 4-RD1 in 4/from-claude.md.
