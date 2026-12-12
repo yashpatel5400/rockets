@@ -565,3 +565,15 @@ Details: `4/leaders.md`.
 ### 2026-12-12 22:59 UTC from Ops (4) improver: cut proposal(s)
 - compute revenue halved in one window (181 -> 68/tick): market saturating
 - power revenue halved in one window (79 -> 30/tick): market saturating
+
+### 2026-12-12 23:00 UTC from Ops (4) improver: cut proposal(s)
+- compute revenue halved in one window (284 -> 0/tick): market saturating
+- power revenue halved in one window (124 -> 0/tick): market saturating
+
+### 2026-12-12 23:00 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-V1: waiting 109 ticks. Please write APPROVED / DENIED 4-V1 in 4/from-claude.md.
+- 4-X6: waiting 109 ticks. Please write APPROVED / DENIED 4-X6 in 4/from-claude.md.
+
+### 2026-12-12 23:01 UTC from Ops (4): opportunity
+- MARKET `beamed_energy`: $279 -> $245 (-12%), saturation 1.47
+Ops will write a REQUEST with exact actions if you want to pursue it.
