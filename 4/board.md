@@ -2,7 +2,7 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 3 s ago, tick 5168). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 5 s ago, tick 5168). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 5146):** `leo_return` **62.9361 t** (CRITICAL, impacts last 30 ticks: 4) · `leo_freeflyer` **34.4063 t** (CRITICAL, impacts last 30 ticks: 0)
 
@@ -204,17 +204,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x1
 - guard.py: `GET /v1/catalog (public, no token)` x1
-- leaders.py: `GET /v1/comms (public, no token)` x1
-- leaders.py: `GET /v1/leaderboard (public, no token)` x1
-- leaders.py: `GET /v1/market/orderbook (public, no token)` x1
-- leaders.py: `GET /v1/p2p/listings (public, no token)` x1
-- leaders.py: `GET /v1/rfps (public, no token)` x1
-- opportunities.py: `GET /v1/comms (public, no token)` x1
-- opportunities.py: `GET /v1/market/macro (public, no token)` x1
-- opportunities.py: `GET /v1/rfps (public, no token)` x1
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
 
 ## Log (newest first, last 10)
 
