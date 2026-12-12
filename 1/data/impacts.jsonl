@@ -50,3 +50,5 @@
 {"id": "imp-03445-45ee", "tick": 3445, "node_id": "sso_polar", "kind": "debris_strike", "debris_added_t": 2.8, "energy_gj": 34.8, "rel_vel_kms": 10.63}
 {"id": "imp-03444-40eb", "tick": 3444, "node_id": "sso_polar", "kind": "debris_strike", "debris_added_t": 2.38, "energy_gj": 36.7, "rel_vel_kms": 11.84}
 {"id": "imp-03443-7b10", "tick": 3443, "node_id": "sso_polar", "kind": "debris_strike", "debris_added_t": 2.24, "energy_gj": 31.4, "rel_vel_kms": 11.29}
+{"id": "imp-03458-c96d", "tick": 3458, "node_id": "sso_polar", "kind": "orbital_collision", "debris_added_t": 13.24, "energy_gj": 601.2, "rel_vel_kms": 9.53}
+{"id": "imp-03453-50b6", "tick": 3453, "node_id": "sso_polar", "kind": "debris_strike", "debris_added_t": 2.44, "energy_gj": 32.2, "rel_vel_kms": 10.96}
