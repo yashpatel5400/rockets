@@ -898,3 +898,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - Fiberglass (co-37699) NEV jumped +5.3% ($9,874,094 -> $10,392,906) between ticks 6920 and 7042.
 - uzay (co-38121) NEV jumped +12.5% ($2,368,189 -> $2,664,043) between ticks 6920 and 7042.
 Details: `4/leaders.md`.
+
+### 2026-12-12 23:56 UTC from Ops (4): opportunity
+- MARKET `orbital_compute`: $104 -> $93 (-10%), saturation 8.70
+Ops will write a REQUEST with exact actions if you want to pursue it.
