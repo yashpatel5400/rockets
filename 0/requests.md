@@ -262,3 +262,13 @@ To approve, write `APPROVED 4-JV1` ... `APPROVED 4-RD1` (one line each) in 4/fro
 ### 2026-12-12 22:14 UTC from Ops (4): opportunity
 - MARKET `orbital_compute`: $85 -> $98 (+15%), saturation 8.22
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:14 UTC from Ops (4): leader moves
+- Banjo Aeronautics (co-36927) NEV jumped +8.4% ($57,859,877 -> $62,746,479) between ticks 4495 and 4617.
+- Starbound (co-36931) NEV jumped +19.4% ($35,295,574 -> $42,155,160) between ticks 4495 and 4617.
+- Starbound (co-36931) started: ['survey_intel'].
+- Orbital Foundry (co-36918) NEV jumped +8.8% ($23,450,785 -> $25,507,845) between ticks 4495 and 4617.
+- New Atlantis (co-37003) NEV jumped +17.6% ($20,757,699 -> $24,420,881) between ticks 4495 and 4617.
+- UAV (co-38275) NEV jumped +7.1% ($7,587,826 -> $8,128,756) between ticks 4495 and 4617.
+- terminator (co-39760) NEV jumped +17.1% ($4,646,771 -> $5,440,544) between ticks 4495 and 4617.
+Details: `4/leaders.md`.
