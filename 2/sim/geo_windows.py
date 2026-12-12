@@ -1,3 +1,4 @@
+# DO NOT USE for planning: the server does not price orbital transfers by Lambert phase (measured tick 5262: propellant by tof only).
 """Cheapest leo_return -> geo_ring transfer per tick (true 3D node geometry; positions verified against the
 catalog state vectors at tick 4613). The server's own Lambert is the judge; this only ranks ticks and tof.
 Run: /Users/pia/swarm-rocket/.venv/bin/python 2/sim/geo_windows.py <catalog.json> <t0> <t1> [cap_ms]"""

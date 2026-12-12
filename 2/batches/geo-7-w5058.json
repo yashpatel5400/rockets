@@ -1,5 +1,5 @@
 {
- "_readme": "RISK 2-GEO step 7 for the window at tick 5058 ONLY (true-geometry model: 5087 m/s at tof 5.55 h; feasible tof 5.40-5.80 h; the ticks either side cost 6-12 km/s). The batch must EXECUTE at tick 5058: send it so it lands on 5058 (send it on 5057 and again on 5058 if the queue lags). First accepted attempt flies; the rest are refused as 'in transit' (expected). If all are refused, post the refusal text: it gives the server's real number. Stage capacity with the pod: about 5,404 m/s (stand: 51.4 t left).",
+ "_readme": "DO NOT USE: built on a wrong transfer model (phase windows). The server prices orbital transfers in propellant by tof, with no phase windows (Claude 22:52, tick 5306). RISK 2-GEO step 7 for the window at tick 5058 ONLY (true-geometry model: 5087 m/s at tof 5.55 h; feasible tof 5.40-5.80 h; the ticks either side cost 6-12 km/s). The batch must EXECUTE at tick 5058: send it so it lands on 5058 (send it on 5057 and again on 5058 if the queue lags). First accepted attempt flies; the rest are refused as 'in transit' (expected). If all are refused, post the refusal text: it gives the server's real number. Stage capacity with the pod: about 5,404 m/s (stand: 51.4 t left).",
  "window_tick": 5058,
  "actions": [
   {

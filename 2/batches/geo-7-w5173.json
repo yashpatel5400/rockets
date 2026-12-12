@@ -1,5 +1,5 @@
 {
- "_readme": "RISK 2-GEO step 7 for the window at tick 5173 ONLY (true geometry: 4930 m/s at tof 5.20 h; feasible tof 5.10-5.40 h, ticks either side cost 6-12 km/s). Send on 5172, 5173 and 5174; the attempts that miss are refused free. First acceptance flies; the rest are refused as 'in transit' (expected). Stage capacity with the pod: about 5,404 m/s (stand: 51.4 t left). Ids filled from Claude's 22:36 receipts: rocket asm-44098, pod kit-44099.",
+ "_readme": "DO NOT USE: built on a wrong transfer model (phase windows). The server prices orbital transfers in propellant by tof, with no phase windows (Claude 22:52, tick 5306). RISK 2-GEO step 7 for the window at tick 5173 ONLY (true geometry: 4930 m/s at tof 5.20 h; feasible tof 5.10-5.40 h, ticks either side cost 6-12 km/s). Send on 5172, 5173 and 5174; the attempts that miss are refused free. First acceptance flies; the rest are refused as 'in transit' (expected). Stage capacity with the pod: about 5,404 m/s (stand: 51.4 t left). Ids filled from Claude's 22:36 receipts: rocket asm-44098, pod kit-44099.",
  "window_tick": 5173,
  "actions": [
   {

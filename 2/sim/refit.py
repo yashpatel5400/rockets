@@ -1,3 +1,4 @@
+# DO NOT USE for planning: the server does not price orbital transfers by Lambert phase (measured tick 5262: propellant by tof only).
 """Re-fit the GEO window model to the server's own numbers.
 Input: JSON list of samples [{"tick": 5104, "tof": 6.35, "dv": 7012.0}, ...] from refusal or acceptance texts.
 Tries: departure time offset d (depart = tick + d, d in -1..+1 tick), and two geometries (full 3D; same RAAN).

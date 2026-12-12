@@ -1,3 +1,4 @@
+# DO NOT USE for planning: the server does not price orbital transfers by Lambert phase (measured tick 5262: propellant by tof only).
 """Lambert cost of node-to-node transfers with the game's documented model (3D J2000 Kepler + Lambert,
 dv = |v_transfer - v_node| at both ends; 1 tick = 8.64 sim hours). Uses swarm-rocket's astro module.
 Run: /Users/pia/swarm-rocket/.venv/bin/python 2/sim/geo_lambert.py <catalog.json>   (no game calls)"""
