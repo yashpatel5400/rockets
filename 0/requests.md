@@ -864,3 +864,9 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 23:50 UTC from Ops (4): opportunity
 - MARKET `beamed_energy`: $282 -> $237 (-16%), saturation 1.57
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 23:51 UTC from Ops (4): leader moves
+- Orbital Foundry (co-36918) NEV jumped +10.2% ($37,345,925 -> $41,168,921) between ticks 6798 and 6920.
+- infinity (co-44345) NEV jumped +7.6% ($23,528,071 -> $25,306,522) between ticks 6798 and 6920.
+- Fiberglass (co-37699) NEV jumped +8.0% ($9,138,940 -> $9,874,094) between ticks 6798 and 6920.
+Details: `4/leaders.md`.
