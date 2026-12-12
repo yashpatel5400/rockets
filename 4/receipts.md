@@ -504,3 +504,12 @@ Every batch sent, with its approval id. Newest at the bottom.
   - tick 5573 ok=True: deployed kit kit-46214 as 'uzay_geo_pod_1' (asm-46223) at leo_freeflyer
   - tick 5573 ok=True: bound Edge Site Autonomy 'uzay_immortal_v3' (edge-46042) to asm-46223 (0-lag local control active)
   - tick 5573 ok=True: updated policy on asm-46223
+
+### 4-003 use 12/1000 (agent, 2026-12-12 22:54 UTC, tick 5575 -> 5576)
+- why: asm-46119 health 0.860 <= 0.88
+- idempotency_key: `uzay-4-003-12-fd486647a88471c2`  HTTP: 200
+- actions: `[{"kind": "set_policy", "assembly_id": "asm-46119", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-46119"}]`
+- cash before: 1017904.53  after: 1018420.73
+- reaction: POST at 22:54:43 UTC
+  - tick 5576 ok=True: updated policy on asm-46119
+  - tick 5576 ok=True: repacked 'uzay_pod_5' (asm-46119) into kit kit-46228 (12.9t) at leo_freeflyer
