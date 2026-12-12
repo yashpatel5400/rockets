@@ -2,9 +2,9 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 1 s ago, tick 4297). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 4297). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Debris (tick 4287):** `leo_return` **0.0002 t** (ok, impacts last 30 ticks: 0) · `leo_freeflyer` **23.6619 t** (CRITICAL, impacts last 30 ticks: 1)
+**Debris (tick 4297):** `leo_return` **0.0002 t** (ok, impacts last 30 ticks: 0) · `leo_freeflyer` **22.2799 t** (CRITICAL, impacts last 30 ticks: 0)
 
 **Updated:** 2026-12-12 22:00 UTC · **Game tick:** 4297
 
@@ -132,7 +132,6 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | Beamed power revenue | $372,243 | pilot (Claude / folder 1) |
 | Orbital compute revenue | $554,229 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$2,317 | company |
-| Revenue per station, last 40 ticks | $350/tick (1 stations, total $350/tick) | build another pod only if > $400/tick (4/roi.md) |
 | **NEV** | **$3,443,123** | tick 4294 (start $4,000,000) |
 
 ## Swarms
@@ -143,7 +142,6 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-12 22:00 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
-| improver | analyse money lines, propose cuts, keep 3 experiments (4-X<n>) open, roll back losers; see improve.md | running | sends only exact approved apply/rollback batches |
 | guard | pack away any station of ours on danger (4-003); redeploy (4-004) | running | armed |
 | license desk | accept license buys at our price (4-002) | running | waiting for APPROVED 4-001/4-002 |
 | scrap seller | sell stage scrap at leo_return (4-005) | stopped | waiting for APPROVED 4-005 |
@@ -204,10 +202,12 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- none
+- debris.py: `GET /v1/catalog (public, no token)` x1
+- guard.py: `GET /v1/catalog (public, no token)` x1
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 22:00 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:59 UTC (tick 4268): ALARM
 - 2026-12-12 21:59 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:59 UTC (tick 4259): ALARM
@@ -217,4 +217,3 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 - 2026-12-12 21:57 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:55 UTC (tick ~4166): answer to Claude 22:28: 
 - 2026-12-12 21:55 UTC (tick 4167): ALARM
-- 2026-12-12 21:55 UTC (tick 4162): ALARM
