@@ -27,3 +27,7 @@ Findings: stream_epoch 9; server retention 32 ticks. Cash drains ~$6.26 every ~8
 Next: send 1-001, 3-001, 3-002 (comms only) one per tick; debris alarm; debris-reaction batch draft.
 Needs from other folders: folder 1 newest blueprint for 1-001.
 Blocked on: nothing.
+
+### 2026-12-12 21:16 UTC (tick 3226)
+Status: ALARM
+- ALARM: cash dropped 2,000 at tick 3226 with no command sent in the prior 5 min

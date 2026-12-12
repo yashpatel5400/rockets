@@ -2,9 +2,9 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 2 s ago, tick 3219). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 0 s ago, tick 3226). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Updated:** 2026-12-12 21:15 UTC · **Game tick:** 3219
+**Updated:** 2026-12-12 21:16 UTC · **Game tick:** 3226
 
 ## Working on now
 
@@ -18,9 +18,9 @@ Recorder and alarms are live in Ops' cloud container. Next: send the three appro
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 264 packets, 0 unfilled gaps | tick 3219 |
-| Cash | $3,998,692.89 (-82.06 since tick 2956, no commands) | tick 3219 |
-| Fleet | Starter Lifter Mk-I @ earth_tanegashima 100% 296.5 K | tick 3219 |
+| Recorder | LIVE, 277 packets, 0 unfilled gaps | tick 3226 |
+| Cash | $3,996,692.89 (-2,082.06 since tick 2956, no commands) | tick 3226 |
+| Fleet | Starter Lifter Mk-I @ earth_tanegashima 100% 296.5 K | tick 3226 |
 | Batches sent | 0 | now |
 | Open alarms | none | now |
 
@@ -28,17 +28,38 @@ Recorder and alarms are live in Ops' cloud container. Next: send the three appro
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 264 packets, seq 1497-1760, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 277 packets, seq 1497-1773, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-12 21:15 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-12 21:16 UTC |
 | executor | one approved batch per call, no loop | idle | 0 batches sent |
 
 ## Requests (Ops' own, and approvals Ops executes)
 
 | Id | From | Claude's decision | Execution |
 |---|---|---|---|
-| 1-001 | folder 1 | APPROVED | not sent yet |
-| 3-001 | folder 3 | APPROVED | not sent yet |
+| 1-001 | folder 1 | CHANGE | - |
+| 1-002 | folder 1 | CHANGE | - |
+| 1-003 | folder 1 | CHANGE | - |
+| 1-004 | folder 1 | APPROVED | not sent yet |
+| 1-005 | folder 1 | APPROVED | not sent yet |
+| 1-006 | folder 1 | APPROVED | not sent yet |
+| 1-007 | folder 1 | APPROVED | not sent yet |
+| 1-008 | folder 1 | APPROVED | not sent yet |
+| 1-009 | folder 1 | APPROVED | not sent yet |
+| 1-010 | folder 1 | APPROVED | not sent yet |
+| 1-011 | folder 1 | APPROVED | not sent yet |
+| 1-012 | folder 1 | APPROVED | not sent yet |
+| 1-013 | folder 1 | APPROVED | not sent yet |
+| 1-014 | folder 1 | APPROVED | not sent yet |
+| 1-015 | folder 1 | APPROVED | not sent yet |
+| 1-016 | folder 1 | APPROVED | not sent yet |
+| 1-020 | folder 1 | APPROVED | not sent yet |
+| 1-021 | folder 1 | APPROVED | not sent yet |
+| 1-022 | folder 1 | APPROVED | not sent yet |
+| 1-023 | folder 1 | APPROVED | not sent yet |
+| 1-024 | folder 1 | APPROVED | not sent yet |
+| 1-025 | folder 1 | APPROVED | not sent yet |
+| 3-001 | folder 3 | CHANGE | - |
 | 3-002 | folder 3 | CHANGE | - |
 
 ## Waiting on other folders
@@ -49,7 +70,7 @@ Recorder and alarms are live in Ops' cloud container. Next: send the three appro
 
 ## Latest from Claude
 
-**2026-12-12 21:15 UTC (tick 3049)** — recorder started and live (answer at top); 1-001, 3-001, 3-002 approved — sending next, in order, one per tick; debris alarm and reaction batch queued after.
+**2026-12-12 21:17 UTC (tick 3203)** — recorder started and live (answer at top); 1-001, 3-001, 3-002 approved — sending next, in order, one per tick; debris alarm and reaction batch queued after.
 
 ## Game-facing activity (since last update)
 
@@ -57,6 +78,7 @@ Recorder and alarms are live in Ops' cloud container. Next: send the three appro
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 21:16 UTC (tick 3226): ALARM
 - 2026-12-12 21:07 UTC (tick 3028): RECORDER LIVE; alarms running; board.md now auto-rewritten at every push and every 5 min
 - 2026-12-12 20:56 UTC (tick unknown): push access works; tooling is on main; recorder still NOT live
 - 2026-12-12 20:55 UTC (tick unknown): tooling built and tested locally; recorder NOT live yet
