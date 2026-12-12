@@ -513,3 +513,13 @@ Every batch sent, with its approval id. Newest at the bottom.
 - reaction: POST at 22:54:43 UTC
   - tick 5576 ok=True: updated policy on asm-46119
   - tick 5576 ok=True: repacked 'uzay_pod_5' (asm-46119) into kit kit-46228 (12.9t) at leo_freeflyer
+
+### 4-004 use 6/100000 (agent, 2026-12-12 22:54 UTC, tick 5577 -> 5579)
+- why: leo_freeflyer debris 14.5530 t < 20 and no impact in 30 ticks
+- idempotency_key: `uzay-4-004-6-50e5e62730fab007`  HTTP: 200
+- actions: `[{"kind": "deploy_kit", "kit_id": "kit-46228", "label": "uzay_pod_5"}, {"kind": "bind_site_autonomy", "assembly_id": "uzay_pod_5", "program_id": "edge-46042"}, {"kind": "set_policy", "assembly_id": "uzay_pod_5", "enabled": true, "duty_cycle": 1.0, "priority": 1}]`
+- cash before: 1018953.79  after: 1020124.6
+- reaction: POST at 22:54:50 UTC
+  - tick 5579 ok=True: deployed kit kit-46228 as 'uzay_pod_5' (asm-46233) at leo_freeflyer
+  - tick 5579 ok=True: bound Edge Site Autonomy 'uzay_immortal_v3' (edge-46042) to asm-46233 (0-lag local control active)
+  - tick 5579 ok=True: updated policy on asm-46233
