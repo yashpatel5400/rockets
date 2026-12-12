@@ -2,7 +2,7 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 1 s ago, tick 5769). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 3 s ago, tick 5769). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 5733):** `leo_return` **52.1412 t** (CRITICAL, impacts last 30 ticks: 3) · `leo_freeflyer` **46.3172 t** (CRITICAL, impacts last 30 ticks: 0)
 
@@ -205,11 +205,13 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x1
-- guard.py: `GET /v1/catalog (public, no token)` x13
+- guard.py: `GET /v1/catalog (public, no token)` x1
+- opportunities.py: `GET /v1/comms (public, no token)` x1
+- opportunities.py: `GET /v1/rfps (public, no token)` x1
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 23:02 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 23:02 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 23:01 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:59 UTC: CRITICAL DEBRIS ALARM
@@ -219,4 +221,3 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 - 2026-12-12 22:57 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:56 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:56 UTC: CRITICAL DEBRIS ALARM
-- 2026-12-12 22:56 UTC (tick ~5600): REDEPLOY LOST MONEY, all pods packed, redeploys FROZEN: 
