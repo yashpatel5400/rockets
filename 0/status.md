@@ -27,20 +27,18 @@ Match: tick 10,080 is the end. Judges' deadline is 3:00 PM PT (about tick 5,700)
 ## Gates (nothing passes a gate without the orchestrator writing it here)
 
 - **Gate 0 - no game spending.** OPEN NOW. Analysis, local simulation and free reads only.
-- **Gate 1 - qualification spend, up to $10k.** Opens when swarm 3 shows the ascent passing local sweeps from Tanegashima.
-- **Gate 2 - one pilot launch, up to $700k in total.** Opens only when: swarm 1 has named why stations lose health and how the pilot avoids it; swarm 2 shows payback inside 1,500 ticks; swarm 3 has a test-stand pass; swarm 4's design meets swarm 1's rules; swarm 5's recorder is live.
-- **Gate 3 - scale.** Opens only when the pilot has held 90% health for 150 ticks and its measured revenue is within 25% of swarm 2's model.
+- **Gate 1 - qualification spend, up to $10k.** Opens when folder 2 shows the ascent passing local sweeps from Tanegashima.
+- **Gate 2 - one pilot launch, up to $700k in total.** Opens only when: folder 1 has named why stations lose health and how the pilot avoids it; folder 3 shows payback inside 1,500 ticks; folder 2 has a test-stand pass; the station design meets swarm 1's rules; folder 4's recorder is live.
+- **Gate 3 - scale.** Opens only when the pilot has held 90% health for 150 ticks and its measured revenue is within 25% of folder 3's model.
 
-## Swarms
+## Sub-orchestrators
 
-| File | Task | State |
+| Folder | Owns | State |
 |---|---|---|
-| `1/survive-in-orbit.md` | Find why orbital hardware dies and write the survival rules | briefed |
-| `2/economics.md` | Pick the revenue line and prove the payback | briefed |
-| `3/launch-vehicle.md` | Reach orbit from Tanegashima and get the booster back | briefed |
-| `4/station-design.md` | Design the pilot station to the survival rules | briefed |
-| `5/ops.md` | Recorder, the only command sender, alarms | briefed |
-| `6/markets-and-deals.md` | RFPs, services, other teams' shipyards | briefed |
+| `1/` Survive and design | Why hardware dies in orbit, survival rules, station design | waiting for first push |
+| `2/` Launch | Flight code from Tanegashima, booster recovery, test stand | waiting for first push |
+| `3/` Economics and deals | Revenue line, payback, contracts, other teams' services | waiting for first push |
+| `4/` Ops | Recorder, alarms, the only command sender, kill switch | waiting for first push |
 
 ## Approvals log
 
@@ -50,4 +48,5 @@ Match: tick 10,080 is the end. Judges' deadline is 3:00 PM PT (about tick 5,700)
 
 ## Orchestrator log
 
-- tick 2219: company untouched. Briefs written for swarms 1-6. Gate 0 only.
+- tick 2219: company untouched. Gate 0 only.
+- tick ~2600: moved to two tiers: four sub-orchestrators, one folder each. Claude replies in `N/from-claude.md`.
