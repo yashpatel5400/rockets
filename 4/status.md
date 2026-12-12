@@ -1210,3 +1210,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:42 UTC
 Status: GUARD
 - GUARD STOPPED: pack batch not fully ok: [{'created_id': None, 'ok': True, 'summary': 'updated policy on asm-44891', 'tick': 5282}, {'created_id': None, 'ok': False, 'summary': 'drain onboard propellant via refuel_assembly before repacking', 'tick': 5282}]
+
+### 2026-12-12 22:42 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-44098 health fell 14.00% in one tick (0.4200 -> 0.2800) at tick 5271
