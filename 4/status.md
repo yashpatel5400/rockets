@@ -2175,3 +2175,11 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 23:55 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_return, tick 7038: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 13.75, "ejecta_reserves_added_t": 0.0, "energy_gj": 784.2, "id": "imp-07033-9baf", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 10.68, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 10.7 km/s (784 GJ) \u00b; debris 16.0489 t
+
+### 2026-12-12 23:56 UTC (tick 7046)
+Status: ALARM
+- ALARM: asm-66063 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7044)
+- ALARM: asm-66062 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7044)
+- ALARM: asm-66061 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7044)
+- ALARM: asm-66060 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7044)
+- ALARM: asm-66059 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7044)
