@@ -1076,3 +1076,11 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:39 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-44098 health fell 14.00% in one tick (0.9900 -> 0.8500) at tick 5202
+
+### 2026-12-12 22:39 UTC (tick 5209)
+Status: ALARM
+- ALARM: EVENT impact at tick 5208: {"category": "impact", "company_id": "co-38121", "message": "Hypervelocity debris strike at leo_freeflyer: unautonomous/unpowered uzay_geo_lifter_1 (asm-44098) hit at 9.3 km/s \u00b7 health 71%, +3.0t shrapnel", "severity": "warning", "tick": 5208}
+
+### 2026-12-12 22:39 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 5218: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.84, "ejecta_reserves_added_t": 0.0, "energy_gj": 29.9, "id": "imp-05207-59f6", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 9.78, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 9.8 km/s (30 GJ) \u00b7 +2.8t sh; debris 45.0709 t
