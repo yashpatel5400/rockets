@@ -2,9 +2,9 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 2 s ago, tick 3264). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 3293). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Updated:** 2026-12-12 21:17 UTC · **Game tick:** 3264
+**Updated:** 2026-12-12 21:18 UTC · **Game tick:** 3293
 
 ## Working on now
 
@@ -18,9 +18,9 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 316 packets, 0 unfilled gaps | tick 3264 |
-| Cash | $3,996,663.67 (-2,111.28 since tick 2956, no commands) | tick 3264 |
-| Fleet | Starter Lifter Mk-I @ earth_tanegashima 100% 296.4 K | tick 3264 |
+| Recorder | LIVE, 345 packets, 0 unfilled gaps | tick 3293 |
+| Cash | $3,996,641.46 (-2,133.49 since tick 2956, no commands) | tick 3293 |
+| Fleet | Starter Lifter Mk-I @ earth_tanegashima 100% 296.3 K | tick 3293 |
 | Batches sent | 0 | now |
 | Open alarms | CRITICAL leo_return debris 6.0 t (gate 0.05 t) | now |
 
@@ -28,9 +28,9 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 316 packets, seq 1497-1812, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 345 packets, seq 1497-1841, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-12 21:17 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-12 21:18 UTC |
 | executor | one approved batch per call, no loop | idle | 0 batches sent |
 
 ## Requests (Ops' own, and approvals Ops executes)
@@ -73,10 +73,11 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x1
+- debris.py: `GET /v1/catalog (public, no token)` x3
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 21:18 UTC: CLEARED DEBRIS ALARM
 - 2026-12-12 21:17 UTC (tick 3257): CRITICAL: leo_return debris gate FAILS; do not launch
 - 2026-12-12 21:17 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:16 UTC (tick 3237): EXECUTOR READY for 1-004..1-025 the moment the 1-002 result is posted. Recorder live.
