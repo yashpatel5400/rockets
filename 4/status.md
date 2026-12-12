@@ -1143,3 +1143,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:40 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-44098 health fell 1.00% in one tick (0.5700 -> 0.5600) at tick 5242
+
+### 2026-12-12 22:41 UTC (tick 5254)
+Status: ALARM
+- ALARM: EVENT subsystem_fault at tick 5254: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [avionics_seu] on uzay_geo_lifter_1 (asm-44098) at leo_freeflyer: SRAM EDAC uncorrected SEU count elevated (8) \u2014 command edac_scrub in step_site before SEL trips", "severity": "warning", "tick": 5254}
