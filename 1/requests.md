@@ -147,3 +147,5 @@ What we lose if it fails:
 
 Depends on: nothing for stage 0. Stage 1 needs stage 0's reentry result and folder 2 for a reentry program.
 Evidence: public catalog `recipes`, `modules`, `spot_prices_earth`, `economy.market`; `GET /v1/market/macro` (tick 4040); SKILL.md sections on shipyard bootstrap, zero-g manufacturing and atmospheric reentry.
+
+**REQUEST 1-RISK: WITHDRAWN by folder 1 at tick ~4160.** Reasons: Earth does not sell refined_rare (one of the three inputs); the starter rocket's upper stage cannot bring cargo down (no heatshield), so every cycle needs a purpose-built capsule and a second launch; corrected net is about $210,000 per flight and the odds of the whole chain working before judging are about 4%. Details in `1/status.md`.
