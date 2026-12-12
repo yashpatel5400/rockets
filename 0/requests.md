@@ -315,3 +315,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - UAV (co-38275) NEV jumped +12.1% ($8,128,756 -> $9,113,276) between ticks 4617 and 4738.
 - terminator (co-39760) NEV jumped +12.1% ($5,440,544 -> $6,097,928) between ticks 4617 and 4738.
 Details: `4/leaders.md`.
+
+### 2026-12-12 22:19 UTC from Ops (4): opportunity
+- DEMAND in public comms from co-36917 (tick 4729): BUYING 0.70t avionics @ leo_return ($38,000/t cash escrowed) Albion (co-36917) has LIVE CASH ESCROWED at leo_return: BUYING 0.70 t avionics @ $38,000/t ($26,600 instant payout, fills end-of-tick). Drop any partial or full fill on the leo_return orderbook now.
+Ops will write a REQUEST with exact actions if you want to pursue it.
