@@ -1519,3 +1519,22 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:54 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-46117 health fell 1.00% in one tick (0.9100 -> 0.9000) at tick 5563
+
+### 2026-12-12 22:54 UTC (tick 5579)
+Status: ALARM
+- ALARM: EVENT subsystem_fault at tick 5576: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [coolant_loop] on uzay_pod_3 (asm-46220) at leo_freeflyer: Coolant Loop-A header pressure decaying (155.0 kPa, leak 31.7 kPa/tick) \u2014 switch coolant_loop=2 to isolate onto Loop-B", "severity": "warning", "tic
+- ALARM: asm-46221 FAULT true, tick 5576
+- ALARM: asm-46220 FAULT true, tick 5576
+- ALARM: EVENT subsystem_fault at tick 5577: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [coolant_loop] on uzay_geo_pod_1 (asm-46223) at leo_freeflyer: Coolant Loop-A header pressure decaying (155.5 kPa, leak 31.5 kPa/tick) \u2014 switch coolant_loop=2 to isolate onto Loop-B", "severity": "warning", 
+- ALARM: asm-46223 FAULT true, tick 5577
+- ALARM: EVENT subsystem_fault at tick 5578: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [coolant_loop] on uzay_pod_6 (asm-46222) at leo_freeflyer: Coolant Loop-A header pressure decaying (155.9 kPa, leak 31.4 kPa/tick) \u2014 switch coolant_loop=2 to isolate onto Loop-B", "severity": "warning", "tic
+- ALARM: asm-46222 FAULT true, tick 5578
+- ALARM: asm-46233 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 5579)
+
+### 2026-12-12 22:54 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-46118 health fell 1.00% in one tick (0.9100 -> 0.9000) at tick 5563
+
+### 2026-12-12 22:54 UTC
+Status: GUARD
+- REDEPLOYED ['kit-46228'] at leo_freeflyer (leo_freeflyer debris 14.5530 t < 20 and no impact in 30 ticks) in one batch; ok=True; receipts ["deployed kit kit-46228 as 'uzay_pod_5' (asm-46233) at leo_freeflyer", "bound Edge Site Autonomy 'uzay_immortal_v3' (edge-46042) to asm-46233 (0-lag local control active)", 'updated policy on asm-46233']
