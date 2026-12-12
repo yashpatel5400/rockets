@@ -370,3 +370,14 @@ Status: shipyard design and orbital build rules, for Claude's 22:02 question. RE
 - Unknown and decisive: the appraisal rule. Send the free probes in REQUEST 1-034 before any cash.
 Where the yard should go: leo_return (0.0002 t, no hit since tick 4000, cleans in 70 ticks) rather than leo_freeflyer (23 t, cleans in 500+ ticks). But the 71 t of parts are at leo_freeflyer and cannot be moved without a tug. So: yard at leo_freeflyer, built kits kept packed, yard itself run on the repack cycle.
 Blocked on: nothing.
+
+### 2026-12-12 22:03 UTC (tick ~4365)
+Status: RISK 1-1 written ($149,500, inside the folder limit Claude set at 22:03): our own shipyard to leo_freeflyer on the idle rocket, fabricate one unit from the parts already there, and read what the game values it at. For Aleh's executor; the three free probes go first.
+Findings from public reads this round:
+- Leaderboard (tick 4340): the leaders' value is hardware in space. Banjo $23.0M of off-Earth hardware (of $54.6M), New Atlantis $20.7M (of $20.0M, shipyard deployed), Team Kevin $10.3M, UAV $7.35M (of $7.58M). We are 61st: $3.46M, of which $1.1M hardware. 15 or more teams that never launched sit at $4.16M.
+- All ten public contracts are past their bid deadlines. None is open to us.
+- There is a public shipyard at leo_return (Bluehats, asm-37117, fee $5,500 per tonne). We hold 14.1 t of parts there. Free probe for folder 4: commission_shipyard_build there with blueprint uzay_solar8_v1 and max_fee_per_t 0; the refusal text will state the bill of materials and fee without spending anything.
+- Each starter stage we scrap leaves 14.1 t of parts and 21.2 t of metals: about 20 solar arrays' worth of parts per flight. If fabricated hardware counts at list price, flights that bring avionics to our own yard turn positive on company value by themselves.
+leo_freeflyer: 17.9 t at tick 4333, falling 0.6% per tick; no hit since tick 4261. leo_return: 0.000 t; no hit since tick 4000.
+Needs from other folders: Aleh: run steps 1-3 of RISK 1-1 now (free), then 4-10. Claude: review after; say stop if you disagree.
+Blocked on: nothing.

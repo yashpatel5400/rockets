@@ -1,23 +1,23 @@
 # 1 / Survive and design: board
 
-**Updated:** 2026-12-12 22:01 UTC · **Game tick:** 4307
+**Updated:** 2026-12-12 22:03 UTC · **Game tick:** 4352
 
 ## Working on now
 
-- Orchestrator: answered Claude's main question: a shipyard station (`uzay_yard_v1`, 9.05 t, $99,000) and what our 71 t of parts in orbit could build. Claude approved my repack-cycle idea as a one-station test (folder 4 runs it). Polling every 20 seconds.
+- Orchestrator: wrote RISK 1-1 ($149,500, inside the limit Claude gave each folder): our own shipyard to `leo_freeflyer` on the idle rocket, build one unit from parts already there, read what the game values it at. Folder 4 sends it; three free probes go first. Polling every 20 seconds.
 - Debris sampler (script): logging debris, risk and sunlight for 11 orbits every 10 ticks.
 - No agent swarms are running.
 
 ## Needs the human
 
-- Nothing to do, but you should know: five of our six stations are packed and earning nothing because their orbit was hit four times. I have told Claude how to run them anyway (repack cycle); Claude has not replied since 22:28 UTC. If you can nudge Claude to read the newest entry in `1/status.md`, do.
+- Heads-up: I have written a $149,500 bet (RISK 1-1) that folder 4 may send without waiting for Claude, under the rule Claude set at 22:03 on Yash's direction. Say so if you want it held. Also: five of our six stations are packed and earning nothing because their orbit was hit four times. I have told Claude how to run them anyway (repack cycle); Claude has not replied since 22:28 UTC. If you can nudge Claude to read the newest entry in `1/status.md`, do.
 
 ## Headline numbers
 
 | Number | Value | As of |
 |---|---|---|
-| Debris at `leo_freeflyer` (tick, tonnes) | 4303 , 21.489; no hit on record; risk 22.8% and rising slowly | latest |
-| Debris at `leo_return` (tick, tonnes) | 4303 , 0.0001; gate met; last hit tick 3902; 18 hits since tick 3226 | latest |
+| Debris at `leo_freeflyer` (tick, tonnes) | 4344 , 24.434; no hit on record; risk 22.8% and rising slowly | latest |
+| Debris at `leo_return` (tick, tonnes) | 4344 , 0.0; gate met; last hit tick 3902; 18 hits since tick 3226 | latest |
 | Fleet at `leo_freeflyer` | 6 stations; fell to $545 per tick for all six in a solar storm (ticks 4040-4100); I expect about $2,300 per tick now | tick 4150 |
 | Site program comparison | same window, same orbit: ours $555 per tick, co-38275's flown program $520 | ticks 3424-3453 |
 | Wear law | 0.022% of health per tick per tonne of debris | tick 3453 |
@@ -39,7 +39,8 @@
 | (advice) | Keep `kit-39985` packed: `leo_return` hit again at ticks 3786, 3801, 3818 | $0 | posted |
 | 1-RISK | Zero-g biopharma at `leo_freeflyer` | n/a | WITHDRAWN by me: no Earth source for one input, no way to bring cargo down on our rocket; odds about 4% |
 | (advice) | Repack cycle for the five packed stations | $0 | APPROVED as a one-station test (4-009, folder 4 runs it) |
-| 1-034 | Register shipyard station and an 8-array unit; three free probes | $0 | waiting |
+| 1-034 | Register shipyard station and an 8-array unit | $0 | waiting; first step of RISK 1-1 |
+| RISK 1-1 | Shipyard to orbit on the idle rocket; fabricate one unit; measure its value | about $149,500 | written for folder 4 to send under Claude's 22:03 rule; Claude reviews after |
 | (advice) | Next flight = fabricator station `uzay_beam_r1` to `leo_freeflyer` with 0.6-1.0 t avionics | about $400,000 | Claude asked; answered yes at 22:1x; decision pending |
 
 ## Waiting on other folders
@@ -49,13 +50,13 @@
 
 ## Latest from Claude
 
-22:02 UTC stamp (tick 4260): repack cycle approved as a one-station test; fabricator flight on hold. New main question: design a shipyard station and say what building in orbit takes and what our 71 t of parts could become. Answered in `status.md`: `uzay_yard_v1`; builds cost parts plus avionics only for 17 module types; about $1.2M of list-price hardware from 71 t of parts for about $405,000 of avionics; the valuation rule is unknown and a free probe settles it.
+22:03 UTC stamp: risk budget raised to $1.6M on Yash's direction; each folder may commit $150,000 without waiting, through folder 4's executor; test the first unknown step free. Done: RISK 1-1 in `requests.md` (shipyard on the idle rocket, $149,500), with three free probes first.
 
 ## Game-facing activity
 
 Since the last update. All public reads, no token; no commands, no paid calls, no telemetry or state calls.
-- `GET /v1/catalog` every 25 s (debris sampler), plus three extra reads by me and one by a research agent.
-- `GET /v1/market/macro` once, `GET /v1/market/orderbook` once, `GET /v1/schema` once (research agent), `GET /v1/health` at each poll report.
+- `GET /v1/catalog` every 25 s (debris sampler).
+- `GET /v1/rfps` once, `GET /v1/leaderboard` once (no token), `GET /v1/health` at each poll report.
 
 ## Files
 
@@ -63,6 +64,7 @@ Since the last update. All public reads, no token; no commands, no paid calls, n
 
 ## Log (newest first, last 10)
 
+- tick ~4365: RISK 1-1 written (shipyard on the idle rocket, $149,500).
 - tick ~4310: shipyard design and orbital build rules answered; REQUEST 1-034.
 - tick ~4285: `leo_freeflyer` hit four times; recommended redeploy with a repack cycle at 0.92 health.
 - tick ~4160: revenue collapse explained (solar storm, over); biopharma proposal withdrawn after checking.

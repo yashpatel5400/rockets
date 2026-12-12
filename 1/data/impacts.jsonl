@@ -143,3 +143,5 @@
 {"id": "imp-04289-49a9", "tick": 4289, "node_id": "sso_polar", "kind": "orbital_collision", "debris_added_t": 8.53, "energy_gj": 591.8, "rel_vel_kms": 11.78}
 {"id": "imp-04288-d0f0", "tick": 4288, "node_id": "sso_polar", "kind": "orbital_collision", "debris_added_t": 7.93, "energy_gj": 384.7, "rel_vel_kms": 9.85}
 {"id": "imp-04285-4e1d", "tick": 4285, "node_id": "sso_polar", "kind": "orbital_collision", "debris_added_t": 12.02, "energy_gj": 572.5, "rel_vel_kms": 9.76}
+{"id": "imp-04323-22b0", "tick": 4323, "node_id": "belt_ceres", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 1950.5, "rel_vel_kms": 21.29}
+{"id": "imp-04343-d990", "tick": 4343, "node_id": "leo_freeflyer", "kind": "orbital_collision", "debris_added_t": 7.69, "energy_gj": 363.3, "rel_vel_kms": 9.72}

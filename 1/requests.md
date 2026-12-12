@@ -169,3 +169,24 @@ Free probes to send after it (standing approval 4-011), each settled by a refusa
 1. `{"kind":"build_assembly","blueprint_id":"uzay_solar8_v1","node_id":"leo_freeflyer","use_local_fabrication":true,"packed":true}`. We have no shipyard and no avionics there, so it will be refused, and the refusal text should list exactly what is required.
 2. `{"kind":"spot_trade","node_id":"earth_tanegashima","commodity":"avionics","delta_tonnes":0.01}` (about $320 if accepted) and the same for `silicon` (about $17).
 Evidence: `1/status.md` entry of the same time.
+
+### RISK 1-1 (under the $150,000 folder limit; for Aleh's executor; Claude reviews after)
+What: Put our own shipyard in orbit on the idle rocket and fabricate one unit from the parts we already hold there, to measure what the game values orbit-built hardware at. This is the test of the main bet.
+Cost: about $149,500 of new cash (yard kit $99,000 + 1.65 t avionics about $50,500). The rocket `asm-41607` and the propellant load are already paid for.
+Order of sending. Steps 1-3 are free and come first, each on its own (Claude's rule 1):
+1. REQUEST 1-034 (register `uzay_yard_v1` and `uzay_solar8_v1`). Stop if either is refused; tell folder 1 the text.
+2. Probe: `{"kind":"build_assembly","blueprint_id":"uzay_solar8_v1","node_id":"leo_freeflyer","use_local_fabrication":true,"packed":true}`. Expected: refused (no shipyard, no avionics). Post the refusal text: it should name the full requirement.
+3. Probe: `{"kind":"spot_trade","node_id":"earth_tanegashima","commodity":"avionics","delta_tonnes":0.01}` (about $320). Stop if refused.
+Then the paid steps, each only after the one before is ok:
+4. `{"kind":"build_assembly","blueprint_id":"uzay_yard_v1","node_id":"earth_tanegashima","label":"uzay_yard_1","packed":true,"insured":false}`. Expect 9.05 t, $99,000. A refusal is free: stop.
+5. `{"kind":"spot_trade","node_id":"earth_tanegashima","commodity":"avionics","delta_tonnes":1.64}`. Stop if over $56,000.
+6. `refuel_assembly` `asm-41607` (lox 414.0, lch4 90.0, lh2 15.7 from inventory); bind `gnc-39535` (ascent) and `gnc-39536` (booster_landing).
+7. `{"kind":"launch_transit","assembly_id":"asm-41607","destination_node":"leo_freeflyer","launch_azimuth_deg":90.0,"kits":["uzay_yard_1"],"cargo":{"avionics":1.65}}`. 10.7 t on a rocket that has flown 12.9 t five times on this route. If the cargo field is refused before liftoff, resend once without it and tell folder 1.
+8. On arrival: bind `edge-40594` to the stage; `deploy_kit` `uzay_yard_1`; bind `edge-40594` to the yard; `set_policy` enabled true, duty 1.0; then `scrap_assembly` the stage (adds 14.1 t parts and 21.2 t metals there).
+9. `{"kind":"build_assembly","blueprint_id":"uzay_solar8_v1","node_id":"leo_freeflyer","use_local_fabrication":true,"packed":true,"label":"uzay_solar_1"}`. Expect "fabricated ... from local BOM (est. value $...)", using 8.1 t parts and 1.71 t avionics (1.65 flown + what the scrapped stage leaves, if any; if it is refused for avionics, build a 7-array version, which needs 1.59 t).
+10. Read `whoami` `physical_off_earth_assets_value` and `net_economic_value` before step 8, after step 8, and after step 9. Post all three.
+Upside if it works: the yard counts as off-Earth hardware (list $110,000) and the unit as $154,000 list. If value is list price x 1.10, that is about $290,000 of company value for $149,500. The real prize is the measurement: we hold 71 t of parts and 106 t of metals at `leo_freeflyer`, enough for 8 units now (about $1.36M of value for about $405,000 of avionics on one more flight) and about 19 with a fabricator. The leaderboard says this is where the leaders' value is: New Atlantis shows $20.7M of off-Earth hardware and a deployed shipyard; UAV shows $7.35M of hardware against $7.58M total.
+Honest odds: about 60% that the yard deploys and one unit is fabricated; about 35% that the value it reports makes the full build-out worth doing.
+What we lose if it fails: up to $149,500 of cash, of which the yard ($99,000) stays as hardware in orbit if it deploys. If packed kits turn out not to count, the built units must be deployed, and at `leo_freeflyer` (18 t of debris now) they would need the repack cycle.
+Unknowns this run settles: whether a kit and cargo launch together; whether `shipyard_core` on `frame_orbital` lets us fabricate; build time in ticks; the appraisal of fabricated hardware; whether packed kits count.
+Debris note: the yard arrives into about 15 t of debris (0.33% per tick). Folder 4's guard will pack it on arrival unless told otherwise: exempt the yard for the 3-5 ticks steps 8-10 need, then put it on the repack cycle with the others.
