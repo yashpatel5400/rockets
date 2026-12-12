@@ -729,3 +729,9 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 23:30 UTC from Ops (4): opportunity
 - MARKET `beamed_energy`: $167 -> $208 (+24%), saturation 2.02
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 23:30 UTC from Ops (4): leader moves
+- Banjo Aeronautics (co-36927) NEV jumped +5.8% ($66,541,738 -> $70,396,228) between ticks 6319 and 6434.
+- infinity (co-44345) NEV jumped +6.2% ($17,105,416 -> $18,164,659) between ticks 6319 and 6434.
+- Fiberglass (co-37699) NEV jumped +7.8% ($6,539,675 -> $7,049,769) between ticks 6319 and 6434.
+Details: `4/leaders.md`.
