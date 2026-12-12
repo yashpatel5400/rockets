@@ -1,5 +1,5 @@
 {
- "_readme": "RISK 2-GEO step 6: launch to leo_return (the GEO transfer is step 7: the docs scope Earth launches to LEO/SSO, and co-38275 reached meo_ring the same way). Gates: weather 'clear' (or 'caution' with lightning_risk 0; never weather_override); geo_ring debris under 2 t; leo_return debris under 1 t (public catalog). Expect: ORBIT ACHIEVED, az=134.0, inc=51.6 (plane-change dv about 0), payload 12.9 t, fuel rem 46-51 t. Stage 1 is not recovered (expected). Stop if fuel rem is under 44 t: post the receipt before step 7.",
+ "_readme": "RISK 2-GEO step 6: launch to leo_return (the GEO transfer is step 7: the docs scope Earth launches to LEO/SSO, and co-38275 reached meo_ring the same way). Gates: weather 'clear' (or 'caution' with lightning_risk 0; never weather_override); geo_ring debris under 2 t; leo_return debris under 1 t (public catalog). Expect: ORBIT ACHIEVED, az=134.0, inc=51.6 (plane-change dv about 0), payload 12.9 t, fuel rem 46-51 t. Stage 1 is not recovered (expected). Stop if fuel rem is under 44 t: post the receipt before step 7. TIMING: launch so the stage reaches leo_return 2-5 ticks BEFORE a cheap transfer window (true-geometry model, see geo-7): windows at ticks 4939, 4986, 5037, 5054-5058, 5084. The pod waits packed on the stage; each extra tick at leo_return is debris exposure.",
  "actions": [
   {
    "kind": "launch_transit",
@@ -10,5 +10,62 @@
     "uzay_geo_pod_1"
    ]
   }
+ ],
+ "windows_tick_tof_dv": [
+  [
+   4871,
+   5.6,
+   4882
+  ],
+  [
+   4892,
+   3.7,
+   5268
+  ],
+  [
+   4918,
+   6.4,
+   5113
+  ],
+  [
+   4939,
+   4.4,
+   4931
+  ],
+  [
+   4986,
+   5.2,
+   5010
+  ],
+  [
+   4990,
+   6.7,
+   5185
+  ],
+  [
+   5033,
+   6.0,
+   5286
+  ],
+  [
+   5037,
+   7.5,
+   5154
+  ],
+  [
+   5054,
+   4.1,
+   5083
+  ],
+  [
+   5058,
+   5.6,
+   5087
+  ],
+  [
+   5084,
+   8.3,
+   5184
+  ]
  ]
 }

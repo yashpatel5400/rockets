@@ -179,3 +179,15 @@ Correction: my LH2 top-up warning was wrong: the rocket showed 519.7 t after the
 
 ### 22:26 UTC (tick ~4860): STAND BODY PUSHED: `2/batches/geo-stand.json` = POST /v1/company/test-stand/flight body, send as-is
 `bp-39579`, ascent, Tanegashima, az 134.0, 12.9 t, script = `2/flight/ascent_3s_v1.py`, booster_script = `2/flight/booster_uav_v1.py`. Pass: orbit, periapsis >= 150 km, remaining fuel >= 46 t (twin 49.6-50.6 t). The steps after it are in `geo-2..9-*.json` (pushed at tick ~4760).
+
+### 22:28 UTC (tick ~4875): GEO transfer windows from `leo_return` (timing for steps 6-7)
+My node propagation matches the catalog state vectors exactly (tick 4613), so the windows are real geometry. The server's Lambert is still the judge: my model does not reproduce co-38275's 4,467 m/s MEO receipt, so the version may have changed the elements.
+| Tick | tof | m/s |
+|---|---|---|
+| 4918 | 6.4 h | 5,113 |
+| **4939** | **4.4 h** | **4,931** |
+| **4986** | **5.2 h** | **5,010** |
+| 5037 | 7.5 h | 5,154 |
+| 5054 / 5058 | 4.1 / 5.6 h | 5,083 / 5,087 |
+| 5084 | 8.3 h | 5,184 |
+Between windows the cost is 6-13 km/s, so every attempt is refused (free). The stage holds 5,289-5,356 m/s. **Launch so the stage reaches `leo_return` 2-5 ticks before a window** (for example, launch about tick 4934 for 4939, or about 4981 for 4986). Then send `geo-7` every tick, with the window's tof first. `geo-6` and `geo-7` are updated with this table (`2/sim/geo_windows.py` reruns it).

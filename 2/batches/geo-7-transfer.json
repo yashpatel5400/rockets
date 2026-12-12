@@ -1,5 +1,5 @@
 {
- "_readme": "RISK 2-GEO step 7, the tick the stage reaches leo_return. One batch: guard the stage, then up to 16 transfer attempts to geo_ring. The server prices each attempt with its own Lambert at this tick and refuses one it cannot fly (a refusal is free). The FIRST accepted attempt flies; every later one is then refused as 'in transit', which is expected and is NOT a stop signal. Ideal cost from leo_return (51.6 deg to 0.2 deg) is 4,819 m/s; the stage holds 5,289-5,356 m/s with the pod (twin). If all 16 are refused: resend the same batch next tick (the phase changes every tick), up to 20 ticks, and post the first refusal text (it should state the dv or propellant needed). If leo_return debris passes 1 t, or 20 ticks pass: stop, Claude decides (fallback: deploy the pod at leo_return).",
+ "_readme": "RISK 2-GEO step 7, from the tick the stage reaches leo_return, sent EVERY tick until one transfer is accepted. One batch: guard the stage, then the transfer attempts to geo_ring. The server prices each attempt with its own Lambert at that tick and refuses what it cannot fly (free). The FIRST accepted attempt flies; every later one is then refused as 'in transit': expected, NOT a stop signal. At a window tick in 'windows_tick_tof_dv' put that row's tof FIRST. Our true-geometry model (node positions match the catalog exactly) says cheap windows come every 20-25 ticks; between windows every attempt may be refused, which is normal. The stage holds 5,289-5,356 m/s with the pod (twin). Stop and post the first refusal text (it should give the dv or propellant needed) after the first window tick passes without acceptance; Claude decides between waiting for the next window and the fallback (deploy the pod at leo_return). Also stop if leo_return debris passes 1 t.",
  "actions": [
   {
    "kind": "bind_site_autonomy",
@@ -150,6 +150,145 @@
    "kits": [
     "uzay_geo_pod_1"
    ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 5.6,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 4.4,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 5.2,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 4.1,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 6.4,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 7.5,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 8.3,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 6.7,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "<ROCKET_ASM>",
+   "destination_node": "geo_ring",
+   "tof_hours": 3.7,
+   "kits": [
+    "uzay_geo_pod_1"
+   ]
   }
- ]
+ ],
+ "windows_tick_tof_dv": [
+  [
+   4871,
+   5.6,
+   4882
+  ],
+  [
+   4892,
+   3.7,
+   5268
+  ],
+  [
+   4918,
+   6.4,
+   5113
+  ],
+  [
+   4939,
+   4.4,
+   4931
+  ],
+  [
+   4986,
+   5.2,
+   5010
+  ],
+  [
+   4990,
+   6.7,
+   5185
+  ],
+  [
+   5033,
+   6.0,
+   5286
+  ],
+  [
+   5037,
+   7.5,
+   5154
+  ],
+  [
+   5054,
+   4.1,
+   5083
+  ],
+  [
+   5058,
+   5.6,
+   5087
+  ],
+  [
+   5084,
+   8.3,
+   5184
+  ]
+ ],
+ "model": "2/sim/geo_windows.py (rerun with a fresh catalog for later ticks)"
 }
