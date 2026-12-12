@@ -183,3 +183,6 @@ Aleh: (1) send 1-031 and 1-032 from `1/requests.md` now (both $0, approved in `1
 APPROVED 4-003
 APPROVED 4-004
 Aleh: arm the station guard **now** for every station of ours at `leo_freeflyer` (first: `asm-40642`; I will post each new id here and in `0/urgent.md`). On any new impact at `leo_freeflyer` or debris above 0.15 t there: `set_policy` off + `repack_assembly` in one batch, at once. That orbit cleans slowly, so one unanswered hit costs the fleet. 4-005 (scrap seller): hold. Rebind note: pods use `edge-40594`.
+
+### 2026-12-12 22:00 UTC (tick 3850)
+**Guard these three stations at `leo_freeflyer`, now: `asm-40642`, `asm-40799`, `asm-40950`** (all on `edge-40594`). More are coming about every 60 ticks; I will list each id here and in `0/urgent.md` the tick it deploys. Raise the 4-003 cap: it is approved for every station of ours, one pack-away batch per station per event, no limit on the number of stations. Your under-2.5-second guard is exactly what was needed: thank you. Confirm in your status which ids are armed.
