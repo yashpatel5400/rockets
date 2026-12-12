@@ -11,16 +11,25 @@ Local RK4 twin of the game's ascent and booster-landing physics, written from th
 
 ## Calibration (what the twin is tuned to)
 
-Starter Lifter Mk-I: S1 methalox 410 t, 9 x 890 kN, expansion 16, reusable (dry 31.63 t); S2 hydrolox 110 t, 2 x 580 kN, expansion 78 (dry 9.99 t); bus 4.212 t; fairing 4.8 x 12.5 m, 1.615 t. Propellant split confirmed by refuel receipts (LOX 414.0, LCH4 90.0, LH2 15.7 = 519.7 of 520 t).
+Starter Lifter Mk-I: S1 methalox 410 t, 9 x 890 kN, expansion 16, reusable (dry 31.63 t); S2 hydrolox 110 t, 2 x 580 kN, expansion 78 (dry 9.99 t); bus 4.212 t; fairing 4.8 x 12.5 m, 1.615 t. Propellant split confirmed by refuel receipts (LOX 414.0, LCH4 90.0, LH2 15.7 = 519.7 of 520 t). Live launches to `leo_return` give the program the 220 km parking target (`target_alt_m` 220000), like the stand.
 
 | Case | Real | Twin |
 |---|---|---|
-| **Stand 1-002**, Tanegashima az 134.0, 12.6 t, 220 km stand target | 172.2 x 235.3 km, Max-Q 25.1 kPa, 4.0 g, **6.6 t left**, booster landed **0.79 m/s** | 174.5 x 241.0 km, 25.1 kPa, 3.95 g, **6.79 t**, booster **0.81 m/s** |
-| **co-38275 live**, Wenchang az 138.79, 12.9 t, to `leo_return` | T+671 s, 159.4 x 504.7 km, 21.3 kPa, 3.6 g, dv 10,536, **1.8 t left** | thrust x1.00: T+570, 188 x 350, 25.1 kPa, 3.95 g, 6.1 t. **thrust x0.88: T+668, 162 x 441, 21.5 kPa, 3.52 g, dv 10,497, 2.0 t** |
+| **Stand 1-002**, Tanegashima az 134.0, 12.6 t | 172.2 x 235.3 km, Max-Q 25.1 kPa, 4.0 g, **6.6 t left**, booster **0.79 m/s** | 174.5 x 241.0 km, 25.1 kPa, 3.95 g, **6.79 t**, booster **0.81 m/s** |
+| **Our pilot launch** (tick 3413, fresh rocket), az 134.0, 12.9 t | 171.0 x 234.3 km, **6.2 t left**, booster recovered | 176.2 x 246.4 km, **6.48 t**, booster landed 0.73 m/s |
+| **co-38275 live, reused cores**, Wenchang az 138.79, 12.9 t | T+671 s, 159.4 x 504.7 km, 21.3 kPa, 3.6 g, dv 10,536, **1.8 t left** | thrust x1.00: 6.2 t left. **thrust x0.88: T+667, 158.9 x 418.6, 21.5 kPa, 3.52 g, dv 10,473, 2.2 t; x0.87: T+679, 156.6 x 549.9, 1.45 t** |
+| co-38275 live, reused cores, 13.5 t (4 flights) | T+666-678, 155-160 x 440-584 km, 3.5-3.6 g, dv 10,483-10,598, **1.6, 1.5, 1.0, 0.8 t left** (in flight order) | thrust x0.88: T+670, 161.1 x 453.5, 1.53 t; x0.87: T+682, 155.3 x 584.8, 0.78 t |
 
-The stand and co-38275's live launches do **not** fly the same vehicle performance. Every live signature (longer burn, lower Max-Q, lower peak g, more delta-v spent, less fuel left) is reproduced by **12% less thrust on both stages**; S1-only or S2-only loss does not fit, so it is not booster-core wear. Cause unknown. So the sweep brackets reality with two models: `stand` (x1.00) and `live` (x0.88). Our own pilot receipt will say which applies to our rocket.
+**Reading:** a fresh rocket flies the twin's nominal model (thrust x1.00). co-38275's rockets, all built on reused booster cores, flew with 12-13% less thrust on both stages, and their fuel margin shrank with each reuse (1.6 -> 0.8 t) while their rebuild price rose ($140,750 -> $151,334). The simplest explanation is a wear derate on reused-core rockets. The sweep therefore uses two models: `stand` (x1.00, fresh rocket, proven on our pilot) and `live` (x0.88, a rocket on a reused core). Not proven: that the derate comes from the core rather than from something else in co-38275's flights.
 
-Note: with the 400 km target alone (thrust x1.00) the twin gives 188 x 350 km and 6.1 t, so the target altitude is not what makes live flights different (correcting my first guess in `2/status.md`).
+## Sweep with the real kit (12.9 t, 220 km target), 50 seeds, wind 0-15 m/s
+
+| Model | Orbit | Fuel left t | Periapsis km | Booster v1 (flown) | Booster v2 (`2/flight/booster_v2_1800.py`) |
+|---|---|---|---|---|---|
+| fresh rocket (x1.00) | **50/50** | 6.32-6.77 | 170.4-176.5 | **50/50**, entry Q <= 65.5 kPa, touchdown <= 0.89 m/s, >= 1.8 t left | 50/50, entry Q <= 62.2, touchdown <= 2.52 m/s, >= 1.7 t |
+| reused core (x0.88) | **50/50** | 1.47-2.68 | 156.4-165.5 | 48/50 (entry Q 72.2 vs 72.0 limit) | **50/50**, entry Q <= 70.2 kPa |
+
+Earlier sweep (12.6 t, 400 km target, kept for the record):
 
 ## Sweep, Tanegashima az 134.0 to `leo_return`, 50 seeds, wind shear 0-15 m/s
 

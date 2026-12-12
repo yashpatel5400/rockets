@@ -66,8 +66,8 @@ Do not buy the old hard-coded 415 / 91 / 16 load (522 t is over the 520 t tank c
 
 | Field | Normal range | Source |
 |---|---|---|
-| Orbit | periapsis 150-190 km, apoapsis 320-600 km, inc 51.6, plane change 0 m/s | twin, both models (2/sim/README.md) |
-| Fuel left | 1.7-6.7 t (12.6 t kit). 1-2 t is normal, not a warning | live model 1.7-2.8 t; stand model 6.2-6.7 t |
+| Orbit | fresh rocket: about 170-177 x 234-250 km (pilot: 171.0 x 234.3). Reused core: about 155-166 x 400-600 km. inc 51.6, plane change 0 m/s | twin, both models (2/sim/README.md) |
+| Fuel left | fresh rocket 6.2-6.8 t (pilot: 6.2 t). Reused core 1.5-2.7 t: normal for a reused core, not a warning. Under 1.0 t: retire that core | 12.9 t kit |
 | Max-Q, peak g | 21-27 kPa, 3.5-4.0 g | |
 | Booster | "STAGE-1 BOOSTER CORE RECOVERED" expected; a loss is possible (live model 42/50) and costs only the next rocket's discount | |
 

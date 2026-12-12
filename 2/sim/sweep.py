@@ -26,7 +26,7 @@ def vehicle():
     return twin.starter_lifter(fairing_t=FAIRING_T, max_q=54_000.0)
 
 
-def one(seed, payload, wind, model, az=134.0, site="earth_tanegashima", target=400_000.0):
+def one(seed, payload, wind, model, az=134.0, site="earth_tanegashima", target=220_000.0):
     r = twin.fly_ascent(twin.load_program(ASC), vehicle(), payload, site, az, target, live_shear=wind,
                         seed=seed, bus_t=BUS_T, booster_fn=twin.load_program(BOO), thrust_mult=MODELS[model])
     b = r.get("booster") or {}
@@ -55,7 +55,7 @@ def summarize(rows, label):
 
 def main():
     n = int(sys.argv[1]) if len(sys.argv) > 1 else 50
-    payloads = [float(sys.argv[2])] if len(sys.argv) > 2 else [12.60, 13.45]
+    payloads = [float(sys.argv[2])] if len(sys.argv) > 2 else [12.90, 13.50]
     wmax = float(sys.argv[3]) if len(sys.argv) > 3 else 15.0
     report = []
     for model in ("live", "stand"):

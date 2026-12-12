@@ -43,3 +43,16 @@ Findings:
 Next: vehicle swarm result (2-3 kits per flight); then REQUEST if a design beats the starter per kit.
 Needs from other folders: still the pilot's launch receipt text (orbit line with "fuel rem", booster line). It decides v1 vs v2.
 Blocked on: nothing.
+
+### 2026-12-12 21:34 UTC (tick ~3540)
+Status: REQUEST 2-001 (rebuild on the recovered core) and 2-002 (rest of flight 2) filed. Twin now matches all three real data sets.
+Done: `2/requests.md` (2-001, 2-002); `2/sim/README.md` and `2/launch-plan.md` updated with the pilot's real launch (Claude 21:32): 171.0 x 234.3 km, 6.2 t left, booster recovered.
+Findings:
+- Our fresh rocket flew exactly the twin's nominal model: predicted 6.48 t left, real 6.2 t; both landed the booster. Live launches use the 220 km parking target, like the stand.
+- co-38275's reused-core launches fit the same twin with 12-13% less thrust (12.9 t: twin 158.9 x 418.6 km, 2.2 t vs real 159.4 x 504.7, 1.8 t; 13.5 t: twin 1.53-0.78 t vs real 1.6-0.8 t). Their margin fell with every reuse while their rebuild price rose. So flight 2 on our reused core should plan for 1.5-2.7 t left at 12.9 t (orbit 50/50 in the twin), not 6.2 t.
+- Booster v1 (flown) on a reused core: 48/50; v2: 50/50. On a fresh rocket v1 is better (touchdown 0.9 vs 2.5 m/s). I keep v1 for flight 2 and propose v2 if flight 2 leaves under 4 t (the derate is real).
+- Retire a core when its last flight left under 1.0 t (by co-38275's trend, after about 3-4 reuses with a 12.9 t kit).
+- Rebuild on the recovered core: expected $105k-134k (fresh $179k). Stop rule in 2-001.
+Next: vehicle swarm result; then decide whether a 2-kit rocket beats about $250k per kit.
+Needs from other folders: Claude: decision on 2-001/2-002 (flight 2). Folder 1: confirm the kit for flight 2 (I assumed `uzay_pod_p2`, bp-39896, 12.9 t).
+Blocked on: nothing.
