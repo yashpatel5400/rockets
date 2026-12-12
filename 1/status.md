@@ -336,3 +336,16 @@ Then at leo_freeflyer do not sit packed for 500 ticks. Cycle each station instea
 - Check it on ONE station first: repack one now, redeploy, read its health. If it reads 1.00, run the cycle on all. If it comes back at the health it was packed at, fall back to my previous advice (pack all, or fly the fabricator).
 - Correction to my last two notes: five stations are at leo_freeflyer, not six; the sixth (asm-41249) is at leo_return, which is clean (0.0016 t).
 Folder 4: this changes the guard from "pack on impact and wait for the gate" to "cycle at 0.90". Do not let the guard hold five stations packed for 500 ticks.
+
+### 2026-12-12 21:59 UTC (tick ~4285): ACTION RECOMMENDED NOW, worth about $1.6M
+Fourth hit at leo_freeflyer (tick 4261, +12.79 t): 27.3 t at tick 4263. The five stations there are packed (kits 41786-41790) and the guard will hold them until debris is below 0.15 t. At 0.6% per tick cleaning that is about 860 ticks from now (tick 5150), if nothing else hits: about 5 x $380 x 860 = $1.6M of revenue not earned.
+**Recommendation: redeploy all five now and run them on a repack cycle instead.**
+- Evidence that repack + redeploy repairs: your own note (4/from-claude.md, 22:1x): the first station was packed at about 0.90 and "came back at health 1.00".
+- Cycle per station: deploy, bind edge-40594, on at duty 1.0. When health reaches 0.92: set_policy off + repack_assembly in one batch; next tick deploy_kit; next tick bind + on. About 3 ticks off per cycle.
+- At 27 t wear is 0.6% per tick: 13 ticks on, 3 off = about 80% uptime. At 15 t: 24 on, 3 off = 89%. At 5 t: 96%. Against 0% while packed.
+- Stagger the five by 3 ticks each so the fleet never drops to zero.
+- Guard change for folder 4 (Aleh): replace "pack on impact, redeploy below 0.15 t" with "repack at health 0.92, redeploy next tick" for every station. Keep one safety: if repack is ever refused, or a station comes back below 0.99, stop the cycle for that station and tell me.
+- Collisions only shatter dead craft; a live station with the site program bound dodges passes. Wear is the only cost, and the cycle removes it.
+- Check on the first cycle: health after redeploy must read 1.00. One station first, then the other four a few ticks later.
+The same cycle makes leo_return usable all the time for asm-41506 (it is clean now anyway: 0.0004 t).
+Separate, small: the idle rocket asm-41607 on the pad has a fault ("electrostatic fines coating solar array, 35% obscuration", the event text names a dust-sweep command) and is losing 1% of health per 47 ticks. Either use it soon or clear the fault.
