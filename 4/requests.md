@@ -122,3 +122,11 @@ Evidence: /v1/catalog recipes `refine_rare_earths` (processor), modules (process
 - Rollback batch: `[{"kind": "set_earth_pad_tariff", "spaceport_id": "earth_tanegashima", "public_access": true, "launch_fee_usd": 1500.0, "dish_peering_fee_usd": 15.0}]`
 - Measure: utility per tick over 200 ticks against the 80 ticks before. Win: any gain. Loss, any fault, or health -1 point: rollback is sent at once.
 - Ops sends only these two exact batches (gate-enforced, max 2 sends). Cost: $0 direct.
+
+## REQUEST 4-IMM1 ("immortal stations": self-repairing site program; first step $0)
+- Upload `4/programs/uzay_immortal.py` as site program `uzay_immortal` (`upload_site_autonomy`, free).
+- Test: deploy ONE packed pod at leo_freeflyer (`kit-41787`, 1.00 health; 71 t of structural parts there) and bind `uzay_immortal` in one batch, label as id. Guard exempts it unless health < 0.70 (then it packs). Measure health per tick, repair parts used and revenue for 60 ticks. Cost $0 except repair parts we already own.
+- Win: health holds >= 0.90 for 60 ticks while earning -> propose the other pods.
+
+## REQUEST 4-IMM2 (clear the GEO rocket's dust fault; $0)
+- Bind `uzay_immortal` to `asm-44098` (it commands `eds_dust_sweep_kw` + `gimbal_dither`, which is what the fault diagnostic asks for). A refusal is free and tells us whether site programs bind on Earth. Only with your OK, since you are flying that rocket.

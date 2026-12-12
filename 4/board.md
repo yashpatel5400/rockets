@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 7 s ago, tick 5203). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 1 s ago, tick 5206). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 5203):** `leo_return` **64.1897 t** (CRITICAL, impacts last 30 ticks: 6) · `leo_freeflyer` **26.8904 t** (CRITICAL, impacts last 30 ticks: 1)
 
-**Updated:** 2026-12-12 22:39 UTC · **Game tick:** 5203
+**Updated:** 2026-12-12 22:39 UTC · **Game tick:** 5206
 
 ## Working on now
 
@@ -117,9 +117,9 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 2695 packets, 0 unfilled gaps | tick 5203 |
-| Cash | $1,244,016.62 (-2,754,758.33 since tick 2956, no commands) | tick 5203 |
-| Fleet | uzay_geo_lifter_1 @ leo_freeflyer 85% 286.5 K | tick 5203 |
+| Recorder | LIVE, 2779 packets, 0 unfilled gaps | tick 5206 |
+| Cash | $1,244,016.62 (-2,754,758.33 since tick 2956, no commands) | tick 5206 |
+| Fleet | uzay_geo_lifter_1 @ leo_freeflyer 85% 283.8 K | tick 5206 |
 | Batches sent | 41 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
@@ -139,7 +139,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 2695 packets, seq 1497-4270, gaps 5 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 2779 packets, seq 1497-4354, gaps 5 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-12 22:39 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
@@ -209,6 +209,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 ## Log (newest first, last 10)
 
 - 2026-12-12 22:39 UTC: CRITICAL DEBRIS ALARM
+- 2026-12-12 22:39 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:39 UTC (tick 5203): ALARM
 - 2026-12-12 22:39 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:39 UTC: CRITICAL DEBRIS ALARM
@@ -217,4 +218,3 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 - 2026-12-12 22:37 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:37 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:35 UTC: CRITICAL DEBRIS ALARM
-- 2026-12-12 22:35 UTC (tick 5107): ALARM

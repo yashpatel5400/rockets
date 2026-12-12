@@ -174,12 +174,38 @@ def git(*args, check=True):
                           capture_output=True, text=True)
 
 
+import contextlib
+import fcntl
+
+
+@contextlib.contextmanager
+def _git_lock():
+    """One git operation at a time across all Ops agents (collision at tick ~5110 left a stuck rebase)."""
+    RUN.mkdir(exist_ok=True)
+    with open(RUN / "git.lock", "w") as f:
+        fcntl.flock(f, fcntl.LOCK_EX)
+        try:
+            yield
+        finally:
+            fcntl.flock(f, fcntl.LOCK_UN)
+
+
 def git_pull():
+    with _git_lock():
+        return _git_pull()
+
+
+def _git_pull():
     r = git("pull", "--rebase", "--autostash", "origin", "main", check=False)
     return r.returncode == 0, (r.stdout + r.stderr).strip()
 
 
 def git_push(paths, message):
+    with _git_lock():
+        return _git_push(paths, message)
+
+
+def _git_push(paths, message):
     """Commit the given paths (inside 4/ only) and push. Returns (ok, text)."""
     for p in paths:
         rp = Path(p).resolve()
@@ -195,14 +221,14 @@ def git_push(paths, message):
         print(f"board render failed: {e!r}", file=sys.stderr)
     git("add", *[str(p) for p in paths], check=False)
     c = git("commit", "-m", message, check=False)
-    ok, txt = git_pull()
+    ok, txt = _git_pull()
     for i in range(4):
         r = git("push", "origin", "HEAD:main", check=False)
         if r.returncode == 0:
             return True, "pushed"
         txt = (r.stdout + r.stderr).strip()
         time.sleep(2 * 2 ** i)
-        git_pull()
+        _git_pull()
     return False, txt
 
 
