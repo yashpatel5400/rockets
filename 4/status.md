@@ -763,3 +763,7 @@ Status: ALARM
 ### 2026-12-12 22:12 UTC
 Status: GUARD
 - PACKED ['asm-41607'] -> [] at tick 4569: leo_return debris 2.666 t >= 0.15. ok=False. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
+
+### 2026-12-12 22:12 UTC
+Status: GUARD
+- GUARD STOPPED: pack batch not fully ok: [{'created_id': None, 'ok': True, 'summary': 'updated policy on asm-41607', 'tick': 4570}, {'created_id': None, 'ok': False, 'summary': 'drain onboard propellant via refuel_assembly before repacking', 'tick': 4570}]
