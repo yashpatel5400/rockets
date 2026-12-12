@@ -84,3 +84,5 @@
 {"id": "imp-03902-39e2", "tick": 3902, "node_id": "leo_return", "kind": "orbital_collision", "debris_added_t": 7.26, "energy_gj": 421.8, "rel_vel_kms": 10.78}
 {"id": "imp-03994-d910", "tick": 3994, "node_id": "jupiter_ganymede", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 1719.0, "rel_vel_kms": 14.69}
 {"id": "imp-04000-a2bc", "tick": 4000, "node_id": "leo_return", "kind": "orbital_collision", "debris_added_t": 13.8, "energy_gj": 879.5, "rel_vel_kms": 11.29}
+{"id": "imp-04012-7487", "tick": 4012, "node_id": "leo_equatorial", "kind": "orbital_collision", "debris_added_t": 13.34, "energy_gj": 920.9, "rel_vel_kms": 11.75}
+{"id": "imp-04047-3b0f", "tick": 4047, "node_id": "nea_apophis", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 1378.4, "rel_vel_kms": 27.02}

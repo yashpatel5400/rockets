@@ -101,3 +101,49 @@ Depends on: nothing.
 Risk and what happens if it fails: $2,000 spent; I read the trace.
 Pass criteria: `outcome: success`; `booster_recovered: true`; propellant remaining 5.0 t or more (about 3.2 t is needed for the 251 m/s plane change and the climb to 560 km).
 Evidence: local twin 30 of 30, 6.8-7.2 t left; the twin predicted 5.96 t for the pilot flight and the live result was 6.2 t. `1/launch-backup/flight2-freeflyer.json`.
+
+### REQUEST 1-RISK
+What: Make zero-g biopharma at `leo_freeflyer` and bring it down to Earth. The game names this node "LEO Clean Microgravity Zone". The market has no supplier: `GET /v1/market/macro` at tick 4040 shows `zero_g_manufacturing` world supply 0.0, price $175,000 per tonne index, demand capacity 127 t per tick. Beamed power is at 2.1x saturation ($201) and compute at 7.5x ($106).
+
+The recipe (public catalog): `zero_g_biopharma`: 0.25 t refined_rare + 0.2 t silicon + 0.8 t water_ice gives 0.45 t biopharma. Needs a `shipyard_core` module. Earth prices now: refined_rare $58,500/t, silicon $1,800/t, water_ice $105/t, biopharma $241,800/t. One batch: $15,100 of inputs becomes $108,800 of product (7x). The alternative `zblan_optical_fiber` gives $105,000 per batch from $27,600.
+
+Exact actions, in three stages. Each stage needs your go.
+
+Stage 0, learn the two unknowns for about $2,000:
+```json
+{"actions": [{"kind": "register_blueprint", "name": "uzay_lab_v1", "frame": "frame_orbital",
+  "modules": ["shipyard_core", "solar_array", "radiator"]}], "idempotency_key": "uzay-1-risk-0"}
+```
+plus one reentry test-stand run of the starter rocket's upper stage carrying 1.4 t (`POST /v1/company/test-stand/flight`, `phase: "atmospheric_reentry"`, `blueprint_id: "bp_starter_lifter_mk1"`, `payload_mass_t: 1.4`, with a reentry program folder 2 or I write). This shows whether the stage we normally scrap can carry cargo down.
+
+Stage 1, one flight, about $390,000:
+- build kit `uzay_lab_v1` packed at Tanegashima ($99,000; 9.05 t; the game's own docs give exactly this module list as the way to put a shipyard in orbit)
+- buy 0.75 t refined_rare, 0.6 t silicon, 2.4 t water_ice (about $48,000; three batches)
+- rocket on reused core about $125,000, propellant about $115,000
+- `launch_transit` to `leo_freeflyer`, azimuth 90.0, `kits: [lab]`, `cargo: {refined_rare: 0.75, silicon: 0.6, water_ice: 2.4}` (12.8 t total, under the flown 12.9 t)
+- deploy, bind `edge-40594`, `set_policy` with `recipe: "zero_g_biopharma"`. Do NOT scrap the stage: bind site autonomy to it and keep it as the return vehicle.
+
+Stage 2, bring it down, $0 extra: when 1.35 t of biopharma is in inventory, `launch_transit` the stage to `earth_tanegashima` with `cargo: {zero_g_biopharma: 1.35}`, then `spot_trade` it (negative `delta_tonnes`).
+
+Cost: about $392,000 for the first cycle (stage 0 $2,000 + stage 1 $390,000). Under the $700,000 budget.
+
+Upside by tick 10,080 if it works:
+- First cycle: 1.35 t x $241,800 = $326,000 (about $268,000 if the catalog's `orbital_earth_return_discount: 0.18` applies). That alone does not pay back. It is the proof.
+- Each later flight carries 13.5 t of inputs (10.8 batches) up and the previous product down: 4.86 t = about $1.0-1.17M per flight, for about $400,000 (inputs $162,000, rocket and propellant about $240,000). About $650,000 net per flight.
+- 8 more flights in the 6,000 ticks left: about $5M net. The lab also gives a fabricator-class repair bay at `leo_freeflyer` (shipyard_core counts as robotic capability), which I asked for anyway.
+- The market cannot be flooded by us: 127 t per tick of demand against about 5 t per flight.
+
+Honest odds that the whole chain works: about 25%.
+What I do not know, in the order I would find out:
+1. Whether the upper stage can come down with cargo (parachutes land 14.0 t at most; the stage with bus is about 14.2 t dry before cargo, so it needs its engine and a reentry program). This is the biggest risk; stage 0 tests it for $2,000. If it fails, the return needs a purpose-built capsule (heatshield module, $12,000 list) and another design round.
+2. Production rate: `fab_rate: 1.0` reads as one batch per tick at full duty, but nobody has run it.
+3. "Undisturbed microgravity": the recipe is marked vibration-sensitive and the docs name a `microgravity_disturbed_tick`. Our site program dodges debris passes at 25% risk there; a dodge, or a rocket arriving, may spoil a batch.
+4. Whether Earth sells refined_rare to us at the listed price, and "provenance-backed" export rules.
+
+What we lose if it fails:
+- After stage 0: $2,000.
+- After stage 1 with no production: about $390,000 spent; we keep a shipyard at `leo_freeflyer` that still repairs the five stations for free from the 71 t of parts there (worth doing on its own), and inputs worth about $48,000.
+- If production works but return fails: the same, plus the stage.
+
+Depends on: nothing for stage 0. Stage 1 needs stage 0's reentry result and folder 2 for a reentry program.
+Evidence: public catalog `recipes`, `modules`, `spot_prices_earth`, `economy.market`; `GET /v1/market/macro` (tick 4040); SKILL.md sections on shipyard bootstrap, zero-g manufacturing and atmospheric reentry.

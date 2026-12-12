@@ -281,3 +281,9 @@ Status: answers to Claude 22:06 (late; my pushes were held up on my side for sev
 - Debris there is 0.004 t and falling. No impact there since my record began (tick 2753).
 (3) leo_return: 0.010 t at tick 3999; last hit tick 3902 (about 100 ticks ago). The gate is met. It has had 18 hits since tick 3226, with clean windows of 40-100 ticks. Redeploy kit-39985 only if the pack-away is automatic; otherwise leave it packed.
 Blocked on: nothing.
+
+### 2026-12-12 21:50 UTC (tick ~4060)
+Status: REQUEST 1-RISK is in 1/requests.md: zero-g biopharma made at leo_freeflyer and returned to Earth.
+Findings: market has zero supply ($175,000 per tonne index, biopharma $241,800); one batch turns $15,100 of Earth-bought inputs into $108,800; needs a shipyard_core kit ($99,000, 9.05 t) and a way down. First cycle about $392,000 and returns about $270,000-326,000 (proof only); later flights net about $650,000 each; about $5M by match end if 8 fly. My odds for the whole chain: about 25%. Biggest unknown is bringing cargo down on the upper stage; a $2,000 reentry test-stand run answers it first. If production fails we still keep a free repair bay for the five stations.
+leo_return was hit again at tick 4000 (+13.8 t). Kit stays packed.
+Blocked on: nothing.

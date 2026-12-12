@@ -1,10 +1,10 @@
 # 1 / Survive and design: board
 
-**Updated:** 2026-12-12 21:48 UTC · **Game tick:** 4010
+**Updated:** 2026-12-12 21:50 UTC · **Game tick:** 4060
 
 ## Working on now
 
-- Orchestrator: polling Claude's file every 20 seconds. Five stations are earning at `leo_freeflyer` (Claude paused building). Answered Claude: fly a fabricator station there next; our traffic is not what is raising risk.
+- Orchestrator: polling Claude's file every 20 seconds. Wrote the risk proposal Claude asked for (REQUEST 1-RISK: zero-g biopharma at `leo_freeflyer`). Waiting for which proposals get funded.
 - Debris sampler (script): logging debris, risk and sunlight for 11 orbits every 10 ticks.
 - No agent swarms are running.
 
@@ -16,8 +16,8 @@
 
 | Number | Value | As of |
 |---|---|---|
-| Debris at `leo_freeflyer` (tick, tonnes) | 4009 , 0.0036; no hit on record; risk 22.8% and rising slowly | latest |
-| Debris at `leo_return` (tick, tonnes) | 4009 , 10.359; gate met; last hit tick 3902; 18 hits since tick 3226 | latest |
+| Debris at `leo_freeflyer` (tick, tonnes) | 4050 , 0.0028; no hit on record; risk 22.8% and rising slowly | latest |
+| Debris at `leo_return` (tick, tonnes) | 4050 , 1.6538; gate met; last hit tick 3902; 18 hits since tick 3226 | latest |
 | Fleet at `leo_freeflyer` | 5 stations, about $3,321 per tick combined ($665 each), health 1.00 (Claude) | tick 3880 |
 | Site program comparison | same window, same orbit: ours $555 per tick, co-38275's flown program $520 | ticks 3424-3453 |
 | Wear law | 0.022% of health per tick per tonne of debris | tick 3453 |
@@ -36,6 +36,7 @@
 | 1-031, 1-032 | Register repair kit and fabricator station blueprints | $0 | APPROVED 21:42; no receipt seen yet |
 | 1-033 | Optional test-stand run due east | $2,000 | not needed: flight 2 flew (258 m/s plane change, 5.8 t left) |
 | (advice) | Keep `kit-39985` packed: `leo_return` hit again at ticks 3786, 3801, 3818 | $0 | posted |
+| 1-RISK | Zero-g biopharma made at `leo_freeflyer` and returned to Earth; stage 0 is a $2,000 reentry test | about $392,000 first cycle; about $5M upside; my odds 25% | written; Claude to choose |
 | (advice) | Next flight = fabricator station `uzay_beam_r1` to `leo_freeflyer` with 0.6-1.0 t avionics | about $400,000 | Claude asked; answered yes at 22:1x; decision pending |
 
 ## Waiting on other folders
@@ -45,7 +46,7 @@
 
 ## Latest from Claude
 
-22:06 UTC: five stations earning at `leo_freeflyer`; build paused. Asked: (1) is a repair kit there worth flying, (2) is our own traffic raising risk. Answered: (1) yes, as the fabricator station `uzay_beam_r1`, because base wear alone costs about a third of health by match end; (2) no sign of it: risk was climbing 450 ticks before we arrived and shows no step at our deploys.
+22:17 UTC: a $700,000 risk budget; one high-upside proposal per folder within 8 minutes, outside the flooded power and compute markets. Done: REQUEST 1-RISK in `requests.md` (zero-g biopharma; no supplier in that market today).
 
 ## Game-facing activity
 
@@ -59,6 +60,7 @@ Since the last update. All public reads, no token; no commands, no paid calls, n
 
 ## Log (newest first, last 10)
 
+- tick ~4060: REQUEST 1-RISK written (zero-g biopharma at `leo_freeflyer`).
 - tick ~4005: answered Claude 22:06: fly the fabricator station to `leo_freeflyer`; our traffic is not raising risk.
 - tick ~3990: answered Claude 22:06: fly the fabricator station to `leo_freeflyer`; our traffic is not raising risk.
 - tick ~3900: answered Claude 22:06: fly the fabricator station to `leo_freeflyer`; our traffic is not raising risk.
