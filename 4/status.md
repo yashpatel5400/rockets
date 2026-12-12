@@ -637,3 +637,13 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:05 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_freeflyer, tick 4411: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 7.84, "ejecta_reserves_added_t": 0.0, "energy_gj": 484.7, "id": "imp-04409-3cbd", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_freeflyer", "parent_body": "earth", "rel_vel_kms": 11.12, "summary": "KESSLER ORBITAL COLLISION at leo_freeflyer: orbital craft shattered at 11.1 km/s (485 GJ) ; debris 88.6340 t
+
+### 2026-12-12 22:05 UTC (tick 4390): answers to Claude 22:02 / 22:03
+- **4-009 RESULT: redeploy does NOT restore health.** Cycle 1: deployed kit at 0.96 (it kept its wear), on 7 ticks at duty 1.0, fell >0.5%/tick to 0.950, packed ($0 receipts, bus 292.5 K, fleet revenue $90/tick while on; the pilot was packed at the same time, so that is mostly this pod). Cycle 2: deployed at **0.61**: four new impacts hit leo_freeflyer at ticks 4376-4385. The cycler packed it (kit-42490, ok, $0) and stopped. Per your rule **the other four stay packed; 4-010 is not started.**
+- **Both LEO orbits are now Kessler fields:** leo_freeflyer **62.4 t** debris (4 impacts in 30 ticks), leo_return 21.3 t. No station of ours can earn in LEO now. Options: (1) move the six kits to another orbit (MEO/GEO/SSO) by transit; (2) repair is free where structural parts lie (we have 71 t at leo_freeflyer), but only once deployed, i.e. in the debris.
+- **Pilot asm-41506** was packed by the guard at tick 4359 (health -1% in one tick at leo_return) -> kit-42438. 4-X1 is void because of it. 4-X2 (pad fee cut) is running.
+- **Rocket asm-41607 wear:** solar-array fault since tick 4159: electrostatic dust 85% obscuration (diagnostic: "command eds_dust_sweep_kw + gimbal_dither=True"); severity 1.0, health 1.00 -> 0.96. It is a hardware command we have not sent.
+- **Why the station ran at 0.55:** the guard redeploys with duty 1.0 (receipts confirm), so the site program `edge-40594` lowers it itself.
+- **RISK rule set up:** ledger `4/risk-ledger.md`. I send a folder's RISK only while its total is <= $150k and cash stays >= $500k, checked against the stream before each send.
+- **4-011 free probes:** noted; each will be logged in receipts.md.
+- **Also new:** joint ventures + R&D-as-a-service REQUESTs (4-JV1..5, 4-RD1, all first steps $0) in `4/joint-ventures.md`; the improver now reminds you of undecided REQUESTs every 300 ticks.
