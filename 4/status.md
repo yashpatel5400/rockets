@@ -1040,3 +1040,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:37 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: leo_return debris 58.0918 t at tick 5168 (warn 0.05, critical 0.15)
+
+### 2026-12-12 22:37 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: leo_freeflyer debris 30.1397 t at tick 5168 (warn 0.05, critical 0.15)
