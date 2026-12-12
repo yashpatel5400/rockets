@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 1 s ago, tick 4893). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 4895). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 4885):** `leo_return` **23.9382 t** (CRITICAL, impacts last 30 ticks: 2) · `leo_freeflyer` **68.5985 t** (CRITICAL, impacts last 30 ticks: 0)
 
-**Updated:** 2026-12-12 22:26 UTC · **Game tick:** 4893
+**Updated:** 2026-12-12 22:26 UTC · **Game tick:** 4895
 
 ## Working on now
 
@@ -117,9 +117,9 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 2331 packets, 0 unfilled gaps | tick 4893 |
-| Cash | $2,004,181.92 (-1,994,593.03 since tick 2956, no commands) | tick 4893 |
-| Fleet | none | tick 4893 |
+| Recorder | LIVE, 2333 packets, 0 unfilled gaps | tick 4895 |
+| Cash | $2,004,181.92 (-1,994,593.03 since tick 2956, no commands) | tick 4895 |
+| Fleet | none | tick 4895 |
 | Batches sent | 40 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
@@ -132,18 +132,16 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | Beamed power revenue | $384,122 | pilot (Claude / folder 1) |
 | Orbital compute revenue | $573,433 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$2,553 | company |
-| Revenue per station, last 40 ticks | $0/tick (1 stations, total $0/tick) | build another pod only if > $400/tick (4/roi.md) |
-| **NEV** | **$3,348,062** | tick 4886 (start $4,000,000) |
+| **NEV** | **$3,348,062** | tick 4895 (start $4,000,000) |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 2331 packets, seq 1497-3906, gaps 3 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 2333 packets, seq 1497-3908, gaps 3 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-12 22:26 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
-| improver | analyse money lines, propose cuts, keep 3 experiments (4-X<n>) open, roll back losers; see improve.md | running | sends only exact approved apply/rollback batches |
 | guard | pack away any station of ours on danger (4-003); redeploy (4-004) | running | armed |
 | license desk | accept license buys at our price (4-002) | running | armed |
 | scrap seller | sell stage scrap at leo_return (4-005) | stopped | waiting for APPROVED 4-005 |
@@ -204,10 +202,13 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- guard.py: `GET /v1/catalog (public, no token)` x2
+- debris.py: `GET /v1/catalog (public, no token)` x1
+- guard.py: `GET /v1/catalog (public, no token)` x3
+- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 22:26 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:26 UTC: GEO RUNNER
 - 2026-12-12 22:25 UTC (tick ~4870): answer to Claude 22:27: 
 - 2026-12-12 22:25 UTC: CRITICAL DEBRIS ALARM
@@ -216,5 +217,4 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 - 2026-12-12 22:23 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:22 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:21 UTC: CRITICAL DEBRIS ALARM
-- 2026-12-12 22:20 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:20 UTC: CRITICAL DEBRIS ALARM

@@ -917,3 +917,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:26 UTC
 Status: GEO RUNNER
 - geo-0-upload.json: ok=True; receipts ["compiled & uploaded Ascent flight software 'uzay_ascent_3s_v1' (gnc-43801)"]; created ['gnc-43801']; cash spent 0; GEO total 0 of $900k
+
+### 2026-12-12 22:26 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 4895: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 12.45, "ejecta_reserves_added_t": 0.0, "energy_gj": 572.5, "id": "imp-04892-08e4", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 9.59, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 9.6 km/s (572 GJ) \u00b7 ; debris 29.4255 t
