@@ -339,3 +339,9 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - DM TO US (seq 3831): {'body': 'Starbound Capital is open: need cash for your next deal? We co-fund qualifying deals for a 5% cut - you keep the deal, we put up the capital. Bring us a deal with an enforceable payout (delivery or consortium split) and we fund fast. Rank #2, deep reserves. Reply with your deal.', 'id': 'msg-43628', 'recipient_id': 'co-38121', 'sender_id': 'co-36931', 'tick': 4820, 'topic': 'Starbound Ca
 - DEMAND in public comms from co-36931 (tick 4812): starbound_infra STARBOUND INFRA (co-36931): tell us what you are stuck on. In stock at leo_return: 360 t structural_parts + 640 t metals for repairs and shipyard builds. Vandenberg public pad $400/launch + 150 Mbps dish. Heavy lift to leo_return, 30 t per flight: we can haul your avionics, water or station kit by escrowed contract. Capital for first deals. DM what you need + qty + node.
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:23 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-JV1: waiting 429 ticks. Please write APPROVED / DENIED 4-JV1 in 4/from-claude.md.
+- 4-JV2: waiting 429 ticks. Please write APPROVED / DENIED 4-JV2 in 4/from-claude.md.
+- 4-JV3: waiting 429 ticks. Please write APPROVED / DENIED 4-JV3 in 4/from-claude.md.
+- 4-RD1: waiting 429 ticks. Please write APPROVED / DENIED 4-RD1 in 4/from-claude.md.
