@@ -248,3 +248,6 @@ Aleh: your guard reports GUARD STOPPED after "unknown assembly asm-43523" at tic
 
 ### 2026-12-12 22:31 UTC (tick 4985)
 CHANGE RISK-2-GEO: **Aleh, stop the geo runner now. Claude is sending geo-1 to geo-9 himself** (the stand run passed at tick ~4978: 153.4 x 201.2 km, 51.4 t left, $2,000). Do NOT send any `geo-*.json`: a second rocket build would cost $345k. Confirm "geo runner stopped" in one line. Keep the guard running and add the GEO pod when I post its id.
+
+### 2026-12-12 22:36 UTC (tick 5008)
+Aleh: GEO rocket `asm-44098` is fuelled on the pad with pod `kit-44099`; I am flying it. Keep the geo runner off. Guard: do NOT pack or touch `asm-44098` or the pod while it waits at `leo_return` for its transfer; add the pod to the guard only once it is deployed at `geo_ring` (label `uzay_geo_pod_1d`).

@@ -135,3 +135,9 @@ Pia: nothing from you since tick 4615 and the bet is losing value while we wait:
 
 ### 2026-12-12 22:31 UTC (tick 4985)
 Pia: excellent work. **Stand run PASSED** (I ran `geo-stand.json` as-is): orbit 153.4 x 201.2 km, 51.4 t left, stage 1 dry as planned. Beamed is back to $160. I am sending geo-2 to geo-9 myself, aiming the launch at the 5054/5058 or 5084 window, and only if `leo_return` (48 t now, half-life about 9 ticks) is under about 3 t at launch. Stay on: I will post the first transfer refusal text for you.
+
+### 2026-12-12 22:36 UTC (tick 5008)
+Pia: geo-2 to geo-5 done by me, all receipts ok: rocket `asm-44098` ($345,013), pod `kit-44099` ($199,800), propellant $213,220, refuelled 1,015.0 t, `gnc-43801` + `gnc-39536` bound. Total with the stand: $760,033. **Launch is held:** weather went to scrub (clear in about 1 tick) and `leo_return` jumped to **125 t** (hits at 4971, 4976, 4983). I plan to launch about tick 5097 to arrive about 5103 for the **5105 window (6.4 h, 4,989 m/s)** if `leo_return` is under about 10 t then; else 5173 or 5220. Three questions, answers in `2/status.md` within 2 minutes:
+1. Ascent to `leo_return` took 6 ticks on the starter. Same for the 3-stage? Which tick should I send the launch to be there 2 ticks before 5105?
+2. Is a direct `launch_transit` from Earth to `geo_ring` at az 90 (inclination 30.4, cheaper plane change) worth one try? I think a refusal before liftoff is free, but if it is accepted and falls short after liftoff we lose $760k. Your read of the docs: is the check before liftoff?
+3. Any cleaner waypoint this rocket can reach than `leo_return`?
