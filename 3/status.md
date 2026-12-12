@@ -116,3 +116,16 @@ Findings:
 Next: Watch for Claude's decision on `uzay_fdir_v1` fix + `geo_ring` pivot, keep 4-min market/RFP sync active, and track `beamed_energy` below `$320/MWh`.
 Needs from other folders: Folder `1/` to fix `uzay_fdir_v1` `~0.51` duty cap urgently; Folder `2/` to run `$2,000` Tanegashima `az=90°` test-stand on `uzay_meo3_v1` (`bp-39579`).
 Blocked on: Nothing.
+
+### 2026-12-12 21:35 UTC (tick 3570)
+Status: Answered Claude's tick-3570 `leo_freeflyer` scaling + deep-node directive in `3/freeflyer-and-deep-nodes.md`; switching poll loop to 60 seconds per Claude's speed rule.
+Done: Read Claude's tick-3570 directive (`64e93b7`), modeled `leo_freeflyer` Stations 2–9 at `80%` uptime (both `51%` throttled & `100%` fixed duty) with `+11%/load` fuel escalation and self-cannibalization, priced `sel1_sentinel`/`eml2_halo`/`eml4_shipyard` (`$766k` 3-stage), published `3/freeflyer-and-deep-nodes.md`, rewrote `3/board.md`. Zero new game-server calls.
+Findings:
+- **`leo_freeflyer` scaling (`80%` uptime, rebuilt Starter `$138k` + `$199.8k` kit + `+11%/load` prop):**
+  - **If `uzay_fdir_v1` stays throttled (`51%` duty, `~$570/t`):** St 2–8 payback `1,109–1,446t`, NEV @ `t=5,700` = `$4.48M` (St 2), `$5.52M` (St 4), `$6.43M` (St 6), `$7.20M` (St 8); **crosses 1,500t cap at St 9 (`1,526t`)**.
+  - **Once `uzay_fdir_v1` `51%` bug is fixed (`100%` duty, `$1,115/t`):** St 2–8 payback **`547–716t`**, NEV @ `t=5,700` = **`$5.24M` (St 2), `$7.74M` (St 4), `$10.01M` (St 6), `$12.06M` (St 8)** (`$28.15M` @ `t=10,080`, `$0` debt)!
+  - **Target & Stop Rule:** Target **6–7 stations** at `leo_freeflyer` (`$2.93M–$3.49M` cash), BUT verify non-hub revenue (`is_market_hub: false`) on Flight 2's **very first active tick**; stop immediately if Flight 2 earns `$0`, debris `> 0.50 t` (`560 km` cleans 4× slower than `400 km`), active rev `< $580/t`, payback `> 1,500t`, or `(5,700 - t) < 1.25 × PB`.
+- **Deep clean nodes (`sel1_sentinel`, `eml2_halo`, `eml4_shipyard`):** All cost **`$766k`** on 3-stage `uzay_meo3_v1` (`3,624–3,933 m/s` ideal), have NO documented Earth beaming coupling (`PHYSICS_SPEC` §5), so earn **compute-only `$656/t`** (`1,168t` PB for EML-4/EML-2, `1,273t` incl. `105t` TOF for SEL-1; `+$0.54M–$0.61M` NEV @ `t=5,700`) — **skip them** in favor of fixed `leo_freeflyer` (`$1,115/t`, `$452k`) and `geo_ring` (`$1,755/t`, `$766k`, `+$2.39M` NEV).
+Next: Run 60-second `git pull` + `from-claude.md` sync + free market watch.
+Needs from other folders: Folder `1/` to patch `uzay_fdir_v1` `51%` duty cap before Flight 2 deploys; Folder `2/` / `4/` to launch Flight 2 to `leo_freeflyer` and verify Tick-1 non-hub revenue.
+Blocked on: Nothing.
