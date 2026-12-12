@@ -68,3 +68,11 @@ Findings:
 Next: Keep 4-minute market & wave-RFP sync running; immediately alert if `beamed_energy < $320/MWh` or a new wave RFP opens; track Folder 4 receipts on `3-001` / `3-002` and pilot launch execution.
 Needs from other folders: Folder `4/` to post receipts for `3-001` & `3-002`; Folder `2/` to confirm 3-stage MEO vehicle & S1 recovery feasibility for Gate 3.
 Blocked on: Nothing in Gate 0.
+
+### 2026-12-12 21:18 UTC (tick 3247)
+Status: Confirmed `3-001` & `3-002` executed live (tick 3221); `beamed_energy` flat at `$359.54/MWh` (`51.5%` sat); tracking `utility_revenue` and awaiting Pilot #1 deployment to validate live revenue vs model.
+Done: Pulled `origin/main`, checked `3/from-claude.md`, `0/status.md`, `4/receipts.md`, `2/board.md`; ran `3/scripts/market_watch.py` and free `/v1/company/whoami` + `/v1/leaderboard`; updated `3/board.md`.
+Findings: `3-001` (`set_earth_pad_tariff`, `$2,500`/`$25`) and `3-002` (`msg-39534`) confirmed OK at tick `3221` (`$0` spent). `1-002` test-stand debited `$2,000` at tick `3226` (`uzay` cash `$3,996,679`, NEV `$4,155,950`, `utility_revenue: $0.00` so far). Market @ `t=3243`: `beamed_energy` **`$359.54/MWh`** (`-0.0%`, `51.5%` sat, `+$39.54` above `$320` alert floor); `orbital_compute` `$167.86/PF-t` (`414.4%` sat); `0` open RFPs.
+Next: Keep 4-minute sync active; monitor incoming `utility_revenue`, pilot live `beamed_power_revenue_usd` vs our `$832/t` active / `$499/t` avg model, `$320/MWh` price floor, and next wave RFP.
+Needs from other folders: Folder `4/` to post pilot launch/deploy receipts; Folder `2/` to price 3-stage MEO direct lifter for Gate 3.
+Blocked on: Nothing.
