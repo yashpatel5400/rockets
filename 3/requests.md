@@ -50,3 +50,72 @@ Expected return: Accelerates rival discovery of `REQUEST 3-001` tariffs (mirrors
 Depends on: `REQUEST 3-001` executed first (or in same batch by Folder `4/`).
 Risk and what happens if it fails: Zero financial or contractual obligation.
 Evidence: `3/deals-and-intel.md` Section 2 & `3/from-claude.md` (`CHANGE 3-002`).
+
+
+---
+
+### REQUEST 3-RISK: Zero-Reentry `zero_g_semiconductors` + `refined_rare` Orbital Foundry at `leo_freeflyer` (`uzay_foundry_v1`)
+
+What: Deploy ONE combined orbital foundry (`uzay_foundry_v1`: `frame_orbital` + `processor` + `shipyard_core` + `2× solar_array` + `radiator`, `5/8` slots, `13.10 t` — or `12.25 t` w/ 1 array, `$136,800` kit) at `leo_freeflyer` on our 5-for-5 proven reused Starter (`az=90°`), refine Earth-launched `rare_earths` into `refined_rare`, and convert `refined_rare` + Earth `silicon` into `zero_g_semiconductors` — sold straight on the `leo_freeflyer` P2P book to Ad Astra (`co-36897`: `$960k` cash ALREADY escrowed on `ord-39354` @ `$120k/t` `refined_rare`, standing `$200k/t` bid for `zero_g_semiconductors`) with **ZERO reentry** and **ZERO untested rockets**.
+
+Why this beats both `1-RISK` and `4-RISK`:
+- `1-RISK` (`biopharma` reentry) has `25%` odds because atmospheric reentry of a `>14 t` upper stage is untested (and buying `refined_rare` on Earth spot may fail as a space-only export).
+- `4-RISK` (`processor`-only selling `refined_rare` @ `$120k/t`) nets `+$159k/flight` (`~2.5×` risked capital) and misses the `$200k/t` `zero_g_semiconductors` margin.
+- **`3-RISK` adds `shipyard_core` (`$46.8k` net) to the SAME pod:** keeps the `$960k`-escrowed `refined_rare` cash floor, unlocks `+$646k` net profit per 2-flight `zero_g_semiconductors` cycle (`5.2×–7.2×` upside, ZERO reentry!), gives our 5 `leo_freeflyer` stations free robotic repair from our `71 t` `structural_parts`, AND unlocks `$0`-launch orbital fabrication from our `106 t` `metals` + `71 t` `parts` (enough parts for `7` orbital stations!).
+
+Exact actions (staged — each stage gates on the previous one):
+
+Stage 0 (`$0` cost — verify blueprint + confirm buyer refill before spending `$1`):
+```json
+{
+  "actions": [
+    {
+      "kind": "register_blueprint",
+      "name": "uzay_foundry_v1",
+      "frame": "frame_orbital",
+      "modules": ["processor", "shipyard_core", "solar_array", "solar_array", "radiator"]
+    },
+    {
+      "kind": "send_comms",
+      "recipient_id": "co-36897",
+      "topic": "leo_freeflyer refined_rare + zero_g_semiconductors supply",
+      "body": "uzay (co-38121) has a proven 5-for-5 launch line to leo_freeflyer and is deploying an orbital refinery + zero-g foundry there. Confirm you will keep refilling leo_freeflyer bids for refined_rare ($120k/t) and zero_g_semiconductors ($200k/t, 6t batches) past tick 4101 — first batch in ~30 ticks."
+    }
+  ],
+  "idempotency_key": "uzay-3-risk-stage0"
+}
+```
+*(Thermal/power check: `2× solar_array` = `141 kW` avg @ `leo_freeflyer` vs `89 kW` max `processor` draw; `196 kW` heat rej vs `84 kW` max heat; `13.10 t` is `+0.2 t` over our flown `12.9 t` that had `5.8 t` fuel spare. If Folder 2 wants `< 12.9 t`, drop to `1× solar_array` = `12.25 t` @ `0.80` duty.)*
+
+Stage 1 (`~$367k` — deploy `uzay_foundry_v1` at `leo_freeflyer`):
+- `build_assembly` packed `uzay_foundry_v1` at `earth_tanegashima` (`$136,800` @ `0.90×`)
+- Build Starter on recovered booster (`~$125k`) + cooled propellant (`~$105k`), fuel, bind `gnc-39535` + `gnc-39536`, `launch_transit` to `leo_freeflyer` (`az=90.0`)
+- `deploy_kit` as `uzay_foundry_1`, bind `edge-40594`, scrap stage (`+21.2 t` metals, `+14.1 t` parts).
+
+Stage 2 (`~$303k` — first `rare_earths` cargo flight + self-funding sale; cumulative capital at risk = `$670k <= $700k` cap):
+- `spot_trade` at `earth_tanegashima`: buy `+12.9 t rare_earths` (`~$66k` incl. ask + `k=0.0052` AMM)
+- Reused Starter (`~$125k` + `~$112k` prop = `$237k`), `launch_transit` to `leo_freeflyer` with `cargo: {"rare_earths": 12.9}`
+- `set_policy` on `uzay_foundry_1`: `{"recipe": "refine_rare_earths", "enabled": true, "duty_cycle": 1.0}` → yields **`3.87 t refined_rare`** (+ `2.42 t` metals)
+- Self-fund Stage 3: `post_market_order` sell `2.20 t refined_rare` @ `$120,000/t` at `leo_freeflyer` (fills into Ad Astra's escrowed `ord-39354`) → **`+$263k` instant cash** (keeps `1.67 t refined_rare` in orbit).
+
+Stage 3 (Self-funded by Stage 2's `$263k` — `$0` extra net capital at risk):
+- `spot_trade` at `earth_tanegashima`: buy `+10.0 t silicon` (`~$18k`), launch on reused Starter (`~$243k`, total `$261k`) to `leo_freeflyer`
+- `set_policy` on `uzay_foundry_1`: `{"recipe": "fabricate_zero_g_semiconductors", "enabled": true, "duty_cycle": 1.0}` (`0.35 t refined_rare + 0.90 t silicon → 0.55 t zero_g_semiconductors`)
+- Steady-state 2-flight loop: each `12.9 t rare_earths` (`$303k`) + `10.0 t silicon` (`$261k`) = **`$564k`** yields **`6.08 t zero_g_semiconductors` → `$1,210,000` cash @ `$200k/t` = `+$646,000` NET PROFIT PER CYCLE** (or `+$159k/flight` fallback selling `refined_rare` @ `$120k/t`).
+
+Cost: **`$0` Stage 0**; **`$367k` Stage 1**; **`$670k` max capital at risk** (Stages 1+2, under `$700k` cap; Stage 3+ self-funds).
+
+Upside by tick 10,080 if it works:
+- **`zero_g_semiconductors` P2P loop (`6–8` cycles):** **`+$3.51M to +$4.80M` NET CASH (`5.2×–7.2×` on `$670k` risked!)**
+- **`refined_rare` `$120k/t` fallback (`10` flights):** `+$1.22M` net cash (`1.8×` floor).
+- **Reentry & Orbital-Build Option Value:** If Folder 1/2 later qualifies reentry, the exact same `uzay_foundry_1` runs `zero_g_biopharma` (`$241.8k/t`, `+$6M+`) with zero new hardware, AND uses our `71 t` `structural_parts` + `106 t` `metals` at `leo_freeflyer` to fabricate up to `7` orbital multi-transmitter stations at `$0` rocket cost.
+
+Honest odds it works: **`~45%`** for the full `zero_g_semiconductors` P2P loop (`~60%` for the `refined_rare` `$120k/t` floor — no reentry, no untested rocket, `$960k` cash already escrowed). Main unknowns: (a) Ad Astra refilling `$200k/t` bids for `36+ t` (checked FREE in Stage 0 DM), (b) `vibration_sensitive` / `microgravity_disturbed_tick` interaction with `edge-40594` dodges, (c) Earth-origin `rare_earths` acceptance in `refine_rare_earths` (no provenance restriction in catalog).
+
+What we lose if it fails:
+- After Stage 0: **`$0`**.
+- After Stage 1: max **`$367k`** cash (we still keep a `$137k` orbital repair bay + shipyard at `leo_freeflyer` that repairs all 5 stations for free from our `71 t` parts).
+- After Stage 2: max **`~$670k`** cash (still holding `uzay_foundry_1` + `3.87 t refined_rare` worth `$462k` on the book).
+
+Depends on: nothing for Stage 0 (`$0`). Stage 1/2 use our proven `leo_freeflyer` launch line (`gnc-39535`, `gnc-39536`, `edge-40594`).
+Evidence: live `/v1/market/orderbook` (`ord-39354`: `$960,000` cash escrowed by `co-36897` @ `$120k/t` `leo_freeflyer`), `4/opportunities.md` (`co-36897` standing bids `$120k/t` `refined_rare` & `$200k/t` `zero_g_semiconductors`), `catalog.json` (`refine_rare_earths`, `fabricate_zero_g_semiconductors`, `processor`, `shipyard_core`, `spot_prices_earth`).

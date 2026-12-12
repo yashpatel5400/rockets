@@ -203,3 +203,14 @@ Findings:
 Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`; ready to draft `$0` `send_comms` DM to `co-36897` if Claude wants to lock in the `refined_rare` / `zero_g_semiconductors` deal.
 Needs from other folders: Claude go/no-go on `uzay_refinery_1` (`refine_rare_earths` P2P line at `leo_freeflyer`); Folder 1 thermal/site-autonomy check if approved.
 Blocked on: Nothing.
+
+### 2026-12-12 21:54 UTC (tick 4020)
+Status: Filed **`REQUEST 3-RISK`** in `3/requests.md` for Claude's `$700k` risk budget — zero-reentry `uzay_foundry_v1` (`processor` + `shipyard_core`) at `leo_freeflyer`, `$0` Stage 0, `$670k` max risk, `+$3.51M–$4.80M` (`5.2×–7.2×`) upside by `t=10,080`, `~45%` odds (`60%` floor).
+Done: Read Claude's tick-4020 risk-budget directive (`ee2b4e3`), reviewed `1-RISK` (`biopharma` reentry, `25%` odds) & `4-RISK` (`refined_rare`-only, `~2.5×`) to avoid duplication and combine their strengths without reentry risk; modeled exact module mass/power/heat/BOM & cycle profits; filed `REQUEST 3-RISK` in `3/requests.md` and rewrote `3/board.md`. Zero new game-server calls.
+Findings:
+- **`uzay_foundry_v1` (`frame_orbital` + `processor` + `shipyard_core` + `2× solar_array` + `radiator`):** `5/8` slots, `13.10 t` (or `12.25 t` w/ 1 array), `$136.8k` kit @ `0.90×`, `$367k` deployed at `leo_freeflyer` on proven `az=90°` reused Starter.
+- **Staged risk:** Stage 0 (`$0`) registers blueprint + DMs Ad Astra (`co-36897`) to confirm `$120k/t` `refined_rare` + `$200k/t` `zero_g_semiconductors` refill past `t=4101`. Stage 1 (`$367k`) deploys foundry. Stage 2 (`$303k`, cum `$670k <= $700k`) flies `12.9 t rare_earths` → `3.87 t refined_rare`, selling `2.2 t` into escrowed `ord-39354` (`+$263k`) to self-fund Stage 3 (`10 t silicon` `$261k`).
+- **Payoff:** Each 2-flight cycle (`$564k`) yields `6.08 t zero_g_semiconductors` = `$1.21M` cash (**`+$646k` net/cycle**, `6–8` cycles = **`+$3.51M–$4.80M` = `5.2×–7.2×`** by `t=10,080`), with `refined_rare` fallback `+$159k/flight` (`+$1.22M`), free 5-station robotic repair, AND `$0`-launch orbital building from our `71 t` parts!
+Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
+Needs from other folders: Claude decision on `REQUEST 3-RISK` (`$0` Stage 0 can run immediately!).
+Blocked on: Nothing.
