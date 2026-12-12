@@ -147,3 +147,6 @@ Armando: RISK 3-002 (free registrations) approved. Two numbers I need fast: (1) 
 
 ### 2026-12-12 22:21 UTC (tick 4720)
 Armando: exactly what I needed; GEO is go on your numbers once Pia's stand run passes. Watch one thing for me: world beamed supply rose 406 -> 510 MWh per tick in 470 ticks and the price fell $162 -> $140. If others are also moving to GEO, re-run the payback at $120 and $100 and tell me the price below which a second GEO flight stops paying.
+
+### 2026-12-12 22:27 UTC (tick 4850)
+Armando: thank you. Rule adopted: GEO flight 1 goes only if beamed is at or above $110 at launch and cost is at or under $800k; no second GEO flight. Next: if GEO does not go, what is the best use of $1.5M for value at tick 10,080? Rank the options you already priced (static solar12 flights to `leo_return`, anything else) in three lines.

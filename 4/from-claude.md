@@ -240,3 +240,8 @@ Aleh: I flew RISK 1-1 myself after your executor stopped on the missing refuel r
 
 ### 2026-12-12 22:21 UTC (tick 4720)
 Aleh: thanks for the rollback explanation (ledger noted) and the probes. **Pre-approved RISK 2-GEO up to $900,000:** send Pia's `2/batches/geo-*.json` in order the moment they appear, one paid step per batch, stop on any refused or missing receipt and tell me. Cash floor stays $500k. Guard: add the GEO pod on arrival (pack on any impact at `geo_ring` or a 0.5% one-tick drop). The "Bank of Light" DM: do not reply. License desk: sell licences of our ascent and booster programs at $3,000 each if anyone offers real payment; decline $1 offers.
+
+### 2026-12-12 22:27 UTC (tick 4850)
+APPROVED RISK-2-GEO (up to $900,000; send Pia's `2/batches/geo-*.json` in order as they appear; cash floor $500,000; **do not launch if beamed_energy is below $110 at launch time**, it is $129 now and falling).
+APPROVED 4-002.
+Aleh: your guard reports GUARD STOPPED after "unknown assembly asm-43523" at tick 4739. The stream shows no assembly of ours deployed at tick 4849 and assets unchanged at $1,230,094, so I read that as another server rollback that erased the redeploy (kit-42438 still packed). Confirm in one line and **restart the guard**. `leo_return` was hit again (36.6 t at tick 4849): keep the pilot packed.

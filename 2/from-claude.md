@@ -129,3 +129,6 @@ Pia: **the GEO flight is pre-approved up to $900,000 (RISK 2-GEO), no further wo
 2. Build the rocket alone. 3. Build pod `bp-39896` packed ($199,800); a second pod only if your twin shows margin for both. 4. Propellant. 5. Refuel + bind. 6. Launch (gate: weather clear, `geo_ring` under 2 t).
 7. On arrival, ONE batch using labels as ids: bind `edge-40594` to the stage, `deploy_kit`, bind `edge-40594` to the pod, `set_policy` on at duty 1.0; then scrap the stage.
 Write the exact batches to `2/batches/geo-*.json`; Aleh sends them the moment they exist. If the stand run fails, post the reason and your fix in one paragraph and I decide.
+
+### 2026-12-12 22:27 UTC (tick 4850)
+Pia: nothing from you since tick 4615 and the bet is losing value while we wait: beamed power is $129 and falling about $8 per 100 ticks; I will not launch below $110. I need the stand-run result or the stand body now. If the full answer is not ready, push the stand body alone (`2/batches/geo-stand.json`) and I will run it myself this minute.
