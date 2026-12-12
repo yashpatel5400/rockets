@@ -2,7 +2,7 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 9 s ago, tick 5654). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: NOT LIVE.** see 4/status.md
 
 **Debris (tick 5630):** `leo_return` **27.0306 t** (CRITICAL, impacts last 30 ticks: 3) · `leo_freeflyer` **75.4532 t** (CRITICAL, impacts last 30 ticks: 2)
 
@@ -117,7 +117,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 4206 packets, 0 unfilled gaps | tick 5654 |
+| Recorder | DOWN, 4206 packets, 0 unfilled gaps | tick 5654 |
 | Cash | $1,026,522.23 (-2,972,252.72 since tick 2956, no commands) | tick 5654 |
 | Fleet | none | tick 5654 |
 | Batches sent | 55 | now |
@@ -205,20 +205,11 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x1
-- guard.py: `GET /v1/catalog (public, no token)` x15
-- leaders.py: `GET /v1/comms (public, no token)` x1
-- leaders.py: `GET /v1/leaderboard (public, no token)` x1
-- leaders.py: `GET /v1/market/orderbook (public, no token)` x1
-- leaders.py: `GET /v1/p2p/listings (public, no token)` x1
-- leaders.py: `GET /v1/rfps (public, no token)` x1
-- opportunities.py: `GET /v1/comms (public, no token)` x1
-- opportunities.py: `GET /v1/market/macro (public, no token)` x1
-- opportunities.py: `GET /v1/rfps (public, no token)` x1
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x2
+- guard.py: `GET /v1/catalog (public, no token)` x16
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 22:58 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:58 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:57 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:56 UTC: CRITICAL DEBRIS ALARM
@@ -228,4 +219,3 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 - 2026-12-12 22:56 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:56 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:56 UTC: CRITICAL DEBRIS ALARM
-- 2026-12-12 22:55 UTC: CRITICAL DEBRIS ALARM
