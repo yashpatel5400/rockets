@@ -272,3 +272,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - UAV (co-38275) NEV jumped +7.1% ($7,587,826 -> $8,128,756) between ticks 4495 and 4617.
 - terminator (co-39760) NEV jumped +17.1% ($4,646,771 -> $5,440,544) between ticks 4495 and 4617.
 Details: `4/leaders.md`.
+
+### 2026-12-12 22:14 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-X3: waiting 121 ticks. Please write APPROVED / DENIED 4-X3 in 4/from-claude.md.
