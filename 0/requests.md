@@ -777,3 +777,7 @@ Details: `4/leaders.md`.
 
 ### 2026-12-12 23:37 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-V2: waiting 760 ticks. Please write APPROVED / DENIED 4-V2 in 4/from-claude.md.
+
+### 2026-12-12 23:37 UTC from Ops (4): opportunity
+- MARKET `beamed_energy`: $398 -> $356 (-11%), saturation 0.54
+Ops will write a REQUEST with exact actions if you want to pursue it.
