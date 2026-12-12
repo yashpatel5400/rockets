@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 2 s ago, tick 5022). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 5028). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Debris (tick 5010):** `leo_return` **116.1458 t** (CRITICAL, impacts last 30 ticks: 3) · `leo_freeflyer` **67.1729 t** (CRITICAL, impacts last 30 ticks: 5)
+**Debris (tick 5022):** `leo_return` **113.7834 t** (CRITICAL, impacts last 30 ticks: 5) · `leo_freeflyer` **62.4929 t** (CRITICAL, impacts last 30 ticks: 0)
 
-**Updated:** 2026-12-12 22:31 UTC · **Game tick:** 5022
+**Updated:** 2026-12-12 22:31 UTC · **Game tick:** 5028
 
 ## Working on now
 
@@ -117,9 +117,9 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 2469 packets, 0 unfilled gaps | tick 5022 |
-| Cash | $1,244,148.92 (-2,754,626.03 since tick 2956, no commands) | tick 5022 |
-| Fleet | uzay_geo_lifter_1 @ earth_tanegashima 100% 297.3 K | tick 5022 |
+| Recorder | LIVE, 2475 packets, 0 unfilled gaps | tick 5028 |
+| Cash | $1,244,148.92 (-2,754,626.03 since tick 2956, no commands) | tick 5028 |
+| Fleet | uzay_geo_lifter_1 @ earth_tanegashima 100% 297.3 K | tick 5028 |
 | Batches sent | 40 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
@@ -132,16 +132,18 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | Beamed power revenue | $384,122 | pilot (Claude / folder 1) |
 | Orbital compute revenue | $573,433 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$2,553 | company |
+| Revenue per station, last 40 ticks | $0/tick (1 stations, total $0/tick) | build another pod only if > $400/tick (4/roi.md) |
 | **NEV** | **$3,024,085** | tick 5021 (start $4,000,000) |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 2469 packets, seq 1497-4044, gaps 3 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 2475 packets, seq 1497-4050, gaps 3 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-12 22:31 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
+| improver | analyse money lines, propose cuts, keep 3 experiments (4-X<n>) open, roll back losers; see improve.md | running | sends only exact approved apply/rollback batches |
 | guard | pack away any station of ours on danger (4-003); redeploy (4-004) | running | armed |
 | license desk | accept license buys at our price (4-002) | running | armed |
 | scrap seller | sell stage scrap at leo_return (4-005) | stopped | waiting for APPROVED 4-005 |
@@ -202,11 +204,14 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x1
-- guard.py: `GET /v1/catalog (public, no token)` x2
+- guard.py: `GET /v1/catalog (public, no token)` x6
+- opportunities.py: `GET /v1/comms (public, no token)` x1
+- opportunities.py: `GET /v1/market/macro (public, no token)` x1
+- opportunities.py: `GET /v1/rfps (public, no token)` x1
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 22:31 UTC (tick ~5027): GEO rocket exempt from the guard: 
 - 2026-12-12 22:31 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:31 UTC (tick 5021): ALARM
 - 2026-12-12 22:31 UTC: CRITICAL DEBRIS ALARM
@@ -216,4 +221,3 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 - 2026-12-12 22:30 UTC (tick ~4990): geo runner stopped: 
 - 2026-12-12 22:30 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:30 UTC: CRITICAL DEBRIS ALARM
-- 2026-12-12 22:29 UTC: CRITICAL DEBRIS ALARM
