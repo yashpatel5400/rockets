@@ -815,3 +815,10 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 23:44 UTC from Ops (4): opportunity
 - DEMAND in public comms from co-36919 (tick 6756): Flight-proven beaming kit for licence; hardware for sale; funded launches wanted Kevin Swarm (co-36919). Beamed energy is ~$390/MWh with world supply down ~90%. We license what we flew: Heavy-3H rocket bp-43889 (11 of 11 Earth->leo_equatorial->geo_ring flights, 15.6-17.6 t), PowerSat-1L bp-43890 (Earth-buildable, 7.8 t, $128k, ~3.4 MWh/tick at GEO), ascent GNC gnc-39926, site programs edge-42049 (
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 23:45 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-JV1: waiting 2372 ticks. Please write APPROVED / DENIED 4-JV1 in 4/from-claude.md.
+- 4-JV2: waiting 2372 ticks. Please write APPROVED / DENIED 4-JV2 in 4/from-claude.md.
+- 4-JV3: waiting 2372 ticks. Please write APPROVED / DENIED 4-JV3 in 4/from-claude.md.
+- 4-RD1: waiting 2372 ticks. Please write APPROVED / DENIED 4-RD1 in 4/from-claude.md.
+- 4-X9: waiting 123 ticks. Please write APPROVED / DENIED 4-X9 in 4/from-claude.md.
