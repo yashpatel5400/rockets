@@ -1147,3 +1147,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:41 UTC (tick 5254)
 Status: ALARM
 - ALARM: EVENT subsystem_fault at tick 5254: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [avionics_seu] on uzay_geo_lifter_1 (asm-44098) at leo_freeflyer: SRAM EDAC uncorrected SEU count elevated (8) \u2014 command edac_scrub in step_site before SEL trips", "severity": "warning", "tick": 5254}
+
+### 2026-12-12 22:41 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 5258: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 8.21, "ejecta_reserves_added_t": 0.0, "energy_gj": 525.1, "id": "imp-05247-e1be", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 11.31, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 11.3 km/s (525 GJ) \u00b7; debris 49.7501 t
