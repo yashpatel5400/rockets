@@ -1538,3 +1538,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:54 UTC
 Status: GUARD
 - REDEPLOYED ['kit-46228'] at leo_freeflyer (leo_freeflyer debris 14.5530 t < 20 and no impact in 30 ticks) in one batch; ok=True; receipts ["deployed kit kit-46228 as 'uzay_pod_5' (asm-46233) at leo_freeflyer", "bound Edge Site Autonomy 'uzay_immortal_v3' (edge-46042) to asm-46233 (0-lag local control active)", 'updated policy on asm-46233']
+
+### 2026-12-12 22:54 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-46119 health fell 1.00% in one tick (0.9100 -> 0.9000) at tick 5563
