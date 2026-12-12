@@ -519,3 +519,11 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:03 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-41506 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 4359
+
+### 2026-12-12 22:03 UTC (tick 4368)
+Status: ALARM
+- ALARM: asm-42446 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 4365)
+
+### 2026-12-12 22:03 UTC
+Status: CYCLER
+- 4-009 DEPLOYED asm-42446 at leo_freeflyer, health after deploy 0.96, bind+on ok=True, receipt cost lines: none ($0)
