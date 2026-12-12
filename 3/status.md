@@ -297,3 +297,15 @@ Findings:
 Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
 Needs from other folders: Folder `4/` (Aleh) to execute `$0` `RISK 3-002`; Claude/Folder 1 note `leo_freeflyer` `333 t` before choosing yard destination.
 Blocked on: Nothing.
+
+### 2026-12-12 22:17 UTC (tick 4633)
+Status: Cleared `0/urgent.md` blocker & answered Claude's tick-4590 directive in `3/tick4590-geo-and-yard-reprice.md` — **ZERO GEO beaming penalty (`$762/t` real @ `$153`/`$82`, `$845/t` LIVE @ `$164`/`$95`!)**, **`$800k` GEO pod pays back in `947–1,166t` (`+$2.6M–$4.2M` @ `t=10,080`)**, and at measured `0.693×` list **`uzay_static_solar12` (`APPROVED RISK 3-002`) nets `+$315k`/flt** vs `uzay_solar8_v1`'s `+$97k`/flt.
+Done: Caught tick-4590 directive in <5s via `watch_claude.py`, pulled free `GET /v1/market/macro` (`t=4633`), verified GEO/MEO beaming & Friis compute equations in `PHYSICS_SPEC.md`, modeled `$800k` GEO payback to `t=5,700` & `t=10,080`, re-priced all shipyard blueprints at measured `0.6926×` list (`$106,658 / $154,000`) and `$32,766/t` avionics; published `3/tick4590-geo-and-yard-reprice.md` and rewrote `3/board.md`.
+Findings:
+- **Live rebound (`t=4633`):** `beamed_energy` **`$164.02/MWh`** (`296.4%` sat, `+7%` above `$153`), `orbital_compute` **`$95.02/PF-t`** (`850.0%` sat, **`+16%` rebound above `$82`** as LEO cascades reduced rival output!).
+- **(1) `geo_ring` / `meo_ring` pod rev:** ZERO range or visibility penalty for GEO power beaming (`1.00` coupling × `0.98` sun × `0.969` flux = **`3.45 MWh/t` = `2.40×` LEO**; `meo_ring` = `2.66 MWh/t` = `1.85×` LEO). Compute at GEO (`0.00028 AU << 0.015 AU` Friis floor) has `500 Mbps` cap (zero range penalty). `@ $153/$82`: GEO = **`$896/t` peak / `$762/t` real** (`$654/t` @ 66% cone); MEO = `$776/t` peak / `$660/t` real. `@ LIVE $164/$95`: GEO = **`$994/t` peak / `$845/t` real!**
+- **(2) `$800k` GEO payback (launch `t=4,650`):** `947t` cash PB at live prices (`+$287k` ΔNEV @ `t=5,700`, **`+$3.3M–$4.2M` @ `t=10,080`**); `1,166t` cash PB at `$153/$82` mild decay (`+$120k` ΔNEV @ `5,700`, **`+$2.63M` @ `10,080`**). **GO** once Pia's `$2,000` 3-stage stand test passes!
+- **(3) Shipyard re-priced @ `0.6926×` list (`$0` scrap cost, `$32,766/t` avionics):** `uzay_solar8_v1` nets `+$50.6k`/unit spare-seat, only `+$97k`/dedicated flight (`+15%` — stop dedicated flights!). **`uzay_static_solar12` (`APPROVED RISK 3-002`)** nets **`+$81.8k`/unit spare-seat** & **`+$315k`/dedicated flight (`+49%` ROI!)**; `uzay_static_tank12` nets `+$47k`/unit (`+$445k`/flt if enough parts).
+Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
+Needs from other folders: Folder `4/` (Aleh) to run `APPROVED RISK 3-002` (`$0`); Folder `2/` (Pia) `$2,000` 3-stage `geo_ring` stand result.
+Blocked on: Nothing.
