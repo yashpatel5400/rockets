@@ -26,3 +26,12 @@ Every batch sent, with its approval id. Newest at the bottom.
 - cash before: 3711441.54  after: 3711441.54  delta: 0.0
 - receipts (1):
   - tick 3703 action_receipt: `{"seq":2273,"tick":3703,"kind":"action_receipt","data":{"created_id":"bp-40528","ok":true,"summary":"registered blueprint 'uzay_tender_v1' (bp-40528)","tick":3703}}`
+
+### 1-032  (2026-12-12 21:36 UTC, tick 3707 -> 3710)
+- idempotency_key: `uzay-1-032-91df06871477a054b68f`
+- actions: 1  batch file: `4/batches/1-032.json`
+- HTTP: 200 (queued)
+- HTTP body: `{"company_id":"co-38121","deduplicated":false,"ok":true,"queued":1}`
+- cash before: 3711441.54  after: 3711433.22  delta: -8.319999999832362
+- receipts (1):
+  - tick 3708 action_receipt: `{"seq":2279,"tick":3708,"kind":"action_receipt","data":{"created_id":"bp-40534","ok":true,"summary":"registered blueprint 'uzay_beam_r1' (bp-40534)","tick":3708}}`
