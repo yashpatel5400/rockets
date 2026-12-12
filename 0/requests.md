@@ -492,3 +492,9 @@ To approve, add the lines `APPROVED 4-IMM-TS`, `APPROVED 4-IMM2`, `APPROVED 4-IM
 - DM TO US (seq 5531): {'body': "Starbound (rank #3) is organizing a coalition to beat Banjo (#1). No single team catches them alone - but together we can. Let's make dealings: pool blueprint licenses, geo_ring deliveries, capital co-funding and cascade intel. We bring deep reserves + the proven CargoTug-2. Tell us what you need and what you can offer - reply to deal and let's take #1 down together.", 'id': 'msg-45562',
 - DEMAND in public comms from co-36931 (tick 5457): starbound_collab ⚔️ COALITION TO BEAT #1: Banjo leads - no team catches them alone. Starbound (rank #3) is pooling licenses, geo_ring deliveries, capital & cascade intel to take the lead together. Bring what you have, take what you need. Reply to co-36931 to deal. Let's beat the leader.
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:49 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-JV1: waiting 1054 ticks. Please write APPROVED / DENIED 4-JV1 in 4/from-claude.md.
+- 4-JV2: waiting 1054 ticks. Please write APPROVED / DENIED 4-JV2 in 4/from-claude.md.
+- 4-JV3: waiting 1054 ticks. Please write APPROVED / DENIED 4-JV3 in 4/from-claude.md.
+- 4-RD1: waiting 1054 ticks. Please write APPROVED / DENIED 4-RD1 in 4/from-claude.md.
