@@ -440,3 +440,11 @@ Every batch sent, with its approval id. Newest at the bottom.
 - cash before: 998990.32  after: 998990.32
 - reaction: POST at 22:51:37 UTC
   - tick 5502 ok=True: queued SELL batch order ord-45958 @ leo_freeflyer: 6.40t lox >= $1600.00/t (clears end-of-tick)
+
+### 4-IMM1 use 1/3 (agent, 2026-12-12 22:52 UTC, tick 5528 -> 5529)
+- why: 4-IMM1: upload tested site program uzay_immortal_v3 (survived kessler_debris + orbital_conjunction at 1.00)
+- idempotency_key: `uzay-4-IMM1-1-17741b1b955e7dc8`  HTTP: 200
+- actions: `[{"kind": "upload_site_autonomy", "name": "uzay_immortal_v3", "source": "def step_site(telem, mem):\n    out = {}\n    out[\"enabled\"] = True\n    out[\"priority\"] = 1\n    h = telem.get(\"health\", 1.0)\n    parts = telem.get(\"inv_structural_parts\", 0.0)\n    risk = telem.get(\"collision_risk_pct\", 0.0)\n    conj = telem.get(\"in_conjunction\", False)\n    dmg = 1.0 - h\n    if conj or risk > 0.0:\n        out[\"evade_conjunction\"] = True\n    else:\n        out[\"evade_conjunction\"] = False\n    if dmg > 0.0005:\n        out[\"auto_repair\"] = True\n        kw = 15.0 + 600.0 * dmg\n        if kw > 120.0:\n            kw = 120.0\n        out[\"repair_kw\"] = kw\n    else:\n        ou`
+- cash before: 996740.32  after: 996740.32
+- reaction: POST at 22:52:45 UTC
+  - tick 5529 ok=True: compiled & uploaded Edge Site Autonomy 'uzay_immortal_v3' (edge-46042)
