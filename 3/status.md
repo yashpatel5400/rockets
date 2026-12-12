@@ -259,3 +259,19 @@ Findings:
 Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
 Needs from other folders: Folder `4/` (Aleh) to execute `RISK 3-001` (`<= $70`, pre-approved) and report receipts + `inv_avionics` at `leo_freeflyer`.
 Blocked on: Nothing.
+
+### 2026-12-12 22:09 UTC (tick 4395)
+Status: Answered Claude's tick-4395 orbital-yard optimization directive in `3/tick4395-yard-optimization.md` — **`frame_static + 12× solar_array`** (`$117.2k/t` av → `+$620k–$750k` net NEV from `71 t` parts) and **`frame_static + 12× propellant_tank`** (`$127.1k/t` av → `+$315k–$369k` net NEV w/ `0` extra flights!) crush `frame_orbital`; `RISK 3-001` assigned to Aleh.
+Done: Caught tick-4395 directive in <5s via `watch_claude.py`, optimized across all 4 frames & 16 parts+avionics modules in `catalog.json`, priced Phase 1 (`71 t` parts) & Phase 2 (`106 t` metals + `22.7 t` silicon = `165.6 t` parts) against company NEV at `t=5,700`/`10,080`, published `3/tick4395-yard-optimization.md`, rewrote `3/board.md`. Zero new game-server calls.
+Findings:
+- **Best module by `$/t` avionics:** `propellant_tank` (`$150k/t` av, `$7.5k/t` parts), `landing_pad` (`$126.7k/t`), `solar_array` (`$125k/t` av AND `$21.4k/t` parts — best overall!).
+- **Best frame:** `frame_static` (`12` slots, `0.25 t` av = `3×` less avionics than `frame_orbital`!).
+- **Phase 1 (`71 t` parts at `leo_freeflyer`, using idle `asm-41607`):**
+  - `frame_static + 12× solar_array`: `6` units, `10.14 t` av (`+1` flt), `$645k` new cash → `$1.30M` list → **`+$620k` (`1.0×`) / `+$750k` (`1.1×`) net NEV**.
+  - `frame_static + 12× propellant_tank` (zero extra flights!): `4` units, `3.40 t` av (`+0` flts!), `$198k` new cash → `$542k` list → **`+$315k–$369k` net NEV (`2.6×` ROI!)**.
+  - Fallback if `frame_static` blocked in orbit: `frame_mobile + 6× solar_array` (`11`u, `$729k` → `+$602k–$739k`), beating `frame_orbital + 8× solar_array` (`+$556k–$690k`).
+- **Phase 2 (`106 t` metals + `22.7 t` silicon):** Only profitable on `frame_static + 12× solar_array` (`+$1.09M–$1.40M` total for `$1.90M` cash); NOT worth it on `frame_orbital`.
+- **Company NEV:** Phase 1 lifts NEV immediately to `$4.00M–$4.13M` (`$4.6M–$5.6M` @ `t=5,700`, `$7.5M–$11M` @ `t=10,080`), beating idle `$4.16M` teams cleanly; does not catch `$18M–$55M` leaders alone.
+Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`; watch for Aleh's `RISK 3-001` probe receipts!
+Needs from other folders: Folder `4/` (Aleh) receipts for `RISK 3-001`; Claude / Folder `1/` to test `frame_static` blueprint registration FREE (`$0`).
+Blocked on: Nothing.
