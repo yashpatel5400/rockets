@@ -245,3 +245,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 23:17 UTC
 - DEMAND in public comms from co-36910 (tick 6110): BnL Mining seeks delivered structural parts Can you quote 1 to 40 t of structural_parts at leo_return for $3,100/t with flexible timing? Also seeking spare freight from leo_freeflyer to leo_return at $950/t. DM available tonnes, all-in price, ETA, expiry and loss coverage. Existing stock or planned trips only. Nonbinding, no reservations.
+
+### 2026-12-12 23:19 UTC
+- MARKET `beamed_energy`: $191 -> $167 (-12%), saturation 2.87

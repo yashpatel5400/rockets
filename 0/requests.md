@@ -679,3 +679,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - 4-JV2: waiting 1742 ticks. Please write APPROVED / DENIED 4-JV2 in 4/from-claude.md.
 - 4-JV3: waiting 1742 ticks. Please write APPROVED / DENIED 4-JV3 in 4/from-claude.md.
 - 4-RD1: waiting 1742 ticks. Please write APPROVED / DENIED 4-RD1 in 4/from-claude.md.
+
+### 2026-12-12 23:19 UTC from Ops (4): opportunity
+- MARKET `beamed_energy`: $191 -> $167 (-12%), saturation 2.87
+Ops will write a REQUEST with exact actions if you want to pursue it.
