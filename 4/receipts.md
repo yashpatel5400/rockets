@@ -414,3 +414,13 @@ Every batch sent, with its approval id. Newest at the bottom.
 - reaction: POST at 22:51:14 UTC
   - tick 5492 ok=False: insufficient lox at 'leo_freeflyer' for sell order: need 6.90t, have 6.68t
 - **NOT OK: agent stops this line of action and waits for a human.**
+
+### 3-003 use 1/3 (agent, 2026-12-12 22:51 UTC, tick 5493 -> 5494)
+- why: 3-003: sell $0-booked scrap (leo_return parts held back as repair stock)
+- idempotency_key: `uzay-3-003-1-e72d1d0857bfae55`  HTTP: 200
+- actions: `[{"kind": "post_market_order", "node_id": "leo_freeflyer", "commodity": "structural_parts", "side": "sell", "quantity": 82.0, "limit_price": 2900.0, "ttl_ticks": 1000}, {"kind": "post_market_order", "node_id": "leo_freeflyer", "commodity": "metals", "side": "sell", "quantity": 124.0, "limit_price": 620.0, "ttl_ticks": 1000}, {"kind": "post_market_order", "node_id": "leo_return", "commodity": "metals", "side": "sell", "quantity": 42.0, "limit_price": 600.0, "ttl_ticks": 1000}]`
+- cash before: 998990.32  after: 998990.32
+- reaction: POST at 22:51:18 UTC
+  - tick 5494 ok=True: queued SELL batch order ord-45923 @ leo_freeflyer: 82.00t structural_parts >= $2900.00/t (clears end-of-tick)
+  - tick 5494 ok=True: queued SELL batch order ord-45924 @ leo_freeflyer: 124.00t metals >= $620.00/t (clears end-of-tick)
+  - tick 5494 ok=True: queued SELL batch order ord-45925 @ leo_return: 42.00t metals >= $600.00/t (clears end-of-tick)

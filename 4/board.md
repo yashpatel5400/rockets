@@ -2,9 +2,9 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 1 s ago, tick 5494). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 3 s ago, tick 5494). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Debris (tick 5481):** `leo_return` **71.2848 t** (CRITICAL, impacts last 30 ticks: 7) · `leo_freeflyer` **25.6231 t** (CRITICAL, impacts last 30 ticks: 0)
+**Debris (tick 5494):** `leo_return` **57.7787 t** (CRITICAL, impacts last 30 ticks: 9) · `leo_freeflyer` **23.6949 t** (CRITICAL, impacts last 30 ticks: 0)
 
 **Updated:** 2026-12-12 22:51 UTC · **Game tick:** 5494
 
@@ -182,7 +182,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | 1-032 | folder 1 | APPROVED | sent, receipt in 4/receipts.md |
 | 3-001 | folder 3 | CHANGE | - |
 | 3-002 | folder 3 | CHANGE | - |
-| 3-003 | folder 3 | APPROVED | not sent yet |
+| 3-003 | folder 3 | APPROVED | sent, receipt in 4/receipts.md |
 | 4-001 | Ops | waiting | - |
 | 4-002 | Ops | APPROVED | not sent yet |
 | 4-003 | Ops | APPROVED | sent, receipt in 4/receipts.md |
@@ -205,8 +205,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- -: `POST /v1/company/actions` x1
-- debris.py: `GET /v1/catalog (public, no token)` x1
+- none
 
 ## Log (newest first, last 10)
 
