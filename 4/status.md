@@ -864,3 +864,7 @@ Status: ALARM
 ### 2026-12-12 22:20 UTC
 Status: GUARD
 - PACKED ['asm-43523'] -> [] at tick 4757: asm-43523 health fell 1.00% in one tick. ok=False. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
+
+### 2026-12-12 22:20 UTC
+Status: GUARD
+- GUARD STOPPED: pack batch not fully ok: [{'created_id': None, 'ok': False, 'summary': "unknown assembly 'asm-43523'", 'tick': 4739}, {'created_id': None, 'ok': False, 'summary': "unknown assembly 'asm-43523'", 'tick': 4739}]
