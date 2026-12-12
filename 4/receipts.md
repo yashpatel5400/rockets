@@ -547,3 +547,20 @@ Every batch sent, with its approval id. Newest at the bottom.
   - tick 5587 ok=True: deployed kit kit-46246 as 'uzay_geo_pod_1' (asm-46257) at leo_freeflyer
   - tick 5587 ok=True: bound Edge Site Autonomy 'uzay_immortal_v3' (edge-46042) to asm-46257 (0-lag local control active)
   - tick 5587 ok=True: updated policy on asm-46257
+
+### 4-003 use 14/1000 (agent, 2026-12-12 22:55 UTC, tick 5592 -> 5593)
+- why: asm-46220 health 0.760 <= 0.88; asm-46221 health 0.760 <= 0.88; asm-46233 health 0.780 <= 0.88; asm-46256 health 0.880 <= 0.88; asm-46257 health 0.880 <= 0.88; new impact imp-05583-2625 at leo_freeflyer
+- idempotency_key: `uzay-4-003-14-c1b9ecdba6488db4`  HTTP: 200
+- actions: `[{"kind": "set_policy", "assembly_id": "asm-46220", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-46220"}, {"kind": "set_policy", "assembly_id": "asm-46221", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-46221"}, {"kind": "set_policy", "assembly_id": "asm-46233", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-46233"}, {"kind": "set_policy", "assembly_id": "asm-46256", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-46256"}, {"kind": "set_policy", "assembly_id": "asm-46257", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly"`
+- cash before: 1026527.23  after: 1026522.23
+- reaction: POST at 22:55:26 UTC
+  - tick 5593 ok=True: updated policy on asm-46220
+  - tick 5593 ok=True: repacked 'uzay_pod_3' (asm-46220) into kit kit-46287 (12.9t) at leo_freeflyer
+  - tick 5593 ok=True: updated policy on asm-46221
+  - tick 5593 ok=True: repacked 'uzay_pod_4' (asm-46221) into kit kit-46288 (12.9t) at leo_freeflyer
+  - tick 5593 ok=True: updated policy on asm-46233
+  - tick 5593 ok=True: repacked 'uzay_pod_5' (asm-46233) into kit kit-46289 (12.9t) at leo_freeflyer
+  - tick 5593 ok=True: updated policy on asm-46256
+  - tick 5593 ok=True: repacked 'uzay_pod_6' (asm-46256) into kit kit-46290 (12.9t) at leo_freeflyer
+  - tick 5593 ok=True: updated policy on asm-46257
+  - tick 5593 ok=True: repacked 'uzay_geo_pod_1' (asm-46257) into kit kit-46291 (12.9t) at leo_freeflyer
