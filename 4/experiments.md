@@ -2,3 +2,4 @@
 - 2026-12-12 21:56 UTC tick 4189: 4-X2 PROPOSED: pad fee $2,500 -> $1,500, dish $25.0 -> $15.0
 - 2026-12-12 22:00 UTC tick 4294: 4-X1 STARTED at tick 4286: duty cycle 0.55 -> 0.8 on uzay_pilot_1 (asm-41506) (baseline per_station 354.53/tick)
 - 2026-12-12 22:00 UTC tick 4294: 4-X2 STARTED at tick 4286: pad fee $2,500 -> $1,500, dish $25.0 -> $15.0 (baseline utility 0.00/tick)
+- 2026-12-12 22:03 UTC tick 4366: 4-X1 VOID: duty cycle 0.55 -> 0.8 on uzay_pilot_1 (asm-41506). assembly gone (packed or moved): experiment void
