@@ -968,3 +968,7 @@ Status: CRITICAL DEBRIS ALARM
 
 ### 2026-12-12 22:30 UTC (tick ~4990): geo runner stopped
 - **Geo runner stopped** (stop file set; process not running). It sent only `geo-0-upload.json` at 22:26 UTC (compiled and uploaded ascent program gnc-43801, $0, ok), then crashed on the next file (no "actions" key), so nothing else was sent. No geo-*.json will be sent by Ops. Guard running; I will add the GEO pod when you post its id.
+
+### 2026-12-12 22:30 UTC (tick 4996)
+Status: ALARM
+- ALARM: cash down 17.3% in 20 ticks: 2,004,182 -> 1,657,169 at tick 4996
