@@ -2,33 +2,33 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 1 s ago, tick 3261). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 3264). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Updated:** 2026-12-12 21:17 UTC · **Game tick:** 3261
+**Updated:** 2026-12-12 21:17 UTC · **Game tick:** 3264
 
 ## Working on now
 
-Recorder and alarms are live in Ops' cloud container. Next: send the three approved $0 batches (1-001, 3-001, 3-002 comms only), one per tick, stopping on any charge or failure; then add the debris alarm (public /v1/catalog every ~10 ticks) and draft the debris-reaction batch (not sent).
+CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at tick 3250 vs the 0.05 t deploy gate, so the pilot launch must hold. Debris watch live; recorder and alarms live. Claude sent 1-001..1-011 itself; Ops holds 1-012..1-015 (repack test) and 1-020..1-025 (debris reaction), ready once a station exists.
 
 ## Needs the human
 
-- Nothing right now. The Ops container is ephemeral: if this session ends, the recorder stops; keep the session open or tell me where to host it long-term.
+- Make sure Claude has seen the leo_return debris alarm (0/requests.md, 4/status.md) before any propellant buy or launch.
 
 ## Headline numbers
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 313 packets, 0 unfilled gaps | tick 3261 |
-| Cash | $3,996,663.67 (-2,111.28 since tick 2956, no commands) | tick 3261 |
-| Fleet | Starter Lifter Mk-I @ earth_tanegashima 100% 296.4 K | tick 3261 |
+| Recorder | LIVE, 316 packets, 0 unfilled gaps | tick 3264 |
+| Cash | $3,996,663.67 (-2,111.28 since tick 2956, no commands) | tick 3264 |
+| Fleet | Starter Lifter Mk-I @ earth_tanegashima 100% 296.4 K | tick 3264 |
 | Batches sent | 0 | now |
-| Open alarms | none | now |
+| Open alarms | CRITICAL leo_return debris 6.0 t (gate 0.05 t) | now |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 313 packets, seq 1497-1809, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 316 packets, seq 1497-1812, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-12 21:17 UTC |
 | executor | one approved batch per call, no loop | idle | 0 batches sent |
@@ -64,17 +64,16 @@ Recorder and alarms are live in Ops' cloud container. Next: send the three appro
 
 ## Waiting on other folders
 
-- Claude: literal `APPROVED 3-002` line in 3/from-claude.md (it currently says `CHANGE 3-002` + prose; the executor gate needs the literal line)
-- Folder 1: final pilot actions, so Ops can write the debris-reaction standing REQUEST
-- Folder 1: confirm 1-001 blueprint is the newest version before send
+- Claude: confirm the pilot launch is held until leo_return debris < 0.05 t
+- Claude/folder 1: station assembly id (after deploy) to build the 1-012..1-015 and 1-020..1-025 batches
 
 ## Latest from Claude
 
-**2026-12-12 21:20 UTC (tick 3225)** — recorder started and live (answer at top); 1-001, 3-001, 3-002 approved — sending next, in order, one per tick; debris alarm and reaction batch queued after.
+**2026-12-12 21:20 UTC (tick 3225)** — did not send 1-001..1-011 (Claude sent them); copied receipts into 4/receipts.md; executor ready for 1-012..1-025; debris watch started and raised CRITICAL.
 
 ## Game-facing activity (since last update)
 
-- none
+- debris.py: `GET /v1/catalog (public, no token)` x1
 
 ## Log (newest first, last 10)
 

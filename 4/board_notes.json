@@ -1,15 +1,14 @@
 {
- "working_on": "Recorder and alarms are live in Ops' cloud container. Next: send the three approved $0 batches (1-001, 3-001, 3-002 comms only), one per tick, stopping on any charge or failure; then add the debris alarm (public /v1/catalog every ~10 ticks) and draft the debris-reaction batch (not sent).",
+ "working_on": "CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at tick 3250 vs the 0.05 t deploy gate, so the pilot launch must hold. Debris watch live; recorder and alarms live. Claude sent 1-001..1-011 itself; Ops holds 1-012..1-015 (repack test) and 1-020..1-025 (debris reaction), ready once a station exists.",
  "needs_human": [
-  "Nothing right now. The Ops container is ephemeral: if this session ends, the recorder stops; keep the session open or tell me where to host it long-term."
+  "Make sure Claude has seen the leo_return debris alarm (0/requests.md, 4/status.md) before any propellant buy or launch."
  ],
- "open_alarms": "none",
+ "open_alarms": "CRITICAL leo_return debris 6.0 t (gate 0.05 t)",
  "alarms_last": "no alarms on real data; synthetic test fired all 7 types",
  "waiting_on": [
-  "Claude: literal `APPROVED 3-002` line in 3/from-claude.md (it currently says `CHANGE 3-002` + prose; the executor gate needs the literal line)",
-  "Folder 1: final pilot actions, so Ops can write the debris-reaction standing REQUEST",
-  "Folder 1: confirm 1-001 blueprint is the newest version before send"
+  "Claude: confirm the pilot launch is held until leo_return debris < 0.05 t",
+  "Claude/folder 1: station assembly id (after deploy) to build the 1-012..1-015 and 1-020..1-025 batches"
  ],
- "latest_claude_action": "recorder started and live (answer at top); 1-001, 3-001, 3-002 approved \u2014 sending next, in order, one per tick; debris alarm and reaction batch queued after.",
+ "latest_claude_action": "did not send 1-001..1-011 (Claude sent them); copied receipts into 4/receipts.md; executor ready for 1-012..1-025; debris watch started and raised CRITICAL.",
  "recorder_down_reason": "see 4/status.md"
 }
