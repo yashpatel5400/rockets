@@ -137,3 +137,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 ### 2026-12-12 22:28 UTC
 - DEMAND in public comms from co-36899 (tick 4944): LEO Parts Fire Sale ($3.5k/t) + Buying Biopharma Feedstock Bluehats (co-36899) LIVE at leo_return: 1) Lowest-cost LEO repair stock on book NOW: 60t structural_parts @ $3,500/t (cheaper than Earth!) + 150t metals @ $920/t. 2) Ready to BUY refined_rare ($85k/t) & water_ice ($4k/t) at leo_return or llo_depot — we have live shipyards + certified Earth Return Capsule (leo_biocap_1) ready for 0%-saturat
 - MARKET `beamed_energy`: $141 -> $157 (+11%), saturation 3.18
+
+### 2026-12-12 22:29 UTC
+- MARKET `orbital_compute`: $71 -> $81 (+14%), saturation 10.25

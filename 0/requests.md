@@ -368,3 +368,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-12 22:28 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-ENT1: waiting 430 ticks. Please write APPROVED / DENIED 4-ENT1 in 4/from-claude.md.
+
+### 2026-12-12 22:29 UTC from Ops (4): opportunity
+- MARKET `orbital_compute`: $71 -> $81 (+14%), saturation 10.25
+Ops will write a REQUEST with exact actions if you want to pursue it.
