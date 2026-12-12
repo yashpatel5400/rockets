@@ -103,6 +103,24 @@ def status_log():
     return [f"{h}: {s or ''}" for h, s in ents][-10:][::-1]
 
 
+def earnings():
+    import sqlite3
+    try:
+        con = sqlite3.connect(f"file:{DB_PATH}?mode=ro", uri=True, timeout=10)
+        t, raw = con.execute("SELECT tick, raw FROM snapshots ORDER BY tick DESC LIMIT 1").fetchone()
+        sc = json.loads(raw)["score"]
+    except Exception:
+        return "- no snapshot yet"
+    lic = sum(float(m) for m in re.findall(r"license income: \$([0-9.]+)", (FOLDER / "receipts.md").read_text()))
+    return (f"| Line | USD | Who |\n|---|---|---|\n"
+            f"| Pad and dish fees (tariff 3-001) | ${sc.get('utility_revenue', 0):,.0f} | Ops area |\n"
+            f"| Software licenses (4-001/4-002) | ${lic:,.0f} | Ops |\n"
+            f"| Beamed power revenue | ${sc.get('beamed_power_revenue_usd', 0):,.0f} | pilot (Claude / folder 1) |\n"
+            f"| Orbital compute revenue | ${sc.get('orbital_compute_revenue_usd', 0):,.0f} | pilot (Claude / folder 1) |\n"
+            f"| Ground-station downlink cost | -${sc.get('dsn_downlink_cost', 0):,.0f} | company |\n"
+            f"| **NEV** | **${sc.get('net_economic_value', 0):,.0f}** | tick {t} (start $4,000,000) |")
+
+
 def render():
     notes = json.loads(NOTES.read_text()) if NOTES.exists() else {}
     last = json.loads(LAST.read_text())["t"] if LAST.exists() else 0
@@ -122,6 +140,9 @@ def render():
         f"| recorder | WS stream -> SQLite, HTTP backfill | {'running' if alive('recorder') else 'stopped'} | {s.get('n', 0)} packets, seq {s.get('lo')}-{s.get('hi')}, gaps {s.get('gaps', 0)} ({s.get('unfilled', 0)} unfilled) |",
         f"| alarms | scan stream every 10 s -> 4/status.md | {'running' if alive('alarms') else 'stopped'} | {notes.get('alarms_last', 'no alarms')} |",
         f"| board | rewrite this page every 5 min | {'running' if alive('board') else 'stopped'} | {utc()} |",
+        f"| debris | leo_return debris + impacts from public catalog, every ~25 s | {'running' if alive('debris') else 'stopped'} | {json.loads((RUN / 'debris_now.json').read_text()) if (RUN / 'debris_now.json').exists() else '-'} |",
+        f"| snapshot | 1 full snapshot per 8 ticks, inside the free quota | {'running' if alive('snapshot') else 'stopped'} | newest in 4/run/snapshot_full.json |",
+        f"| opportunities | RFPs, proposals to us, DMs, buy posts, price moves; every 30 s | {'running' if alive('opps') else 'stopped'} | see 4/opportunities.md |",
         f"| executor | one approved batch per call, no loop | {'SENDING' if alive('executor') else 'idle'} | {s.get('sends', 0)} batches sent |",
     ]
     asm = s.get("asm") or []
@@ -151,6 +172,10 @@ def render():
 | Fleet | {fleet} | tick {s.get('cash_t')} |
 | Batches sent | {s.get('sends', 0)} | now |
 | Open alarms | {notes.get('open_alarms', 'none')} | now |
+
+## Earnings (from the newest free-quota snapshot)
+
+{earnings()}
 
 ## Swarms
 

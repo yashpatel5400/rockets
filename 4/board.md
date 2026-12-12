@@ -2,9 +2,9 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 0 s ago, tick 3526). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 1 s ago, tick 3527). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Updated:** 2026-12-12 21:28 UTC · **Game tick:** 3526
+**Updated:** 2026-12-12 21:28 UTC · **Game tick:** 3527
 
 ## Working on now
 
@@ -18,9 +18,9 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 600 packets, 0 unfilled gaps | tick 3526 |
-| Cash | $3,709,889.60 (-288,885.35 since tick 2956, no commands) | tick 3526 |
-| Fleet | none | tick 3526 |
+| Recorder | LIVE, 601 packets, 0 unfilled gaps | tick 3527 |
+| Cash | $3,709,889.60 (-288,885.35 since tick 2956, no commands) | tick 3527 |
+| Fleet | none | tick 3527 |
 | Batches sent | 0 | now |
 | Open alarms | leo_return repeat impacts (3441, 3488); pilot packed | now |
 
@@ -39,7 +39,7 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 600 packets, seq 1497-2096, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 601 packets, seq 1497-2097, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-12 21:28 UTC |
 | debris | leo_return debris + impacts from public catalog, every ~25 s | running | {'tick': 3519, 'debris_t': 10.706098475677845, 'level': 'CRITICAL', 'impacts_last_30_ticks': 0, 'deploy_gate_ok': False, 'at': '2026-12-12 21:28 UTC'} |
@@ -90,7 +90,7 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 
 ## Game-facing activity (since last update)
 
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
+- none
 
 ## Log (newest first, last 10)
 

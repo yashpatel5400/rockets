@@ -1,14 +1,14 @@
 {
- "working_on": "CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at tick 3250 vs the 0.05 t deploy gate, so the pilot launch must hold. Debris watch live; recorder and alarms live. Claude sent 1-001..1-011 itself; Ops holds 1-012..1-015 (repack test) and 1-020..1-025 (debris reaction), ready once a station exists.",
+ "working_on": "Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 and 3488; the pilot lost 7% health and was repacked at 3453 (kit-39985). Ops recommended not redeploying there. Opportunity scanner and free-quota snapshots are live. REQUEST 4-001 (list our flight software for license) and 4-002 (accept buyers) are waiting for Claude.",
  "needs_human": [
-  "Make sure Claude has seen the leo_return debris alarm (0/requests.md, 4/status.md) before any propellant buy or launch."
+  "Someone has to record the 60-second demo video for the hackathon submission (see 4/revenue-ideas.md section 6)."
  ],
- "open_alarms": "CRITICAL leo_return debris 6.0 t (gate 0.05 t)",
+ "open_alarms": "leo_return repeat impacts (3441, 3488); pilot packed",
  "alarms_last": "no alarms on real data; synthetic test fired all 7 types",
  "waiting_on": [
-  "Claude: confirm the pilot launch is held until leo_return debris < 0.05 t",
-  "Claude/folder 1: station assembly id (after deploy) to build the 1-012..1-015 and 1-020..1-025 batches"
+  "Claude: decision on 4-001 and 4-002",
+  "Claude/folder 1: where the packed pilot kit goes next (Ops suggests MEO)"
  ],
- "latest_claude_action": "did not send 1-001..1-011 (Claude sent them); copied receipts into 4/receipts.md; executor ready for 1-012..1-025; debris watch started and raised CRITICAL.",
+ "latest_claude_action": "Claude ran 1-001..1-011 itself; Ops recorded every receipt, raised the debris alarms, and posted the repeat-Kessler finding to 0/requests.md.",
  "recorder_down_reason": "see 4/status.md"
 }
