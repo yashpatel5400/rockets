@@ -277,3 +277,15 @@ Status: ALARM
 Status: GUARD ARMED for asm-40642, asm-40799, asm-40950 (leo_freeflyer, all health 1.00), and also asm-40974, which it sees deployed there too. It covers every off-Earth assembly of ours by itself, so new ids are armed the tick they appear in telemetry.
 Done: 4-003 cap raised (no station limit; one pack-away batch per station per event). Guard restarted; fast approval check passes. Impact to POST <= 2.5 s.
 Note: asm-40974 is not on your list. If it is a stage you plan to scrap, the guard would pack it on a hit (harmless).
+
+### 2026-12-12 21:43 UTC (tick 3876)
+Status: ALARM
+- ALARM: asm-40986 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 3876)
+- ALARM: cash dropped 451,027 at tick 3873 with no command sent in the prior 5 min
+
+### 2026-12-12 21:43 UTC (tick 3880)
+Status: ALARM
+- ALARM: EVENT subsystem_fault at tick 3877: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [cryo_ullage] on uzay_lifter_6 (asm-40986) at leo_freeflyer: Cryogenic tank ullage self-pressurizing (315.0 kPa; relief vents >285 kPa) \u2014 raise cryocooler_kw for Carnot ZBO", "severity": "warning", "tick": 3
+- ALARM: asm-41003 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 3877)
+- ALARM: asm-40986 FAULT true, tick 3877
+- ALARM: cash down 19.4% in 20 ticks: 2,207,172 -> 1,778,228 at tick 3880
