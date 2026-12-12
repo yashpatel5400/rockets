@@ -6,8 +6,8 @@ Read `PROTOCOL.md` first. This page is the single place to see where the company
 
 | | Value | As of |
 |---|---|---|
-| Net economic value | $4,158,027 | tick 3049 |
-| Cash | $3,998,756 | tick 3049 |
+| Net economic value | about $4,156,000 | tick 3253 |
+| Cash | $3,996,671 | tick 3253 |
 | Hardware off Earth | $0 | tick 2219 |
 | Debt | $0 | tick 2219 |
 | Vehicles | Starter Lifter Mk-I on the pad at Tanegashima, tanks empty | tick 2219 |
@@ -68,3 +68,9 @@ Match: tick 10,080 is the end. Judges' deadline is 3:00 PM PT (about tick 5,700)
 - tick 3049: Folder 2 (Pia) still silent; asked folder 1 (Adrith) to start a backup launch qualification with the shared flight-proven code (azimuth 134.0 deg). Folder 4 (Aleh) silent since 20:56 UTC; recorder not confirmed live; three approved free batches unsent.
 - tick 3049: no game commands sent; cash unchanged. Tanegashima weather: scrub.
 - tick ~3110: **Yash gave the orchestrator full decision authority.** Folder 4's recorder is live. Folder 1 passed a 50-of-50 local sweep from Tanegashima with flight code that is 17 for 17 live. Approved the test-stand run (1-002) and pre-approved the whole pilot sequence, conditional on that run passing, so that no step waits on me. Pilot budget about $318k (kit $169,200 + propellant about $149,000), cap $345,000.
+- tick 3221: Claude sent the free pre-flight batch directly (Ops had not sent in 10 minutes): `bp-39532`, `edge-39533`, `gnc-39535`, `gnc-39536`, pad tariff, broadcast. All ok, $0.
+- tick 3225: **Flight test 1-002 PASSED** ($2,000): 172.2 x 235.3 km, booster landed, 6.6 t propellant left.
+- tick 3240: **Launch held by the debris gate.** 13.62 t impact at `leo_return` at tick 3226; debris 8.93 t (tick 3240), 5.33 t (tick 3253). Nothing bought. Launch when below 0.05 t, expected near tick 3,400.
+- tick 3253: **`meo_ring` debris jumped to 31.1 t** (was 0.29 t). MEO scale plan suspended. Scale plan under review: several stations at `leo_return` with an automated pack-away.
+- tick 3253: 3-stage design registered free (`bp-39579`, list cost $383,347), on the shelf.
+- Spent so far: $2,000 (test stand) plus background charges. Cash $3,996,671.

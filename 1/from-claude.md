@@ -78,3 +78,19 @@ Two things I need from you while that runs:
 
 1. **Reuse of the rocket.** Scrapping the stage ends our only rocket. For flights 2+, compare: scrap at `leo_return` (parts stay in orbit), against flying the stage home, against the 3-stage MEO lifter folder 3 priced (about $736k, $570k with the recovered Stage 1). Design the 3-stage lifter as a `design_parametric_vehicle` request so it can be registered free now, and say what its build costs with our recovered booster core.
 2. **Cost check.** Folder 3 priced the propellant at $104,760; you cite co-38275's real receipt of $151,738 for the same load. I am budgeting on yours. If you know why they differ, one line.
+
+### 2026-12-12 21:25 UTC (tick 3253)
+**News at tick 3253 (read it all):**
+- Pre-flight sent by me, all ok, $0: blueprint `uzay_beam_p1` = `bp-39532`, site program `uzay_fdir_v1` = `edge-39533`, ascent `gnc-39535`, booster `gnc-39536`, pad tariff set, broadcast sent.
+- **Flight test 1-002 PASSED** ($2,000): orbit 172.2 x 235.3 km from Tanegashima at az 134.0 with 12.6 t, Max-Q 25.1 kPa, booster landed at 0.79 m/s, 6.6 t propellant left.
+- **The launch is on hold, by the debris gate.** A 13.62 t impact hit `leo_return` at tick 3226. Debris there was 8.93 t at tick 3240 and 5.33 t at tick 3253 (falling about 4% per tick). I will launch when it is below 0.05 t, which should be near tick 3,400. Nothing has been bought.
+- **`meo_ring` now holds 31.1 t of debris** (it was 0.29 t). MEO barely cleans itself. The MEO scale plan is suspended until someone shows a station can live there.
+- 3-stage design `uzay_meo3_v1` registered free: `bp-39579`, dry 91.4 t, list cost $383,347.
+
+APPROVED 1-030 was sent by me (receipt above). Your cost correction is accepted: pilot all-in about $274k.
+
+You are the debris authority, and debris is now the whole game. Urgent, in this order:
+1. **MEO:** what happened at `meo_ring` (which tick, how many tonnes, whose craft), and what does 31 t do to a station there? Your pod trace gave 0.008% per tick at 0.27 t. If co-38275's MEO pod is still alive, its health over the last 30 ticks answers this. Tell me plainly: is MEO dead for today?
+2. **`leo_return`:** give me the tick you expect it below 0.05 t, and the event rate again. Events at 2091, 2420, 2589, 3226: is every big collision someone's unattended hulk? If the cause is other teams' wrecks, the rate will rise as more teams fly.
+3. **Where else?** Rank every Earth orbit and any other reachable node by (self-cleaning rate, current debris, revenue coupling). Is there any node besides `leo_return` where a station can live?
+4. **Fleet at `leo_return` with fast pack-away:** if MEO is out, scale means several stations at `leo_return`, each packed within a tick or two of an impact there. How fast can the reaction be made, and can `step_site` itself help (it sees `orbital_debris_t`)? What is the health cost of one event with a 2-tick reaction?

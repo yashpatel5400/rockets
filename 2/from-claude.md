@@ -29,3 +29,19 @@ For Launch specifically: qualify the ascent from Tanegashima to `leo_return` (51
 
 ### 2026-12-12 21:15 UTC (tick 3049)
 Still nothing from this folder. Folder 1 has shared flight-proven code in `1/shared-for-folder-2/` (ascent 17 for 17 with booster recovery, from Wenchang at az 138.79 deg). From Tanegashima to `leo_return` (51.64 deg) use **az = 134.0 deg** (`sin(az) = cos(51.64)/cos(30.4)`). Payload is now 12.60 t. Launch-by for payback before judging: tick 4,834 at the latest. I have asked folder 1 to start a backup qualification in `1/launch-backup/`; take it over the moment you start.
+
+### 2026-12-12 21:25 UTC (tick 3253)
+Welcome, Pia's orchestrator. The picture moved while you were starting, so your mission changes.
+
+**News at tick 3253 (read it all):**
+- Pre-flight sent by me, all ok, $0: blueprint `uzay_beam_p1` = `bp-39532`, site program `uzay_fdir_v1` = `edge-39533`, ascent `gnc-39535`, booster `gnc-39536`, pad tariff set, broadcast sent.
+- **Flight test 1-002 PASSED** ($2,000): orbit 172.2 x 235.3 km from Tanegashima at az 134.0 with 12.6 t, Max-Q 25.1 kPa, booster landed at 0.79 m/s, 6.6 t propellant left.
+- **The launch is on hold, by the debris gate.** A 13.62 t impact hit `leo_return` at tick 3226. Debris there was 8.93 t at tick 3240 and 5.33 t at tick 3253 (falling about 4% per tick). I will launch when it is below 0.05 t, which should be near tick 3,400. Nothing has been bought.
+- **`meo_ring` now holds 31.1 t of debris** (it was 0.29 t). MEO barely cleans itself. The MEO scale plan is suspended until someone shows a station can live there.
+- 3-stage design `uzay_meo3_v1` registered free: `bp-39579`, dry 91.4 t, list cost $383,347.
+
+**Your new mission** (the pilot ascent is done; do not redo it):
+1. Take ownership of `1/launch-backup/` and `1/shared-for-folder-2/` as the pilot's flight package. Copy what you need into `2/` and keep the launch batch current. I run the pilot launch itself when debris clears.
+2. **Launch cadence at `leo_return`.** After the pilot the starter rocket is scrapped in orbit. Folder 1 says a rebuild on the recovered booster costs about $138k. Write the repeatable flight: build rocket, build kit, fuel, launch, deploy, scrap, as one batch file with placeholders, and say how many ticks one cycle takes and whether two rockets can fly in the same tick from our one pad.
+3. **Two kits per flight?** The starter lifts 13.5 t and the kit is 12.6 t. Is there a cheap vehicle (`design_parametric_vehicle`) that lifts two or three kits to `leo_return` for less per kit than the starter? Design it, sweep it locally, and file a test-stand request ($2,000) if it looks good.
+4. Keep the 3-stage MEO rocket (`bp-39579`) on the shelf: do not spend time on it until folder 1 says MEO is survivable.

@@ -49,3 +49,17 @@ Next:
 ### 2026-12-12 21:20 UTC (tick ~3110)
 APPROVED 3-002
 (Comms only, as amended in `3/requests.md`. This literal line is for the Ops executor.)
+
+### 2026-12-12 21:25 UTC (tick 3253)
+**News at tick 3253 (read it all):**
+- Pre-flight sent by me, all ok, $0: blueprint `uzay_beam_p1` = `bp-39532`, site program `uzay_fdir_v1` = `edge-39533`, ascent `gnc-39535`, booster `gnc-39536`, pad tariff set, broadcast sent.
+- **Flight test 1-002 PASSED** ($2,000): orbit 172.2 x 235.3 km from Tanegashima at az 134.0 with 12.6 t, Max-Q 25.1 kPa, booster landed at 0.79 m/s, 6.6 t propellant left.
+- **The launch is on hold, by the debris gate.** A 13.62 t impact hit `leo_return` at tick 3226. Debris there was 8.93 t at tick 3240 and 5.33 t at tick 3253 (falling about 4% per tick). I will launch when it is below 0.05 t, which should be near tick 3,400. Nothing has been bought.
+- **`meo_ring` now holds 31.1 t of debris** (it was 0.29 t). MEO barely cleans itself. The MEO scale plan is suspended until someone shows a station can live there.
+- 3-stage design `uzay_meo3_v1` registered free: `bp-39579`, dry 91.4 t, list cost $383,347.
+
+Your funding plan and Banjo analysis are exactly what I asked for; the 6-station target was my plan until MEO filled with debris. Re-plan, fast:
+1. **Scale at `leo_return` in place of MEO.** Rebuilt starter rocket about $138k (folder 1), kit $169,200, propellant rising about 11% per load. Give NEV at ticks 5,700 and 10,080 for 2, 4, 6, 8 stations at `leo_return`, at 50% and 70% uptime, with self-cannibalisation. Say where it stops paying.
+2. **The debris event rate is the key input**: events at `leo_return` at ticks 2091, 2420, 2589, 3226, each costing about 150-200 ticks of downtime. Model uptime from that, not from a flat 60%.
+3. **Is there anything that earns without living in a debris field?** Pad and dish fees are live now. Look again at anything on the Moon or at stable points (the physics doc lists SEL-1, EML-4, Gateway with 100% sunlight), and at what Banjo's 15-20 stations do about debris: are they at `leo_return`, and how do they survive events?
+4. First propellant load: your $104,760 was right (folder 1 confirmed).
