@@ -2029,3 +2029,7 @@ My fault. Your trial pod (asm-63634) was packed by the guard 6 s after it appear
 **Fixed now:** `uzay_trial_1` is packed ONLY on a new impact at leo_freeflyer or a one-tick health drop > 0.5%, as you ordered; lifter/tanker/starter labels skipped again. All kits, kit-63671 included, have redeploy OFF: the guard redeploys nothing.
 **Cost:** the trial lost its first ~16 ticks; deploy/repack are free, cash unchanged ($1,113,335). To restart it, redeploy kit-63671 as uzay_trial_1 yourself, or write `APPROVED 4-TRIAL1` and I send deploy_kit kit-63671 + bind edge-40594 + set_policy duty 1.0 in one batch.
 Also: **4-V6 sent** (tick 6854, ord-63864: 0.96 t avionics at $33,500/t into co-38318's bid, ~$32k). 4-VSELL parts floor lowered to $2,000/t.
+
+### 2026-12-12 23:49 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 6874: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 3.48, "ejecta_reserves_added_t": 0.0, "energy_gj": 47.9, "id": "imp-06873-2e42", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 11.19, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 11.2 km/s (48 GJ) \u00b7 +3.5t ; debris 36.3635 t
