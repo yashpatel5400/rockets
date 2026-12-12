@@ -808,3 +808,7 @@ Status: LICENSE DESK
 ### 2026-12-12 22:15 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_return, tick 4643: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.76, "ejecta_reserves_added_t": 0.0, "energy_gj": 49.5, "id": "imp-04634-a3bf", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 12.77, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 12.8 km/s (50 GJ) \u00b7 +2.8t ; debris 1.5705 t
+
+### 2026-12-12 22:15 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 4654: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.82, "ejecta_reserves_added_t": 0.0, "energy_gj": 49.2, "id": "imp-04654-5ac3", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 12.6, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 12.6 km/s (49 GJ) \u00b7 +2.8t s; debris 3.2503 t
