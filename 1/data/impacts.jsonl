@@ -12,3 +12,12 @@
 {"id": "imp-03039-30f5", "tick": 3039, "node_id": "leo_return", "kind": "debris_strike", "debris_added_t": 1.92, "energy_gj": 20.7, "rel_vel_kms": 9.89}
 {"id": "imp-03087-470f", "tick": 3087, "node_id": "meo_ring", "kind": "orbital_collision", "debris_added_t": 9.16, "energy_gj": 502.1, "rel_vel_kms": 10.47}
 {"id": "imp-03109-22da", "tick": 3109, "node_id": "belt_ceres", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 2363.9, "rel_vel_kms": 16.84}
+{"id": "imp-03166-9b3b", "tick": 3166, "node_id": "trojan_patroclus", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 3681.9, "rel_vel_kms": 19.4}
+{"id": "imp-03177-fe4d", "tick": 3177, "node_id": "sso_polar", "kind": "orbital_collision", "debris_added_t": 7.02, "energy_gj": 418.6, "rel_vel_kms": 10.92}
+{"id": "imp-03184-f39c", "tick": 3184, "node_id": "sso_polar", "kind": "orbital_collision", "debris_added_t": 13.89, "energy_gj": 967.0, "rel_vel_kms": 11.8}
+{"id": "imp-03191-ddef", "tick": 3191, "node_id": "sso_polar", "kind": "orbital_collision", "debris_added_t": 8.76, "energy_gj": 566.2, "rel_vel_kms": 11.37}
+{"id": "imp-03208-8634", "tick": 3208, "node_id": "sso_polar", "kind": "orbital_collision", "debris_added_t": 8.52, "energy_gj": 539.2, "rel_vel_kms": 11.25}
+{"id": "imp-03218-0932", "tick": 3218, "node_id": "sso_polar", "kind": "orbital_collision", "debris_added_t": 8.92, "energy_gj": 609.5, "rel_vel_kms": 11.69}
+{"id": "imp-03210-8e2a", "tick": 3210, "node_id": "sso_polar", "kind": "orbital_collision", "debris_added_t": 7.14, "energy_gj": 334.5, "rel_vel_kms": 9.68}
+{"id": "imp-03227-3814", "tick": 3227, "node_id": "mare_tranquillitatis", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 377.0, "rel_vel_kms": 17.25}
+{"id": "imp-03226-0841", "tick": 3226, "node_id": "leo_return", "kind": "orbital_collision", "debris_added_t": 13.62, "energy_gj": 732.3, "rel_vel_kms": 10.37}
