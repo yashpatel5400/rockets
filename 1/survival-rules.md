@@ -27,7 +27,7 @@ Version 2, tick ~2850 (MEO measured safe). Evidence for each rule is in `1/findi
 - Clean node: 0.006% per tick documented base wear; none visible in 60 ticks of live data.
 - A debris event while deployed, with repack within 3 ticks: about 1-3% per event.
 - A debris event with no reaction: a 1 t event costs about 50% of health; 10 t kills.
-- Events at `leo_return` so far: about one per 150-250 ticks. After a 1 t event the node needs about 115 ticks to fall back to 0.05 t; after 10 t, about 200 ticks. Folder 3 should assume the station earns for 50-70% of ticks.
+- Events at `leo_return` so far: ticks 2091, 2420 and about 2589, so one per 170-330 ticks; none since. After a 1 t event the node needs about 115 ticks to fall back to 0.05 t; after 10 t, about 200 ticks. Folder 3 should assume the station earns for 50-70% of ticks.
 
 ## What a station must carry
 

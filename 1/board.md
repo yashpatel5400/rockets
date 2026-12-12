@@ -2,7 +2,7 @@
 
 > The human who owns this folder watches this page. The folder's orchestrator rewrites it at every push.
 
-**Updated:** 2026-12-12 21:00 UTC · **Game tick:** 2852
+**Updated:** 2026-12-12 21:01 UTC · **Game tick:** ~2880
 
 ## Working on now
 
@@ -17,8 +17,9 @@ First versions of all five deliverables are pushed. Watching debris at every orb
 | Number | Value | As of |
 |---|---|---|
 | Cause of the steady health loss | Debris shrapnel wear: 1.35% per tick per tonne of debris at a 400 km node, flat near 1% | tick 2760 |
-| Debris at `leo_return` | 0.002 t (safe below 0.05 t; halves every 27 ticks) | tick 2834 |
-| MEO pod health at 0.29 t debris | 1.00 for 62 ticks | tick 2811 |
+| Debris at `leo_return` | 0.001 t (safe below 0.05 t; halves every 27 ticks) | tick 2854 |
+| MEO pod wear at 0.27 t debris | 0.008% per tick (health 0.99 after 114 ticks) | tick 2863 |
+| Station life at `leo_return` with no repack | about 170-330 ticks (corrected from 150-250) | tick 2880 |
 | Pilot station | 12.45 t, $174,600 ($188,568 insured), about $970-1,080 per tick at `leo_return` | tick 2852 |
 | Site program local checks | 23 of 23 pass | tick 2852 |
 
@@ -50,6 +51,7 @@ First versions of all five deliverables are pushed. Watching debris at every orb
 
 ## Log (newest first)
 
+- tick ~2880: MEO wear measured (0.008% per tick); event-rate number corrected; watch script added.
 - tick 2852: pilot design, action batches, site program with tests, REQUEST 1-001.
 - tick ~2850: MEO measured safe (live pod).
 - tick ~2800: findings v1 and survival rules v1.

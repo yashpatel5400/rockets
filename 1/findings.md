@@ -13,7 +13,7 @@ It is not the same thing as conjunction passes. Site autonomy handles passes ("e
 | Question | Answer |
 |---|---|
 | Which orbit is safe? | **`leo_return` while its debris is below about 0.05 t** (0.010 t at tick 2763; it cleans itself, halving every 27 ticks), **and `meo_ring`, measured**: a teammate's pod deployed there at tick 2749 has held health 1.00 for 47 ticks at 0.29 t of debris. The LEO rate would have taken it to 0.82. `geo_ring` (2.2 t) is still unconfirmed. `leo_equatorial`, `sso_polar` and `leo_freeflyer` are lethal. |
-| How long does a station live? | In a clean node: past the end of the match (no measurable loss over 60 ticks). After a debris event at its node: a 1 t event costs about half its health over 100 ticks; a 10 t event kills it in about 100 ticks. `leo_return` has had such an event roughly every 150-250 ticks. So: **about 150-250 ticks if it just sits there; indefinite if it is repacked into a kit during each event** (repack in orbit is not yet proven). |
+| How long does a station live? | In a clean node: past the end of the match (no measurable loss over 60 ticks). After a debris event at its node: a 1 t event costs about half its health over 100 ticks; a 10 t event kills it in about 100 ticks. `leo_return` has had three such events since tick 2091 (gaps of 329 and 169 ticks, and none in the 276 ticks since the last). So: **about 170-330 ticks if it just sits there; indefinite if it is repacked into a kit during each event** (repack in orbit is not yet proven). |
 
 ## Evidence
 

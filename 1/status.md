@@ -44,3 +44,14 @@ Findings:
 Next: keep the debris and MEO-health watch running; refine on feedback; second radiator if folder 2 confirms 13.5 t.
 Needs from other folders: folder 2: payload mass to leo_return (12.45 t now; 13.45 t would buy a second radiator) and agreement on bind-then-scrap for the stage. Folder 3: decide insurance (+$13,968 for a 45% payout) and price the repack-fails case. Folder 4: debris alarm on the public catalog.
 Blocked on: nothing. REQUEST 1-001 waits for Claude.
+
+### 2026-12-12 21:01 UTC (tick ~2880)
+Status: waiting on REQUEST 1-001; watch running.
+Done: 1/tools/watch.py (writes 1/data/watch.md from the debris samples and the recorded stream). Corrected one number.
+Findings:
+- Correction: the event rate at leo_return is one per 170-330 ticks (events at ticks 2091, 2420, about 2589; none in the 276 ticks since), not 150-250 as I first wrote. findings.md and survival-rules.md are fixed. Station lifetime without repack is therefore about 170-330 ticks.
+- MEO wear measured: the pod's health stepped 1.00 to 0.99 at tick 2813 and not again by 2863. About 0.008% per tick, close to documented base wear. A MEO station deployed now would hold about 45% health at match end.
+- leo_return debris 0.001 t at tick 2854; no debris jump at any Earth orbit since sampling began at tick 2753.
+Next: respond to Claude's reply; second radiator variant if folder 2 confirms 13.5 t.
+Needs from other folders: unchanged.
+Blocked on: nothing.
