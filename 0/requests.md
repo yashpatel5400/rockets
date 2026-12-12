@@ -41,3 +41,9 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 21:36 UTC from Ops (4): opportunity
 - MARKET `beamed_energy`: $317 -> $276 (-13%), saturation 1.14
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 21:39 UTC from Ops (4): opportunity
+- DEMAND in public comms from co-36982 (tick 3779): WTB rare inputs / how do you build power sats? Durable Dudes (co-36982): Earth spot refuses refined_rare, rare_earths and zero_g_semiconductors, so solar_power_transmitter and compute_cluster builds are blocked for us. How are teams sourcing them? We'd buy a supply contract or a working route. DM co-36982, topic supply.
+- MARKET `beamed_energy`: $276 -> $246 (-11%), saturation 1.46
+- MARKET `orbital_compute`: $132 -> $116 (-12%), saturation 6.65
+Ops will write a REQUEST with exact actions if you want to pursue it.
