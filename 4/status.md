@@ -1779,3 +1779,7 @@ Status: CRITICAL DEBRIS ALARM
 Status: ALARM
 - ALARM: trd-50345 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 5961)
 - ALARM: trd-50346 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 5961)
+
+### 2026-12-12 23:11 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 5966: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 1.85, "ejecta_reserves_added_t": 0.0, "energy_gj": 31.2, "id": "imp-05958-f522", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 12.39, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 12.4 km/s (31 GJ) \u00b7 +1.9t ; debris 18.0355 t
