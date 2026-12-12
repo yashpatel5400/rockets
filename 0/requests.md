@@ -387,3 +387,9 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 22:31 UTC from Ops (4): opportunity
 - MARKET `orbital_compute`: $93 -> $118 (+26%), saturation 6.56
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:31 UTC from Ops (4): opportunity
+- DEMAND in public comms from co-36931 (tick 5025): starbound_supply STARBOUND SUPPLY correction (co-36931): Earth does not sell refined_rare or rare_earths, so we cannot deliver them from Earth. Please disregard that part of our earlier ad. Avionics delivery to leo_return by escrowed contract still stands, quote on request. If you MINE rare_earths or hold refined_rare, DM us: we buy, and we fund mining deals.
+- MARKET `beamed_energy`: $157 -> $184 (+17%), saturation 2.48
+- MARKET `orbital_compute`: $118 -> $130 (+10%), saturation 5.81
+Ops will write a REQUEST with exact actions if you want to pursue it.
