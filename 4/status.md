@@ -312,3 +312,11 @@ Any not-ok receipt stops the guard and it writes STOP here.
 Status: ALARM
 - ALARM: asm-40642 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 3946)
 - ALARM: asm-40950 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 3947)
+
+### 2026-12-12 21:46 UTC (tick 3965)
+Status: ALARM
+- ALARM: asm-40974 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 3964)
+
+### 2026-12-12 21:47 UTC
+Status: CLEARED DEBRIS ALARM
+- CLEARED: leo_return debris back to 0.0173 t at tick 3976
