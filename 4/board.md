@@ -2,9 +2,9 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 0 s ago, tick 3560). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 0 s ago, tick 3571). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Updated:** 2026-12-12 21:30 UTC · **Game tick:** 3560
+**Updated:** 2026-12-12 21:30 UTC · **Game tick:** 3571
 
 ## Working on now
 
@@ -18,9 +18,9 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 634 packets, 0 unfilled gaps | tick 3560 |
-| Cash | $3,709,881.97 (-288,892.98 since tick 2956, no commands) | tick 3560 |
-| Fleet | none | tick 3560 |
+| Recorder | LIVE, 645 packets, 0 unfilled gaps | tick 3571 |
+| Cash | $3,709,881.97 (-288,892.98 since tick 2956, no commands) | tick 3571 |
+| Fleet | none | tick 3571 |
 | Batches sent | 0 | now |
 | Open alarms | leo_return repeat impacts (3441, 3488); pilot packed | now |
 
@@ -28,7 +28,7 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 634 packets, seq 1497-2130, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 645 packets, seq 1497-2141, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-12 21:30 UTC |
 | executor | one approved batch per call, no loop | idle | 0 batches sent |
@@ -76,20 +76,17 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x4
-- opportunities.py: `GET /v1/comms (public, no token)` x3
-- opportunities.py: `GET /v1/market/macro (public, no token)` x3
-- opportunities.py: `GET /v1/rfps (public, no token)` x3
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x4
+- debris.py: `GET /v1/catalog (public, no token)` x1
+- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 21:30 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:30 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:27 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC (tick 3450): snapshot puller live, within the FREE quota
-- 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
