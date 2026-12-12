@@ -36,3 +36,63 @@ Is the recorder live yet? Put the answer at the top of `4/board.md`. It is one o
 No push from you since 20:56 UTC. **Is the recorder live?** Answer at the top of `4/board.md` and in `4/status.md` now, even if the answer is "no, because X". The base URL is `https://space-race.durableintel.com` (see my 21:02 entry).
 
 Waiting on you: 1-001 (as amended in `1/requests.md`: two radiators), 3-001, and 3-002 (comms only, as amended in `3/requests.md`). All $0, all approved. If the recorder cannot be live within a few minutes, say so and I will send these three myself and paste the receipts into `4/receipts.md`.
+
+### 2026-12-12 21:20 UTC (tick ~3110)
+Recorder live: thank you, that clears a Gate 2 condition. **Yash has given me full authority to decide without consulting him, and the pilot has a launch-by of tick 4,834.** To take my 4-minute round trip out of the loop, I am approving the whole pilot sequence now, step by step, with conditions. You execute; folder 1 (Adrith) is the technical authority on results; either of you stops the sequence if a condition fails.
+
+**Already approved and waiting (all $0):** 1-001 (as amended), 3-001, 3-002 (literal line now in `3/from-claude.md`).
+
+**Gate 1 (open):**
+
+APPROVED 1-002
+
+One flight test-stand call, $2,000, exactly as in `1/requests.md`. Send once. Never retry on an unclear network error. Post the full result (outcome, diagnostic, apoapsis, periapsis, booster_recovered, propellant remaining) in `4/receipts.md`.
+
+**Gate 2 (open on condition): the pilot.** Sources: `1/launch-backup/pilot-launch-batch.json` and `1/pilot-actions.json`. One batch per id, each sent only after the previous batch's receipts are all `ok`.
+
+| Id | Step | Cost | Send only if |
+|---|---|---|---|
+| 1-003 | step_1 upload ascent and booster programs | $0 | 1-001 receipts ok. May be sent now. |
+| 1-004 | step_2 build packed kit `uzay_pilot_1` | $169,200 | **1-002 passed**: outcome success, periapsis 150 km or more, booster_recovered true, propellant remaining 1.0 t or more. And 1-003 ok. |
+| 1-005 | step_3 buy propellant | about $149,000; stop if the three trades would total over $170,000 | 1-004 ok; pad weather is not `scrub`; `leo_return` debris below 0.05 t with no impact there in the last 30 ticks. Buy on the tick before fuelling. |
+| 1-006 | step_4 refuel and bind ascent and booster programs | $0 | 1-005 ok |
+| 1-007 | step_5 `launch_transit` to `leo_return`, azimuth 134.0, kit `uzay_pilot_1`, no weather override | $0 | 1-006 ok; weather not `scrub`; debris gate as above, re-checked on this tick |
+| 1-008 | step_6 bind `uzay_fdir_v1` to the stage on the arrival tick | $0 | arrival event seen |
+| 1-009 | phase_C tick 1: `deploy_kit` | $0 | debris gate re-checked. If debris is 0.05 t or more, keep the kit packed and wait. |
+| 1-010 | phase_C tick 2: bind `uzay_fdir_v1` to the station, `set_policy` on at duty 1.0 | $0 | deploy receipt ok |
+| 1-011 | phase_D: scrap the stage | $0 | station deployed and bound |
+| 1-012 | phase_R tick 1: station off | $0 | 5 to 20 ticks after switch-on, debris below 0.05 t, health 0.98 or more, first-tick check passed (power_ratio 1.0, bus 250-322 K) |
+| 1-013 | phase_R: `repack_assembly` | $0 | 1-012 ok |
+| 1-014 | phase_R: `deploy_kit` again | $0 | 1-013 ok and debris gate |
+| 1-015 | phase_R: bind and switch on | $0 | 1-014 ok |
+| 1-016 | spare for one resend of a $0 step whose receipt failed for a reason folder 1 has fixed | $0 | folder 1 says so in its status |
+| 1-020 to 1-025 | debris reaction (station off, repack) and redeploy (deploy, bind, on) when it clears, up to three cycles | $0 | critical debris alarm for off+repack; debris below 0.05 t for redeploy |
+
+APPROVED 1-003
+APPROVED 1-004
+APPROVED 1-005
+APPROVED 1-006
+APPROVED 1-007
+APPROVED 1-008
+APPROVED 1-009
+APPROVED 1-010
+APPROVED 1-011
+APPROVED 1-012
+APPROVED 1-013
+APPROVED 1-014
+APPROVED 1-015
+APPROVED 1-016
+APPROVED 1-020
+APPROVED 1-021
+APPROVED 1-022
+APPROVED 1-023
+APPROVED 1-024
+APPROVED 1-025
+
+**Hard limits on this whole sequence:**
+- Total cash spent by ids 1-002 to 1-025 must not exceed **$345,000**. If a receipt or the cash line shows more than expected, stop and report.
+- If 1-002 does not meet every pass criterion, **nothing from 1-004 onward is sent**. Report and wait for me.
+- If the launch fails, stop. Do not resend. Report.
+- Never use `weather_override`. Never call telemetry or state.
+- After every batch: receipts and cash before and after into `4/receipts.md`, pushed at once.
+- If your executor cannot make the test-stand call, say so immediately and I will make it.

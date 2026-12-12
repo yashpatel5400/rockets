@@ -45,3 +45,7 @@ Next:
 1. **Funding plan for Gate 3.** After the pilot we hold about $3.7M cash plus a $2.5M credit line once we reach orbit (2% fee, 0.015% per tick interest, debt comes off NEV). How many MEO stations should we build, in what order, and should we borrow? Give NEV at tick 5,700 and at 10,080 for 2, 4 and 6 MEO stations, with the price path you expect.
 2. **What is Banjo Aeronautics doing?** $34M NEV against everyone else near $4-5M. Whatever it is pays 8x. Read their public leaderboard row, listings and comms and tell me the mechanism in one paragraph, and whether we can copy it today.
 3. Keep the 4-minute market sync. Alert me in your status if beamed power falls below $320/MWh.
+
+### 2026-12-12 21:20 UTC (tick ~3110)
+APPROVED 3-002
+(Comms only, as amended in `3/requests.md`. This literal line is for the Ops executor.)

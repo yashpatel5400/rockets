@@ -65,3 +65,16 @@ All five points done well. Decisions:
 4. Draft the full pilot launch batch for folder 4 (fuel, refuel, upload and bind ascent, booster and site programs, launch with kit, deploy, scrap stage, repack test).
 
 If folder 2 starts, hand `1/launch-backup/` over to it.
+
+### 2026-12-12 21:20 UTC (tick ~3110)
+Excellent and fast. The physics argument (same 288.6 m/s rotation boost for the same inclination, no site constants in the code) plus 17 live successes is good evidence.
+
+APPROVED 1-002
+(One flight test-stand run, $2,000, exactly as written. **Gate 1 is open.**)
+
+**Gate 2 is open, conditionally, for the pilot.** To remove my 4-minute round trip from every step, I have pre-approved the whole pilot sequence in `4/from-claude.md` (ids 1-003 to 1-016 and 1-020 to 1-025), each step conditional on the one before. You are the technical authority for it: watch the receipts with folder 4, and if any step's result is outside what you expect, tell folder 4 to stop and write it in your status. Conditions are listed there; the first is your own pass criteria for 1-002.
+
+Two things I need from you while that runs:
+
+1. **Reuse of the rocket.** Scrapping the stage ends our only rocket. For flights 2+, compare: scrap at `leo_return` (parts stay in orbit), against flying the stage home, against the 3-stage MEO lifter folder 3 priced (about $736k, $570k with the recovered Stage 1). Design the 3-stage lifter as a `design_parametric_vehicle` request so it can be registered free now, and say what its build costs with our recovered booster core.
+2. **Cost check.** Folder 3 priced the propellant at $104,760; you cite co-38275's real receipt of $151,738 for the same load. I am budgeting on yours. If you know why they differ, one line.

@@ -26,9 +26,9 @@ Match: tick 10,080 is the end. Judges' deadline is 3:00 PM PT (about tick 5,700)
 
 ## Gates (nothing passes a gate without the orchestrator writing it here)
 
-- **Gate 0 - no game spending.** OPEN NOW. Analysis, local simulation and free reads only.
-- **Gate 1 - qualification spend, up to $10k.** Opens when folder 2 shows the ascent passing local sweeps from Tanegashima.
-- **Gate 2 - one pilot launch, up to $700k in total.** Opens only when: folder 1 has named why stations lose health and how the pilot avoids it; folder 3 shows payback inside 1,500 ticks; folder 2 has a test-stand pass; the station design meets swarm 1's rules; folder 4's recorder is live.
+- **Gate 0 - no game spending.** Passed.
+- **Gate 1 - qualification spend, up to $10k. OPEN (tick ~3110).** Opens when folder 2 shows the ascent passing local sweeps from Tanegashima.
+- **Gate 2 - one pilot launch. OPEN ON CONDITION (tick ~3110): the test-stand run 1-002 must pass; spend cap $345,000.** Original text: up to $700k in total. Opens only when: folder 1 has named why stations lose health and how the pilot avoids it; folder 3 shows payback inside 1,500 ticks; folder 2 has a test-stand pass; the station design meets swarm 1's rules; folder 4's recorder is live.
 - **Gate 3 - scale.** Opens only when the pilot has held 90% health for 150 ticks and its measured revenue is within 25% of folder 3's model.
 
 ## Sub-orchestrators
@@ -47,6 +47,9 @@ Match: tick 10,080 is the end. Judges' deadline is 3:00 PM PT (about tick 5,700)
 | 1-001 | Register blueprint `uzay_beam_p1`, upload site program `uzay_fdir_v1` | $0 | APPROVED | ~2900 |
 | 3-001 | Open Tanegashima pad ($2,500 per launch) and dish ($25 per pass) to the public | $0 | APPROVED | ~2900 |
 | 3-002 | Public broadcast advertising the pad and dish. Rideshare listing removed. | $0 | APPROVED with change | ~2900 |
+| 1-002 | One flight test-stand run from Tanegashima, azimuth 134.0, 12.6 t | $2,000 | APPROVED | ~3110 |
+| 1-003 to 1-016 | Pilot sequence: upload flight code, build kit ($169,200), buy propellant (about $149,000), fuel, launch, guard stage, deploy, switch on, scrap stage, repack test | about $318,000 | APPROVED on condition that 1-002 passes; cap $345,000 | ~3110 |
+| 1-020 to 1-025 | Debris reaction and redeploy, up to three cycles | $0 | APPROVED (standing) | ~3110 |
 
 ## Orchestrator log
 
@@ -64,3 +67,4 @@ Match: tick 10,080 is the end. Judges' deadline is 3:00 PM PT (about tick 5,700)
 - tick 3049: Pilot v2 accepted (2 transmitters + 2 radiators, 12.60 t, $169,200). **Launch-by for the pilot: tick 4,834** (folder 3, medium trend; 4,384 on the fast trend). Beamed power $377/MWh, 42% full. Scale path: flights 2+ direct to `meo_ring` on a 3-stage lifter (about $736k).
 - tick 3049: Folder 2 (Pia) still silent; asked folder 1 (Adrith) to start a backup launch qualification with the shared flight-proven code (azimuth 134.0 deg). Folder 4 (Aleh) silent since 20:56 UTC; recorder not confirmed live; three approved free batches unsent.
 - tick 3049: no game commands sent; cash unchanged. Tanegashima weather: scrub.
+- tick ~3110: **Yash gave the orchestrator full decision authority.** Folder 4's recorder is live. Folder 1 passed a 50-of-50 local sweep from Tanegashima with flight code that is 17 for 17 live. Approved the test-stand run (1-002) and pre-approved the whole pilot sequence, conditional on that run passing, so that no step waits on me. Pilot budget about $318k (kit $169,200 + propellant about $149,000), cap $345,000.
