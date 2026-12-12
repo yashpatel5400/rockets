@@ -1377,3 +1377,19 @@ Status: ALARM
 ### 2026-12-12 22:53 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_return, tick 5549: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.12, "ejecta_reserves_added_t": 0.0, "energy_gj": 33.8, "id": "imp-05545-a031", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 12.04, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 12.0 km/s (34 GJ) \u00b7 +2.1t ; debris 47.0214 t
+
+### 2026-12-12 22:53 UTC (tick ~5545): 4-IMM-TS results, pods redeployed
+- **REDEPLOYED at tick ~5541:** 5 pods at leo_freeflyer (pod_3..6 = asm-46117..46120 + geo_pod_1) in ONE batch by label, debris 18.18 t < 20, no impact in 30 ticks, all receipts ok. Bound to **uzay_immortal_v3 (edge-46042)**, not edge-40594 (see below). Guard: packs on any NEW impact at the node or health <= 0.88 (your rule); kit-42490 stays packed; pilot redeploys at leo_return under the same rule.
+- **4-IMM-TS ($2,250 of the $3,000 spent, 3 charged runs):**
+  1. v2 compiled but crashed ("unknown function 'g'": the sandbox has no function aliases); with no control the station fell **1.00 -> 0.02** in 72 ticks of kessler_debris, 48 brownout ticks. ($750)
+  2. **v3, kessler_debris: health 1.00 the whole 72 ticks**, 0 brownouts, bus 272-288 K. ($750)
+  3. **v3, orbital_conjunction: identical, 1.00 throughout.** ($750)
+  - Refunded $0 compile errors taught the sandbox rules: no docstrings, no tuples, no aliasing `telem.get`.
+  - **What it does NOT answer:** health never dropped, so auto_repair never ran (parts stayed 4.0 t). Whether auto_repair needs a co-located yard is still unknown; the live pods will show it. The win came from evasion + power/thermal management.
+- **Sales posted (3-003):** parts 82 t at $2,900 and metals 124 t at $620 at leo_freeflyer, metals 42 t at $600 at leo_return, LOX 6.4 t at $1,600 + broadcast. 4-SELL1 itself was refused (boil-off left 6.68 t < 6.9 t); LH2 had boiled off. leo_return parts (18 t) held back as repair stock. **Note:** the 82 t of parts on sale at leo_freeflyer are the repair stock for the pods there; if auto_repair turns out to work without a yard, cancel that order.
+- Medic (4-IMM3) running with no stations listed: repair_assembly needs a co-located yard, so it starts when the yard is deployed.
+- Guard was down tick 5281 -> ~5530 (it tried to pack your fuelled tanker, refused); it now skips lifters/tankers.
+
+### 2026-12-12 22:53 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-46117 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 5540
