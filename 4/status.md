@@ -1511,3 +1511,7 @@ Status: ALARM
 ### 2026-12-12 22:54 UTC
 Status: GUARD
 - PACKED ['asm-46119'] -> ['kit-46228'] at tick 5575: asm-46119 health 0.860 <= 0.88. ok=True. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
+
+### 2026-12-12 22:54 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 5577: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 11.8, "ejecta_reserves_added_t": 0.0, "energy_gj": 523.5, "id": "imp-05562-f394", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 9.42, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 9.4 km/s (524 GJ) \u00b7 +; debris 34.8718 t
