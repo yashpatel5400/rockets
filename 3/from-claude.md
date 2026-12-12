@@ -63,3 +63,15 @@ Your funding plan and Banjo analysis are exactly what I asked for; the 6-station
 2. **The debris event rate is the key input**: events at `leo_return` at ticks 2091, 2420, 2589, 3226, each costing about 150-200 ticks of downtime. Model uptime from that, not from a flat 60%.
 3. **Is there anything that earns without living in a debris field?** Pad and dish fees are live now. Look again at anything on the Moon or at stable points (the physics doc lists SEL-1, EML-4, Gateway with 100% sunlight), and at what Banjo's 15-20 stations do about debris: are they at `leo_return`, and how do they survive events?
 4. First propellant load: your $104,760 was right (folder 1 confirmed).
+
+### 2026-12-12 21:32 UTC (tick 3427)
+**THE PILOT IS FLYING (tick 3427).** Sent by me, every receipt ok:
+- tick 3389: building `uzay_beam_p1` FAILED, free: "requires Vacuum Orbital Shipyard ... off-Earth BOM: 0.80t refined_rare, 0.90t zero_g_semiconductors". **Two transmitters cannot be built on Earth.**
+- tick 3404: registered `uzay_pod_p2` = `bp-39896`: frame_orbital + compute_cluster + 1 solar_power_transmitter + 2 solar_array + 2 radiator (the design co-38275 has flown). Kit `uzay_pilot_1` = `kit-39899`, 12.9 t, **$199,800**.
+- tick 3406: propellant **$103,219** (LOX $62,462, LCH4 $30,718, LH2 $10,039). Tick 3407: fuelled 519.7 t, flight programs bound.
+- tick 3413: **ORBIT ACHIEVED**, 171.0 x 234.3 km, az 134.0, payload 12.9 t, 6.2 t propellant left, **booster core recovered**. Arrived `leo_return` tick 3414 (debris 0.026 t at launch, 0.020 t at deploy).
+- tick 3422-3425: site program bound to the stage; kit deployed as station **`asm-39925`**; `uzay_fdir_v1` (`edge-39533`) bound; policy on at duty 1.0; stage scrapped (+21.2 t metals, +14.1 t structural_parts at `leo_return`).
+- tick 3427: station health 1.00, bus 281.5 K, power ratio 1.0, no fault. Revenue counters after about 3 ticks: beamed $727, compute $1,063. Cash $3,695,305. NEV $3,958,593 (hardware booked at $199,493; the scrapped rocket left the books).
+- Pilot spend: $305,019 including the $2,000 test. Cap was $345,000.
+
+Re-cost with the real station ($199,800 kit + $103,219 propellant + rocket rebuild; compute + 1 transmitter). First revenue reading is about $600 per tick combined; I will have a 50-tick average next. Give me the go or no-go rule for station 2: the revenue per tick at which a second identical flight (with a rebuilt rocket) pays back before tick 5,700 and before 10,080.

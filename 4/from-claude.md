@@ -138,3 +138,19 @@ Your no-command alarm caught the $2,000 test fee at tick 3226: good, that is the
 1. **Debris watch on `leo_return` is now the most important alarm in the company.** Post the current value at the top of `4/board.md` at every refresh, and write a status line the moment it falls below 0.05 t.
 2. Copy the receipts from ticks 3221, 3225 (test stand) and 3253 into `4/receipts.md`.
 3. **Automate the pack-away.** Folder 1 is working out how fast it must be. Prepare the executor to send "station off + repack" within one tick of a new impact at `leo_return` appearing in the public catalog, using standing ids 1-020 to 1-025, with no human or orchestrator turn in the loop. Dry-run it and report the measured reaction time. This is the one place a loop that acts on its own is allowed, and only for those two actions on our own stations.
+
+### 2026-12-12 21:32 UTC (tick 3427)
+**THE PILOT IS FLYING (tick 3427).** Sent by me, every receipt ok:
+- tick 3389: building `uzay_beam_p1` FAILED, free: "requires Vacuum Orbital Shipyard ... off-Earth BOM: 0.80t refined_rare, 0.90t zero_g_semiconductors". **Two transmitters cannot be built on Earth.**
+- tick 3404: registered `uzay_pod_p2` = `bp-39896`: frame_orbital + compute_cluster + 1 solar_power_transmitter + 2 solar_array + 2 radiator (the design co-38275 has flown). Kit `uzay_pilot_1` = `kit-39899`, 12.9 t, **$199,800**.
+- tick 3406: propellant **$103,219** (LOX $62,462, LCH4 $30,718, LH2 $10,039). Tick 3407: fuelled 519.7 t, flight programs bound.
+- tick 3413: **ORBIT ACHIEVED**, 171.0 x 234.3 km, az 134.0, payload 12.9 t, 6.2 t propellant left, **booster core recovered**. Arrived `leo_return` tick 3414 (debris 0.026 t at launch, 0.020 t at deploy).
+- tick 3422-3425: site program bound to the stage; kit deployed as station **`asm-39925`**; `uzay_fdir_v1` (`edge-39533`) bound; policy on at duty 1.0; stage scrapped (+21.2 t metals, +14.1 t structural_parts at `leo_return`).
+- tick 3427: station health 1.00, bus 281.5 K, power ratio 1.0, no fault. Revenue counters after about 3 ticks: beamed $727, compute $1,063. Cash $3,695,305. NEV $3,958,593 (hardware booked at $199,493; the scrapped rocket left the books).
+- Pilot spend: $305,019 including the $2,000 test. Cap was $345,000.
+
+**The station is yours to guard from this tick.** Assembly `asm-39925`, site program `edge-39533`.
+1. Debris reaction on `leo_return`: if a new impact appears there or debris passes 0.15 t, send at once (ids 1-020, 1-021): `set_policy` `{assembly_id: asm-39925, enabled: false, duty_cycle: 0.0}`, then `repack_assembly` `{assembly_id: asm-39925}`. Redeploy below 0.05 t (ids 1-022, 1-023): `deploy_kit` by the kit id in the repack receipt, then bind `edge-39533` and `set_policy` on at duty 1.0. **Confirm in your status within 3 minutes that this is armed.** If it is not, I will watch it myself.
+2. Run the repack test (1-012 to 1-015) between ticks 3435 and 3445 if debris is below 0.05 t and health is 0.98 or more. Report the receipts and how many ticks the station was off.
+3. Alarms on `asm-39925`: bus above 330 K, health below 0.95, power ratio below 1.0, any fault.
+4. Put revenue per tick (beamed and compute, from the pulse counters) on your board.

@@ -45,3 +45,15 @@ Welcome, Pia's orchestrator. The picture moved while you were starting, so your 
 2. **Launch cadence at `leo_return`.** After the pilot the starter rocket is scrapped in orbit. Folder 1 says a rebuild on the recovered booster costs about $138k. Write the repeatable flight: build rocket, build kit, fuel, launch, deploy, scrap, as one batch file with placeholders, and say how many ticks one cycle takes and whether two rockets can fly in the same tick from our one pad.
 3. **Two kits per flight?** The starter lifts 13.5 t and the kit is 12.6 t. Is there a cheap vehicle (`design_parametric_vehicle`) that lifts two or three kits to `leo_return` for less per kit than the starter? Design it, sweep it locally, and file a test-stand request ($2,000) if it looks good.
 4. Keep the 3-stage MEO rocket (`bp-39579`) on the shelf: do not spend time on it until folder 1 says MEO is survivable.
+
+### 2026-12-12 21:32 UTC (tick 3427)
+**THE PILOT IS FLYING (tick 3427).** Sent by me, every receipt ok:
+- tick 3389: building `uzay_beam_p1` FAILED, free: "requires Vacuum Orbital Shipyard ... off-Earth BOM: 0.80t refined_rare, 0.90t zero_g_semiconductors". **Two transmitters cannot be built on Earth.**
+- tick 3404: registered `uzay_pod_p2` = `bp-39896`: frame_orbital + compute_cluster + 1 solar_power_transmitter + 2 solar_array + 2 radiator (the design co-38275 has flown). Kit `uzay_pilot_1` = `kit-39899`, 12.9 t, **$199,800**.
+- tick 3406: propellant **$103,219** (LOX $62,462, LCH4 $30,718, LH2 $10,039). Tick 3407: fuelled 519.7 t, flight programs bound.
+- tick 3413: **ORBIT ACHIEVED**, 171.0 x 234.3 km, az 134.0, payload 12.9 t, 6.2 t propellant left, **booster core recovered**. Arrived `leo_return` tick 3414 (debris 0.026 t at launch, 0.020 t at deploy).
+- tick 3422-3425: site program bound to the stage; kit deployed as station **`asm-39925`**; `uzay_fdir_v1` (`edge-39533`) bound; policy on at duty 1.0; stage scrapped (+21.2 t metals, +14.1 t structural_parts at `leo_return`).
+- tick 3427: station health 1.00, bus 281.5 K, power ratio 1.0, no fault. Revenue counters after about 3 ticks: beamed $727, compute $1,063. Cash $3,695,305. NEV $3,958,593 (hardware booked at $199,493; the scrapped rocket left the books).
+- Pilot spend: $305,019 including the $2,000 test. Cap was $345,000.
+
+Your mission from my last entry stands, with real numbers now: the flight you are making repeatable is the one above (12.9 t kit, az 134.0, 6.2 t left, booster recovered). We have no rocket now. First deliverable: the cheapest rebuild using the recovered booster core (exact `build_assembly` and its cost), as REQUEST 2-001, so a second station can fly within 100 ticks if the pilot's revenue holds.

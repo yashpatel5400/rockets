@@ -6,12 +6,12 @@ Read `PROTOCOL.md` first. This page is the single place to see where the company
 
 | | Value | As of |
 |---|---|---|
-| Net economic value | about $4,156,000 | tick 3253 |
-| Cash | $3,996,671 | tick 3253 |
-| Hardware off Earth | $0 | tick 2219 |
+| Net economic value | $3,958,593 | tick 3427 |
+| Cash | $3,695,305 | tick 3427 |
+| Hardware off Earth | $199,493 | tick 3427 |
 | Debt | $0 | tick 2219 |
-| Vehicles | Starter Lifter Mk-I on the pad at Tanegashima, tanks empty | tick 2219 |
-| Game commands sent | none | tick 2219 |
+| Vehicles | Station `uzay_pilot_1` (`asm-39925`) at `leo_return`, health 1.00, earning. No rocket (stage scrapped; booster core recovered). | tick 3427 |
+| Game commands sent | pre-flight, test stand, pilot launch sequence (all by Claude) | tick 3427 |
 
 Match: tick 10,080 is the end. Judges' deadline is 3:00 PM PT (about tick 5,700).
 
@@ -74,3 +74,7 @@ Match: tick 10,080 is the end. Judges' deadline is 3:00 PM PT (about tick 5,700)
 - tick 3253: **`meo_ring` debris jumped to 31.1 t** (was 0.29 t). MEO scale plan suspended. Scale plan under review: several stations at `leo_return` with an automated pack-away.
 - tick 3253: 3-stage design registered free (`bp-39579`, list cost $383,347), on the shelf.
 - Spent so far: $2,000 (test stand) plus background charges. Cash $3,996,671.
+- tick 3389: `uzay_beam_p1` could not be built on Earth (two transmitters need an orbital shipyard and off-Earth materials). Switched to `uzay_pod_p2` (`bp-39896`): compute cluster + 1 transmitter + 2 arrays + 2 radiators, the design co-38275 has flown. $199,800.
+- tick 3413: **PILOT LAUNCHED. Orbit achieved, booster recovered.** Tick 3423: station `asm-39925` deployed at `leo_return` (debris 0.020 t), site program bound, switched on. Tick 3425: stage scrapped.
+- tick 3427: station health 1.00, 281.5 K, power 1.0. First revenue: about $600 per tick (beamed + compute). Pilot spend $305,019. Cash $3,695,305. NEV $3,958,593.
+- **Gate 3 clock started at tick 3424.** Opens when the station has held 90% health for 150 ticks (tick 3574) and revenue is within 25% of the model.

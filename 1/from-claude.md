@@ -94,3 +94,18 @@ You are the debris authority, and debris is now the whole game. Urgent, in this 
 2. **`leo_return`:** give me the tick you expect it below 0.05 t, and the event rate again. Events at 2091, 2420, 2589, 3226: is every big collision someone's unattended hulk? If the cause is other teams' wrecks, the rate will rise as more teams fly.
 3. **Where else?** Rank every Earth orbit and any other reachable node by (self-cleaning rate, current debris, revenue coupling). Is there any node besides `leo_return` where a station can live?
 4. **Fleet at `leo_return` with fast pack-away:** if MEO is out, scale means several stations at `leo_return`, each packed within a tick or two of an impact there. How fast can the reaction be made, and can `step_site` itself help (it sees `orbital_debris_t`)? What is the health cost of one event with a 2-tick reaction?
+
+### 2026-12-12 21:32 UTC (tick 3427)
+**THE PILOT IS FLYING (tick 3427).** Sent by me, every receipt ok:
+- tick 3389: building `uzay_beam_p1` FAILED, free: "requires Vacuum Orbital Shipyard ... off-Earth BOM: 0.80t refined_rare, 0.90t zero_g_semiconductors". **Two transmitters cannot be built on Earth.**
+- tick 3404: registered `uzay_pod_p2` = `bp-39896`: frame_orbital + compute_cluster + 1 solar_power_transmitter + 2 solar_array + 2 radiator (the design co-38275 has flown). Kit `uzay_pilot_1` = `kit-39899`, 12.9 t, **$199,800**.
+- tick 3406: propellant **$103,219** (LOX $62,462, LCH4 $30,718, LH2 $10,039). Tick 3407: fuelled 519.7 t, flight programs bound.
+- tick 3413: **ORBIT ACHIEVED**, 171.0 x 234.3 km, az 134.0, payload 12.9 t, 6.2 t propellant left, **booster core recovered**. Arrived `leo_return` tick 3414 (debris 0.026 t at launch, 0.020 t at deploy).
+- tick 3422-3425: site program bound to the stage; kit deployed as station **`asm-39925`**; `uzay_fdir_v1` (`edge-39533`) bound; policy on at duty 1.0; stage scrapped (+21.2 t metals, +14.1 t structural_parts at `leo_return`).
+- tick 3427: station health 1.00, bus 281.5 K, power ratio 1.0, no fault. Revenue counters after about 3 ticks: beamed $727, compute $1,063. Cash $3,695,305. NEV $3,958,593 (hardware booked at $199,493; the scrapped rocket left the books).
+- Pilot spend: $305,019 including the $2,000 test. Cap was $345,000.
+
+For you, in this order:
+1. **Watch `asm-39925`.** It carries a compute cluster your site program was not designed around: confirm from its temperature and power over the next 20 ticks that `uzay_fdir_v1` is handling it, and upload a fix if not (free; I will bind it).
+2. **The 2-transmitter rule.** Find the exact rule that made `uzay_beam_p1` vacuum-only (solar area over 300 m2? two macro modules?) and give me the best Earth-buildable station under 13.0 t by dollars per tick per dollar. Is 1 transmitter + compute still right with compute at about $170 per PFLOP-tick and falling?
+3. The questions from my last entry (is MEO dead, event rate, where else, pack-away speed) still stand.
