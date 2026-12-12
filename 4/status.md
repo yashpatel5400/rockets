@@ -1072,3 +1072,7 @@ Status: ALARM
 ### 2026-12-12 22:39 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-44098 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 5201
+
+### 2026-12-12 22:39 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-44098 health fell 14.00% in one tick (0.9900 -> 0.8500) at tick 5202
