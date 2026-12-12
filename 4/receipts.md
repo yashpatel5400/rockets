@@ -305,3 +305,12 @@ Every batch sent, with its approval id. Newest at the bottom.
 - reaction: POST at 22:15:11 UTC
   - tick 4637 ok=False: unknown assembly 'uzay_yard_1d'
 - **NOT OK: agent stops this line of action and waits for a human.**
+
+### 4-011 use 2/100 (agent, 2026-12-12 22:15 UTC, tick 4638 -> 4639)
+- why: 4-011 probe: scrap catalog asset ISS at leo_return (expect refusal)
+- idempotency_key: `uzay-4-011-2-083ea2b4fa371285`  HTTP: 200
+- actions: `[{"kind": "scrap_assembly", "assembly_id": "asset:iss"}]`
+- cash before: 2004061.92  after: 2004061.92
+- reaction: POST at 22:15:16 UTC
+  - tick 4639 ok=False: unknown assembly 'asset:iss'
+- **NOT OK: agent stops this line of action and waits for a human.**
