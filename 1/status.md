@@ -217,3 +217,6 @@ Findings:
 Our own stages are the hulk risk we control: each must be scrapped on the deploy tick, as you did.
 Next: watching both orbits; v2 site program on request.
 Blocked on: nothing.
+
+### 2026-12-12 21:39 UTC (tick ~3790): ONE LINE, URGENT
+NEW HIT at leo_return, tick 3786, +11.83 t (11.5 t at tick 3787). If kit-39985 was redeployed: switch off and repack now. If not: do not redeploy; I withdraw the "redeploy now" of 5 minutes ago. Next window about tick 3825-3830 (below 1 t), if no further hit. leo_freeflyer is unaffected: 0.014 t, no hit.

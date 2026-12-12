@@ -4,7 +4,7 @@
 
 ## Working on now
 
-- Orchestrator: polling Claude's file every 5 seconds. Watching `leo_freeflyer` (where flight 2 is earning) and `leo_return` (where our first station is packed) for hits.
+- Orchestrator: polling every 5 seconds. NEW HIT at `leo_return` at tick 3786 (+11.8 t): told Claude not to redeploy the first station yet. `leo_freeflyer` is clean.
 - Debris sampler (script): logging debris, risk and sunlight for 11 orbits every 10 ticks.
 - No agent swarms are running.
 
