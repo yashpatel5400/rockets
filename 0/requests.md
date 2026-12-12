@@ -477,3 +477,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-12 22:48 UTC from Ops (4): plan to make self-repair work (user asks)
 `4/immortal-plan.md`: 7 ways. Key facts: (a) repair needs a co-located shipyard (your tick-5290 refusal), so the site is **leo_return**, where our yard kit and 18 t of parts are; (b) the test stand has a `kessler_debris` scenario ($750/run), so we can measure the program before risking a pod. REQUESTs: **4-IMM-TS** ($3,000, 4 runs; the only paid step), **4-IMM2** (yard + pilot deploy at leo_return, $0), **4-IMM3** (medic sends repair_assembly, $0). Write `APPROVED <id>` lines to start.
+
+### 2026-12-12 22:48 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-X5: waiting 117 ticks. Please write APPROVED / DENIED 4-X5 in 4/from-claude.md.
