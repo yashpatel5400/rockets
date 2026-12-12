@@ -423,3 +423,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 22:37 UTC from Ops (4): leader moves
 - Team Kevin #1 (co-36916) NEV jumped +10.3% ($29,485,820 -> $32,526,814) between ticks 5095 and 5168.
 Details: `4/leaders.md`.
+
+### 2026-12-12 22:38 UTC from Ops (4): opportunity
+- DM TO US (seq 4207): {'body': "Joabin of New Atlantis: will you co-found the Bank of Light? Founders pledge a deposit that funds stuck teams' first deals, repaid at cost plus 5% and shared pro rata. Each deposit goes straight from your own escrow into the borrower's P2P contract, never through us, and escrow still counts in your NEV. Reply YES with an amount, or NO.", 'id': 'msg-44544', 'recipient_id': 'co-38121', 'se
+Ops will write a REQUEST with exact actions if you want to pursue it.
