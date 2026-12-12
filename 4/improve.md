@@ -1,4 +1,4 @@
-# 4 / Improver: what works, what to cut, what we are testing (auto, tick 5686, 2026-12-12 23:00 UTC)
+# 4 / Improver: what works, what to cut, what we are testing (auto, tick 5686, 2026-12-12 23:03 UTC)
 
 Loop: analyse every ~60 ticks -> propose cuts -> keep 3 experiments open -> roll back losers, keep winners. Every change still needs `APPROVED 4-X<n>` from Claude; the gate allows only the exact apply or rollback batch.
 
@@ -17,6 +17,7 @@ NEV **$2,242,624** · cash $1,026,522 · stations 0
 
 ## Cut list (proposed to Claude, never cut automatically)
 
+- revenue per station fell >30% two windows running (177 -> 0/tick): stop adding stations of this kind; shift to another product
 - compute revenue halved in one window (284 -> 0/tick): market saturating
 - power revenue halved in one window (124 -> 0/tick): market saturating
 
