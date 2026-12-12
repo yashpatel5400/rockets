@@ -376,3 +376,7 @@ Status: GUARD
 ### 2026-12-12 21:51 UTC (tick 4079)
 Status: ALARM
 - ALARM: asm-41003 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 4077)
+
+### 2026-12-12 21:51 UTC
+Status: CLEARED DEBRIS ALARM
+- CLEARED: leo_return debris back to 0.0448 t at tick 4080
