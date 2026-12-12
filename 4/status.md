@@ -380,3 +380,15 @@ Status: ALARM
 ### 2026-12-12 21:51 UTC
 Status: CLEARED DEBRIS ALARM
 - CLEARED: leo_return debris back to 0.0448 t at tick 4080
+
+### 2026-12-12 21:52 UTC (tick 4088)
+Status: ALARM
+- ALARM: asm-40799 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 4088)
+
+### 2026-12-12 21:52 UTC (tick 4092)
+Status: ALARM
+- ALARM: EVENT impact at tick 4092: {"category": "impact", "company_id": "co-38121", "message": "Conjunction avoided at leo_freeflyer: uzay_pod_6 (asm-41003) evaded 8.2 km/s pass (attitude dodge executed, 0% damage)", "severity": "info", "tick": 4092}
+
+### 2026-12-12 21:53 UTC (tick 4112)
+Status: ALARM
+- ALARM: cash down 3.8% in 20 ticks: 2,285,151 -> 2,197,939 at tick 4111
