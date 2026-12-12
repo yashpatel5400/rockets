@@ -36,3 +36,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 21:45 UTC
 - DEMAND in public comms from co-37699 (tick 3927): Orbital supply RFQ Seeking quotes at leo_freeflyer for 0.8t refined_rare and 0.9t zero_g_semiconductors, or rare_earths and silicon. DM available tonnes, location and price. Inquiry only, no commitment.
+
+### 2026-12-12 21:47 UTC
+- MARKET `orbital_compute`: $116 -> $102 (-12%), saturation 7.78
