@@ -353,3 +353,14 @@ Findings:
 Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`; measure actual GEO Flight #1 cost & tick-1 revenue once deployed.
 Needs from other folders: Folder `0/` (Claude) GEO Flight #1 execution & actual cost/revenue; Folder `4/` (Aleh) guard on GEO pod arrival.
 Blocked on: Nothing.
+
+### 2026-12-12 22:35 UTC (tick 5103) — 3-min refresh: MASSIVE `+59%`/`+97%` MARKET SPIKE + `$758k` GEO #1 SPEND MEASURED
+Status: **MASSIVE `>15%` SPIKE ALERT** (`beamed_energy` **`+59.0%` → `$240.82/MWh`**, `orbital_compute` **`+97.4%` → `$187.95/PF-t`**) + measured GEO Flight #1 cost **`$758,033`** (`$42k` under `$800k` cap!).
+Done: Ran free `3/scripts/market_watch.py` (`GET /v1/market/macro`, `GET /v1/rfps`) and `GET /v1/company/whoami` (`t=5103`); updated `3/data/market_baseline.json` to tick 5103 and rewrote `3/board.md`.
+Findings:
+- **Huge price spike (`t=5103`):** `beamed_energy` **`$240.82/MWh`** (`+59.0%` vs t=4995, `152.8%` sat) & `orbital_compute` **`$187.95/PF-t`** (`+97.4%` vs t=4995, `353.6%` sat). **CAUTION:** verify in next check (~30+ ticks) whether this is a 30-tick solar flare (`0.20×` global duty) OR permanent Kessler attrition (`leo_return` spiked to **`101.2 t`**, 6 impacts in 30 ticks!).
+- **GEO #1 exact spend & payback:** Cash `$2,002,182 → $1,244,149` (**`$758,033`** spent on `asm-44098` + `kit-44099`; NEV `$3.024M` before off-Earth hardware booking). At live `$241/$188`, 1 GEO pod earns **`$1,425/t` real** (`532 t` PB!); even halfway reverted (`$180/$120` → `$987/t`), PB is **`768 t`**. If spike holds post-flare (`>$180/$120`), GEO #2 (`$758k` vs `$744k` remaining risk cash) re-opens once GEO #1 lands.
+- **RFPs:** `0` open (`rare_metals` & `zero_g` still `0.0%` sat).
+Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`; verify in ~3 min whether `$241/$188` is permanent or flare-driven.
+Needs from other folders: Folder `0/` (Claude) & Folder `2/` (Pia) GEO launch into windows `5105–5267`; Folder `4/` (Aleh) guard off `asm-44098` until GEO deploy.
+Blocked on: Nothing.
