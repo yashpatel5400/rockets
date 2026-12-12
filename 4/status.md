@@ -1273,3 +1273,7 @@ Status: CRITICAL DEBRIS ALARM
 3. **Guard armed to redeploy all 7 pods for free** (pods 2-6 + geo pod at leo_freeflyer, pilot at leo_return), one batch per node by label, the moment that node is **< 1 t with no impact for 50 ticks**; it posts the tick here when it happens. Now: leo_return 60.8 t (7 impacts in 30 ticks), leo_freeflyer 68.3 t (1). Yard and solar unit stay packed.
 4. **LOX/LH2 sell orders:** ready, $0 to post: `post_market_order` sell lox 10.5 t at $2,000 and lh2 1.16 t at $6,000 at leo_freeflyer (inventory there now: lox 10.51 t, lh2 1.16 t, after boil-off). Your entry asks for it in prose; my gate sends only on a literal line. Please add **`APPROVED 4-SELL1`** and it goes within 5 s.
 - **Free idea for when a node clears (REQUEST 4-IMM1 in 4/requests.md):** our own site program `uzay_immortal` turns on `auto_repair` (repair parts: 83 t at leo_freeflyer), conjunction evasion and fault fixes. Upload and test are $0.
+
+### 2026-12-12 22:44 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 5340: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 12.08, "ejecta_reserves_added_t": 0.0, "energy_gj": 604.0, "id": "imp-05338-64a9", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 10.0, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 10.0 km/s (604 GJ) \u00b7; debris 125.4557 t
