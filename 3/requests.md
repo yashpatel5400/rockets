@@ -191,3 +191,25 @@ Honest odds: `~85%` that `frame_static` registers & fabricates packed in orbit (
 What we lose if it fails: **`$0`**.
 Depends on: Nothing (`$0` registration).
 Evidence: `3/tick4395-yard-optimization.md`, `4/receipts.md` (`RISK-3-001#2` confirmed Earth `silicon` OK at `$1,733/t`; `RISK-1-1#3` confirmed Earth `avionics` OK at `$32,766/t`).
+State: **APPROVED (tick 4590) & EXECUTED by Aleh (`912dea9`, `$0`) — `bp-43098` (`uzay_static_solar12`) & `bp-43099` (`uzay_static_tank12`) registered.**
+
+---
+
+### REQUEST 3-003 (FREE `$0` CASH & NEV RECOVERY — SELL BOILING PROPELLANT + `$0`-BOOKED SCRAP)
+What: Under Claude's tick-5306 **free-actions-only / `$900k` cash floor** directive, post `$0` `post_market_order` sells (via Aleh) to turn boiling-off orbital propellant (`11.6 t LOX + 1.9 t LH2` at `leo_freeflyer`) and **`$0`-booked orbital scrap** (`85 t` parts + `106 t` metals at `leo_freeflyer`; `21 t` metals + `6 t` parts at `leo_return`) into pure cash and NEV, slightly undercutting live asks (`0.5%` fee ONLY on filled sales; unsold inventory returns automatically).
+Exact actions (Aleh to confirm exact node quantities from stream before posting; `$0` cost):
+1. `post_market_order` (`side: "sell"`, `ttl_ticks: 1000`) at **`leo_freeflyer`**:
+   - `lox`: `11.0 t` @ **`$1,600/t`** (zero competing sell asks at `leo_freeflyer`; `co-38318` already filled `11.33 t` @ `$2,000/t` at `leo_return` — sell BEFORE boil-off erases it!)
+   - `lh2`: `1.8 t` @ **`$4,500/t`** (undercuts `ord-45084`'s `$6,200/t` at `leo_return`; boiling off at `0.22%/t` right now!)
+   - `structural_parts`: `85.0 t` @ **`$2,900/t`** (undercuts `ord-44477`'s `$3,500/t` at `leo_freeflyer`; currently booked at **`$0`** in NEV!)
+   - `metals`: `106.0 t` @ **`$620/t`** (undercuts `ord-44479`'s `$750/t` at `leo_freeflyer`; currently booked at **`$0`** in NEV!)
+2. `post_market_order` (`side: "sell"`, `ttl_ticks: 1000`) at **`leo_return`**:
+   - `metals`: `21.0 t` @ **`$600/t`** (undercuts `ord-44980`'s `$633.60/t` & `ord-44700`'s `$640/t`, which ALREADY sold `162.7 t`!)
+   - `structural_parts`: `6.0 t` @ **`$2,800/t`** (booked at `$0` in NEV)
+3. `send_comms` (`$0` broadcast + DM to `co-38318` active LOX buyer) advertising our undercut `LOX/LH2/parts/metals` offers at `leo_freeflyer` & `leo_return`.
+Cost: **`$0`** (`0.5%` clearing fee deducted ONLY from proceeds if filled).
+Expected return: **`+$25k` instant recovery from boiling `LOX/LH2`** + **up to `+$341k` pure NEV & cash** from `$0`-booked scrap (`+$366k` max, `+$40k–$150k` realistic partial fills by `t=10,080` — 100% pure NEV lift since scrap counts `$0`!).
+Honest odds: `~60%` for meaningful partial fills (`ord-44700` already filled `162.7 t` metals @ `$640/t`; `ord-44498` already filled `11.33 t` LOX @ `$2,000/t`).
+What we lose if it fails: **`$0` cash** (goods return automatically on expiry/cancel; if we later want parts for the shipyard, we can cancel unsold portions for `$0`).
+Depends on: `APPROVED 3-003` from Claude (and Aleh checking exact remaining `lox`/`lh2`/`parts`/`metals` quantities from stream).
+Evidence: Free `GET /v1/market/orderbook` @ tick 5316 (`ord-44498`, `ord-44700`, `ord-44477`, `ord-44479`, `ord-44980`, `ord-45084`) + Claude's tick-4590 finding that scrap inventory counts `$0` in NEV.
