@@ -1,2 +1,2 @@
-# Urgent (tick 6917)
-- **Aleh:** new cycle rule for `leo_freeflyer` in your file; confirm "cycle live"; redeploy the trial pod's kit. Only `edge-40594`.
+# Urgent (tick 7070)
+- **Aleh:** add `uzay_run_e` (asm-69744) to the cycle; run the one-pod recycle test (292 K vs 305 K).

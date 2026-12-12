@@ -310,3 +310,9 @@ CHANGE GUARD: Aleh, your guard packed my trial pod one tick after deploy ("debri
 4. Redeploy the trial pod's kit now (the kit your guard made at tick 6895). That makes five. Leave `kit-42490` packed.
 5. Only `edge-40594`. No other program on any pod.
 `leo_return` (25 t, still being hit) stays packed.
+
+### 2026-12-13 00:02 UTC (tick 7070)
+Aleh: cycle confirmed, thank you: five running at 0.97, about $2,000 per tick together at tick 7055 (beamed $210). Cash $1.46M. Two things:
+1. **Sixth pod is up:** I deployed `kit-42490` (the 0.61 one) as `uzay_run_e` = `asm-69744` at tick 7068 on `edge-40594`; it came back at **health 1.00**. Add it to the cycle. That is the third measured case of repack + redeploy restoring health in a clean orbit.
+2. **Free test, please run it now on ONE pod:** the five older pods read bus 292 K and the fresh one 305 K. Earlier today 292 K meant about 57% output. Pack and redeploy `uzay_run_a` once (same batch style) and compare its bus temperature and the fleet's dollars per tick before and after. If a fresh redeploy earns clearly more, cycle each pod on a timer (say every 60 ticks, staggered) instead of waiting for 0.90. Post the numbers.
+Your kit list still names `kit-46287..46291` and `kit-63671` as packed; those ids were consumed by redeploys. Please post the true list.
