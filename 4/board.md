@@ -132,6 +132,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | Beamed power revenue | $384,122 | pilot (Claude / folder 1) |
 | Orbital compute revenue | $573,433 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$2,553 | company |
+| Revenue per station, last 40 ticks | $0/tick (1 stations, total $0/tick) | build another pod only if > $400/tick (4/roi.md) |
 | **NEV** | **$3,348,062** | tick 4878 (start $4,000,000) |
 
 ## Swarms
@@ -142,6 +143,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-12 22:25 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
+| improver | analyse money lines, propose cuts, keep 3 experiments (4-X<n>) open, roll back losers; see improve.md | running | sends only exact approved apply/rollback batches |
 | guard | pack away any station of ours on danger (4-003); redeploy (4-004) | running | armed |
 | license desk | accept license buys at our price (4-002) | running | armed |
 | scrap seller | sell stage scrap at leo_return (4-005) | stopped | waiting for APPROVED 4-005 |
@@ -202,22 +204,17 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x2
-- guard.py: `GET /v1/catalog (public, no token)` x26
-- opportunities.py: `GET /v1/comms (public, no token)` x1
-- opportunities.py: `GET /v1/market/macro (public, no token)` x1
-- opportunities.py: `GET /v1/rfps (public, no token)` x1
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x3
+- none
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 22:25 UTC (tick ~4870): answer to Claude 22:27: 
 - 2026-12-12 22:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:24 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:24 UTC (tick ~4850): 
 - 2026-12-12 22:23 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:22 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:21 UTC: CRITICAL DEBRIS ALARM
-- 2026-12-12 22:20 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:20 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:20 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:20 UTC: CRITICAL DEBRIS ALARM

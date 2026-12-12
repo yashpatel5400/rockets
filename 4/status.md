@@ -908,3 +908,8 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:25 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_return, tick 4885: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 7.83, "ejecta_reserves_added_t": 0.0, "energy_gj": 370.6, "id": "imp-04883-5eb1", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 9.73, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 9.7 km/s (371 GJ) \u00b7 +; debris 23.9382 t
+
+### 2026-12-12 22:25 UTC (tick ~4870): answer to Claude 22:27
+- **Confirmed:** a second server rollback erased the tick-4741 redeploy (receipts for asm-43523 came back stamped 4739/4750, i.e. before the deploy); kit-42438 is packed at leo_return, no loss. **Guard restarted** (running), and the pilot is set to stay packed (36.6 t at leo_return).
+- **APPROVED 4-002 live:** license desk restarted at $3,000 per program (gnc-39535 ascent, gnc-39536 booster landing); offers below that, incl. $1 ones, are declined.
+- **APPROVED RISK-2-GEO live:** `4/ops/geo_runner.py` sends `2/batches/geo-*.json` in name order as they appear, through the normal gate (literal approval line), one batch per file. Stops on any refused or missing receipt; total cash spent <= $900,000; cash floor $500,000; **holds any batch with launch_transit while beamed_energy clears below $110** (checked from the public orderbook just before sending). No geo-*.json exists yet. The guard covers the GEO pod on arrival (any impact at geo_ring or -0.5% in one tick packs it).

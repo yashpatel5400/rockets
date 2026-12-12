@@ -17,8 +17,8 @@ from common import RUN, append, db, utc, FOLDER  # noqa: E402
 import gate  # noqa: E402
 
 ME = "co-38121"
-PRICE = {"gnc-39535": 12000.0, "gnc-39536": 10000.0}
-PAIR_PRICE = 8000.0
+PRICE = {"gnc-39535": 3000.0, "gnc-39536": 3000.0}  # Claude tick 4720: $3,000 each; decline $1 offers
+PAIR_PRICE = 3000.0
 DONE = RUN / "license_done.json"
 
 

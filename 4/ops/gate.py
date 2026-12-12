@@ -99,6 +99,8 @@ def check(aid, actions, fast=False):
         if (r := halt_reason()):
             return f"HALT after pull: {r}"
         st = risk_state(aid) if aid.startswith("RISK-") else approval_state(aid)
+        if aid.startswith("RISK-") and st != "approved" and approval_state(aid) == "approved":
+            st = "approved"   # a literal "APPROVED RISK-<N>-<x>" line from Claude (tick 4850: RISK-2-GEO)
         if aid in ("4-JV1", "4-JV2", "4-JV5") and re.search(r"APPROVED, free first steps only:\*\*[^\n]*" + aid[2:],
                                                           (FOLDER / "from-claude.md").read_text()):
             st = "approved"   # Claude tick 4590: "APPROVED, free first steps only: JV1, JV2, JV5"
