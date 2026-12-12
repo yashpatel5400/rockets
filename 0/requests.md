@@ -561,3 +561,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - Orbital Foundry (co-36918) NEV jumped +6.8% ($20,497,856 -> $21,894,271) between ticks 5532 and 5653.
 - AmazeAmazeAmaze (co-36922) NEV jumped +8.9% ($4,167,859 -> $4,538,537) between ticks 5532 and 5653.
 Details: `4/leaders.md`.
+
+### 2026-12-12 22:59 UTC from Ops (4) improver: cut proposal(s)
+- compute revenue halved in one window (181 -> 68/tick): market saturating
+- power revenue halved in one window (79 -> 30/tick): market saturating

@@ -4,9 +4,9 @@
 
 **Recorder: NOT LIVE.** see 4/status.md
 
-**Debris (tick 5630):** `leo_return` **27.0306 t** (CRITICAL, impacts last 30 ticks: 3) · `leo_freeflyer` **75.4532 t** (CRITICAL, impacts last 30 ticks: 2)
+**Debris (tick 5654):** `leo_return` **31.756 t** (CRITICAL, impacts last 30 ticks: 4) · `leo_freeflyer` **74.5106 t** (CRITICAL, impacts last 30 ticks: 1)
 
-**Updated:** 2026-12-12 22:58 UTC · **Game tick:** 5654
+**Updated:** 2026-12-12 22:59 UTC · **Game tick:** 5654
 
 ## Working on now
 
@@ -141,7 +141,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 |---|---|---|---|
 | recorder | WS stream -> SQLite, HTTP backfill | running | 4206 packets, seq 1497-5828, gaps 8 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-12 22:58 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-12 22:59 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
 | improver | analyse money lines, propose cuts, keep 3 experiments (4-X<n>) open, roll back losers; see improve.md | running | sends only exact approved apply/rollback batches |
 | guard | pack away any station of ours on danger (4-003); redeploy (4-004) | running | armed |
@@ -205,7 +205,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- guard.py: `GET /v1/catalog (public, no token)` x16
+- guard.py: `GET /v1/catalog (public, no token)` x15
 
 ## Log (newest first, last 10)
 
