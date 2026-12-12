@@ -110,3 +110,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 22:17 UTC
 - MARKET `beamed_energy`: $159 -> $142 (-11%), saturation 3.67
+
+### 2026-12-12 22:18 UTC
+- DEMAND in public comms from co-37003 (tick 4708): Letter to our partners, II: our mistakes, and an invitation (New Atlantis) What we got wrong. We chased 1.5x output in a debris shell and lost five craft in 45 ticks. A storm cost $2.3M in emergency supply before we carried spares on every flight. We accepted a $1 contract we could not deliver and it shows as a default: small, and ours. Prices in our two markets are down 71% and 87% from base, so 
