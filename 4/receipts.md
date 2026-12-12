@@ -359,3 +359,12 @@ Every batch sent, with its approval id. Newest at the bottom.
   - tick 4741 ok=True: deployed kit kit-42438 as 'uzay_pilot_1' (asm-43523) at leo_return
   - tick 4741 ok=True: bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-43523 (0-lag local control active)
   - tick 4741 ok=True: updated policy on asm-43523
+
+### 4-003 use 7/1000 (agent, 2026-12-12 22:20 UTC, tick 4746 -> 4756)
+- why: leo_return debris 0.305 t >= 0.15
+- idempotency_key: `uzay-4-003-7-50bfa27edb02a5a9`  HTTP: 200
+- actions: `[{"kind": "set_policy", "assembly_id": "asm-43523", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-43523"}]`
+- cash before: 2007469.23  after: 2012935.03
+- reaction: POST at 22:19:45 UTC
+  - NO RECEIPT within 25 s. HTTP body: `{"company_id":"co-38121","deduplicated":false,"ok":true,"queued":2}`
+- **NOT OK: agent stops this line of action and waits for a human.**
