@@ -1,0 +1,14 @@
+{
+ "_readme": "RISK 2-GEO step 6 via leo_freeflyer (Claude 22:41): az 90.0. Expect ORBIT ACHIEVED, inc 30.4->28.5 (plane-change dv 258 m/s, about 3.8 t), fuel rem about 48-50 t. Send about 8 ticks before a window's first tick (command lag 7): for 5140-5141 send about 5132; for 5161-5163 about 5153; for 5183-5184 about 5175. Gates: weather clear; leo_freeflyer debris as Claude decides; geo_ring under 2 t. Stop if fuel rem is under 44 t.",
+ "actions": [
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "leo_freeflyer",
+   "launch_azimuth_deg": 90.0,
+   "kits": [
+    "kit-44099"
+   ]
+  }
+ ]
+}

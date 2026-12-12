@@ -1,0 +1,307 @@
+{
+ "_readme": "RISK 2-GEO step 7 via leo_freeflyer: send EVERY tick from the stage's arrival until one transfer is accepted. Guard, then 25 transfer attempts (tof 3.8-11.0 h, 0.3 h grid). First acceptance flies; the rest are refused as 'in transit' (expected); between windows all are refused (free). Windows (true geometry, <= 5,000 m/s) are 2-3 ticks wide, about every 21 ticks: see windows_tick_tof_dv. Stage after the 258 m/s plane change: about 5,165-5,330 m/s. Post the first refusal text (server's real number) so 2/sim/refit.py can re-fit.",
+ "windows_tick_tof_dv": [
+  [
+   5118,
+   4.2,
+   4983
+  ],
+  [
+   5119,
+   7.4,
+   4701
+  ],
+  [
+   5120,
+   10.7,
+   4969
+  ],
+  [
+   5140,
+   5.4,
+   4582
+  ],
+  [
+   5141,
+   8.8,
+   4669
+  ],
+  [
+   5161,
+   3.8,
+   4912
+  ],
+  [
+   5162,
+   6.8,
+   4617
+  ],
+  [
+   5163,
+   10.1,
+   4957
+  ],
+  [
+   5183,
+   4.9,
+   4355
+  ],
+  [
+   5184,
+   8.3,
+   4554
+  ],
+  [
+   5205,
+   6.3,
+   4655
+  ],
+  [
+   5206,
+   9.5,
+   4969
+  ],
+  [
+   5226,
+   4.4,
+   4325
+  ],
+  [
+   5227,
+   7.7,
+   4503
+  ]
+ ],
+ "actions": [
+  {
+   "kind": "bind_site_autonomy",
+   "assembly_id": "asm-44098",
+   "program_id": "edge-40594"
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 3.8,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 4.1,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 4.4,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 4.7,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 5.0,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 5.3,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 5.6,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 5.9,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 6.2,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 6.5,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 6.8,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 7.1,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 7.4,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 7.7,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 8.0,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 8.3,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 8.6,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 8.9,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 9.2,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 9.5,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 9.8,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 10.1,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 10.4,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 10.7,
+   "kits": [
+    "kit-44099"
+   ]
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "tof_hours": 11.0,
+   "kits": [
+    "kit-44099"
+   ]
+  }
+ ]
+}

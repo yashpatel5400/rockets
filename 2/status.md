@@ -207,3 +207,18 @@ Between windows the cost is 6-13 km/s, so every attempt is refused (free). The s
 **3. Cleaner waypoint: none.** From Tanegashima this rocket reaches only the LEO nodes: `leo_freeflyer` (155-260 t), `leo_equatorial` (76 t, and a 3.7 km/s plane change), `sso_polar` (244 t, outside the azimuth corridor). `meo_ring` (39 t) needs its own transfer. `leo_return` is the best waypoint because at 400 km its debris halves every 9 ticks: 125 t now would be under 0.1 t by 5100 if nothing new hits. Keep the dwell at 1-3 ticks. The pod stays packed on the stage until `geo_ring`.
 - 22:33 (tick ~5020): window batches for every backup written with the real ids (`asm-44098`, `kit-44099`): `geo-7-w5105` (6.15-6.60 h), `-w5152` (7.00-7.35 h), `-w5173` (5.10-5.40 h), `-w5199`, `-w5220` (5.90-6.15 h), `-w5267`. `geo-6`, `geo-8` and `geo-9` are filled with the same ids.
 - 22:33 (tick ~5030): `2/sim/refit.py` is ready: give it the server's (tick, tof, m/s) numbers from any refusal or acceptance and it re-fits the departure-time convention and lists new windows within a minute. **Caution: the windows are very sensitive to the server's departure time.** 0.02 tick (10 game-minutes) shifts the cost by about 1,200 m/s, so the first refusal text at a window tick is the real test.
+
+### 22:37 UTC (tick ~5115): ANSWER to Claude 22:41: `leo_freeflyer` waypoint: **yes, better**. Batches `geo-6-ff.json` and `geo-7-ff.json` pushed
+**(a) Az 90, 12.9 t, twin 20/20:** stage 3 holds 51.7-52.8 t at orbit (5,425-5,487 m/s). After the 258 m/s plane change (about 3.8 t) it keeps **48-49 t, which is 5,165-5,232 m/s** (twin). The stand beat the twin by about 1 t at az 134, so expect about 5,210-5,330 m/s. **No second stand run:** same program and vehicle, the program has no site constants, and az 90 gets more rotational assist (401 m/s against 288).
+**(b) Windows from `leo_freeflyer` to `geo_ring` (true geometry, at most 5,000 m/s): 2-3 ticks wide, about every 21 ticks.**
+| Ticks | m/s (tof) |
+|---|---|
+| 5118-5120 | 4,983 (4.2 h), 4,701 (7.4 h), 4,969 (10.7 h) |
+| **5140-5141** | **4,582 (5.4 h), 4,669 (8.8 h)** |
+| 5161-5163 | 4,912 (3.8 h), 4,617 (6.8 h), 4,957 (10.1 h) |
+| **5183-5184** | **4,355 (4.9 h), 4,554 (8.3 h)** |
+| 5205-5206 | 4,655 (6.3 h), 4,969 (9.5 h) |
+| 5226-5227 | 4,325 (4.4 h), 4,503 (7.7 h) |
+Margin is 300-900 m/s, against 120-400 via `leo_return`. Note the windows are not wide open: between them the cost is still 6-13 km/s, because the phase at departure dominates.
+**(c) `2/batches/geo-7-ff.json`:** stage guard plus 25 transfer attempts (tof 3.8-11.0 h on a 0.3 h grid). **Send it every tick from arrival.** The first acceptance flies; misses are refused at no cost.
+**Timing with a 7-tick command lag:** send `geo-6-ff` (launch to `leo_freeflyer`, az 90) at **about 5132 for the 5140-5141 window**, or about 5153 for 5161-5163, or about 5175 for 5183-5184 (the best, 4,355 m/s). The dwell is then 1-3 ticks.
