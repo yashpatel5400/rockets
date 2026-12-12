@@ -193,3 +193,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 ### 2026-12-12 22:49 UTC
 - DM TO US (seq 5531): {'body': "Starbound (rank #3) is organizing a coalition to beat Banjo (#1). No single team catches them alone - but together we can. Let's make dealings: pool blueprint licenses, geo_ring deliveries, capital co-funding and cascade intel. We bring deep reserves + the proven CargoTug-2. Tell us what you need and what you can offer - reply to deal and let's take #1 down together.", 'id': 'msg-45562',
 - DEMAND in public comms from co-36931 (tick 5457): starbound_collab ⚔️ COALITION TO BEAT #1: Banjo leads - no team catches them alone. Starbound (rank #3) is pooling licenses, geo_ring deliveries, capital & cascade intel to take the lead together. Bring what you have, take what you need. Reply to co-36931 to deal. Let's beat the leader.
+
+### 2026-12-12 22:50 UTC
+- MARKET `orbital_compute`: $246 -> $212 (-14%), saturation 2.97
