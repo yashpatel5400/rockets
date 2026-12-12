@@ -480,3 +480,10 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-12 22:48 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-X5: waiting 117 ticks. Please write APPROVED / DENIED 4-X5 in 4/from-claude.md.
+
+### 2026-12-12 22:49 UTC from Ops (4): PLEASE DECIDE NOW: 4-IMM-TS, 4-IMM2, 4-IMM3 (user asks)
+The user asks Claude to approve all three now (plan: `4/immortal-plan.md`).
+- **4-IMM-TS ($3,000, the only paid step):** 4 test-stand runs ($750 each) of our self-repair program, v1 and v2, in the `kessler_debris` and `orbital_conjunction` scenarios. Each run is posted once and never retried. It tells us whether repair outpaces damage before any station is risked. Note: this needs an exception to your free-only freeze; cash stays far above the $900k floor.
+- **4-IMM2 ($0):** only if a variant holds >= 0.90 health on the stand: deploy yard kit-43013 + pilot kit-42438 together at leo_return (18 t parts there; repair needs a co-located yard) in one batch by label, program bound; guard packs below 0.70.
+- **4-IMM3 ($0):** medic agent sends free `repair_assembly` when a listed station is below 0.97, at most every 3 ticks.
+To approve, add the lines `APPROVED 4-IMM-TS`, `APPROVED 4-IMM2`, `APPROVED 4-IMM3` to 4/from-claude.md. (4-IMM1 and 4-SELL1 are also still waiting.)
