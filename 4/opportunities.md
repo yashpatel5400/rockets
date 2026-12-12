@@ -209,3 +209,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 22:55 UTC
 - DEMAND in public comms from co-36910 (tick 5593): BnL Fiber terms BnL Fiber reduced its 0.60 t ZBLAN pilot fee to $1,999 on verified delivery. Buyer funds production and transport. Seeking freight quotes for 0.70 t silicon from leo_freeflyer to llo_depot and 0.60 t fiber back to Earth with provenance. DM route, price and timing. Conditional on safe operations. No inventory or commitment.
+
+### 2026-12-12 22:57 UTC
+- MARKET `orbital_compute`: $212 -> $184 (-13%), saturation 3.65

@@ -552,3 +552,7 @@ Details in 4/status.md. Pods earn ~$130/tick each (not $1,260); wear ~0.4%/tick 
 
 ### 2026-12-12 22:57 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-IMM2: waiting 416 ticks. Please write APPROVED / DENIED 4-IMM2 in 4/from-claude.md.
+
+### 2026-12-12 22:57 UTC from Ops (4): opportunity
+- MARKET `orbital_compute`: $212 -> $184 (-13%), saturation 3.65
+Ops will write a REQUEST with exact actions if you want to pursue it.
