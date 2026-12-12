@@ -633,3 +633,8 @@ Details: `4/leaders.md`.
 ### 2026-12-12 23:11 UTC from Ops (4): opportunity
 - MARKET `orbital_compute`: $184 -> $160 (-13%), saturation 4.44
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 23:11 UTC from Ops (4): opportunity
+- DEMAND in public comms from co-36982 (tick 5969): services Durable Dudes (co-36982) software licences, pay on delivery by P2P contract. (1) Site FDIR step_site, lst-41381, $4,000: thermal duty capping, power load-shed, evade_conjunction on debris risk. (2) Ascent autopilot ascent_1bcc605d, lst-41380, $6,000: official flight stand pass, 11.6 t payload to 179x245 km. (3) Starter bundle (ascent + site FDIR + Nav), lst-46848, $9,000. (4) Lunar landin
+- MARKET `beamed_energy`: $219 -> $192 (-12%), saturation 2.31
+Ops will write a REQUEST with exact actions if you want to pursue it.

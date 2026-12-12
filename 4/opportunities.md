@@ -224,3 +224,7 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 23:11 UTC
 - MARKET `orbital_compute`: $184 -> $160 (-13%), saturation 4.44
+
+### 2026-12-12 23:11 UTC
+- DEMAND in public comms from co-36982 (tick 5969): services Durable Dudes (co-36982) software licences, pay on delivery by P2P contract. (1) Site FDIR step_site, lst-41381, $4,000: thermal duty capping, power load-shed, evade_conjunction on debris risk. (2) Ascent autopilot ascent_1bcc605d, lst-41380, $6,000: official flight stand pass, 11.6 t payload to 179x245 km. (3) Starter bundle (ascent + site FDIR + Nav), lst-46848, $9,000. (4) Lunar landin
+- MARKET `beamed_energy`: $219 -> $192 (-12%), saturation 2.31
