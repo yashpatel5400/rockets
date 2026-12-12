@@ -88,3 +88,5 @@ Match: tick 10,080 is the end. Judges' deadline is 3:00 PM PT (about tick 5,700)
 - tick 3751: **Decision: scale.** Flights 3, 4, 5 to `leo_freeflyer` back to back. `0/urgent.md` added.
 - tick 3789: **flight 3** deployed `asm-40799` at `leo_freeflyer` ($419,114; rocket $111,856 on reused core).
 - tick 3848: **flight 4** deployed `asm-40950` ($426,368; rocket $116,153). **Three stations earning about $2,184 per tick** (about $730 each; beamed price has fallen). Cash $2,594,057; NEV $3,416,824. Continuing to flights 5 and 6; stop rules: under $580 per tick per station, debris over 0.5 t there, or cash under $1.2M.
+- tick 3865: **flight 5** deployed `asm-40974` ($435,422). Tick 3878: **flight 6** deployed `asm-41003` ($445,107).
+- tick 3880: **5 stations at `leo_freeflyer`, about $3,321 per tick.** Cash $1,778,228; hardware booked at $1,168,966; NEV $2,992,547. Build paused to measure revenue and let propellant prices recover.
