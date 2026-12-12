@@ -1564,3 +1564,14 @@ Status: GUARD
 ### 2026-12-12 22:55 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-46117 health fell 1.00% in one tick (0.9000 -> 0.8900) at tick 5566
+
+### 2026-12-12 22:55 UTC (tick 5587)
+Status: ALARM
+- ALARM: EVENT subsystem_fault at tick 5585: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [coolant_loop] on uzay_pod_5 (asm-46233) at leo_freeflyer: Coolant Loop-A header pressure decaying (159.2 kPa, leak 30.3 kPa/tick) \u2014 switch coolant_loop=2 to isolate onto Loop-B", "severity": "warning", "tic
+- ALARM: asm-46233 FAULT true, tick 5585
+- ALARM: asm-46257 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 5587)
+- ALARM: asm-46256 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 5587)
+
+### 2026-12-12 22:55 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-46118 health fell 1.00% in one tick (0.9000 -> 0.8900) at tick 5566
