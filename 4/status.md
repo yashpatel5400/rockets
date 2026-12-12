@@ -1092,3 +1092,11 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:39 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-44098 health fell 14.00% in one tick (0.8500 -> 0.7100) at tick 5208
+
+### 2026-12-12 22:39 UTC (tick 5221)
+Status: ALARM
+- ALARM: EVENT impact at tick 5220: {"category": "impact", "company_id": "co-38121", "message": "Hypervelocity debris strike at leo_freeflyer: unautonomous/unpowered uzay_geo_lifter_1 (asm-44098) hit at 8.9 km/s \u00b7 health 57%, +2.5t shrapnel", "severity": "warning", "tick": 5220}
+
+### 2026-12-12 22:40 UTC (tick 5225)
+Status: ALARM
+- ALARM: EVENT subsystem_fault at tick 5225: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [avionics_seu] on uzay_geo_lifter_1 (asm-44098) at leo_freeflyer: SRAM EDAC uncorrected SEU count elevated (8) \u2014 command edac_scrub in step_site before SEL trips", "severity": "warning", "tick": 5225}
