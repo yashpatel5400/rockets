@@ -11,6 +11,8 @@ These are proposals, not REQUESTs: none has an exact action JSON yet. Deals are 
 - Unknown: how many buyers actually buy (no trade history in public data yet).
 
 ## 2. Pad and dish tariff (already live through 3-001)
+- Per SKILL.md: rival rockets at *our* spaceport auto-lease our pad if `launch_fee` <= their `max_auto_pad_fee`; rival spacecraft auto-peer our dish if `dish_peering_fee` <= their `max_auto_relay_fee`. So income needs rivals at Tanegashima or passing over it; a too-high fee earns nothing.
+- A second pad costs $650k (+$250k dish). NEV counts 'secondary Earth pads' at an appraised value we do not know, so do not build one for tariffs alone.
 - Ours: $2,500 per launch, $25 per dish pass. Bluehats (co-36899) asks $4,500 and $45 for comparable pads.
 - Ops can measure our pad and dish income on the stream. If rivals use the pad, raise towards $3,500-$4,000. Small money, but $0 cost.
 
@@ -25,3 +27,10 @@ These are proposals, not REQUESTs: none has an exact action JSON yet. Deals are 
 
 ## 5. Contracts (RFPs)
 - At tick 3360 no RFP is open for bids (all bid deadlines passed). Ops will alarm when a new one appears.
+
+## 6. Hackathon submission (not revenue, but required)
+- SKILL.md: every team must submit a public GitHub repo URL and a 60-second demo video URL (+ optional notes of 2,000 chars or less) before organizers lock submissions: `POST /v1/company/submission` or the `#/submit` page.
+- This repo is public and holds our harness. Someone needs to record the video. Ops will not send the submission without an APPROVED id.
+
+## Source
+- `https://space-race.durableintel.com/SKILL.md` (public, no token), sections 4-5 and 'Final Tournament Submission Deliverables'.

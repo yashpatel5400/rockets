@@ -2,9 +2,9 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 2 s ago, tick 3387). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 3392). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Updated:** 2026-12-12 21:22 UTC · **Game tick:** 3387
+**Updated:** 2026-12-12 21:23 UTC · **Game tick:** 3392
 
 ## Working on now
 
@@ -18,9 +18,9 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 439 packets, 0 unfilled gaps | tick 3387 |
-| Cash | $3,996,604.95 (-2,170.00 since tick 2956, no commands) | tick 3387 |
-| Fleet | Starter Lifter Mk-I @ earth_tanegashima 100% 296.1 K | tick 3387 |
+| Recorder | LIVE, 445 packets, 0 unfilled gaps | tick 3392 |
+| Cash | $3,996,604.95 (-2,170.00 since tick 2956, no commands) | tick 3392 |
+| Fleet | Starter Lifter Mk-I @ earth_tanegashima 100% 296.1 K | tick 3392 |
 | Batches sent | 0 | now |
 | Open alarms | CRITICAL leo_return debris 6.0 t (gate 0.05 t) | now |
 
@@ -28,9 +28,9 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 439 packets, seq 1497-1935, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 445 packets, seq 1497-1941, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-12 21:22 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-12 21:23 UTC |
 | executor | one approved batch per call, no loop | idle | 0 batches sent |
 
 ## Requests (Ops' own, and approvals Ops executes)
@@ -74,7 +74,8 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x1
+- -: `GET /SKILL.md (public, no token)` x1
+- -: `GET /sdk/quickstart.sh (public, no token)` x1
 
 ## Log (newest first, last 10)
 
