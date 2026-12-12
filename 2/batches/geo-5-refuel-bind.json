@@ -1,5 +1,5 @@
 {
- "_readme": "RISK 2-GEO step 5. Replace <ROCKET_ASM> with the asm id from step 2 (the label may also work). Expect 'onboard now 1015.00t total (LOX 819.8, LH2 52.2, LCH4 143.0)'. booster_landing binds our starter booster program: it runs only if stage 1 keeps > 0.1 t, which this ascent does not (stage 1 is expended).",
+ "_readme": "RISK 2-GEO step 5. Replace <ROCKET_ASM> with the asm id from step 2 (the label may also work). Expect 'onboard now 1015.00t total (LOX 819.8, LH2 52.2, LCH4 143.0)'. booster_landing binds our starter booster program: it runs only if stage 1 keeps > 0.1 t, which this ascent does not (stage 1 is expended). Ascent program uploaded at tick 4891: uzay_ascent_3s_v1 = gnc-43801.",
  "actions": [
   {
    "kind": "refuel_assembly",
@@ -12,7 +12,7 @@
    "kind": "bind_flight_software",
    "assembly_id": "<ROCKET_ASM>",
    "phase": "ascent",
-   "program_id": "uzay_ascent_3s_v1"
+   "program_id": "gnc-43801"
   },
   {
    "kind": "bind_flight_software",

@@ -191,3 +191,4 @@ My node propagation matches the catalog state vectors exactly (tick 4613), so th
 | 5054 / 5058 | 4.1 / 5.6 h | 5,083 / 5,087 |
 | 5084 | 8.3 h | 5,184 |
 Between windows the cost is 6-13 km/s, so every attempt is refused (free). The stage holds 5,289-5,356 m/s. **Launch so the stage reaches `leo_return` 2-5 ticks before a window** (for example, launch about tick 4934 for 4939, or about 4981 for 4986). Then send `geo-7` every tick, with the window's tof first. `geo-6` and `geo-7` are updated with this table (`2/sim/geo_windows.py` reruns it).
+- 22:29 (tick ~4895): upload ok, `uzay_ascent_3s_v1` = **gnc-43801** (now in `geo-5`). More windows added to `geo-6`/`geo-7`: 5105 (6.4 h, 4,989), 5173 (5.2 h, 4,930), 5220 (6.0 h, 4,845), 5267 (6.8 h, 4,919).
