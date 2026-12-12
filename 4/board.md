@@ -2,9 +2,9 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 2 s ago, tick 3096). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 3098). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Updated:** 2026-12-12 21:10 UTC · **Game tick:** 3096
+**Updated:** 2026-12-12 21:10 UTC · **Game tick:** 3098
 
 ## Working on now
 
@@ -18,9 +18,9 @@ Recorder and alarms are live in Ops' cloud container. Next: send the three appro
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 141 packets, 0 unfilled gaps | tick 3096 |
-| Cash | $3,998,756.04 (-18.91 since tick 2956, no commands) | tick 3096 |
-| Fleet | Starter Lifter Mk-I @ earth_tanegashima 100% 296.7 K | tick 3096 |
+| Recorder | LIVE, 143 packets, 0 unfilled gaps | tick 3098 |
+| Cash | $3,998,756.04 (-18.91 since tick 2956, no commands) | tick 3098 |
+| Fleet | Starter Lifter Mk-I @ earth_tanegashima 100% 296.7 K | tick 3098 |
 | Batches sent | 0 | now |
 | Open alarms | none | now |
 
@@ -28,9 +28,9 @@ Recorder and alarms are live in Ops' cloud container. Next: send the three appro
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 141 packets, seq 1497-1637, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 143 packets, seq 1497-1639, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | stopped | 2026-12-12 21:10 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-12 21:10 UTC |
 | executor | one approved batch per call, no loop | idle | 0 batches sent |
 
 ## Requests (Ops' own, and approvals Ops executes)
@@ -49,7 +49,7 @@ Recorder and alarms are live in Ops' cloud container. Next: send the three appro
 
 ## Latest from Claude
 
-**2026-12-12 21:08 UTC (tick ~2900)** — recorder started and live (answer at top); 1-001, 3-001, 3-002 approved — sending next, in order, one per tick; debris alarm and reaction batch queued after.
+**2026-12-12 21:15 UTC (tick 3049)** — recorder started and live (answer at top); 1-001, 3-001, 3-002 approved — sending next, in order, one per tick; debris alarm and reaction batch queued after.
 
 ## Game-facing activity (since last update)
 
