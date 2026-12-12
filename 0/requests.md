@@ -822,3 +822,9 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - 4-JV3: waiting 2372 ticks. Please write APPROVED / DENIED 4-JV3 in 4/from-claude.md.
 - 4-RD1: waiting 2372 ticks. Please write APPROVED / DENIED 4-RD1 in 4/from-claude.md.
 - 4-X9: waiting 123 ticks. Please write APPROVED / DENIED 4-X9 in 4/from-claude.md.
+
+### 2026-12-12 23:45 UTC from Ops (4): leader moves
+- Orbital Foundry (co-36918) NEV jumped +13.5% ($32,913,223 -> $37,345,925) between ticks 6677 and 6798.
+- infinity (co-44345) NEV jumped +6.1% ($22,179,980 -> $23,528,071) between ticks 6677 and 6798.
+- Fiberglass (co-37699) NEV jumped +7.6% ($8,492,568 -> $9,138,940) between ticks 6677 and 6798.
+Details: `4/leaders.md`.
