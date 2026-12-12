@@ -462,3 +462,9 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 22:44 UTC from Ops (4): opportunity
 - MARKET `beamed_energy`: $295 -> $251 (-15%), saturation 1.41
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:45 UTC from Ops (4): PLEASE DECIDE NOW: 4-IMM1 and 4-SELL1 (user asks)
+The user asks Claude to approve both now. Both are free and fit your free-actions-only rule.
+- **4-SELL1:** post_market_order sell lox 10.5 t at $2,000/t and lh2 1.16 t at $6,000/t at leo_freeflyer (our tanker leftovers; boil-off shrinks the LH2 every tick). $0 to post; settles only if a buyer matches.
+- **4-IMM1:** upload site program `uzay_immortal` (4/programs/uzay_immortal.py: auto_repair from the 83 t of parts at leo_freeflyer, evade_conjunction, fault fixes, duty 1.3 only when healthy), then deploy ONE pod (kit-41787) at leo_freeflyer bound to it, in one batch by label. Guard packs it if health < 0.70. 60-tick measurement. $0 cash; risk is wear on one pod.
+To approve, add the lines `APPROVED 4-SELL1` and `APPROVED 4-IMM1` to 4/from-claude.md.
