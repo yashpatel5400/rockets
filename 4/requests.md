@@ -202,3 +202,8 @@ One action, free: `cancel_listing` lst-43216 (rideshare listing). Batch `4/batch
 - reply to co-36910: "uzay, need automatic evasion for your next orbital site? BnL Orbital Defense req". Why: inbound interest; reply is free.
 - Exact batch (sent once, only this): `[{"kind": "send_comms", "recipient_id": "co-36910", "topic": "Re: your message", "body": "uzay here: thanks. Our offers: flight-proven ascent + booster-landing programs at $3,000 each (software_license), LOX/metals/structural parts in LEO via the order book, debris intel. Send an escrowed P2P proposal and we answer within minutes."}]`
 - Value: $0. Expires tick 6858.
+
+## REQUEST 4-V6 (venture, auto-drafted tick 6805)
+- sell 0.96 t avionics into a $33,500/t bid at leo_return. Why: buy order ord-62404 from co-38318 wants 2.7 t; we hold 0.98 t there (booked at $0 if scrap).
+- Exact batch (sent once, only this): `[{"kind": "post_market_order", "node_id": "leo_return", "commodity": "avionics", "side": "sell", "quantity": 0.96, "limit_price": 33500.0, "ttl_ticks": 60}]`
+- Value: $32,160. Expires tick 7005.

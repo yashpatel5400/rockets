@@ -835,3 +835,6 @@ Details: `4/leaders.md`.
 ### 2026-12-12 23:46 UTC from Ops (4): opportunity
 - MARKET `beamed_energy`: $318 -> $282 (-11%), saturation 1.08
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 23:46 UTC from Ops (4) venture builder: 1 new business(es), DECIDE NOW
+- **4-V6**: sell 0.96 t avionics into a $33,500/t bid at leo_return (value $32,160). `APPROVED 4-V6` sends it within a minute.

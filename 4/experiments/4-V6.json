@@ -1,0 +1,24 @@
+{
+ "apply": [
+  {
+   "kind": "post_market_order",
+   "node_id": "leo_return",
+   "commodity": "avionics",
+   "side": "sell",
+   "quantity": 0.96,
+   "limit_price": 33500.0,
+   "ttl_ticks": 60
+  }
+ ],
+ "rollback": [
+  {
+   "kind": "post_market_order",
+   "node_id": "leo_return",
+   "commodity": "avionics",
+   "side": "sell",
+   "quantity": 0.96,
+   "limit_price": 33500.0,
+   "ttl_ticks": 60
+  }
+ ]
+}
