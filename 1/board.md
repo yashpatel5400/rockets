@@ -1,10 +1,10 @@
 # 1 / Survive and design: board
 
-**Updated:** 2026-12-12 21:57 UTC · **Game tick:** 4221
+**Updated:** 2026-12-12 21:57 UTC · **Game tick:** 4225
 
 ## Working on now
 
-- Orchestrator: **`leo_freeflyer` hit three times (ticks 4156, 4204, 4205); debris 20 t.** Told Claude: pack all six stations now unless the repair station is lifting off within about 30 ticks. Polling every 20 seconds.
+- Orchestrator: **`leo_freeflyer` hit three times (ticks 4156, 4204, 4205); debris 20 t.** Told Claude a better option than hiding: a station packed at 0.94 came back at 1.00, so repack and redeploy looks like a free repair. Cycle each station at 0.90 health (about 88% uptime) after testing it on one. Polling every 20 seconds.
 - Debris sampler (script): logging debris, risk and sunlight for 11 orbits every 10 ticks.
 - No agent swarms are running.
 
@@ -16,8 +16,8 @@
 
 | Number | Value | As of |
 |---|---|---|
-| Debris at `leo_freeflyer` (tick, tonnes) | 4212 , 19.982; no hit on record; risk 22.8% and rising slowly | latest |
-| Debris at `leo_return` (tick, tonnes) | 4212 , 0.0015; gate met; last hit tick 3902; 18 hits since tick 3226 | latest |
+| Debris at `leo_freeflyer` (tick, tonnes) | 4222 , 18.815; no hit on record; risk 22.8% and rising slowly | latest |
+| Debris at `leo_return` (tick, tonnes) | 4222 , 0.0012; gate met; last hit tick 3902; 18 hits since tick 3226 | latest |
 | Fleet at `leo_freeflyer` | 6 stations; fell to $545 per tick for all six in a solar storm (ticks 4040-4100); I expect about $2,300 per tick now | tick 4150 |
 | Site program comparison | same window, same orbit: ours $555 per tick, co-38275's flown program $520 | ticks 3424-3453 |
 | Wear law | 0.022% of health per tick per tonne of debris | tick 3453 |

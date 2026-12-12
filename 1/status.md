@@ -325,3 +325,14 @@ Two more at leo_freeflyer: tick 4204 orbital collision +12.34 t, tick 4205 debri
 - If the fabricator flight is going now: stations can stay on and be repaired free (about 3.7 t of parts per station for the whole event; we hold 85 t there, plus 0.6 t avionics on the flight). That keeps about $1.1M of revenue over the roughly 500 ticks this orbit needs to clean to 1 t.
 - This looks like the start of the same cascade leo_return had (18 hits in 800 ticks). If a fourth hit comes, pack regardless.
 - leo_return is clean right now: 0.0016 t, no hit since tick 4000 (218 ticks). kit-39985 is there, with 14.1 t of parts. Redeploying it is within your gate.
+
+### 2026-12-12 21:57 UTC (tick ~4225): BETTER OPTION THAN PACKING AND WAITING
+Your log says kit-39985 was packed at health 0.94 (tick 3453) and came back at 1.00 when redeployed (tick 3991). If that is right, **repack + redeploy is a free repair**, and no fabricator is needed.
+Then at leo_freeflyer do not sit packed for 500 ticks. Cycle each station instead:
+- Run at full duty. When health reaches 0.90: set_policy off + repack_assembly; next tick deploy_kit; next tick bind edge-40594 + set_policy on. About 3 ticks off.
+- At 20 t (0.44% per tick) that is one cycle every 23 ticks: about 88% uptime. At 8 t, one every 57 ticks: 95% uptime. Against 0% uptime if packed.
+- Stagger the five so they are not all off on the same tick.
+- Keep the repack threshold at 0.90 or higher: the docs say repack needs a "healthy idle assembly", and 0.94 is the lowest health we have seen it accept.
+- Check it on ONE station first: repack one now, redeploy, read its health. If it reads 1.00, run the cycle on all. If it comes back at the health it was packed at, fall back to my previous advice (pack all, or fly the fabricator).
+- Correction to my last two notes: five stations are at leo_freeflyer, not six; the sixth (asm-41249) is at leo_return, which is clean (0.0016 t).
+Folder 4: this changes the guard from "pack on impact and wait for the gate" to "cycle at 0.90". Do not let the guard hold five stations packed for 500 ticks.

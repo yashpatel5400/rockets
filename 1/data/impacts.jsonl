@@ -114,3 +114,8 @@
 {"id": "imp-04205-fd0d", "tick": 4205, "node_id": "sso_polar", "kind": "debris_strike", "debris_added_t": 2.93, "energy_gj": 40.8, "rel_vel_kms": 11.25}
 {"id": "imp-04205-1592", "tick": 4205, "node_id": "leo_freeflyer", "kind": "debris_strike", "debris_added_t": 2.44, "energy_gj": 36.9, "rel_vel_kms": 11.73}
 {"id": "imp-04204-ad83", "tick": 4204, "node_id": "leo_freeflyer", "kind": "orbital_collision", "debris_added_t": 12.34, "energy_gj": 830.2, "rel_vel_kms": 11.6}
+{"id": "imp-04220-f7c4", "tick": 4220, "node_id": "sso_polar", "kind": "debris_strike", "debris_added_t": 2.06, "energy_gj": 20.5, "rel_vel_kms": 9.51}
+{"id": "imp-04219-5abf", "tick": 4219, "node_id": "sso_polar", "kind": "debris_strike", "debris_added_t": 3.36, "energy_gj": 51.5, "rel_vel_kms": 11.8}
+{"id": "imp-04217-d571", "tick": 4217, "node_id": "sso_polar", "kind": "debris_strike", "debris_added_t": 2.79, "energy_gj": 42.1, "rel_vel_kms": 11.71}
+{"id": "imp-04216-3818", "tick": 4216, "node_id": "sso_polar", "kind": "debris_strike", "debris_added_t": 3.22, "energy_gj": 31.3, "rel_vel_kms": 9.4}
+{"id": "imp-04215-2d03", "tick": 4215, "node_id": "sso_polar", "kind": "debris_strike", "debris_added_t": 2.67, "energy_gj": 47.2, "rel_vel_kms": 12.68}
