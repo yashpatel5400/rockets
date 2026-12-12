@@ -287,3 +287,12 @@ Every batch sent, with its approval id. Newest at the bottom.
   - tick 4570 ok=True: updated policy on asm-41607
   - tick 4570 ok=False: drain onboard propellant via refuel_assembly before repacking
 - **NOT OK: agent stops this line of action and waits for a human.**
+
+### RISK-3-002 use 1/60 (agent, 2026-12-12 22:14 UTC, tick 4628 -> 4629)
+- why: RISK 3-002: register 2 static-frame blueprints ($0)
+- idempotency_key: `uzay-RISK-3-002-1-06f191aaeb2e7885`  HTTP: 200
+- actions: `[{"kind": "register_blueprint", "name": "uzay_static_solar12", "frame": "frame_static", "modules": ["solar_array", "solar_array", "solar_array", "solar_array", "solar_array", "solar_array", "solar_array", "solar_array", "solar_array", "solar_array", "solar_array", "solar_array"]}, {"kind": "register_blueprint", "name": "uzay_static_tank12", "frame": "frame_static", "modules": ["propellant_tank", "propellant_tank", "propellant_tank", "propellant_tank", "propellant_tank", "propellant_tank", "propellant_tank", "propellant_tank", "propellant_tank", "propellant_tank", "propellant_tank", "propellant_tank"]}]`
+- cash before: 2004061.92  after: 2004061.92
+- reaction: POST at 22:14:51 UTC
+  - tick 4629 ok=True: registered blueprint 'uzay_static_solar12' (bp-43098)
+  - tick 4629 ok=True: registered blueprint 'uzay_static_tank12' (bp-43099)
