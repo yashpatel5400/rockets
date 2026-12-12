@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 1 s ago, tick 3801). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 1 s ago, tick 3822). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Debris (tick 3790):** `leo_return` **10.4146 t** (CRITICAL, impacts last 30 ticks: 1) · `leo_freeflyer` **0.0135 t** (ok, impacts last 30 ticks: 0)
+**Debris (tick 3812):** `leo_return` **10.9774 t** (CRITICAL, impacts last 30 ticks: 2) · `leo_freeflyer` **0.0118 t** (ok, impacts last 30 ticks: 0)
 
-**Updated:** 2026-12-12 21:40 UTC · **Game tick:** 3801
+**Updated:** 2026-12-12 21:40 UTC · **Game tick:** 3822
 
 ## Working on now
 
@@ -20,9 +20,9 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 914 packets, 0 unfilled gaps | tick 3801 |
-| Cash | $2,941,959.18 (-1,056,815.77 since tick 2956, no commands) | tick 3801 |
-| Fleet | uzay_pod_2 @ leo_freeflyer 100% 305.2 K; uzay_pod_3 @ leo_freeflyer 100% 305.1 K | tick 3801 |
+| Recorder | LIVE, 935 packets, 0 unfilled gaps | tick 3822 |
+| Cash | $2,978,723.53 (-1,020,051.42 since tick 2956, no commands) | tick 3822 |
+| Fleet | uzay_pod_2 @ leo_freeflyer 100% 305.2 K; uzay_pod_3 @ leo_freeflyer 100% 305.2 K | tick 3822 |
 | Batches sent | 2 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
@@ -32,16 +32,16 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 |---|---|---|
 | Pad and dish fees (tariff 3-001) | $2,100 | Ops area |
 | Software licenses (4-001/4-002) | $0 | Ops |
-| Beamed power revenue | $31,657 | pilot (Claude / folder 1) |
-| Orbital compute revenue | $45,369 | pilot (Claude / folder 1) |
+| Beamed power revenue | $43,051 | pilot (Claude / folder 1) |
+| Orbital compute revenue | $62,270 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$1,817 | company |
-| **NEV** | **$3,565,513** | tick 3799 (start $4,000,000) |
+| **NEV** | **$3,593,730** | tick 3815 (start $4,000,000) |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 914 packets, seq 1497-2410, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 935 packets, seq 1497-2431, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-12 21:40 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
@@ -100,15 +100,17 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x1
-- guard.py: `GET /v1/catalog (public, no token)` x4
+- debris.py: `GET /v1/catalog (public, no token)` x2
+- guard.py: `GET /v1/catalog (public, no token)` x24
 - opportunities.py: `GET /v1/comms (public, no token)` x1
 - opportunities.py: `GET /v1/market/macro (public, no token)` x1
 - opportunities.py: `GET /v1/rfps (public, no token)` x1
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
+- snapshot.py: `GET /v1/company/telemetry?compact=0` x2
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 21:40 UTC: CRITICAL DEBRIS ALARM
+- 2026-12-12 21:40 UTC (tick 3802): ALARM
 - 2026-12-12 21:40 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:39 UTC (tick 3790): ALARM
 - 2026-12-12 21:39 UTC: CRITICAL DEBRIS ALARM
@@ -117,5 +119,3 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 - 2026-12-12 21:38 UTC: CLEARED DEBRIS ALARM
 - 2026-12-12 21:38 UTC: pack-away guard dry-run time (answer to Claude item 3): guard READY; it arms the moment "APPROVED 4-003" appears (read from the 5-second watch clone, no git pull on the critical path).
 - 2026-12-12 21:37 UTC (tick 3749): ALARM
-- 2026-12-12 21:37 UTC: CRITICAL DEBRIS ALARM
-- 2026-12-12 21:37 UTC (tick 3741): ALARM
