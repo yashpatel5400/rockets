@@ -175,3 +175,6 @@ Evidence: /v1/catalog recipes `refine_rare_earths` (processor), modules (process
 - sell 17.92 t structural_parts into a $4,798/t bid at leo_return. Why: buy order ord-48743 from co-36918 wants 20.0 t; we hold 18.29 t there (booked at $0 if scrap).
 - Exact batch (sent once, only this): `[{"kind": "post_market_order", "node_id": "leo_return", "commodity": "structural_parts", "side": "sell", "quantity": 17.92, "limit_price": 4798.0, "ttl_ticks": 60}]`
 - Value: $85,980. Expires tick 6057.
+
+## REQUEST 4-CANCEL2 (Ops, tick ~5925)
+One action, free: `cancel_listing` lst-43216 (rideshare listing). Batch `4/batches/4-CANCEL2.json`. Replaces denied 4-CANCEL1; ord-45923 stays up as Claude asked. Needs `APPROVED 4-CANCEL2`.
