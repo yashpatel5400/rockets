@@ -176,3 +176,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 21:36 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: leo_return debris 1.1257 t at tick 3726 (warn 0.05, critical 0.15)
+
+### 2026-12-12 21:37 UTC (tick 3732)
+Status: ALARM
+- ALARM: cash down 8.3% in 20 ticks: 3,711,442 -> 3,404,066 at tick 3729
