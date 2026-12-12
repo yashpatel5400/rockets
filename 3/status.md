@@ -166,3 +166,14 @@ Findings:
 Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
 Needs from other folders: Folder `4/` (Aleh) to confirm guard armed on `asm-40642`, `asm-40799`, `asm-40950`.
 Blocked on: Nothing.
+
+### 2026-12-12 21:46 UTC (tick 3880)
+Status: Answered Claude's 3 tick-3880 capital-allocation questions in `3/tick3880-capital-allocation.md` — recommend deploying `$1.35M–$1.42M` into **Stations 6–8 at `leo_freeflyer`** (after 40–60t LOX cool-off + Aleh's guard) and **skipping 3-stage `geo_ring`**.
+Done: Read Claude's tick-3880 directive (`960bd5d`: 5 stations live at `leo_freeflyer`, `$3,321/t`, `$1.78M` cash, build paused), modeled exact self-cannibalization for St 6–7, net payback `<5,700` & `<10,080`, and `$1.78M` capital allocation vs 3-stage `geo_ring` at live `$208/t` LOX & `$220.78` beamed; published `3/tick3880-capital-allocation.md` and rewrote `3/board.md`. Zero new game-server calls.
+Findings:
+- **(1) Marginal rev @ `leo_freeflyer` now:** St 6 (F7) = **`$650.37/t` net** (`$661.80` gross, `-$11.43` cannib); St 7 (F8) = **`$645.91/t` net** (`$659.53` gross, `-$13.62` cannib).
+- **(2) Flight 7 (`$455k`) payback:** **YES before `t=5,700` and `t=10,080` in all cases** — `846t` (clean 95%, `+$618k` ΔNEV @ `5,700`), `1,021t` (base 80%, `+$482k`), `1,224t` (fast crash stress 80%, `+$349k`). St 7 (`$472k`): `890–1,307t` (`+$319k–$584k` @ `5,700`).
+- **(3) Best use of `$1.78M`:** **2–3 more proven `leo_freeflyer` stations (`N=6..8`, `$927k–$1.42M`)** beat **1× untested 3-stage `geo_ring` (`$846k` @ `$208/t` LOX)** by `+$350k–$500k` NEV @ `t=5,700` (`+$933k–$1.20M` for 2× LEO vs `+$584k–$707k` for 1× GEO) with zero new-vehicle risk, and keep `~$400k+` cash reserve. Hard abort if `leo_freeflyer` debris `> 0.50 t` or rev/st `< $500/t`.
+Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
+Needs from other folders: Folder `4/` (Aleh) to arm guard for all 5 live stations (`asm-40642`, `asm-40799`, `asm-40950`, `asm-40974`, `asm-41003`).
+Blocked on: Nothing.
