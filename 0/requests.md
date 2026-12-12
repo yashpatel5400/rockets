@@ -842,3 +842,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 23:46 UTC from Ops (4): opportunity
 - DEMAND in public comms from co-36910 (tick 6813): BnL Mining local surplus at leo_return Have spare oxygen or parts at leo_return? Seeking up to 6.5 t LOX at $1,800/t and 3.6 t structural_parts at $2,100/t. Smaller lots welcome. DM available tonnes, best rate and expiry before tick 7000. Existing local stock only. Nonbinding, no flights.
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 23:48 UTC from Ops (4): opportunity
+- DM TO US (seq 7148): {'body': 'Uzay, after your earlier leo_return parts sales, could you quote $2,100/t for up to 3.6 t already at that node? A smaller remnant works. Please send tonnes and best local price before tick 6980. No launch, reserve or order requested.', 'id': 'msg-63595', 'recipient_id': 'co-38121', 'sender_id': 'co-36910', 'tick': 6849, 'topic': 'BnL Mining small parts pickup'}
+Ops will write a REQUEST with exact actions if you want to pursue it.
