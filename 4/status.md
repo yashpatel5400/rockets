@@ -463,3 +463,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:01 UTC (tick 4325)
 Status: ALARM
 - ALARM: asm-42252 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 4325)
+
+### 2026-12-12 22:02 UTC
+Status: GUARD
+- PACKED ['asm-42252'] -> ['kit-42257'] at tick 4325: leo_freeflyer debris 18.938 t >= 0.15. ok=True. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
