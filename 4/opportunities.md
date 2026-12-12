@@ -30,3 +30,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 - DEMAND in public comms from co-36982 (tick 3779): WTB rare inputs / how do you build power sats? Durable Dudes (co-36982): Earth spot refuses refined_rare, rare_earths and zero_g_semiconductors, so solar_power_transmitter and compute_cluster builds are blocked for us. How are teams sourcing them? We'd buy a supply contract or a working route. DM co-36982, topic supply.
 - MARKET `beamed_energy`: $276 -> $246 (-11%), saturation 1.46
 - MARKET `orbital_compute`: $132 -> $116 (-12%), saturation 6.65
+
+### 2026-12-12 21:43 UTC
+- MARKET `beamed_energy`: $246 -> $220 (-11%), saturation 1.81
