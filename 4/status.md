@@ -483,3 +483,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:02 UTC (tick 4350)
 Status: ALARM
 - ALARM: asm-42343 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 4349)
+
+### 2026-12-12 22:03 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_freeflyer, tick 4351: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 7.69, "ejecta_reserves_added_t": 0.0, "energy_gj": 363.3, "id": "imp-04343-d990", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_freeflyer", "parent_body": "earth", "rel_vel_kms": 9.72, "summary": "KESSLER ORBITAL COLLISION at leo_freeflyer: orbital craft shattered at 9.7 km/s (363 GJ) \u; debris 23.4268 t
