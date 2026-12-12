@@ -133,7 +133,7 @@ def main():
                 continue      # Claude's rockets/tankers are not stations: repack is refused for fuelled stages
             h = a.get("health", 1.0)
             why = list(node_danger.get(a.get("node_id"), []))
-            if a.get("label") == "uzay_trial_1":   # Claude 23:50: pack ONLY on a new impact at the node or a one-tick drop > 0.5%
+            if a.get("node_id") == "leo_freeflyer" or a.get("label") == "uzay_trial_1":   # Claude 23:53 CHANGE GUARD: at leo_freeflyer pack ONLY on a new impact there or a one-tick drop > 0.5%; no debris threshold
                 why = [w for w in why if w.startswith("new impact")]
                 if asm in prev_h and prev_h[asm] - h > 0.005:
                     why.append(f"{asm} health fell {100 * (prev_h[asm] - h):.2f}% in one tick")
