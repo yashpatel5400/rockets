@@ -217,3 +217,7 @@ Status: STATION GUARD ARMED (4-003). It sees asm-40642 at leo_freeflyer (health 
 Done: on a new impact at the station's node, debris >= 0.15 t, or a > 0.5% one-tick health drop, it sends set_policy off + repack_assembly in one batch. Catalog read every 2.0 s while a station is up. Dry-run timing: catalog fetch 0.16 s + gate 0.01 s + POST 0.12-0.34 s; impact to POST <= 2.5 s (1 tick). Max 3 pack-aways under 4-003, then it stops and asks.
 4-004 approved: redeploy stays DISARMED for kit-39985 (your word: stays packed). I will arm it per kit only when you name the kit. Pods rebind edge-40594.
 4-005 scrap seller: HELD (stopped). Watcher now also polls 0/urgent.md every 5 s.
+
+### 2026-12-12 21:39 UTC (tick 3785)
+Status: ALARM
+- ALARM: cash down 12.6% in 20 ticks: 3,334,433 -> 2,913,516 at tick 3783
