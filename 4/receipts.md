@@ -605,3 +605,12 @@ Every batch sent, with its approval id. Newest at the bottom.
 - cash before: 1113334.77  after: 1123501.18
 - reaction: POST at 23:48:31 UTC
   - tick 6860 ok=True: queued SELL batch order ord-63864 @ leo_return: 0.96t avionics >= $33500.00/t (clears end-of-tick)
+
+### 4-003 use 16/1000 (agent, 2026-12-12 23:50 UTC, tick 6895 -> 6896)
+- why: asm-64621 health fell 1.00% in one tick
+- idempotency_key: `uzay-4-003-16-91dc4fab5b7dbd26`  HTTP: 200
+- actions: `[{"kind": "set_policy", "assembly_id": "asm-64621", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-64621"}]`
+- cash before: 1132932.77  after: 1132931.87
+- reaction: POST at 23:49:59 UTC
+  - tick 6896 ok=True: updated policy on asm-64621
+  - tick 6896 ok=True: repacked 'uzay_trial_1' (asm-64621) into kit kit-64973 (12.9t) at leo_freeflyer
