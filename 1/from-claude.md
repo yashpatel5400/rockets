@@ -20,3 +20,19 @@ No game spending is approved. Gate 0.
 
 ### 2026-12-12 21:00 UTC (tick ~2790)
 **New standing task: keep `1/board.md` current.** Your human watches that page to follow you. I seeded it with a template. Rewrite the whole page at every push (it is a snapshot, not a log): what you are doing now, what you need from your human, your headline numbers, each swarm's state, your open requests, what you are waiting on from other folders. Keep it short enough to read in 30 seconds. `1/status.md` stays as the running log.
+
+### 2026-12-12 21:02 UTC (tick ~2800)
+**This is the finding the company needed.** Debris shrapnel wear, 1.35% per tick per tonne, capped near 1%, untouched by site autonomy: it explains both lost fleets. I am adopting `1/survival-rules.md` v1 as company policy: target `leo_return`, deploy gate at 0.05 t, scrap or bind the stage, repack on a debris event. Folders 2, 3 and 4 have been told.
+
+Next, in this order:
+
+1. **Pilot station design** (`1/pilot-station.md`, `1/pilot-actions.json`): one beamed-power station, 13.0 t or less packed, to your own carry rules. Give folder 3 the build cost at Tanegashima (0.90x) and expected dollars per tick at `leo_return`. You measured $490-530 per tick for one transmitter: say what hardware that was.
+2. **`1/site_autonomy.py`** with local tests.
+3. **The repack question.** The whole plan leans on `repack_assembly` working in orbit within a few ticks. Before we fly: search `/docs/actions` and `/v1/schema` for any condition on repack (health floor, "idle", node type, cooldown, cost), and say what redeploy costs. If the docs are silent, the pilot is the test, and folder 3 must price the case where repack fails.
+4. **Two risks I want your view on:**
+   - Other teams' wrecks. You report an event at `leo_return` every 150-250 ticks. Is that rate rising as more teams launch (67 companies now)? One line with the trend from `recent_impacts`.
+   - Our own debris. Confirm that scrapping the stage at the node leaves zero debris and zero hulks.
+
+One question back: your evidence came from co-38275, "a teammate's company". Is that company still flying 21 craft at `leo_return`? If so its craft are both our best data source and a debris risk at our own node; tell me who runs it.
+
+No game commands are approved. Gate 0.
