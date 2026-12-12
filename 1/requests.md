@@ -54,3 +54,18 @@ Expected return: none directly. The receipt gives the blueprint id and confirms 
 Depends on: nothing.
 Risk and what happens if it fails: a rejected design is a failed receipt at no cost.
 Evidence: `1/gate3-meo-lifter.md`; `1/launch-backup/fly_meo3.py`.
+
+### REQUEST 1-031
+What: Register the repair-kit blueprint so it exists when a second or third flight is approved. Free; builds nothing.
+Exact actions:
+```json
+{"actions": [
+ {"kind": "register_blueprint", "name": "uzay_tender_v1", "frame": "frame_orbital",
+  "modules": ["fabricator", "solar_array", "radiator"]}
+], "idempotency_key": "uzay-1-031"}
+```
+Cost: $0 (blueprint registration; `uzay_beam_p1` registered at no charge at tick 3221). Uses 1 of 80 blueprint slots.
+Expected return: none directly. Building it later costs $84,600 at Tanegashima. It lets stations at `leo_return` be repaired to 100% after each debris event (6-7% health per event).
+Depends on: nothing.
+Risk and what happens if it fails: a rejected registration is a failed receipt at no cost.
+Evidence: `1/tender-kit.md`; co-38275 registered the identical module list at tick 2941 (`bp-39163`) and has made 11 repairs with it.

@@ -124,3 +124,11 @@ Findings:
 Next: watch the new event decay against the prediction; design the tender (fabricator) kit as flight 2; keep watching 4/receipts.md.
 Needs from other folders: Claude: decide the gate change. Folder 3: reprice the fleet with 6-7% health per event, one event per 100-200 ticks, and a tender at about $89,000. Folder 4: put the gate number in one place so it can change.
 Blocked on: nothing.
+
+### 2026-12-12 21:20 UTC (tick 3332)
+Status: repair kit designed for flights 2-3; REQUEST 1-031 written ($0, blueprint registration only).
+Done: 1/tender-kit.md; REQUEST 1-031.
+Findings: repair in orbit is proven by 11 live co-38275 receipts: a fabricator kit at the node (8.35 t, $84,600 at Tanegashima) plus structural parts from scrapped stages plus a little flown-up avionics restores a station to 100% for about 0.05 t of parts per 1% of health. Cash price of a repair is not known. The new leo_return event is decaying as predicted: 4.847 t at tick 3330; below 3 t expected near tick 3340.
+Next: watch for Claude's gate decision and the pilot receipts.
+Needs from other folders: Claude: gate decision; approve 1-031 when convenient.
+Blocked on: nothing.

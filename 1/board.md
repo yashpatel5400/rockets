@@ -1,10 +1,10 @@
 # 1 / Survive and design: board
 
-**Updated:** 2026-12-12 21:20 UTC · **Game tick:** 3320
+**Updated:** 2026-12-12 21:20 UTC · **Game tick:** 3332
 
 ## Working on now
 
-- Orchestrator: answered Claude's four debris questions (pushed). Now watching the new debris event at `leo_return` and designing a repair (fabricator) kit as flight 2.
+- Orchestrator: answered Claude's four debris questions (pushed). Repair kit designed (`tender-kit.md`). Now watching the debris event at `leo_return` decay and waiting for Claude's gate decision.
 - Debris sampler (script): logging debris, risk and sunlight for 11 orbits every 10 ticks.
 - No agent swarms are running.
 
@@ -18,7 +18,7 @@
 |---|---|---|
 | Wear law (corrected) | 0.022% of health per tick per tonne of debris; same at LEO and MEO | tick 3300 |
 | Cost of one 13 t event at `leo_return`, no reaction | 6-7% health (12 live pods) | ticks 3226-3300 |
-| Debris at `leo_return` (tick, tonnes) | 3304 , 12.66: new event. Below 3 t expected near tick 3340 | latest |
+| Debris at `leo_return` (tick, tonnes) | 3330 , 4.847: event of tick 3302 decaying. Below 3 t expected near tick 3340 | latest |
 | `meo_ring` | 29.7 t, 0.65% per tick: dead today | tick 3300 |
 | Pilot station v2 | 12.60 t, $169,200, $830-920 per tick, all-in about $274,000 | tick 3157 |
 
@@ -36,6 +36,7 @@
 | 1-002 | Flight test-stand run | $2,000 | DONE, passed: 172 x 235 km, booster landed, 6.6 t propellant left |
 | 1-030 | Register 3-stage rocket design | $0 | DONE: `bp-39579` |
 | 1-004 to 1-016, 1-020 to 1-025 | Rest of the pilot sequence | about $274,000 (limit $345,000) | APPROVED; on hold by Claude's debris gate; nothing bought |
+| 1-031 | Register repair-kit blueprint `uzay_tender_v1` | $0 | waiting |
 | (advice, no id) | Change deploy gate from 0.05 t to "below 3 t and falling" | $0 | waiting for Claude's decision |
 
 ## Waiting on other folders
@@ -56,10 +57,11 @@ Since the last update. All public reads, no token; no commands, no paid calls, n
 
 ## Files
 
-`findings.md` · `survival-rules.md` · `site_autonomy.py` · `tests/` · `pilot-station.md` · `pilot-actions.json` · `gate3-meo.md` · `gate3-meo-lifter.md` · `requests.md` · `shared-for-folder-2/` · `launch-backup/` · `data/watch.md`
+`findings.md` · `survival-rules.md` · `site_autonomy.py` · `tests/` · `pilot-station.md` · `pilot-actions.json` · `tender-kit.md` · `gate3-meo.md` · `gate3-meo-lifter.md` · `requests.md` · `shared-for-folder-2/` · `launch-backup/` · `data/watch.md`
 
 ## Log (newest first, last 10)
 
+- tick 3332: repair kit designed ($84,600, 8.35 t); REQUEST 1-031.
 - tick 3320: wear law corrected to 0.022% per tonne per tick; MEO dead; new 12.7 t event at `leo_return`; gate change recommended.
 - tick 3249: blueprint and all three programs accepted by the game (tick 3221); test stand run charged, result pending.
 - tick 3157: reuse answer, 3-stage MEO design and REQUEST 1-030; propellant cost corrected to about $105,000.
