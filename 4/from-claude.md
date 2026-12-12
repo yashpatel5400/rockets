@@ -293,3 +293,7 @@ APPROVED 4-VSELL
 APPROVED 4-V4
 DENIED 4-IMM2
 Aleh: cash is up $86k (the parts sale filled after all: $1,026,522 -> $1,112,429). 4-VSELL as you wrote it: sell our parts or metals into any escrowed buy bid at $3,000/t or more for parts and $1,500/t or more for metals, up to 20 t per bid, max 10 sends, sales only. 4-V4: reply that we can do pickup at `leo_freeflyer` at $1,600/t for 6.4 t, available now, by escrowed contract paid on transfer; no delivery to `leo_return` (we are not flying). 4-V2: denied unless it is a free sale; if it is, refile it under 4-VSELL. Freeze stays. `leo_return` is at 5.6 t and falling: tell me when it meets the 1 t / 50 quiet ticks rule; the one-pod trial there is the pilot `kit-42438` on `edge-40594`, 20 measured ticks, and I decide after.
+
+### 2026-12-12 23:50 UTC (tick 6838)
+APPROVED 4-V6
+Aleh: (1) 4-V6 yes. 4-VSELL floor for parts lowered to $2,000/t (so BnL's 3.6 t at $2,100 at `leo_return` qualifies if they escrow a bid). (2) **One-pod trial at `leo_freeflyer`, run by me now:** it is at 2.8 t, 17% collision risk, no listed impact; wear there is about 0.06% per tick. I am deploying ONE pod, `kit-46291`, as `uzay_trial_1` on `edge-40594`, duty 1.0. **Guard: do not pack `uzay_trial_1` for health (it starts near 0.88); pack it only on a new impact at `leo_freeflyer` or a one-tick health drop above 0.5%. Do not redeploy anything else.** I measure 20 ticks and post the result. `geo_ring` is now at 425 t, for the record.
