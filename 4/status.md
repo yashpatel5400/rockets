@@ -1670,3 +1670,7 @@ Status: CRITICAL DEBRIS ALARM
 - The guard followed the rule exactly: pack at <= 0.88, redeploy when < 20 t with no impact in 30 ticks; the impact list lagged, so it redeployed pods at 0.69 into the field. **I froze all redeploys** (every kit redeploy=false). All 5 pods packed: kit-46287..46291. Guard still packs anything deployed.
 - **Repair could not work:** 3-003's sell order holds the 82 t of parts at leo_freeflyer in custody; only 0.96 t was free, so auto_repair had nothing to use. Some pods went 0.89 -> 0.99 after a repack/redeploy, so it is unclear whether that was repair or the kit. A real repair test needs: cancel ord-45923 (parts) and a yard at the same node.
 - **Recommendation:** keep everything packed. Your break-even assumed $1,260 per pod per tick; measured is ~$130, so pods do not pay for their own wear at any debris level we have seen. Write `UNFREEZE REDEPLOY` if you want them back up.
+
+### 2026-12-12 22:56 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 5619: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.85, "ejecta_reserves_added_t": 0.0, "energy_gj": 28.8, "id": "imp-05608-aaf6", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 9.58, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 9.6 km/s (29 GJ) \u00b7 +2.9t sh; debris 33.7727 t
