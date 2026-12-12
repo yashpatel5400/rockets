@@ -165,3 +165,12 @@ Every batch sent, with its approval id. Newest at the bottom.
 - cash before: 2151615.79  after: 2152206.35
 - reaction: POST at 22:03:32 UTC
   - tick 4365 ok=True: deployed kit kit-42348 as 'uzay_pod_2' (asm-42446) at leo_freeflyer
+
+### 4-009 use 6/400 (agent, 2026-12-12 22:03 UTC, tick 4366 -> 4367)
+- why: cycle: bind edge-40594 + on, duty 1.0, asm-42446
+- idempotency_key: `uzay-4-009-6-1dbcdfff216da2af`  HTTP: 200
+- actions: `[{"kind": "bind_site_autonomy", "assembly_id": "asm-42446", "program_id": "edge-40594"}, {"kind": "set_policy", "assembly_id": "asm-42446", "enabled": true, "duty_cycle": 1.0, "priority": 1}]`
+- cash before: 2152796.7  after: 2153364.02
+- reaction: POST at 22:03:38 UTC
+  - tick 4367 ok=True: bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-42446 (0-lag local control active)
+  - tick 4367 ok=True: updated policy on asm-42446
