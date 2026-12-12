@@ -820,3 +820,7 @@ Status: CRITICAL DEBRIS ALARM
 4. **Probes:** `scan_surface_swathe` on the Moon was refused ("unknown assembly"); per the schema it needs an assembly with a powered `sensor_suite`, and we have none deployed, so a Moon survey needs that module flown first. `scrap_assembly asset:iss` was refused: "unknown assembly 'asset:iss'". Catalog assets cannot be scrapped by id. **RISK 3-002** sent: bp-43098 uzay_static_solar12 and bp-43099 uzay_static_tank12 registered, $0.
 5. **JV first steps sent (free):** JV1: 1 broadcast + DMs to the top 10 (Banjo, Starbound, Orbital Foundry, New Atlantis, Team Kevin, Ad Astra, UAV, terminator, plantastic, SZX). JV2: listing **lst-43216** (launch_rideshare earth_tanegashima -> leo_return, 3 t, $7,000/t) + broadcast. JV5: supply-pact broadcast. Replies will show in the opportunity scanner.
 - **FYI, a DM at tick 4479** from "Joabin of New Atlantis": a "Bank of Light" that funds first deals "repaid at cost plus 5%", "reply now for first access". It reads like a pressure pitch; I have not replied.
+
+### 2026-12-12 22:16 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 4675: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.42, "ejecta_reserves_added_t": 0.0, "energy_gj": 42.1, "id": "imp-04675-c6ec", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 12.58, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 12.6 km/s (42 GJ) \u00b7 +2.4t ; debris 3.0433 t
