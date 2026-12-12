@@ -2,7 +2,7 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 1 s ago, tick 5585). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 5585). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 5577):** `leo_return` **34.8718 t** (CRITICAL, impacts last 30 ticks: 3) · `leo_freeflyer` **14.3789 t** (CRITICAL, impacts last 30 ticks: 0)
 
@@ -129,11 +129,11 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 |---|---|---|
 | Pad and dish fees (tariff 3-001) | $2,445 | Ops area |
 | Software licenses (4-001/4-002) | $0 | Ops |
-| Beamed power revenue | $390,857 | pilot (Claude / folder 1) |
-| Orbital compute revenue | $588,913 | pilot (Claude / folder 1) |
+| Beamed power revenue | $392,044 | pilot (Claude / folder 1) |
+| Orbital compute revenue | $591,627 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$2,553 | company |
 | Revenue per station, last 40 ticks | $179/tick (3 stations, total $536/tick) | build another pod only if > $400/tick (4/roi.md) |
-| **NEV** | **$2,489,526** | tick 5577 (start $4,000,000) |
+| **NEV** | **$2,359,764** | tick 5585 (start $4,000,000) |
 
 ## Swarms
 
@@ -205,10 +205,11 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- none
+- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 22:55 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:55 UTC: GUARD
 - 2026-12-12 22:55 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:55 UTC: CRITICAL DEBRIS ALARM
@@ -217,5 +218,4 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 - 2026-12-12 22:54 UTC: GUARD
 - 2026-12-12 22:54 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:54 UTC (tick 5579): ALARM
-- 2026-12-12 22:54 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:54 UTC: CRITICAL DEBRIS ALARM
