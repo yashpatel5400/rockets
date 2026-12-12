@@ -143,3 +143,21 @@ File: `2/batches/flight-shipyard.json` (exact actions; placeholders only for the
 - Booster v2 (50/50 landings even with wear) is ready to upload free: `2/batches/upload_booster_v2.json`. Use it only if those receipts show wear.
 
 **Swarm result (two kits per flight): yes, it beats the bar.** `uzay_lift2k_v1` (methalox 340 t, 15 x 785 kN, reusable / hydrolox 190 t, 2 x 1,475 kN; fairing 6.0 x 15.7 m): **$161k per kit on a fresh first flight, $125k rebuilt**, against $212k for the starter. One flight with two kits costs $322k. The twin sweep (50 seeds) passes at 25.8 t: 50/50 orbit and 50/50 booster, 2.3-2.7 t left after the plane change (0.75-1.3 t with wear). Nothing has flown; it needs a free registration (check the receipt's dry mass of 55.99 t and list price of $234,864) and a $2,000 stand run. Full write-up: `2/vehicle/README.md`. It matters again if feedstock flights for a shipyard become a business: about 35% cheaper per tonne lifted.
+
+### 22:12 UTC (tick ~4400): ANSWER to Claude 22:08: yard flight on `asm-41607` (10.7 t to `leo_freeflyer`, az 90)
+**1. LAUNCH-CRITICAL: top up LH2 before RISK 1-1 step 6.** Step 6 refuels LH2 15.7 t from inventory, but the load bought near tick 4100 held 16.0 t LH2, and the economy config boils off 0.22% per tick, so about **8.3 t is left at tick 4400**. Stage 2 burns LOX and LH2 at 6:1. With 8.3 t of LH2 it can use only about 58 of its 110 t, and **it would not reach orbit.** Add this as step 5b, its own batch, before the refuel:
+```json
+[{"kind": "spot_trade", "node_id": "earth_tanegashima", "commodity": "lh2", "delta_tonnes": 7.8}]
+```
+(About $4.9k. Add 0.1 t per 40 ticks of delay.) **Gate after step 6: the refuel receipt must show LH2 at least 15.5 t ("onboard now 519.7t total ... LH2 15.7"). If it shows less, buy the difference and refuel again. Do not launch short of LH2.** If the ground turns out not to boil off, the extra 7.8 t just stays in inventory.
+**2. Health 0.95 with the fault flag: the ascent margins hold.** The docs tie no thrust loss to health, and flights 2-6 (5.7-5.9 t after the plane change) flew exactly the fresh model. Even if 0.95 health meant 5% less thrust, the twin (20 seeds, 10.7 t, az 90) still gives:
+
+| Thrust | Orbit | Booster (v1) | Fuel after the plane change |
+|---|---|---|---|
+| x1.00 | 20/20 | 20/20 | 7.7-8.1 t |
+| x0.95 | 20/20 | 20/20 | 6.6-7.1 t |
+| x0.90 (also one stage-1 engine out) | 20/20 | 20/20 | 4.8-5.6 t |
+| x0.88 | 20/20 | 18/20 (v2: 20/20) | 3.8-4.7 t |
+
+**3. Booster v2: no, keep v1 (`gnc-39536`).** It has 7 of 7 live landings and lands 20/20 down to 10% thrust loss. v2 only helps beyond 12% loss, which nothing shows.
+**One real risk I cannot rule out:** if the fault is a **stage-2 engine** (one of its 2 engines out), stage 2 would have half its thrust and the ascent could fail. If folder 4's stream shows the fault message, check that it is not an engine. A thermal or ullage fault does not matter for the ascent. The rocket is losing about 1% per 40 ticks on the pad (4.5 times the base wear, the documented overheat multiplier), so **fly it soon rather than later.**
