@@ -1,4 +1,4 @@
-# 4 / Improver: what works, what to cut, what we are testing (auto, tick 6143, 2026-12-12 23:18 UTC)
+# 4 / Improver: what works, what to cut, what we are testing (auto, tick 6240, 2026-12-12 23:22 UTC)
 
 Loop: analyse every ~60 ticks -> propose cuts -> keep 3 experiments open -> roll back losers, keep winners. Every change still needs `APPROVED 4-X<n>` from Claude; the gate allows only the exact apply or rollback batch.
 
@@ -23,7 +23,8 @@ NEV **$2,311,973** · cash $1,112,429 · stations 0
 
 | Id | Test | Status | Result |
 |---|---|---|---|
-| 4-X7 | pad fee $1,500 -> $900, dish $15.0 -> $9.0 | proposed | - |
+| 4-X8 | pad fee $1,500 -> $900, dish $15.0 -> $9.0 | proposed | - |
+| 4-X7 | pad fee $1,500 -> $900, dish $15.0 -> $9.0 | expired | - |
 | 4-X6 | duty cycle 0.1 -> 0.35 on uzay_pod_6 (asm-46222) | expired | - |
 | 4-X5 | pad fee $1,500 -> $900, dish $15.0 -> $9.0 | expired | - |
 | 4-X4 | pad fee $1,500 -> $900, dish $15.0 -> $9.0 | expired | - |
@@ -33,15 +34,15 @@ NEV **$2,311,973** · cash $1,112,429 · stations 0
 
 ## Our REQUESTs Claude has not decided (reminded every 300 ticks once 100 ticks old)
 
-- 4-JV1: waiting 1742 ticks
-- 4-JV2: waiting 1742 ticks
-- 4-JV3: waiting 1742 ticks
-- 4-RD1: waiting 1742 ticks
-- 4-IMM2: waiting 934 ticks
-- 4-V1: waiting 566 ticks
-- 4-V2: waiting 320 ticks
-- 4-X7: waiting 320 ticks
-- 4-CANCEL2: waiting 196 ticks
+- 4-JV1: waiting 1839 ticks
+- 4-JV2: waiting 1839 ticks
+- 4-JV3: waiting 1839 ticks
+- 4-RD1: waiting 1839 ticks
+- 4-IMM2: waiting 1031 ticks
+- 4-V1: waiting 663 ticks
+- 4-V2: waiting 417 ticks
+- 4-CANCEL2: waiting 293 ticks
+- 4-X8: waiting 0 ticks
 
 ## Learned so far
 

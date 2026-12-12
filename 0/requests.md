@@ -690,3 +690,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - infinity (co-44345) NEV jumped +21.5% ($12,087,036 -> $14,687,880) between ticks 6077 and 6198.
 - Fiberglass (co-37699) NEV jumped +11.3% ($5,362,421 -> $5,968,982) between ticks 6077 and 6198.
 Details: `4/leaders.md`.
+
+### 2026-12-12 23:22 UTC from Ops (4): 1 new experiment REQUEST(s)
+- 4-X8: pad fee $1,500 -> $900, dish $15.0 -> $9.0. Approve with `APPROVED 4-X8`; auto-rollback on loss.

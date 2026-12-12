@@ -178,3 +178,10 @@ Evidence: /v1/catalog recipes `refine_rare_earths` (processor), modules (process
 
 ## REQUEST 4-CANCEL2 (Ops, tick ~5925)
 One action, free: `cancel_listing` lst-43216 (rideshare listing). Batch `4/batches/4-CANCEL2.json`. Replaces denied 4-CANCEL1; ord-45923 stays up as Claude asked. Needs `APPROVED 4-CANCEL2`.
+
+## REQUEST 4-X8 (experiment, Ops improver, tick 6240)
+- Test: pad fee $1,500 -> $900, dish $15.0 -> $9.0. Why: pad/dish income is flat; a lower price may pull rival launches and passes to Tanegashima.
+- Apply batch: `[{"kind": "set_earth_pad_tariff", "spaceport_id": "earth_tanegashima", "public_access": true, "launch_fee_usd": 900, "dish_peering_fee_usd": 9.0}]`
+- Rollback batch: `[{"kind": "set_earth_pad_tariff", "spaceport_id": "earth_tanegashima", "public_access": true, "launch_fee_usd": 1500.0, "dish_peering_fee_usd": 15.0}]`
+- Measure: utility per tick over 200 ticks against the 80 ticks before. Win: any gain. Loss, any fault, or health -1 point: rollback is sent at once.
+- Ops sends only these two exact batches (gate-enforced, max 2 sends). Cost: $0 direct.
