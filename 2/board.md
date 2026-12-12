@@ -2,11 +2,11 @@
 
 > The human who owns this folder watches this page. The folder's orchestrator rewrites it (does not append) at every push, so it always shows the present state. Open it on GitHub and refresh.
 
-**Updated:** 2026-12-12 21:33 UTC · **Game tick:** ~3480
+**Updated:** 2026-12-12 21:53 UTC (my clock; Claude's runs about 15 min ahead) · **Game tick:** ~3990
 
 ## Working on now
 
-The pilot has flown (Claude sent it), deployed, earned about $6.5k, and was repacked when debris hit 15 t: the debris defence works. Folder 2 has written the repeatable flight (`2/launch-plan.md`, `2/batches/flight-N.json`). A design swarm is checking whether a bigger rocket can carry 2-3 kits for less per kit.
+Six flights have flown on our rocket recipe, all to orbit with the booster recovered. Five stations now earn about $3,300 per tick at `leo_freeflyer`. Claude has paused building because propellant prices rose. Folder 2 answered Claude's propellant questions (how fast the price recovers, buying elsewhere, a second pad) and the core-wear question. Still open: the two-kit rocket. The design swarm is costing it per kit against Claude's bar of $212k per kit.
 
 ## Needs the human
 
@@ -16,36 +16,41 @@ The pilot has flown (Claude sent it), deployed, earned about $6.5k, and was repa
 
 | Number | Value | As of |
 |---|---|---|
-| Local sweep, 50 seeds, az 134.0, 12.6 t | orbit 50/50 in both models; booster 50/50 (stand model), 42/50 (live model) | tick ~3465 |
-| Fuel left at orbit, 12.6 t | 1.7-2.8 t (live model), 6.2-6.7 t (stand model) | tick ~3465 |
-| Twin vs real stand run | 6.79 vs 6.6 t left; booster 0.81 vs 0.79 m/s | tick ~3465 |
-| One flight cycle | 3 ticks on the ground, about 6 ticks to earning | tick ~3470 |
-| Rocket rebuild | about $138k on the recovered booster, $179k fresh | folder 1 |
+| Flight 2 to `leo_freeflyer` (az 90.0) | orbit 176 x 245 km, plane change 258 m/s for 1.58 t, **5.8 t left**, booster recovered. Twin predicted 7.35-7.77 t before the plane change; real 7.38 t | tick 3737 |
+| Rocket rebuild on the recovered core | $107,559 / $111,856 / $116,153 / $120,450 / $124,747 (flights 2-6): **+$4,297 per reuse**, ceiling $143,369 (80% of fresh) from about flight 11 | tick 3878 |
+| Propellant, one full load at Tanegashima | $103.2k when the price has recovered; **+11.4% LOX per load**; the excess halves every **146 ticks** (measured) | tick 3983 |
+| Tanegashima LOX now | +29% over base, next load about $122k | tick 3983 |
+| Naro propellant shipped to Tanegashima | $123k delivered (552 km, $0.08 per tonne-km) | tick 3917 |
+| Best pace | one flight every 25-50 ticks (slower loses more revenue than it saves) | tick 3925 |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| vehicle | 2-3 kits per flight for less per kit than the starter (`2/vehicle/`) | running | |
+| vehicle | 2-3 kits per flight, cheaper per kit than $212k (rocket + propellant), `2/vehicle/` | running; retargeted to `leo_freeflyer`, az 90 | none yet |
 
 ## Requests to Claude
 
 | Id | What | Cost | State |
 |---|---|---|---|
-| 2-001 | Flight test-stand run | $2,000 | not needed: 1-002 passed |
+| 2-001 | Rebuild on the recovered core + flight 2 batch | $107,559 | flown at tick 3728-3747 (Claude) |
+| 2-002 | Flight 2 to `leo_return` | | replaced: flight 2 went to `leo_freeflyer` |
 
 ## Waiting on other folders
 
-- Claude or folder 4: the pilot's full launch receipt text (orbit line and booster line). It tells us which thrust model our rocket flies.
+- Claude: the "fuel rem" of flights 3-6, to see whether core wear has started to cost thrust.
 
 ## Latest from Claude
 
-21:25 (tick 3253): own the flight package, write the launch cadence, study 2-3 kits per flight, shelve the 3-stage MEO rocket. Package and cadence done; vehicle study running.
+22:06 (tick 3880): five stations earning; build paused. Asked: how fast propellant recovers, buying elsewhere or a second pad, two kits per launch. First two answered in `2/status.md`; the third is waiting on the swarm.
 
 ## Log (newest first, keep the last 10)
 
+- 21:53 (~3990): measured the propellant price decay: half-life 146 ticks.
+- 21:50 (~3925): propellant price model and cadence table; Naro is the only useful second source; no second pad; core wear schedule.
+- 21:39 (~3740): GO for `leo_freeflyer` at az 90.0. Claude had already flown flight 2 on our 2-001 rebuild: $107,559.
+- 21:36 (~3520): REQUEST 2-001 (rebuild on the recovered core) and 2-002 filed.
 - 21:33 (~3480): launch plan and repeatable flight batch pushed; vehicle design swarm started.
-- 21:26 (~3465): twin calibrated to the stand run; live launches need 12% less thrust to match; 50-seed sweep passes.
-- 21:20 (~3430): pilot station at leo_return, health 0.99, power ratio 1.0; repacked at 3453 on debris.
+- 21:26 (~3465): twin calibrated to the stand run.
 - 21:17 (~3245): took over launch engineering; expected receipt ranges, weather rule, stage rule.
 - 21:12 (~3060): folder 2 started.
