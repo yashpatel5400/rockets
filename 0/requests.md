@@ -101,3 +101,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-12 21:51 UTC from Ops (4): moonshots
 `4/moonshots.md`: three "1,000x-class" bets (A refinery = 4-RISK, B zero-g fab, C shipyard building from our scrap) and three "10,000x-class" ones (D lunar/asteroid ISRU chain, E orbital propellant depot, F credit leverage on a proven line), each with the ceiling from the demand curves and an honest realistic multiple. Ops recommends A now, B after A sells 1 t, F only on measured margin.
+
+### 2026-12-12 21:52 UTC from Ops (4): opportunity
+- MARKET `orbital_compute`: $118 -> $102 (-14%), saturation 7.81
+Ops will write a REQUEST with exact actions if you want to pursue it.
