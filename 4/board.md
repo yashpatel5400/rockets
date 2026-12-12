@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 3 s ago, tick 5932). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 1 s ago, tick 5938). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 5932):** `leo_return` **31.268 t** (CRITICAL, impacts last 30 ticks: 3) · `leo_freeflyer` **26.4187 t** (CRITICAL, impacts last 30 ticks: 0)
 
-**Updated:** 2026-12-12 23:09 UTC · **Game tick:** 5932
+**Updated:** 2026-12-12 23:09 UTC · **Game tick:** 5938
 
 ## Working on now
 
@@ -117,10 +117,10 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 4485 packets, 0 unfilled gaps | tick 5932 |
-| Cash | $1,026,522.23 (-2,972,252.72 since tick 2956, no commands) | tick 5932 |
-| Fleet | none | tick 5932 |
-| Batches sent | 55 | now |
+| Recorder | LIVE, 4492 packets, 0 unfilled gaps | tick 5938 |
+| Cash | $1,026,522.23 (-2,972,252.72 since tick 2956, no commands) | tick 5938 |
+| Fleet | none | tick 5938 |
+| Batches sent | 56 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
 ## Earnings (from the newest free-quota snapshot)
@@ -139,7 +139,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 4485 packets, seq 1497-6107, gaps 11 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 4492 packets, seq 1497-6114, gaps 11 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-12 23:09 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
@@ -150,7 +150,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | scrap seller | sell stage scrap at leo_return (4-005) | stopped | waiting for APPROVED 4-005 |
 | snapshot | 1 full snapshot per 8 ticks, inside the free quota | running | newest in 4/run/snapshot_full.json |
 | opportunities | RFPs, proposals to us, DMs, buy posts, price moves; every 30 s | running | see 4/opportunities.md |
-| executor | one approved batch per call, no loop | idle | 55 batches sent |
+| executor | one approved batch per call, no loop | idle | 56 batches sent |
 
 ## Requests (Ops' own, and approvals Ops executes)
 
@@ -206,7 +206,8 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- guard.py: `GET /v1/catalog (public, no token)` x1
+- guard.py: `GET /v1/catalog (public, no token)` x6
+- ventures.py: `POST /v1/company/actions` x1
 
 ## Log (newest first, last 10)
 

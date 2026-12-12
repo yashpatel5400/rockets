@@ -564,3 +564,11 @@ Every batch sent, with its approval id. Newest at the bottom.
   - tick 5593 ok=True: repacked 'uzay_pod_6' (asm-46256) into kit kit-46290 (12.9t) at leo_freeflyer
   - tick 5593 ok=True: updated policy on asm-46257
   - tick 5593 ok=True: repacked 'uzay_geo_pod_1' (asm-46257) into kit kit-46291 (12.9t) at leo_freeflyer
+
+### 4-V3 use 1/2 (agent, 2026-12-12 23:09 UTC, tick 5937 -> 5938)
+- why: venture 4-V3: sell 17.92 t structural_parts into a $4,798/t bid at leo_return
+- idempotency_key: `uzay-4-V3-1-f063e04b45660a94`  HTTP: 200
+- actions: `[{"kind": "post_market_order", "node_id": "leo_return", "commodity": "structural_parts", "side": "sell", "quantity": 17.92, "limit_price": 4798.0, "ttl_ticks": 60}]`
+- cash before: 1026522.23  after: 1026522.23
+- reaction: POST at 23:09:47 UTC
+  - tick 5938 ok=True: queued SELL batch order ord-49969 @ leo_return: 17.92t structural_parts >= $4798.00/t (clears end-of-tick)
