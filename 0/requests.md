@@ -520,3 +520,8 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - Banjo Aeronautics (co-36927) NEV jumped +5.8% ($42,763,754 -> $45,238,663) between ticks 5411 and 5532.
 - Orbital Foundry (co-36918) NEV jumped +10.8% ($18,503,820 -> $20,497,856) between ticks 5411 and 5532.
 Details: `4/leaders.md`.
+
+### 2026-12-12 22:53 UTC from Ops (4): opportunity
+- DM TO US (seq 5646): {'body': 'Could uzay quote a safer alternative to leo_return for 1.15 t of ZBLAN inputs from Tanegashima? Please quote 0.45 t refined rare and 0.70 t silicon if available, and delivery to a working orbital yard outside the cascade. Can you beat $8,050 total lift as shared cargo? Nonbinding inquiry only.', 'id': 'msg-46144', 'recipient_id': 'co-38121', 'sender_id': 'co-36910', 'tick': 5542, 'topic'
+- DEMAND in public comms from co-36910 (tick 5537): BnLSoftwares | Orbital Defense $5,625 Price cut from $8,900 to $5,625 for automated orbital site evasion. All 6 debris and conjunction stand runs ended at 100% health. To buy, propose software_license for edge-39541 to co-36910 with payment 5625. Listing lst-45974.
+Ops will write a REQUEST with exact actions if you want to pursue it.
