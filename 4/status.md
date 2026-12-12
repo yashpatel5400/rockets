@@ -1230,3 +1230,11 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:42 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-44098 health fell 2.00% in one tick (0.1200 -> 0.1000) at tick 5283
+
+### 2026-12-12 22:42 UTC (tick 5293)
+Status: ALARM
+- ALARM: EVENT impact at tick 5292: {"category": "impact", "company_id": "co-38121", "message": "KESSLER ORBITAL COLLISION at leo_freeflyer: uncontrolled uzay_geo_lifter_1 (asm-44098) shattered at 10.9 km/s (811 GJ) \u00b7 +13.6t orbital debris, +0.0t salvage scattered", "severity": "alert", "tick": 5292}
+
+### 2026-12-12 22:42 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-44891 health fell 14.00% in one tick (1.0000 -> 0.8600) at tick 5283
