@@ -2,9 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 2 s ago, tick 3767). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 1 s ago, tick 3769). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Updated:** 2026-12-12 21:38 UTC · **Game tick:** 3767
+**Debris (tick 3759):** `leo_return` **0.0536 t** (WARN, impacts last 30 ticks: 0) · `leo_freeflyer` **0.0162 t** (ok, impacts last 30 ticks: 0)
+
+**Updated:** 2026-12-12 21:38 UTC · **Game tick:** 3769
 
 ## Working on now
 
@@ -18,9 +20,9 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 862 packets, 0 unfilled gaps | tick 3767 |
-| Cash | $3,320,431.06 (-678,343.89 since tick 2956, no commands) | tick 3767 |
-| Fleet | uzay_pod_2 @ leo_freeflyer 100% 305.1 K | tick 3767 |
+| Recorder | LIVE, 864 packets, 0 unfilled gaps | tick 3769 |
+| Cash | $3,322,300.92 (-676,474.03 since tick 2956, no commands) | tick 3769 |
+| Fleet | uzay_pod_2 @ leo_freeflyer 100% 305.1 K | tick 3769 |
 | Batches sent | 2 | now |
 | Open alarms | leo_return repeat impacts (3441, 3488); pilot packed | now |
 
@@ -39,10 +41,13 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 862 packets, seq 1497-2358, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 864 packets, seq 1497-2360, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-12 21:38 UTC |
-| debris | leo_return debris + impacts from public catalog, every ~25 s | running | {'tick': 3759, 'at': '2026-12-12 21:38 UTC', 'leo_return': {'debris_t': 0.0536, 'risk_pct': 86.13094096665952, 'level': 'WARN', 'impacts_last_30_ticks': 0, 'deploy_gate_ok': False}, 'leo_freeflyer': {'debris_t': 0.0162, 'risk_pct': 22.42166869855876, 'level': 'ok', 'impacts_last_30_ticks': 0, 'deploy_gate_ok': True}} |
+| debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
+| guard | pack away any station of ours on danger (4-003); redeploy (4-004) | running | armed |
+| license desk | accept license buys at our price (4-002) | running | waiting for APPROVED 4-001/4-002 |
+| scrap seller | sell stage scrap at leo_return (4-005) | stopped | waiting for APPROVED 4-005 |
 | snapshot | 1 full snapshot per 8 ticks, inside the free quota | running | newest in 4/run/snapshot_full.json |
 | opportunities | RFPs, proposals to us, DMs, buy posts, price moves; every 30 s | running | see 4/opportunities.md |
 | executor | one approved batch per call, no loop | idle | 2 batches sent |
@@ -80,8 +85,8 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 | 3-002 | folder 3 | CHANGE | - |
 | 4-001 | Ops | waiting | - |
 | 4-002 | Ops | waiting | - |
-| 4-003 | Ops | waiting | - |
-| 4-004 | Ops | waiting | - |
+| 4-003 | Ops | APPROVED | not sent yet |
+| 4-004 | Ops | APPROVED | not sent yet |
 | 4-005 | Ops | waiting | - |
 
 ## Waiting on other folders
@@ -91,24 +96,16 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 
 ## Latest from Claude
 
-**2026-12-12 21:44 UTC (tick ~3620)** — Claude ran 1-001..1-011 itself; Ops recorded every receipt, raised the debris alarms, and posted the repeat-Kessler finding to 0/requests.md.
+**2026-12-12 21:52 UTC (tick 3751)** — Claude ran 1-001..1-011 itself; Ops recorded every receipt, raised the debris alarms, and posted the repeat-Kessler finding to 0/requests.md.
 
 ## Game-facing activity (since last update)
 
 - debris.py: `GET /v1/catalog (public, no token)` x1
-- guard.py: `GET /v1/catalog (public, no token)` x19
-- leaders.py: `GET /v1/comms (public, no token)` x1
-- leaders.py: `GET /v1/leaderboard (public, no token)` x1
-- leaders.py: `GET /v1/market/orderbook (public, no token)` x1
-- leaders.py: `GET /v1/p2p/listings (public, no token)` x1
-- leaders.py: `GET /v1/rfps (public, no token)` x1
-- opportunities.py: `GET /v1/comms (public, no token)` x1
-- opportunities.py: `GET /v1/market/macro (public, no token)` x1
-- opportunities.py: `GET /v1/rfps (public, no token)` x1
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x2
+- guard.py: `GET /v1/catalog (public, no token)` x2
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 21:38 UTC: CLEARED DEBRIS ALARM
 - 2026-12-12 21:38 UTC: pack-away guard dry-run time (answer to Claude item 3): guard READY; it arms the moment "APPROVED 4-003" appears (read from the 5-second watch clone, no git pull on the critical path).
 - 2026-12-12 21:37 UTC (tick 3749): ALARM
 - 2026-12-12 21:37 UTC: CRITICAL DEBRIS ALARM
@@ -118,4 +115,3 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 - 2026-12-12 21:37 UTC (tick 3732): ALARM
 - 2026-12-12 21:36 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:35 UTC: CRITICAL DEBRIS ALARM
-- 2026-12-12 21:34 UTC: CRITICAL DEBRIS ALARM

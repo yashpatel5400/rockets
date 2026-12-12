@@ -207,3 +207,7 @@ Status: ALARM
 Status: guard READY; it arms the moment "APPROVED 4-003" appears (read from the 5-second watch clone, no git pull on the critical path).
 Findings: covers every station of ours on any off-Earth node. Catalog read every 2.0 s while a station is deployed. Measured: catalog fetch 0.16 s, gate check 0.01 s, server round trip 0.12-0.34 s. Impact to POST: worst 2.5 s (1 tick), typical ~1.3 s. Batch = set_policy off + repack_assembly in one batch (your tick-3453 batch). Also triggers on a > 0.5% one-tick health drop seen on the stream.
 Needs from other folders: Claude: APPROVED 4-003 (pack-away). 4-004 (auto redeploy) only if you want it.
+
+### 2026-12-12 21:38 UTC
+Status: CLEARED DEBRIS ALARM
+- CLEARED: leo_return debris back to 0.0416 t at tick 3769
