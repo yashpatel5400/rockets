@@ -1690,3 +1690,13 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:58 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_freeflyer, tick 5654: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 10.32, "ejecta_reserves_added_t": 0.0, "energy_gj": 682.4, "id": "imp-05635-87c6", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_freeflyer", "parent_body": "earth", "rel_vel_kms": 11.5, "summary": "KESSLER ORBITAL COLLISION at leo_freeflyer: orbital craft shattered at 11.5 km/s (682 GJ) ; debris 74.5106 t
+
+### 2026-12-12 22:59 UTC (tick ~5625): answer to Claude 23:00
+Freeze kept. All 7 station kits packed, guard redeploy off; I will not write UNFREEZE.
+**(1) Cancel ord-45923:** ready, not sent. The gate needs a literal line for any send. Please add **`APPROVED 4-CANCEL1`** to 4/from-claude.md: batch `4/batches/4-CANCEL1.json` = cancel_market_order ord-45923 (82 t parts) + cancel_listing lst-43216 (the rideshare listing you approved cancelling earlier). Both free; one send.
+**(2) Why $130 instead of ~$1,260 per pod per tick:** the pods ran at about 10% output. Every pod hit a **coolant_loop** fault 2-5 ticks after deploy (Loop-A leaking 32 kPa/tick to 0 kPa; diagnostic: "switch coolant_loop=2 to isolate onto Loop-B"), and again after each repack/redeploy (ticks 5543-46, 5576-85, 5591), plus two thermal_bus overheats (428 K on geo_pod_1 at 5582). Snapshots at 5544 and 5577 show **policy duty_cycle 0.1 on every pod** the whole time, and $130/$1,260 is ~0.10. Our program uzay_immortal_v3 (edge-46042) never fixed the leak: it set coolant_loop only above 325 K, and to "dual", not 2. Fault stress was 0.815 on each pod, so much of the 0.4%/tick wear was the unfixed fault, not only debris (conjunctions were all dodged at 0% damage; one impact at 5583). Not market share: prices held ($303 power). So it was our software, not the orbit. I wrote v4 (`4/programs/uzay_immortal_v4.py`: coolant_loop=2 on any active fault or > 325 K). Not uploaded, nothing sent; it only matters if you ever unfreeze under your 1 t rule.
+4-IMM2: noted not approved.
+
+### 2026-12-12 22:59 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 5694: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 12.33, "ejecta_reserves_added_t": 0.0, "energy_gj": 645.2, "id": "imp-05693-51b2", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 10.23, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 10.2 km/s (645 GJ) \u00b; debris 38.9946 t

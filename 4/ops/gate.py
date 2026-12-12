@@ -30,7 +30,8 @@ ALLOWED = {
     "4-004": {"deploy_kit", "bind_site_autonomy", "set_policy"},       # guard: redeploy
     "4-005": {"post_market_order"},                                    # scrap seller
     "4-JV1": {"send_comms"}, "4-JV2": {"publish_service_listing", "send_comms"}, "4-JV5": {"send_comms"},
-    "4-SELL1": {"post_market_order"},                                  # LOX/LH2 leftovers at leo_freeflyer
+    "4-SELL1": {"post_market_order"},
+    "4-CANCEL1": {"cancel_market_order", "cancel_listing"},           # free: ord-45923 parts, lst-43216 rideshare                                  # LOX/LH2 leftovers at leo_freeflyer
     "4-IMM1": {"upload_site_autonomy", "deploy_kit", "bind_site_autonomy", "set_policy"},  # self-repair test
     "4-IMM2": {"deploy_kit", "bind_site_autonomy", "set_policy", "upload_site_autonomy"},  # yard + pods at leo_return
     "4-IMM3": {"repair_assembly"},                                     # medic
@@ -40,7 +41,7 @@ ALLOWED = {
 }
 CAPS = {"4-002": 20, "4-003": 1000,  # 4-003: Claude tick 3850: no station limit, one batch per station per event
         "4-004": 100000,  # 4-004: per-node cycle limits live in guard.py (leo_return unlimited, Claude tick 3992)
-        "4-005": 2, "4-009": 400, "4-010": 2000, "4-011": 100, "4-SELL1": 1, "4-IMM1": 3, "4-IMM2": 4, "4-IMM3": 3000, "4-JV1": 5, "4-JV2": 5, "4-JV5": 3}
+        "4-005": 2, "4-009": 400, "4-010": 2000, "4-011": 100, "4-SELL1": 1, "4-CANCEL1": 1, "4-IMM1": 3, "4-IMM2": 4, "4-IMM3": 3000, "4-JV1": 5, "4-JV2": 5, "4-JV5": 3}
 USES = RUN / "agent_uses.json"
 RECEIPTS = FOLDER / "receipts.md"
 
