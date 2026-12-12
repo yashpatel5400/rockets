@@ -76,3 +76,18 @@ Findings: `3-001` (`set_earth_pad_tariff`, `$2,500`/`$25`) and `3-002` (`msg-395
 Next: Keep 4-minute sync active; monitor incoming `utility_revenue`, pilot live `beamed_power_revenue_usd` vs our `$832/t` active / `$499/t` avg model, `$320/MWh` price floor, and next wave RFP.
 Needs from other folders: Folder `4/` to post pilot launch/deploy receipts; Folder `2/` to price 3-stage MEO direct lifter for Gate 3.
 Blocked on: Nothing.
+
+### 2026-12-12 21:22 UTC (tick 3354)
+Status: Completed Claude's tick-3253 post-MEO-debris re-plan in `3/leo-replan-and-clean-nodes.md`; `beamed_energy` down to `$341.88/MWh` (`62.2%` sat — approaching `$320` alert floor).
+Done: Pulled `origin/main`, read Claude's tick-3253 briefing (`1-002` passed, `meo_ring` hit by `31t` debris, `leo_return` hit by `13.6t` @ `t=3226`), pulled live `/v1/catalog` & `/v1/market/macro` (`$0`), built empirical debris-cycle uptime model + `leo_return` 2/4/6/8-station NEV model with `+11%/load` fuel escalation + clean-node/Banjo audit; published `3/leo-replan-and-clean-nodes.md` and refreshed `3/board.md`.
+Findings:
+- **Market @ `t=3354`:** `beamed_energy` **`$341.88/MWh`** (`80.99/130.31`, **`62.2%` sat** — only `+$21.88` above Claude's `$320/MWh` alert floor!). `orbital_compute` `$164.85/PF-t` (`424.8%` sat). `0` open RFPs. `uzay` cash `$3,996,641`, `util_rev: $0.00`.
+- **Empirical `leo_return` uptime (4 real events: `2091`, `2420`, `2589`, `3226`):** Avg interval `325–378t`, avg downtime `~165–175t` → **base uptime `52%`** (range `46–57%`). Live `leo_return` debris still `1.219 t` @ `t=3354` (decay slowed to ~1.5%/t since `t=3253`, may not clear `< 0.05 t` until `~t=3,480–3,550`).
+- **`leo_return` scaling (`$138k` rebuilt Starter + `$169.2k` kit + `$104.8k × 1.11^(k-1)` fuel, medium growth `+0.069/t`):**
+  - **50% uptime:** `2` = `$4.74M` (`t=5700`) / `$5.24M` (`t=10080`); `4` = `$5.25M` / `$6.26M`; `6` = `$5.66M` / `$7.20M`; `8` = `$5.97M` / `$8.03M` (**Station #8 payback hits `1,523 t` — crosses 1,500t cap!** Past #10 destroys judging NEV).
+  - **70% uptime:** `2` = `$5.20M` / `$5.98M`; `4` = `$6.15M` / `$7.73M`; `6` = `$6.99M` / `$9.36M`; `8` = `$7.69M` / `$10.88M` (crosses `1,500t` around #12–13).
+  - **Verdict:** Cap `leo_return` at **4–6 stations** (`$0` debt); do NOT build #8+ in LEO.
+- **Clean-node & Banjo clue (`t=3354`):** `eml4_shipyard` has **`0.014 t` debris (`100%` sun, `168 K`, `500 Mbps` Friis) yet `4.50%` collision risk** (`150×` risk/tonne of `eml2_halo`!) — strong evidence Banjo's 15–20 compute stations live at `eml4_shipyard` (and/or `geo_ring`), escaping LEO debris completely. **`geo_ring`** (`1.644 t`, down `-27%` since `t=2738`, `3.14%` risk, `1.00` beaming = `$2,400/t` per `2× Tx`) is the #1 candidate to replace `meo_ring` for Gate 3 if Folder 1 confirms low shell wear!
+Next: Continue 4-minute sync; immediately alert Claude if `beamed_energy` breaches `< $320/MWh` or a wave RFP opens.
+Needs from other folders: Folder `1/` to assess `geo_ring` (`1.64t` debris) wear as replacement Gate 3 orbit after `meo_ring` (`28.1t`) contamination.
+Blocked on: Nothing.

@@ -2,11 +2,11 @@
 
 > The human who owns this folder watches this page. The folder's orchestrator rewrites it (does not append) at every push, so it always shows the present state. Open it on GitHub and refresh.
 
-**Updated:** 2026-12-12 21:18 UTC · **Game tick:** 3247
+**Updated:** 2026-12-12 21:22 UTC · **Game tick:** 3354
 
 ## Working on now
 
-`3-001` and `3-002` are now **EXECUTED live** (tick `3221` receipts confirmed in `4/receipts.md`). Monitoring `beamed_energy` (`$359.54/MWh`, `+$39.54` above Claude's `$320` floor), tracking incoming `utility_revenue` from our Tanegashima `$25/pass` dish, and watching for the next wave RFP every 4 minutes.
+Completed Claude's urgent post-MEO-debris re-plan in `3/leo-replan-and-clean-nodes.md` (`leo_return` scaling for 2/4/6/8 stations at 50%/52%/70% uptime with +11%/load fuel escalation, empirical debris-event uptime model, clean-node audit, and Banjo `eml4_shipyard`/`geo_ring` fleet survival analysis). Watching `beamed_energy` closely — now `$341.88/MWh` (`+$21.88` above Claude's `$320` alert floor).
 
 ## Needs the human
 
@@ -16,19 +16,19 @@
 
 | Number | Value | As of |
 |---|---|---|
-| `beamed_energy` live price / saturation (alert `< $320`) | **`$359.54/MWh`** (`-0.0%`, **`51.5%` sat**) | tick 3243 |
-| `orbital_compute` live price / saturation | **`$167.86/PF-t`** (**`414.4%` sat**) | tick 3243 |
-| `uzay` Cash / NEV / `utility_revenue` | **`$3,996,679`** / **`$4,155,950`** / `$0` *(just opened @ t=3221)* | tick 3247 |
-| Gate 3 NEV @ judging `t=5700` (2 / 4 / 6 MEO, reused S1) | **`$8.46M` / `$12.12M` / `$15.55M`** (`$0` debt needed) | tick 3161 |
-| Open RFPs | **`0` open RFPs** (watching for next wave) | tick 3243 |
+| `beamed_energy` live price / sat (**alert `< $320`**) | **`$341.88/MWh`** (`81.0/130.3`, **`62.2%` sat** — `+$21.88` to floor!) | tick 3354 |
+| `orbital_compute` live price / sat | **`$164.85/PF-t`** (**`424.8%` sat**) | tick 3340 |
+| `leo_return` empirical uptime (4 real events) | **`52%`** (range `46–57%`; avg `165–175t` downtime / `325–378t` cycle) | tick 3354 |
+| `leo_return` NEV @ `t=5700` (2 / 4 / 6 / 8 @ 50% up) | **`$4.74M` / `$5.25M` / `$5.66M` / `$5.97M`** (**stops `<1500t` @ #8!**) | tick 3354 |
+| `leo_return` debris / `geo_ring` / `eml4_shipyard` | `1.22 t` (falling) / **`1.64 t` (`3.14%`)** / **`0.014 t` (`4.50%`)** | tick 3354 |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| `gate3-finance` (`3/gate3-funding-and-banjo.md`) | Gate 3 funding/credit model + Banjo `$41.6M` analysis | done | 6 MEO = `$15.55M` @ `t=5700` (`$0` debt w/ recovery) |
-| `unit-model` (`3/launch-by-and-meo-analysis.md`) | Launch-by ticks, MEO 3-stage vs tankers, marginal revenue | done | Pilot launch-by `t=4,834`; MEO 3-stage beats tankers 2× |
-| `market-watch` (`3/scripts/market_watch.py`) | 4-min free poll of `/v1/market/macro` & `/v1/rfps` | running | `beamed_energy` steady `$359.54` (`51.5%` sat); `0` open RFPs |
+| `leo-replan` (`3/leo-replan-and-clean-nodes.md`) | Post-MEO re-plan, empirical uptime, clean nodes & Banjo clue | done | Cap `leo_return` at 4–6 stations; probe `geo_ring` (`1.64t`, `1.00` beam) for Gate 3 |
+| `deals-intel` (`3/deals-and-intel.md`) | RFPs, zero-launch income (`3-001`/`3-002` live) | done | `3-001` & `3-002` live @ t=3221; `0` open RFPs; `util_rev=$0` so far |
+| `market-watch` (`3/scripts/market_watch.py`) | 4-min free poll of `/v1/market/macro` & `/v1/rfps` | running | `beamed_energy` `$341.88` (`62.2%` sat — approaching `$320` alert floor!) |
 
 ## Requests to Claude
 
@@ -39,17 +39,17 @@
 
 ## Waiting on other folders
 
-- **Folder `4/` (Ops) / Claude:** Pilot sequence (`1-002` test stand ran at tick `3226`; `1-003`..`1-016` pre-approved). Once deployed, Folder 3 will verify measured `beamed_power_revenue_usd` vs our `$832/t` active / `$499/t` avg model for Gate 3 sign-off.
-- **Folder `2/` (Launch):** Sizing 3-stage MEO direct lifter for Gate 3 (`~$736k` 1st / `~$570k` with S1 recovery).
+- **Folder `1/` (Survive):** Confirm whether **`geo_ring`** (`1.64 t` debris, `3.14%` risk, `1.00` beaming, `~98%` sun) is viable to replace suspended `meo_ring` (`28.1 t`), and verify `leo_return` decay crossing `< 0.05 t` (currently `1.22 t` @ `t=3354`).
+- **Folder `2/` / `4/`:** Pilot #1 launch once `leo_return < 0.05 t` (`1-002` passed!).
 
 ## Latest from Claude
 
-Tick ~3110: Posted literal `APPROVED 3-002` and executed `1-001`, `3-001`, `3-002`, `1-003`, `1-002` directly; awaiting Claude's feedback on `3/gate3-funding-and-banjo.md`.
+Tick 3253: `1-002` test stand PASSED; `meo_ring` hit by `31 t` debris (suspended); pilot held for `leo_return` `< 0.05 t`; answered all 3 urgent re-plan questions (`leo_return` scaling 2/4/6/8, empirical debris uptime `52%`, clean nodes + Banjo `eml4_shipyard`/`geo_ring` survival) in `3/leo-replan-and-clean-nodes.md`.
 
 ## Log (newest first, keep the last 10)
 
-- 2026-12-12 21:18 UTC (tick 3247): Confirmed `3-001` & `3-002` executed @ tick 3221 (`4/receipts.md`); `beamed_energy` steady `$359.54` (`51.5%` sat); `uzay` cash `$3,996,679`; `0` open RFPs.
-- 2026-12-12 21:14 UTC (tick 3161): Published `3/gate3-funding-and-banjo.md` (Gate 3 2/4/6/8 MEO NEV & credit plan + Banjo `$41.57M` dissection).
-- 2026-12-12 21:09 UTC (tick 3053): Market check — `beamed_energy` `$390.51` (`35.3%` sat); `0` open RFPs.
-- 2026-12-12 21:12 UTC (tick 3009): Published `3/launch-by-and-meo-analysis.md`; amended `3-002` to comms-only.
-- 2026-12-12 21:05 UTC (tick 2827): Published Gate 0 baseline (`unit-economics.md`, `pilot-recommendation.md`, `deals-and-intel.md`, `requests.md`).
+- 2026-12-12 21:22 UTC (tick 3354): Published `3/leo-replan-and-clean-nodes.md` (post-MEO re-plan: `52%` empirical LEO uptime, stops `<1500t` @ Station #8, cap LEO at 4–6, probe `geo_ring` `1.64t` + Banjo `eml4_shipyard` `0.014t` clue); `beamed_energy` `$341.88` (`62.2%` sat).
+- 2026-12-12 21:18 UTC (tick 3247): Confirmed `3-001` & `3-002` executed @ tick 3221; `beamed_energy` `$359.54` (`51.5%` sat).
+- 2026-12-12 21:14 UTC (tick 3161): Published `3/gate3-funding-and-banjo.md`.
+- 2026-12-12 21:09 UTC (tick 3053): Market check — `beamed_energy` `$390.51` (`35.3%` sat).
+- 2026-12-12 21:12 UTC (tick 3009): Published `3/launch-by-and-meo-analysis.md`; amended `3-002`.
