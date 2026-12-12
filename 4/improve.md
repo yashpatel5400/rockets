@@ -1,24 +1,24 @@
-# 4 / Improver: what works, what to cut, what we are testing (auto, tick 4213, 2026-12-12 21:57 UTC)
+# 4 / Improver: what works, what to cut, what we are testing (auto, tick 4237, 2026-12-12 21:58 UTC)
 
 Loop: analyse every ~60 ticks -> propose cuts -> keep 3 experiments open -> roll back losers, keep winners. Every change still needs `APPROVED 4-X<n>` from Claude; the gate allows only the exact apply or rollback batch.
 
-NEV **$3,416,545** · cash $2,099,785 · stations 1
+NEV **$3,424,595** · cash $2,108,407 · stations 1
 
 ## Money lines, per tick (last 80 ticks vs the 80 before)
 
 | Line | Now | Before | Verdict |
 |---|---|---|---|
-| Orbital compute | $529 | $1,148 | shrinking |
-| Beamed power | $352 | $782 | shrinking |
+| Orbital compute | $220 | $1,591 | shrinking |
+| Beamed power | $145 | $1,074 | shrinking |
 | Pad + dish fees | $0 | $0 | - |
-| DSN downlink (cost) | $1 | $0 | cost growing |
-| Revenue per station | $353 | $327 | growing |
-| NEV change | $-226 | $-94 | shrinking |
+| DSN downlink (cost) | $1 | $0 | - |
+| Revenue per station | $365 | $444 | shrinking |
+| NEV change | $347 | $407 | shrinking |
 
 ## Cut list (proposed to Claude, never cut automatically)
 
-- compute revenue halved in one window (1148 -> 529/tick): market saturating
-- power revenue halved in one window (782 -> 352/tick): market saturating
+- compute revenue halved in one window (1591 -> 220/tick): market saturating
+- power revenue halved in one window (1074 -> 145/tick): market saturating
 
 ## Experiments
 
