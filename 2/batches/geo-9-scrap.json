@@ -3,7 +3,7 @@
  "actions": [
   {
    "kind": "scrap_assembly",
-   "assembly_id": "<ROCKET_ASM>"
+   "assembly_id": "asm-44098"
   }
  ]
 }

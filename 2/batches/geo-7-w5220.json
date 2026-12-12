@@ -1,0 +1,65 @@
+{
+ "_readme": "RISK 2-GEO step 7 for the window at tick 5220 ONLY (true geometry: 4845 m/s at tof 6.00 h; feasible tof 5.90-6.15 h, ticks either side cost 6-12 km/s). Send on 5219, 5220 and 5221; the attempts that miss are refused free. First acceptance flies; the rest are refused as 'in transit' (expected). Stage capacity with the pod: about 5,404 m/s (stand: 51.4 t left). Ids filled from Claude's 22:36 receipts: rocket asm-44098, pod kit-44099.",
+ "window_tick": 5220,
+ "actions": [
+  {
+   "kind": "bind_site_autonomy",
+   "assembly_id": "asm-44098",
+   "program_id": "edge-40594"
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "kits": [
+    "kit-44099"
+   ],
+   "tof_hours": 6.0
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "kits": [
+    "kit-44099"
+   ],
+   "tof_hours": 5.9
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "kits": [
+    "kit-44099"
+   ],
+   "tof_hours": 5.95
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "kits": [
+    "kit-44099"
+   ],
+   "tof_hours": 6.05
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "kits": [
+    "kit-44099"
+   ],
+   "tof_hours": 6.1
+  },
+  {
+   "kind": "launch_transit",
+   "assembly_id": "asm-44098",
+   "destination_node": "geo_ring",
+   "kits": [
+    "kit-44099"
+   ],
+   "tof_hours": 6.15
+  }
+ ]
+}

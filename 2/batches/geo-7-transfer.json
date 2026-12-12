@@ -3,233 +3,233 @@
  "actions": [
   {
    "kind": "bind_site_autonomy",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "program_id": "edge-40594"
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 5.29,
    "transfer_mode": "hohmann",
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 5.25,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 5.5,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 5.0,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 5.75,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 4.75,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 6.0,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 6.5,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 7.0,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 4.5,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 8.0,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 9.0,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 10.0,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 4.0,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 12.0,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 3.5,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 5.6,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 4.4,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 5.2,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 4.1,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 6.4,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 7.5,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 8.3,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 6.7,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   },
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "geo_ring",
    "tof_hours": 3.7,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   }
  ],

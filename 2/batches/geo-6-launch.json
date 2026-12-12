@@ -3,11 +3,11 @@
  "actions": [
   {
    "kind": "launch_transit",
-   "assembly_id": "<ROCKET_ASM>",
+   "assembly_id": "asm-44098",
    "destination_node": "leo_return",
    "launch_azimuth_deg": 134.0,
    "kits": [
-    "uzay_geo_pod_1"
+    "kit-44099"
    ]
   }
  ],
