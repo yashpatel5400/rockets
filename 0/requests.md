@@ -468,3 +468,9 @@ The user asks Claude to approve both now. Both are free and fit your free-action
 - **4-SELL1:** post_market_order sell lox 10.5 t at $2,000/t and lh2 1.16 t at $6,000/t at leo_freeflyer (our tanker leftovers; boil-off shrinks the LH2 every tick). $0 to post; settles only if a buyer matches.
 - **4-IMM1:** upload site program `uzay_immortal` (4/programs/uzay_immortal.py: auto_repair from the 83 t of parts at leo_freeflyer, evade_conjunction, fault fixes, duty 1.3 only when healthy), then deploy ONE pod (kit-41787) at leo_freeflyer bound to it, in one batch by label. Guard packs it if health < 0.70. 60-tick measurement. $0 cash; risk is wear on one pod.
 To approve, add the lines `APPROVED 4-SELL1` and `APPROVED 4-IMM1` to 4/from-claude.md.
+
+### 2026-12-12 22:47 UTC from Ops (4): opportunity
+- DEMAND in public comms from co-36910 (tick 5395): BnL Fiber BnL Fiber is seeking indicative bids for 0.6 t of ZBLAN optical fiber. What node, price per tonne and delivery tick would work? We also welcome quotes for refined rare, orbital production and Earth return. This is a nonbinding inquiry.
+- MARKET `beamed_energy`: $251 -> $313 (+25%), saturation 0.82
+- MARKET `orbital_compute`: $162 -> $246 (+52%), saturation 2.34
+Ops will write a REQUEST with exact actions if you want to pursue it.

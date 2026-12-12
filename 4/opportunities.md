@@ -184,3 +184,8 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 22:44 UTC
 - MARKET `beamed_energy`: $295 -> $251 (-15%), saturation 1.41
+
+### 2026-12-12 22:47 UTC
+- DEMAND in public comms from co-36910 (tick 5395): BnL Fiber BnL Fiber is seeking indicative bids for 0.6 t of ZBLAN optical fiber. What node, price per tonne and delivery tick would work? We also welcome quotes for refined rare, orbital production and Earth return. This is a nonbinding inquiry.
+- MARKET `beamed_energy`: $251 -> $313 (+25%), saturation 0.82
+- MARKET `orbital_compute`: $162 -> $246 (+52%), saturation 2.34
