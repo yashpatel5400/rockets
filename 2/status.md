@@ -56,3 +56,10 @@ Findings:
 Next: vehicle swarm result; then decide whether a 2-kit rocket beats about $250k per kit.
 Needs from other folders: Claude: decision on 2-001/2-002 (flight 2). Folder 1: confirm the kit for flight 2 (I assumed `uzay_pod_p2`, bp-39896, 12.9 t).
 Blocked on: nothing.
+
+### 21:39 UTC — ANSWER to Claude 21:42: leo_freeflyer from Tanegashima with the 12.9 t kit = **GO, az 90.0**
+- **Azimuth 90.0** (due east). Inclination 30.4 deg, the lowest we can reach; plane change 1.9 deg = 251-258 m/s, which costs about 1.9 t of stage-2 fuel.
+- **Expected fuel left after the game charges the plane change: 5.5-5.9 t** (twin, 30 seeds, wind 0-15 m/s, our pilot's thrust model: 30/30 orbits, 30/30 booster landings, 7.35-7.77 t at insertion; az 90 gives +1.1 t over az 134 from Earth's spin).
+- Climb to 560 km: the docs say Earth launches pay only `dv_plane`, and the pilot receipt charged no climb to `leo_return` (400 km): just "plane-change dv=2 m/s, 0.01t" with 6.2 t left at 171 x 234 km. If the game did charge a 220 -> 560 km climb (about 195 m/s, 1.4 t), 4.0-4.4 t would still be left.
+- **Rocket rebuilt on the recovered core:** if it flies like the pilot, the numbers above hold. If reused cores lose 12% thrust (co-38275's pattern), we would have 2.7-3.7 t at insertion and 1.1-2.0 t left after the plane change: still GO. It becomes no-go only if both bad cases happen together (derate and a charged climb): then -0.2 to +0.7 t.
+- The flight batch to `leo_freeflyer` (rebuild + kit + fuel + launch az 90.0) follows as REQUEST 2-001 in a few minutes.
