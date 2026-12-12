@@ -765,3 +765,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 23:33 UTC from Ops (4): opportunity
 - MARKET `beamed_energy`: $360 -> $398 (+11%), saturation 0.32
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 23:34 UTC from Ops (4): opportunity
+- DEMAND in public comms from co-36910 (tick 6525): BnL Mining GEO metals demand Need more than 2 t of metals at geo_ring? BnL Mining seeks bids for local pickup in lots of 2 to 10 t. Send tonnes, price per tonne and latest pickup tick. Flexible timing helps us quote bulk discounts. Subject to stock release and cost checks. No reservations or deposits.
+Ops will write a REQUEST with exact actions if you want to pursue it.
