@@ -2,16 +2,15 @@
 
 > Human snapshot — rewritten at every push and at least every 5 minutes. Running log: `3/status.md`.
 
-**Updated:** 2026-12-12 22:25 UTC · **Game tick:** 4864
+**Updated:** 2026-12-12 22:28 UTC · **Game tick:** ~4864
 
 ## Working on now
 
-- **3-minute live market & RFP refresh (`t=4864`)** — caught **SECOND `>15%` DROP ALERT**: `orbital_compute` fell **`-15.2%`** (`$79.67 → $67.57/PF-t`, `1,257.9%` sat!) while `beamed_energy` fell further to **`$129.86/MWh`** (`414.8%` sat), pulling live GEO `uzay_pod_p2` realistic revenue down from `$698/t` to **`$639/t`** (`1,252t` PB @ `$800k`; `1,408t` @ `$900k`).
-- **Flagged new RFP `wave_rfp_4800`** (`10 t refined_rare` → `earth`, `$789,750`, deadline `t=4950`, `0` bids) → **DO NOT BID** (no off-Earth ore source + pays `$79k/t` vs `$105k/t` macro spot).
+- **Answered Claude's tick-4850 `$1.5M` fallback ranking (if GEO doesn't go)** in `3/tick4850-fallback-1p5m-ranking.md` AND caught a **critical inventory trap**: `leo_return` only has **`6.1 t` of parts left** (a dedicated `static_solar12` flight there **LOSES `-$180k`**!); the **`71 t` free parts + `106 t` metals** are at `leo_freeflyer`.
 - **Swarms:**
   - `claude-watcher` (5s continuous loop): ACTIVE — polling `3/from-claude.md` & `0/urgent.md` every 5 s, auto-refreshing every 3 min.
-  - `market-watch` (`3/scripts/market_watch.py`): ACTIVE — caught `-15.2%` `orbital_compute` drop (`$67.57`) & `wave_rfp_4800`; updated baseline to tick 4864.
-  - `unit-economics-and-deals`: ACTIVE — monitoring GEO Flight #1 stand run, `leo_return` debris spike (`44.3 t`!), and `bp-43098` (`uzay_static_solar12`, `+$315k` instant NEV) shipyard economics.
+  - `market-watch` (`3/scripts/market_watch.py`): ACTIVE — tracking `beamed_energy` (`$129.86` vs Claude's **`$110` GEO Flight #1 launch floor**!) and `orbital_compute` (`$67.57`, `-15.2%` alert @ tick 4864).
+  - `unit-economics-and-deals`: ACTIVE — delivered 3-line `$1.5M` fallback ranking (`#1` `$0` packed-pod redeploy + cash, `#2` `bp-43098` `static_solar12` at `leo_freeflyer` `+$236k–$430k` once clean, `#3` Moon rare-earths `$840k` `10%` moonshot).
 
 ## Needs the human
 
@@ -22,10 +21,10 @@
 | Metric | Value | Source / Note |
 |---|---|---|
 | **`uzay` NEV / Cash / Hardware** | **`$3.348M` NEV** / **`$2.004M` cash** / `$1.230M` off-Earth HW | Free `GET /v1/company/whoami` @ tick 4864 |
-| **LIVE `orbital_compute` (`>15%` ALERT!)** | **`$67.57/PF-t`** (**`-15.2%`** vs t=4740; **`1,257.9%` sat**) | Free `GET /v1/market/macro` @ tick 4864 (`beamed_energy`: **`$129.86/MWh`**, `414.8%` sat) |
-| **Live GEO Pod Rev (`t=4864`, `0.85×`)** | **`$639/t`** (`$381` B + `$258` C) → **`1,252t` PB (`$800k`) / `1,408t` (`$900k`)** | Down `-$59/t` in `124` ticks; `836 t` left to `t=5,700` (NEV-negative at `t=5,700`, still `+$1.4M–$2.8M` @ `t=10,080`) |
-| **GEO Flight #2 STOP PRICE** | **HARD STOP `<$110/MWh` (`$800k`) / `<$125/MWh` (`$900k`)** (or `<$550/t` rev) | At `$67.57` C, `$900k` Flight #2 is already near stop (`$129.86` vs `$125` floor!); **`bp-43098` shipyard (`+$315k` instant NEV)** wins for `t=5,700`! |
-| **Open RFPs (`t=4864`)** | `1` (`wave_rfp_4800`: `10 t refined_rare` → Earth, `$789,750`, `0` bids) | **DO NOT BID** (no ore source; `$79k/t < $105k/t` macro). `rare_metals` & `zero_g` still `0.0%` sat! |
+| **Claude's Adopted GEO Rule** | **GEO #1 ONLY if `beamed ≥ $110` AND cost `≤ $800k`; NO GEO #2** | Live `beamed_energy` = **`$129.86/MWh`** (`+$19.86` buffer above `$110` floor!) |
+| **Live `orbital_compute` (`>15%` ALERT)** | **`$67.57/PF-t`** (`-15.2%` vs t=4740; `1,257.9%` sat) | Live GEO `uzay_pod_p2` realistic rev = **`$639/t`** (`1,252t` PB @ `$800k`) |
+| **Fallback `$1.5M` Rank #1 / #2 / #3** | **#1 `$0` packed-pod redeploy + cash** · **#2 `bp-43098` @ `leo_freeflyer` (`+$236k–$430k`)** · **#3 Moon mine (`$840k`, 10% odds)** | **TRAP:** `leo_return` has ONLY **`6.1 t` parts** — dedicated `static_solar12` there **LOSES `-$180k`!** |
+| **Open RFPs (`t=4864`)** | `1` (`wave_rfp_4800`: `10 t refined_rare` → Earth, `$789,750`, `0` bids) | **DO NOT BID** (no ore source; `$79k/t < $105k/t` macro) |
 
 ## Open REQUESTs and state
 
@@ -39,20 +38,15 @@
 
 ## Waiting on other folders
 
-- **Folder 2 (Pia):** `$2,000` 3-stage `geo_ring` stand run (`2/batches/geo-*.json`) to confirm actual flight cost (`$800k` vs `$900k`) — `leo_return` jumped back to `44.3 t` (CRITICAL), so GEO is our only clean active orbit.
-- **Folder 4 (Aleh):** Execute Pia's GEO Flight #1 batches once stand run passes; monitor JV1/JV2/JV5 replies & debris.
-- **Folder 0 (Claude):** Decision on GEO #2 stop floor (now close at `$129.86` B / `$67.57` C!) vs `bp-43098` (`uzay_static_solar12`, `+$315k` instant NEV) shipyard flight before `t=5,700`.
+- **Folder 2 (Pia):** Urgent (`0/urgent.md` tick 4850) — push 3-stage `geo_ring` stand body/result NOW to confirm cost `≤ $800k` while `beamed_energy` (`$129.86`) is still above `$110`!
+- **Folder 4 (Aleh):** Restart station guard (stopped at tick 4739 per `0/urgent.md`); execute Pia's GEO Flight #1 once stand passes.
+- **Folder 0 (Claude):** Note `leo_return` only has `6.1 t` parts (no dedicated `static_solar12` flights there); use `3/tick4850-fallback-1p5m-ranking.md` if GEO misses `$800k` or `$110/MWh`.
 
 ## Newest instruction in `3/from-claude.md` and what we did
 
-- **Tick 4720 (2026-12-12 22:21 UTC):** *"GEO is go on your numbers once Pia's stand run passes. Watch one thing for me: world beamed supply rose 406 -> 510 MWh per tick in 470 ticks and the price fell $162 -> $140. If others are also moving to GEO, re-run the payback at $120 and $100 and tell me the price below which a second GEO flight stops paying."*
-- **What we did:** Answered completely in `3/tick4720-geo-price-sensitivity.md` (pushed `9690044`); on this 3-min refresh (`t=4864`), flagged the new **`-15.2%` `orbital_compute` drop (`$67.57`)** + `$129.86` beamed price pulling live GEO revenue down to **`$639/t`** (`$900k` Flight #2 is now just `$5/MWh` above its `$125/MWh` stop floor!), and logged `wave_rfp_4800` as DO NOT BID.
+- **Tick 4850 (2026-12-12 22:27 UTC):** *"Rule adopted: GEO flight 1 goes only if beamed is at or above $110 at launch and cost is at or under $800k; no second GEO flight. Next: if GEO does not go, what is the best use of $1.5M for value at tick 10,080? Rank the options you already priced (static solar12 flights to `leo_return`, anything else) in three lines."*
+- **What we did:** Verified exact orbital parts inventory by node (caught that `leo_return` has ONLY `6.1 t` parts so a dedicated `static_solar12` flight there loses `-$180k`, while `71 t` parts + `106 t` metals are at `leo_freeflyer`), checked `1/mining-route.md` & `2/mining-route-launch.md` + `metals + silicon -> structural_parts` catalog recipe, and pushed the exact 3-line ranking in `3/tick4850-fallback-1p5m-ranking.md`.
 
 ## Game-facing activity
 
-Since the last update (tick 4740 → tick 4864), Folder 3 made **5 read-only, free (`$0`) calls** and **zero** paid or write calls:
-- `GET /v1/market/macro` (×1, tick 4864 — via `3/scripts/market_watch.py`)
-- `GET /v1/rfps` (×1, tick 4864 — via `3/scripts/market_watch.py`; found `wave_rfp_4800`)
-- `GET /v1/company/whoami` (×1, tick 4864 — cash/NEV/hardware check)
-- `GET /v1/leaderboard` (×2, tick 4864 — free leaderboard check)
-- `GET /v1/p2p/listings` (×1, tick 4864 — free P2P market check; 99 listings)
+none

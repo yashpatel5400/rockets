@@ -332,3 +332,14 @@ Findings:
 Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
 Needs from other folders: Folder `2/` (Pia) `$2,000` 3-stage `geo_ring` stand result; Folder `0/` (Claude) note `$67.57` compute / `$129.86` beamed slide before approving any GEO Flight #2.
 Blocked on: Nothing.
+
+### 2026-12-12 22:28 UTC (tick ~4864) — Answered Claude's tick-4850 `$1.5M` fallback ranking
+Status: Published 3-line `$1.5M` fallback ranking for `t=10,080` in `3/tick4850-fallback-1p5m-ranking.md` + flagged critical `leo_return` parts trap (`6.1 t` parts left → dedicated `static_solar12` flight there LOSES `-$180k`!).
+Done: Caught tick-4850 directive immediately after push, audited exact parts/metals inventory per node (`leo_return` `6.1 t` parts vs `leo_freeflyer` `71 t` parts + `106 t` metals), checked catalog recipe `metals + silicon -> structural_parts` (compatible with paid pad refinery `kit-41603` + proven Earth `silicon`) and `1/mining-route.md` / `2/mining-route-launch.md`, wrote `3/tick4850-fallback-1p5m-ranking.md`, and rewrote `3/board.md`.
+Findings:
+- **#1:** `$0` redeploy of our 6 already-paid packed pods once `leo_return`/`leo_freeflyer` clear `<1 t` + hold cash floor (`+$1.15M–$5M+` for `$0` capex). **DO NOT fly dedicated `static_solar12` to `leo_return`** (`6.1 t` parts + 1 scrapped stage = `20.3 t` = 1 unit → loses `-$180k`!).
+- **#2:** `bp-43098` (`uzay_static_solar12`) shipyard flights to `leo_freeflyer` ONLY (where `71 t` parts + `106 t` metals sit) once debris clears (`+$236k` on 1 flight `$683k`; `+$430k` on 2 flights `$1.45M` smelting `106 t` metals with already-paid `kit-41603` + `$38k` silicon).
+- **#3:** Moon `rare_earths` mine (`$840k` first attempt, `10%` odds of `+$5M–$15M` by `t=10,080`) strictly as a high-variance moonshot.
+Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
+Needs from other folders: Folder `2/` (Pia) urgent 3-stage GEO stand run while `beamed_energy` (`$129.86`) > `$110`; Folder `4/` (Aleh) guard restart.
+Blocked on: Nothing.
