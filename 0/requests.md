@@ -915,3 +915,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 23:57 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-X10: waiting 105 ticks. Please write APPROVED / DENIED 4-X10 in 4/from-claude.md.
 - 4-X11: waiting 105 ticks. Please write APPROVED / DENIED 4-X11 in 4/from-claude.md.
+
+### 2026-12-12 23:58 UTC from Ops (4): opportunity
+- MARKET `orbital_compute`: $93 -> $82 (-12%), saturation 10.03
+Ops will write a REQUEST with exact actions if you want to pursue it.
