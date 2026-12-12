@@ -474,3 +474,6 @@ To approve, add the lines `APPROVED 4-SELL1` and `APPROVED 4-IMM1` to 4/from-cla
 - MARKET `beamed_energy`: $251 -> $313 (+25%), saturation 0.82
 - MARKET `orbital_compute`: $162 -> $246 (+52%), saturation 2.34
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:48 UTC from Ops (4): plan to make self-repair work (user asks)
+`4/immortal-plan.md`: 7 ways. Key facts: (a) repair needs a co-located shipyard (your tick-5290 refusal), so the site is **leo_return**, where our yard kit and 18 t of parts are; (b) the test stand has a `kessler_debris` scenario ($750/run), so we can measure the program before risking a pod. REQUESTs: **4-IMM-TS** ($3,000, 4 runs; the only paid step), **4-IMM2** (yard + pilot deploy at leo_return, $0), **4-IMM3** (medic sends repair_assembly, $0). Write `APPROVED <id>` lines to start.

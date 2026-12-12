@@ -137,3 +137,12 @@ Evidence: /v1/catalog recipes `refine_rare_earths` (processor), modules (process
 - Rollback batch: `[{"kind": "set_earth_pad_tariff", "spaceport_id": "earth_tanegashima", "public_access": true, "launch_fee_usd": 1500.0, "dish_peering_fee_usd": 15.0}]`
 - Measure: utility per tick over 200 ticks against the 80 ticks before. Win: any gain. Loss, any fault, or health -1 point: rollback is sent at once.
 - Ops sends only these two exact batches (gate-enforced, max 2 sends). Cost: $0 direct.
+
+## REQUEST 4-IMM-TS (test-stand rehearsal of the self-repair program; $3,000)
+- 4 runs of `POST /v1/company/test-stand/autonomy` at $750: `uzay_immortal` v1 and v2 x scenarios `kessler_debris`, `orbital_conjunction`, 72 ticks, seed 42. Each posted once, never retried. Results to `4/teststand.md`. This is the only paid step of the plan (`4/immortal-plan.md`); it decides whether to risk a station.
+
+## REQUEST 4-IMM2 (REPLACES the old GEO-rocket 4-IMM2: shipyard + pilot pod together at leo_return; $0)
+- One batch: upload the winning program; `deploy_kit` kit-43013 (yard, label uzay_yard_1d) + kit-42438 (pilot, label uzay_pilot_1); bind the program to both by label; `set_policy` on. Guard packs them only below 0.70 health. Only after 4-IMM-TS shows the program holds.
+
+## REQUEST 4-IMM3 (medic agent; $0)
+- `repair_assembly` on any listed station below 0.97 health, at most every 3 ticks (free with parts + yard at the node).
