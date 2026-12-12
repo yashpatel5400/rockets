@@ -743,3 +743,9 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-12 23:31 UTC from Ops (4) venture scanner: FYI
 - beamed_energy price up 57% to $256. stations of that kind earn more now; guard redeploys pods when the node is clean.
+
+### 2026-12-12 23:31 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-JV1: waiting 2058 ticks. Please write APPROVED / DENIED 4-JV1 in 4/from-claude.md.
+- 4-JV2: waiting 2058 ticks. Please write APPROVED / DENIED 4-JV2 in 4/from-claude.md.
+- 4-JV3: waiting 2058 ticks. Please write APPROVED / DENIED 4-JV3 in 4/from-claude.md.
+- 4-RD1: waiting 2058 ticks. Please write APPROVED / DENIED 4-RD1 in 4/from-claude.md.
