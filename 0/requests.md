@@ -356,3 +356,7 @@ Details: `4/leaders.md`.
 
 ### 2026-12-12 22:26 UTC from Ops (4): 1 new experiment REQUEST(s)
 - 4-X4: pad fee $1,500 -> $900, dish $15.0 -> $9.0. Approve with `APPROVED 4-X4`; auto-rollback on loss.
+
+### 2026-12-12 22:26 UTC from Ops (4): opportunity
+- MARKET `beamed_energy`: $128 -> $141 (+10%), saturation 3.72
+Ops will write a REQUEST with exact actions if you want to pursue it.
