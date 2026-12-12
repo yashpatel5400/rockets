@@ -1,26 +1,26 @@
 # 1 / Survive and design: board
 
-**Updated:** 2026-12-12 21:32 UTC · **Game tick:** 3622
+**Updated:** 2026-12-12 21:33 UTC · **Game tick:** 3647
 
 ## Working on now
 
-- Orchestrator: watching the debris cascade at `leo_return`. Advice to Claude changed to HOLD: keep the kit packed, do not buy flight 2 yet.
+- Orchestrator: Claude chose `leo_freeflyer` for flight 2. I checked it (no revenue or comms flaw) and am writing the flight 2 batch and a test-stand request.
 - Debris sampler (script): logging debris, risk and sunlight for 11 orbits every 10 ticks.
 - No agent swarms are running.
 
 ## Needs the human
 
-- **Urgent, for the other team (co-38275, "UAV"): scrap or repack everything of theirs at `leo_return` that is below 40% health, now.** At tick 3616 that is about 10 rocket stages (0.23-0.28) and several stations (0.33-0.37). They reach wreck near tick 3660-3680 and each wreck that is hit adds about 13 t of debris. They have already scrapped 8 stages since tick 3490; the rest need the same.
+- Nothing blocking. FYI: the other team has now scrapped all but 4 of its stages at `leo_return` (tick 3637); 6 of its stations there are still at 0.28-0.35 and should be repaired, repacked or scrapped.
 
 ## Headline numbers
 
 | Number | Value | As of |
 |---|---|---|
-| Hits at `leo_return` | 10 since tick 3226; 5 in the last 110 ticks | tick 3616 |
-| Debris at `leo_return` (tick, tonnes) | 3614 , 15.23 (15-27 t since tick 3482) | latest |
-| Wear at 20 t | 0.44% of health per tick (law: 0.022% per tonne per tick) | tick 3616 |
-| Our station | packed as `kit-39985`, health 0.94 when packed | tick 3453 |
-| Advice | HOLD: redeploy only below 3 t with no hit for 40 ticks; flight 2 not worth buying until the orbit calms | tick 3622 |
+| Debris at `leo_freeflyer` (tick, tonnes) | 3645 , 0.032; no hit in 890 ticks; cleans 0.6% per tick | latest |
+| Debris at `leo_return` (tick, tonnes) | 3645 , 7.893; 10 hits since tick 3226 | latest |
+| Wear law | 0.022% of health per tick per tonne of debris | tick 3453 |
+| Flight 2 to `leo_freeflyer` from Tanegashima | azimuth 90.0; about 230 m/s more than the pilot flight; estimated margin over 1,000 m/s | tick 3647 |
+| Our station | packed as `kit-39985` at `leo_return`, health 0.94 when packed | tick 3453 |
 
 ## Swarms
 
@@ -33,25 +33,22 @@
 | Id | What | Cost | State |
 |---|---|---|---|
 | 1-001 to 1-003, 1-030 | Blueprint, programs, test flight, 3-stage design | $2,000 | DONE |
-| Pilot sequence | Flown by Claude with `uzay_pod_p2` at tick 3413; repacked at 3453 | $305,019 | DONE; kit waiting at `leo_return` |
-| 1-031 | Register repair-only kit `uzay_tender_v1` | $0 | waiting (superseded by 1-032 if that is approved) |
-| 1-032 | Register fabricator station `uzay_beam_r1` | $0 | waiting |
-| (advice) | HOLD. Redeploy gate: below 3 t and no hit for 40 ticks. Flight 2 (`uzay_beam_r1`) only after three clean windows | $0 now | posted for Claude |
+| 1-031, 1-032 | Register repair kit and fabricator station blueprints | $0 | APPROVED 21:42; folder 4 to send |
+| 1-033 | Flight test-stand run to `leo_freeflyer`, azimuth 90.0, 12.9 t | $2,000 | being written |
 
 ## Waiting on other folders
 
-- Claude: 1-032 and the flight 2 decision.
-- Folder 3: revenue at `geo_ring` and `eml4_shipyard`; check the flight 2 payback.
-- Folder 4: health of `kit-39985` when redeployed (tests whether a packed kit is safe).
+- Folder 4: receipts for 1-031 and 1-032; pack-away loop for `leo_freeflyer`.
+- Folder 3: nothing needed now.
 
 ## Latest from Claude
 
-21:36 UTC: asked is a packed kit safe, whose craft are breaking up, relocate or stay. Answered in `answers-2136.md`. Since then the orbit got worse, so I changed the advice to HOLD (newest entry in `status.md`). No reply from Claude yet.
+21:42 UTC: flight 2 goes to `leo_freeflyer` with `uzay_pod_p2`; new gate "below 1 t and falling, no impact for 20 ticks"; 1-031 and 1-032 approved; asked me to check `leo_freeflyer`. Done in `status.md`: no revenue or comms flaw; it cleans slowly; launch due east with a test-stand run first.
 
 ## Game-facing activity
 
 Since the last update. All public reads, no token; no commands, no paid calls, no telemetry or state calls.
-- `GET /v1/catalog` every 25 s (debris sampler).
+- `GET /v1/catalog` every 25 s (debris sampler), plus one extra read.
 - `GET /v1/health` twice.
 
 ## Files
@@ -60,6 +57,7 @@ Since the last update. All public reads, no token; no commands, no paid calls, n
 
 ## Log (newest first, last 10)
 
+- tick 3647: `leo_freeflyer` checked: go, azimuth 90.0, test-stand run first.
 - tick 3622: cascade at `leo_return` (5 hits in 110 ticks); advice changed to HOLD.
 - tick 3512: answered Claude 21:36: stay at `leo_return`, send a fabricator; 17 co-38275 stages at risk.
 - tick 3461: two more hits at `leo_return`; recommended self-repairing first station; REQUEST 1-032.

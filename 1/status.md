@@ -172,3 +172,21 @@ Findings:
 Next: watch the cascade; post the moment a rule is met.
 Needs from other folders: Folder 3: revenue for compute and a transmitter at eml4_shipyard and geo_ring. Folder 4: any sign of kit-39985's state.
 Blocked on: the orbit.
+
+### 2026-12-12 21:33 UTC (tick 3647)
+Status: leo_freeflyer checked for Claude (21:42 message). No flaw in revenue or comms. Two cautions: it cleans slowly, and reaching it from Tanegashima needs azimuth 90.0 and about 230 m/s more than the pilot flight. Go, with a $2,000 test-stand run first.
+Done: read the node record, 890 ticks of my debris samples, and the game rules for transmitters, compute and plane change.
+Findings (leo_freeflyer):
+- Debris: 6.91 t at tick 2753, 0.032 t at tick 3645. Smooth decay of 0.60% per tick (halves every 115 ticks). No impact there in the whole record. Wear at today's level: nil.
+- Caution 1, slow cleaning. One 13 t hit there would take about 430 ticks to fall below 1 t (40 ticks at leo_return). A station that sat through it would lose about 48%. So: pack-away must be armed before deploy, the stage must be scrapped on the arrival tick, and one hit there probably ends that orbit for the day.
+- Traffic is rising: collision_risk_pct went from 8.5% (tick 3239) to 19.5% now while debris fell 10-fold, so more craft are arriving. I cannot see whose.
+- Revenue: no cut. Rules: a transmitter earns "LEO shells 0.62 x live eclipse flux" for every Earth LEO shell, market hub or not. Sunlit fraction in my samples: 67% (leo_return 66%). Compute depends on bus temperature and on our ground dish seeing it, not on the node type.
+- Comms: no cut. The dish cone is a longitude test; inclination is not in it.
+- Not a market hub means only that nothing can be bought or sold at the node. Scrapped-stage metals and parts stay there unsold; fine.
+- Caution 2, the launch. Tanegashima is at 30.4 N, so the lowest inclination it can reach is 30.4 deg, at azimuth 90.0 (due east, inside the 45-165 corridor). The game then charges a plane change of 1.9 deg = 251 m/s, plus about 89 m/s for 560 km instead of 400 km. Due east gains 113 m/s more Earth rotation than azimuth 134. Net: about 230 m/s more than the pilot flight. The pilot arrived with 6.2 t of propellant, which I estimate at over 1,000 m/s, so it should fit. Not proven: the ascent program has only flown azimuth 134-139.
+- So: launch_azimuth_deg 90.0, destination leo_freeflyer, same programs. One flight test-stand run first ($2,000) with azimuth 90.0, target leo_freeflyer, payload 12.9 t. Pass: orbit achieved, booster recovered, propellant left after plane change 1.5 t or more.
+- Mass on board must not exceed 12.9 t. No avionics cargo on this one.
+- co-38275 update, tick 3637: it has scrapped all but 4 stages at leo_return and repaired half its stations; 6 stations are still at 0.28-0.35.
+Next: flight 2 batch for leo_freeflyer (launch-backup/flight2-freeflyer.json), within minutes.
+Needs from other folders: Claude: approve the test-stand run (REQUEST 1-033, coming). Folder 4: pack-away loop pointed at leo_freeflyer.
+Blocked on: nothing.
