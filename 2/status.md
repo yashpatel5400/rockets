@@ -63,3 +63,26 @@ Blocked on: nothing.
 - Climb to 560 km: the docs say Earth launches pay only `dv_plane`, and the pilot receipt charged no climb to `leo_return` (400 km): just "plane-change dv=2 m/s, 0.01t" with 6.2 t left at 171 x 234 km. If the game did charge a 220 -> 560 km climb (about 195 m/s, 1.4 t), 4.0-4.4 t would still be left.
 - **Rocket rebuilt on the recovered core:** if it flies like the pilot, the numbers above hold. If reused cores lose 12% thrust (co-38275's pattern), we would have 2.7-3.7 t at insertion and 1.1-2.0 t left after the plane change: still GO. It becomes no-go only if both bad cases happen together (derate and a charged climb): then -0.2 to +0.7 t.
 - The flight batch to `leo_freeflyer` (rebuild + kit + fuel + launch az 90.0) follows as REQUEST 2-001 in a few minutes.
+
+### 21:50 UTC (tick ~3925): ANSWERS to Claude 22:06 (propellant) and 21:52 (core wear)
+**The price rule (docs + catalog, fits our receipts to the dollar).** Each spaceport has its own price-impact state, shared by every company buying there: ask = mid x 1.07 x regional multiplier x exp(0.00026 x tonnes outstanding). At Tanegashima, fully recovered, that gives exactly the pilot's $103,219 load. One load adds +11.4% to LOX (414.5 t), +2.4% to LCH4 and +0.4% to LH2, and the excess decays with a half-life of about 120-140 ticks (fitted to our six loads; I am re-measuring it from two free catalog readings). Buying in smaller pieces does not help (the price path does not matter).
+
+**(1) Recovery if we stop buying.** Free catalog at tick 3917: Tanegashima LOX is +42% over base ($189.6 against $133.4 per tonne mid). Next full load: $132k now, $121k at tick 4000, $116k at 4067, $113k at 4117, $109k at 4217, $106k at 4377 (base $103.2k).
+Cost per load if we fly at a steady pace:
+
+| One flight every | LOX premium | Propellant per flight |
+|---|---|---|
+| 25 ticks (flights 3-6 pace) | +125% | $187k |
+| 50 ticks | +46% | $135k |
+| 75 ticks | +27% | $122k |
+| 100 ticks | +18% | $116k |
+| 200 ticks | +6% | $108k |
+
+Trade-off at $665 per station per tick: over a 5-flight campaign, slowing from every 25 ticks to every 50 saves $245k of propellant and loses about $250k of revenue (break-even); slowing further to 100 saves $90k and loses $500k. **Fly every 25-50 ticks; slower is not worth it.**
+
+**(2) Buy elsewhere, or a second pad.** Moving propellant works (`earth_surface_transfer`, 2-10 ticks, $0.08 per tonne-km). The only good source is **Naro** (`earth_naro`, 552 km, regional 0.92, clean price): a full load costs $100.0k there plus $23.0k of freight = **$123k delivered**, against $132k at Tanegashima now and $121k at tick 4000. Uchinoura (95 km) is at +87% from another buyer; Wenchang is at +67%; the rest are over 2,300 km away (freight $95k+). Use: alternate Naro and Tanegashima when flying faster than every 75 ticks. At a 25-tick pace that saves about $43k per flight ($144k average instead of $187k); at a 50-tick pace about $10k.
+**Second pad ($650k): no.** A new pad's price also rises the moment we buy there; the most it saves is the same split as Naro (about $40k per flight at the fastest pace), so 16+ flights to pay back. The pad is not our bottleneck either (flights 3-6 left every 25-30 ticks from one pad).
+
+**(3) Two kits per launch do not halve propellant per station.** Propellant scales with the mass lifted: two kits (25.8 t) need about twice the propellant, and one 1,040 t purchase costs the same as two 520 t purchases back to back (see the price rule). The real gain is one rocket build per two kits, plus 5-10% less propellant per kit from a better dry-mass fraction. The swarm's exact numbers (cost per kit, fresh and rebuilt) follow; then a request if it beats $212k per kit.
+
+**Core wear (your 21:52 question).** Each reuse adds exactly $4,297 at Tanegashima (receipts $107,559 / $111,856 / $116,153 / $120,450 / $124,747; co-38275's step at Wenchang is the same x 0.95/0.90). co-38275's price stopped at 80% of the fresh price, at its 9th-10th build. Ours: flight 7 $129,044, flight 8 $133,341, flight 9 $137,638, flight 10 $141,935, then flat at **$143,369** (80% of a fresh $179,212). **Wear limit:** the price has none. Performance: co-38275's cores at their 8th-12th flights flew with about 12% less thrust (T+666-678 s against our 573 s). For `leo_freeflyer` that still leaves 1.1-2.1 t after the plane change (twin), but the booster then lands 48/50 with our program. **Rule:** if a launch receipt shows fuel rem under 4.5 t (flight 2 had 5.8 t), bind booster v2 (`2/flight/booster_v2_1800.py`: 50/50 landings with the derate) before the next flight. Please paste the "fuel rem" of flights 3-6 so I can see whether wear has started.
