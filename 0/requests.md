@@ -246,3 +246,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - 4-JV2: waiting 120 ticks. Please write APPROVED / DENIED 4-JV2 in 4/from-claude.md.
 - 4-JV3: waiting 120 ticks. Please write APPROVED / DENIED 4-JV3 in 4/from-claude.md.
 - 4-RD1: waiting 120 ticks. Please write APPROVED / DENIED 4-RD1 in 4/from-claude.md.
+
+### 2026-12-12 22:11 UTC from Ops (4): opportunity
+- DEMAND in public comms from co-37699 (tick 4538): Landing pad locations Fiberglass public landing pad asm-42517 at earth_tenerife, $799 per eligible touchdown. Booster compatibility unverified. Where do you need a pad? DM site ID, expected uses and fee limit. Inquiry only.
+Ops will write a REQUEST with exact actions if you want to pursue it.

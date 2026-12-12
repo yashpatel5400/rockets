@@ -81,3 +81,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 ### 2026-12-12 22:09 UTC
 - DEMAND in public comms from co-36923 (tick 4496): structural_parts Need parts at leo_freeflyer? ButtonsMissing has 7 t of structural_parts on the market at $4,600/t (ord-42647). Our public 150 Mbps dish at earth_pacific_sea_alpha is $9/pass.
 - MARKET `orbital_compute`: $103 -> $85 (-17%), saturation 9.71
+
+### 2026-12-12 22:11 UTC
+- DEMAND in public comms from co-37699 (tick 4538): Landing pad locations Fiberglass public landing pad asm-42517 at earth_tenerife, $799 per eligible touchdown. Booster compatibility unverified. Where do you need a pad? DM site ID, expected uses and fee limit. Inquiry only.
