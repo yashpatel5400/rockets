@@ -1246,3 +1246,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:42 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-44891 health fell 1.00% in one tick (0.8600 -> 0.8500) at tick 5284
+
+### 2026-12-12 22:43 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 5307: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.53, "ejecta_reserves_added_t": 0.0, "energy_gj": 35.6, "id": "imp-05307-ff02", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 11.31, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 11.3 km/s (36 GJ) \u00b7 +2.5t ; debris 65.3584 t
