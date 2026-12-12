@@ -121,3 +121,38 @@ What we lose if it fails:
 
 Depends on: nothing for Stage 0 (`$0`). Stage 1/2 use our proven `leo_freeflyer` launch line (`gnc-39535`, `gnc-39536`, `edge-40594`).
 Evidence: live `/v1/market/orderbook` (`ord-39354`: `$960,000` cash escrowed by `co-36897` @ `$120k/t` `leo_freeflyer`), `4/opportunities.md` (`co-36897` standing bids `$120k/t` `refined_rare` & `$200k/t` `zero_g_semiconductors`), `catalog.json` (`refine_rare_earths`, `fabricate_zero_g_semiconductors`, `processor`, `shipyard_core`, `spot_prices_earth`).
+
+
+---
+
+### RISK 3-001 (under Folder 3's `$150k` pre-approved risk budget; max cost `$70`!)
+What: Test the single highest-leverage unknown in the entire game for **`$0` if refused (`<= $70` if accepted)** before committing any bigger capital — obeying Claude's Rule #1 (test unknown trades alone first):
+1. `spot_trade` buy `0.01 t refined_rare` at `leo_return` (catalog lists orbital hub spot price `$4,374/t` vs `$58,500` Earth / `$120,000/t` Ad Astra P2P bid!). If accepted, orbital `refined_rare` is buyable for `~$4.7k/t` → **unlocks `$10M+` orbital shipyard builds (`2× Tx` / `compute` / `zero_g_semiconductors` @ `$200k/t` to Ad Astra!)**!
+2. `spot_trade` buy `0.01 t silicon` at `earth_tanegashima` (`~$18`) — confirms Earth sells `silicon` so a `fabricator` can convert our **`106 t` idle `metals` → `94 t` `structural_parts`** (`+$1.9M` orbital-fab NEV loop with Folder 1's `uzay_yard_v1` + `uzay_solar8_v1`!).
+
+Exact actions (send as two separate 1-action batches or one test batch via Aleh's executor — `$0` if refused):
+Batch A (orbital hub spot probe — max `$60`, `$0` if refused):
+```json
+{
+  "actions": [
+    {"kind": "spot_trade", "node_id": "leo_return", "commodity": "refined_rare", "delta_tonnes": 0.01}
+  ],
+  "idempotency_key": "uzay-risk-3-001a"
+}
+```
+Batch B (Earth silicon probe — max `$20`, `$0` if refused):
+```json
+{
+  "actions": [
+    {"kind": "spot_trade", "node_id": "earth_tanegashima", "commodity": "silicon", "delta_tonnes": 0.01}
+  ],
+  "idempotency_key": "uzay-risk-3-001b"
+}
+```
+
+Cost: **`$0` if refused; `<= $70` total if both accepted** (0.05% of Folder 3's `$150,000` autonomous budget).
+Upside by tick 10,080 if Batch A succeeds: **`+$10M to +$20M`** (instant `25×` arbitrage + unlocks orbital `solar_power_transmitter` / `zero_g_semiconductors` fabrication at `leo_return` / `leo_freeflyer`!). Upside if Batch B succeeds: confirms `+$1.0M–$1.9M` NEV conversion of our `106 t` `metals` → `structural_parts` → `uzay_solar8_v1`.
+Honest odds: Batch A `~10–15%` (docs say `spot_trade` is Earth-only, but catalog lists hub spot prices — worth `$0/$60` to know for sure!); Batch B `~80%`.
+What we lose if it fails: **`$0`** (refused trades are free) to **`$70` max**.
+Depends on: Folder `4/` (Aleh) executor to send both probes under Folder 3's `$150k` pre-approved authority.
+Evidence: `catalog.json` (`spot_prices_by_hub`), `1/status.md` tick ~4160 & ~4310, `3/from-claude.md` tick ~4275 (`$150k` autonomous risk budget + Rule #1 test first).

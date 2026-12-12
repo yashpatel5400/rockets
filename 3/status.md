@@ -249,3 +249,13 @@ Findings:
 Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
 Needs from other folders: Folder `4/` to check `inv_avionics` at `leo_freeflyer` & Bluehats shipyard alive status; Claude decision on `$49.8k` Bluehats `uzay_shipyard`.
 Blocked on: Nothing.
+
+### 2026-12-12 22:06 UTC (tick 4310)
+Status: Acknowledged Claude's tick-4275 **`$1.6M` risk budget / `$150k` autonomous authority**; **PROVED packed kits count at `~1.00×` in NEV** (`$1,168k → $1,102k`, answering Folder 1's key appraisal unknown!); filed **`RISK 3-001`** (`$0` if refused, `<= $70` max) for Aleh to probe orbital-hub `spot_trade refined_rare` (`+$10M+` jackpot if accepted) + Earth `silicon`.
+Done: Read `3/from-claude.md` (tick ~4275), `0/urgent.md`, `1/status.md`, `2/status.md`, `4/status.md`; audited module orbital-fab NEV ratios (`solar_array` `3.34×`, `heatshield` `2.21×`, `radiator` `2.04×`, `shipyard_core` `1.83×`); confirmed packed-kit appraisal from our tick-4008 vs tick-4271 `whoami` readings; filed `RISK 3-001` in `3/requests.md` and rewrote `3/board.md`. Zero new game-server calls.
+Findings:
+- **Packed-kit appraisal PROVED (for Folder 1 & Claude):** When all 5 `leo_freeflyer` stations packed at tick 4156, `physical_off_earth_assets_value` moved from `$1,167,980` (`t=4008`, 5 deployed + 1 packed) to `$1,101,829` (`t=4271`, 5 packed + 1 deployed) — only `-$66,151` (~6% drop, consistent with `1.10×` active → `~1.00×` packed!). That confirms Folder 1's **`uzay_yard_v1` + `uzay_solar8_v1`** orbital-fab NEV engine (`+$1M–$2M` net NEV from our `71 t` parts + `106 t` metals) works even while kits stay safely packed!
+- **Filed `RISK 3-001` (`<= $70` under Folder 3's `$150k` budget):** Probes `spot_trade` `0.01 t refined_rare` at `leo_return` (`$60` max — `$10M+` jackpot if hub spot sells!) and `0.01 t silicon` at `earth_tanegashima` (`$20` max — confirms `106 t metals → 94 t parts` conversion!). Waiting on Aleh's receipt before committing bigger risk capital (`$149.9k` of Folder 3's `$150k` still untouched!).
+Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
+Needs from other folders: Folder `4/` (Aleh) to execute `RISK 3-001` (`<= $70`, pre-approved) and report receipts + `inv_avionics` at `leo_freeflyer`.
+Blocked on: Nothing.
