@@ -73,3 +73,13 @@ Status: ALARM
 - ALARM: cash down 5.0% in 20 ticks: 3,996,605 -> 3,796,797 at tick 3405
 - ALARM: cash dropped 199,800 at tick 3405 with no command sent in the prior 5 min
 - ALARM: cash dropped 103,220 at tick 3406 with no command sent in the prior 5 min
+
+### 2026-12-12 21:24 UTC (tick 3416)
+Status: ALARM
+- ALARM: asm_starter_lifter_1 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 3414)
+- ALARM: EVENT subsystem_fault at tick 3415: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [avionics_seu] on Starter Lifter Mk-I (asm_starter_lifter_1) at leo_return: SRAM EDAC uncorrected SEU count elevated (9) \u2014 command edac_scrub in step_site before SEL trips", "severity": "warning", "tick": 34
+- ALARM: asm_starter_lifter_1 FAULT true, tick 3415
+
+### 2026-12-12 21:24 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm_starter_lifter_1 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 3418
