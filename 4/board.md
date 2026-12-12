@@ -2,7 +2,7 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 1 s ago, tick 5601). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 5601). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 5577):** `leo_return` **34.8718 t** (CRITICAL, impacts last 30 ticks: 3) · `leo_freeflyer` **14.3789 t** (CRITICAL, impacts last 30 ticks: 0)
 
@@ -133,7 +133,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | Orbital compute revenue | $594,186 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$2,553 | company |
 | Revenue per station, last 40 ticks | $378/tick (1 stations, total $378/tick) | build another pod only if > $400/tick (4/roi.md) |
-| **NEV** | **$2,242,624** | tick 5593 (start $4,000,000) |
+| **NEV** | **$2,242,624** | tick 5601 (start $4,000,000) |
 
 ## Swarms
 
@@ -205,7 +205,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- none
+- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
 
 ## Log (newest first, last 10)
 
@@ -216,6 +216,6 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 - 2026-12-12 22:55 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:55 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:55 UTC: CRITICAL DEBRIS ALARM
-- 2026-12-12 22:55 UTC: GUARD
 - 2026-12-12 22:55 UTC: CRITICAL DEBRIS ALARM
+- 2026-12-12 22:55 UTC: GUARD
 - 2026-12-12 22:55 UTC: CRITICAL DEBRIS ALARM
