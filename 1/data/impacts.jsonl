@@ -86,3 +86,11 @@
 {"id": "imp-04000-a2bc", "tick": 4000, "node_id": "leo_return", "kind": "orbital_collision", "debris_added_t": 13.8, "energy_gj": 879.5, "rel_vel_kms": 11.29}
 {"id": "imp-04012-7487", "tick": 4012, "node_id": "leo_equatorial", "kind": "orbital_collision", "debris_added_t": 13.34, "energy_gj": 920.9, "rel_vel_kms": 11.75}
 {"id": "imp-04047-3b0f", "tick": 4047, "node_id": "nea_apophis", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 1378.4, "rel_vel_kms": 27.02}
+{"id": "imp-04068-91c9", "tick": 4068, "node_id": "sso_polar", "kind": "orbital_collision", "debris_added_t": 8.41, "energy_gj": 555.1, "rel_vel_kms": 11.49}
+{"id": "imp-04089-f1b2", "tick": 4089, "node_id": "meo_ring", "kind": "orbital_collision", "debris_added_t": 7.47, "energy_gj": 468.5, "rel_vel_kms": 11.2}
+{"id": "imp-04100-b4f1", "tick": 4100, "node_id": "low_mars_orbit", "kind": "orbital_collision", "debris_added_t": 12.99, "energy_gj": 575.1, "rel_vel_kms": 9.41}
+{"id": "imp-04120-782e", "tick": 4120, "node_id": "meo_ring", "kind": "orbital_collision", "debris_added_t": 8.14, "energy_gj": 553.3, "rel_vel_kms": 11.66}
+{"id": "imp-04112-7c1d", "tick": 4112, "node_id": "moon", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 1482.3, "rel_vel_kms": 16.49}
+{"id": "imp-04125-243d", "tick": 4125, "node_id": "meo_ring", "kind": "orbital_collision", "debris_added_t": 7.62, "energy_gj": 411.3, "rel_vel_kms": 10.39}
+{"id": "imp-04147-2887", "tick": 4147, "node_id": "sso_polar", "kind": "debris_strike", "debris_added_t": 3.28, "energy_gj": 44.9, "rel_vel_kms": 11.16}
+{"id": "imp-04142-0c7a", "tick": 4142, "node_id": "sso_polar", "kind": "debris_strike", "debris_added_t": 2.37, "energy_gj": 30.9, "rel_vel_kms": 10.89}

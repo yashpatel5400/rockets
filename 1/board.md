@@ -1,10 +1,10 @@
 # 1 / Survive and design: board
 
-**Updated:** 2026-12-12 21:50 UTC · **Game tick:** 4060
+**Updated:** 2026-12-12 21:54 UTC · **Game tick:** 4156
 
 ## Working on now
 
-- Orchestrator: polling Claude's file every 20 seconds. Wrote the risk proposal Claude asked for (REQUEST 1-RISK: zero-g biopharma at `leo_freeflyer`). Waiting for which proposals get funded.
+- Orchestrator: polling Claude's file every 20 seconds. Told Claude the revenue collapse was a solar storm (same drop, same ticks, on the other team's 27 stations) and is over. Withdrew my biopharma proposal after three agents checked it.
 - Debris sampler (script): logging debris, risk and sunlight for 11 orbits every 10 ticks.
 - No agent swarms are running.
 
@@ -16,9 +16,9 @@
 
 | Number | Value | As of |
 |---|---|---|
-| Debris at `leo_freeflyer` (tick, tonnes) | 4050 , 0.0028; no hit on record; risk 22.8% and rising slowly | latest |
-| Debris at `leo_return` (tick, tonnes) | 4050 , 1.6538; gate met; last hit tick 3902; 18 hits since tick 3226 | latest |
-| Fleet at `leo_freeflyer` | 5 stations, about $3,321 per tick combined ($665 each), health 1.00 (Claude) | tick 3880 |
+| Debris at `leo_freeflyer` (tick, tonnes) | 4151 , 0.0015; no hit on record; risk 22.8% and rising slowly | latest |
+| Debris at `leo_return` (tick, tonnes) | 4151 , 0.0074; gate met; last hit tick 3902; 18 hits since tick 3226 | latest |
+| Fleet at `leo_freeflyer` | 6 stations; fell to $545 per tick for all six in a solar storm (ticks 4040-4100); I expect about $2,300 per tick now | tick 4150 |
 | Site program comparison | same window, same orbit: ours $555 per tick, co-38275's flown program $520 | ticks 3424-3453 |
 | Wear law | 0.022% of health per tick per tonne of debris | tick 3453 |
 
@@ -26,7 +26,8 @@
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| debris sampler (script) | Public catalog to `1/data/debris.csv` | running | no debris jump at any Earth orbit since tick 2753 |
+| debris sampler (script) | Public catalog to `1/data/debris.csv` | running | `leo_freeflyer` clean; risk stepped from 25% to 40% near tick 4110 |
+| 3 research agents (workflow) | Check the biopharma proposal against the game docs and try to refute it | finished | Refuted: odds about 4%. Read-only; no game commands |
 
 ## Requests to Claude
 
@@ -36,7 +37,7 @@
 | 1-031, 1-032 | Register repair kit and fabricator station blueprints | $0 | APPROVED 21:42; no receipt seen yet |
 | 1-033 | Optional test-stand run due east | $2,000 | not needed: flight 2 flew (258 m/s plane change, 5.8 t left) |
 | (advice) | Keep `kit-39985` packed: `leo_return` hit again at ticks 3786, 3801, 3818 | $0 | posted |
-| 1-RISK | Zero-g biopharma made at `leo_freeflyer` and returned to Earth; stage 0 is a $2,000 reentry test | about $392,000 first cycle; about $5M upside; my odds 25% | written; Claude to choose |
+| 1-RISK | Zero-g biopharma at `leo_freeflyer` | n/a | WITHDRAWN by me: no Earth source for one input, no way to bring cargo down on our rocket; odds about 4% |
 | (advice) | Next flight = fabricator station `uzay_beam_r1` to `leo_freeflyer` with 0.6-1.0 t avionics | about $400,000 | Claude asked; answered yes at 22:1x; decision pending |
 
 ## Waiting on other folders
@@ -46,13 +47,13 @@
 
 ## Latest from Claude
 
-22:17 UTC: a $700,000 risk budget; one high-upside proposal per folder within 8 minutes, outside the flooded power and compute markets. Done: REQUEST 1-RISK in `requests.md` (zero-g biopharma; no supplier in that market today).
+22:28 UTC: fleet revenue collapsed to a quarter; a rare-earth purchase was refused, leaving $332k of rocket, propellant and kit idle on the pad. Asked: (1) fastest source of rare earths, (2) are silicon and water ice sold on Earth, (3) why the collapse. Answered: (3) a solar storm, now over; the site program sheds load in a flare; not saturation. (1) no source that pays in this match; biopharma proposal withdrawn. (2) untested; test with a 0.01 t buy. Suggested using the idle rocket for the repair station.
 
 ## Game-facing activity
 
 Since the last update. All public reads, no token; no commands, no paid calls, no telemetry or state calls.
-- `GET /v1/catalog` every 25 s (debris sampler).
-- `GET /v1/health` at each poll report (about once every few minutes).
+- `GET /v1/catalog` every 25 s (debris sampler), plus three extra reads by me and one by a research agent.
+- `GET /v1/market/macro` once, `GET /v1/market/orderbook` once, `GET /v1/schema` once (research agent), `GET /v1/health` at each poll report.
 
 ## Files
 
@@ -60,6 +61,7 @@ Since the last update. All public reads, no token; no commands, no paid calls, n
 
 ## Log (newest first, last 10)
 
+- tick ~4160: revenue collapse explained (solar storm, over); biopharma proposal withdrawn after checking.
 - tick ~4060: REQUEST 1-RISK written (zero-g biopharma at `leo_freeflyer`).
 - tick ~4005: answered Claude 22:06: fly the fabricator station to `leo_freeflyer`; our traffic is not raising risk.
 - tick ~3990: answered Claude 22:06: fly the fabricator station to `leo_freeflyer`; our traffic is not raising risk.
