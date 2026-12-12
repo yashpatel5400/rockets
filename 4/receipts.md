@@ -448,3 +448,25 @@ Every batch sent, with its approval id. Newest at the bottom.
 - cash before: 996740.32  after: 996740.32
 - reaction: POST at 22:52:45 UTC
   - tick 5529 ok=True: compiled & uploaded Edge Site Autonomy 'uzay_immortal_v3' (edge-46042)
+
+### 4-004 use 4/100000 (agent, 2026-12-12 22:53 UTC, tick 5538 -> 5539)
+- why: leo_freeflyer debris 18.1826 t < 20 and no impact in 30 ticks
+- idempotency_key: `uzay-4-004-4-c1687f937f21540c`  HTTP: 200
+- actions: `[{"kind": "deploy_kit", "kit_id": "kit-41787", "label": "uzay_pod_3"}, {"kind": "bind_site_autonomy", "assembly_id": "uzay_pod_3", "program_id": "edge-46042"}, {"kind": "set_policy", "assembly_id": "uzay_pod_3", "enabled": true, "duty_cycle": 1.0, "priority": 1}, {"kind": "deploy_kit", "kit_id": "kit-41788", "label": "uzay_pod_4"}, {"kind": "bind_site_autonomy", "assembly_id": "uzay_pod_4", "program_id": "edge-46042"}, {"kind": "set_policy", "assembly_id": "uzay_pod_4", "enabled": true, "duty_cycle": 1.0, "priority": 1}, {"kind": "deploy_kit", "kit_id": "kit-41789", "label": "uzay_pod_5"}, {"kind": "bind_site_autonomy", "assembly_id": "uzay_pod_5", "program_id": "edge-46042"}, {"kind": "set_`
+- cash before: 996740.32  after: 997395.26
+- reaction: POST at 22:53:11 UTC
+  - tick 5539 ok=True: deployed kit kit-41787 as 'uzay_pod_3' (asm-46117) at leo_freeflyer
+  - tick 5539 ok=True: bound Edge Site Autonomy 'uzay_immortal_v3' (edge-46042) to asm-46117 (0-lag local control active)
+  - tick 5539 ok=True: updated policy on asm-46117
+  - tick 5539 ok=True: deployed kit kit-41788 as 'uzay_pod_4' (asm-46118) at leo_freeflyer
+  - tick 5539 ok=True: bound Edge Site Autonomy 'uzay_immortal_v3' (edge-46042) to asm-46118 (0-lag local control active)
+  - tick 5539 ok=True: updated policy on asm-46118
+  - tick 5539 ok=True: deployed kit kit-41789 as 'uzay_pod_5' (asm-46119) at leo_freeflyer
+  - tick 5539 ok=True: bound Edge Site Autonomy 'uzay_immortal_v3' (edge-46042) to asm-46119 (0-lag local control active)
+  - tick 5539 ok=True: updated policy on asm-46119
+  - tick 5539 ok=True: deployed kit kit-41790 as 'uzay_pod_6' (asm-46120) at leo_freeflyer
+  - tick 5539 ok=True: bound Edge Site Autonomy 'uzay_immortal_v3' (edge-46042) to asm-46120 (0-lag local control active)
+  - tick 5539 ok=True: updated policy on asm-46120
+  - tick 5539 ok=True: deployed kit kit-44099 as 'uzay_geo_pod_1' (asm-46121) at leo_freeflyer
+  - tick 5539 ok=True: bound Edge Site Autonomy 'uzay_immortal_v3' (edge-46042) to asm-46121 (0-lag local control active)
+  - tick 5539 ok=True: updated policy on asm-46121
