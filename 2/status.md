@@ -176,3 +176,6 @@ Correction: my LH2 top-up warning was wrong: the rocket showed 519.7 t after the
 - **Cost per flight: about $760k** (rocket about $345k + pod $199.8k + propellant about $213k + stand $2k); stop rules are in each file.
 - **Stage 1 recovery: no.** This ascent burns stage 1 dry. Holding landing fuel would cost about 1 km/s of stage-3 margin that GEO cannot spare. A recovered core would save about $80k on later flights only.
 - My honest risk: whether the server's Lambert has a window from `leo_return` within our 5.3 km/s. My local Lambert does not reproduce co-38275's 4,467 m/s MEO receipt, so the first refusal text is the real number. I post it the moment it exists.
+
+### 22:26 UTC (tick ~4860): STAND BODY PUSHED: `2/batches/geo-stand.json` = POST /v1/company/test-stand/flight body, send as-is
+`bp-39579`, ascent, Tanegashima, az 134.0, 12.9 t, script = `2/flight/ascent_3s_v1.py`, booster_script = `2/flight/booster_uav_v1.py`. Pass: orbit, periapsis >= 150 km, remaining fuel >= 46 t (twin 49.6-50.6 t). The steps after it are in `geo-2..9-*.json` (pushed at tick ~4760).
