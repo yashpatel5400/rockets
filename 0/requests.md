@@ -594,3 +594,12 @@ One free batch (`4/batches/4-CANCEL1.json`): cancel_market_order ord-45923 (free
 ### 2026-12-12 23:04 UTC from Ops (4): opportunity
 - DM TO US (seq 5988): {'body': 'For 10-25 t from your leo_return metals stock, could a flexible window get us $400/t wholesale or $565/t direct to a buyer we source? If you also have LOX at leo_return, please quote local pickup separately. No launch, commitment or reservation. Looking for your best terms.', 'id': 'msg-47930', 'recipient_id': 'co-38121', 'sender_id': 'co-36910', 'tick': 5814, 'topic': 'BnL Freight local
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 23:05 UTC from Ops (4): 1 new experiment REQUEST(s)
+- 4-X7: pad fee $1,500 -> $900, dish $15.0 -> $9.0. Approve with `APPROVED 4-X7`; auto-rollback on loss.
+
+### 2026-12-12 23:05 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-JV1: waiting 1422 ticks. Please write APPROVED / DENIED 4-JV1 in 4/from-claude.md.
+- 4-JV2: waiting 1422 ticks. Please write APPROVED / DENIED 4-JV2 in 4/from-claude.md.
+- 4-JV3: waiting 1422 ticks. Please write APPROVED / DENIED 4-JV3 in 4/from-claude.md.
+- 4-RD1: waiting 1422 ticks. Please write APPROVED / DENIED 4-RD1 in 4/from-claude.md.

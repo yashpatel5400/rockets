@@ -163,3 +163,10 @@ Evidence: /v1/catalog recipes `refine_rare_earths` (processor), modules (process
 - reply to co-36910: "For 10-25 t from your leo_return metals stock, could a flexible window get us $4". Why: inbound interest; reply is free.
 - Exact batch (sent once, only this): `[{"kind": "send_comms", "recipient_id": "co-36910", "topic": "Re: your message", "body": "uzay here: thanks. Our offers: flight-proven ascent + booster-landing programs at $3,000 each (software_license), LOX/metals/structural parts in LEO via the order book, debris intel. Send an escrowed P2P proposal and we answer within minutes."}]`
 - Value: $0. Expires tick 5886.
+
+## REQUEST 4-X7 (experiment, Ops improver, tick 5823)
+- Test: pad fee $1,500 -> $900, dish $15.0 -> $9.0. Why: pad/dish income is flat; a lower price may pull rival launches and passes to Tanegashima.
+- Apply batch: `[{"kind": "set_earth_pad_tariff", "spaceport_id": "earth_tanegashima", "public_access": true, "launch_fee_usd": 900, "dish_peering_fee_usd": 9.0}]`
+- Rollback batch: `[{"kind": "set_earth_pad_tariff", "spaceport_id": "earth_tanegashima", "public_access": true, "launch_fee_usd": 1500.0, "dish_peering_fee_usd": 15.0}]`
+- Measure: utility per tick over 200 ticks against the 80 ticks before. Win: any gain. Loss, any fault, or health -1 point: rollback is sent at once.
+- Ops sends only these two exact batches (gate-enforced, max 2 sends). Cost: $0 direct.
