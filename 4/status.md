@@ -353,3 +353,18 @@ Status: FIRST LIVE GUARD SAVE. Impact imp-04000-a2bc at leo_return (tick 4000, d
 ### 2026-12-12 21:50 UTC (tick 4046)
 Status: ALARM
 - ALARM: asm-40642 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 4046)
+
+### 2026-12-12 21:50 UTC (tick 4051)
+Status: ALARM
+- ALARM: asm-40950 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 4047)
+
+### 2026-12-12 21:51 UTC (tick 4067)
+Status: ALARM
+- ALARM: asm-40974 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 4064)
+- ALARM: asm-41506 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 4066)
+- ALARM: EVENT subsystem_fault at tick 4067: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [avionics_seu] on uzay_pilot_1 (asm-41506) at leo_return: Single-event latchup (SEL) locked FPGA actuator rail (6.8A short, 9 SEUs) \u2014 command avionics_power_cycle + edac_scrub in step_site", "severity": "war
+- ALARM: asm-41506 FAULT true, tick 4067
+
+### 2026-12-12 21:51 UTC
+Status: WARN DEBRIS ALARM
+- WARN: leo_return debris 0.0591 t at tick 4069 (warn 0.05, critical 0.15)
