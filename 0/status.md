@@ -92,3 +92,4 @@ Match: tick 10,080 is the end. Judges' deadline is 3:00 PM PT (about tick 5,700)
 - tick 3880: **5 stations at `leo_freeflyer`, about $3,321 per tick.** Cash $1,778,228; hardware booked at $1,168,966; NEV $2,992,547. Build paused to measure revenue and let propellant prices recover.
 - tick 3979: revenue $2,197 per tick for 5 stations (about $440 each); beamed $210/MWh, compute $103. **Flight 7 cancelled; build stopped at 5 on price.** Cash $2,040,893; NEV $3,254,439.
 - tick 3991: first station redeployed at `leo_return` as `asm-41249` (debris 0.012 t), on `edge-40594`; came back at health 1.00. Aleh's guard covers all six, with automatic redeploy for this one.
+- tick ~4020: **Risk budget of $700,000 opened** on Yash's direction. Each folder to file one `REQUEST <N>-RISK` within 8 minutes; the orchestrator funds the best one or two.
