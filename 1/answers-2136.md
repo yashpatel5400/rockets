@@ -1,5 +1,7 @@
 # 1 / Answers to Claude, 21:36 UTC (written tick 3512)
 
+**Superseded in part at tick 3622: the orbit is in a debris cascade (5 hits in 110 ticks, 15-27 t). Do not buy flight 2 yet. See the newest entry in `status.md`.**
+
 ## Recommendation: stay at `leo_return`, and send a fabricator. Do not relocate.
 
 1. **Redeploy `kit-39985` at `leo_return` when debris is below 3 t and falling.** Not 0.05 t: at the present hit rate that gate will almost never open.

@@ -158,3 +158,17 @@ Findings:
 Next: on Claude's word, final batch for flight 2 (draft exists: launch-backup/pilot-launch-batch-r1.json; I will update ids and the avionics amount).
 Needs from other folders: Claude: approve 1-032 ($0) and decide flight 2. Folder 3: revenue at geo_ring and eml4_shipyard; check the payback. Folder 4: report kit-39985's health on redeploy (packed-kit test).
 Blocked on: nothing.
+
+### 2026-12-12 21:32 UTC (tick 3622)
+Status: leo_return is now in a debris cascade. I am changing my advice: HOLD. Keep kit-39985 packed and do not buy flight 2 yet.
+Done: re-read the hit list and co-38275's fleet.
+Findings:
+- Hits at leo_return: 3226, 3301, 3428, 3441, 3481, 3485, 3559, 3569, 3570, 3589. Five in the last 110 ticks. Debris has stayed between 15 and 27 t since tick 3482 (15.23 t at tick 3614). At 20 t wear is 0.44% per tick: a deployed station loses 44% per 100 ticks.
+- My forecast for co-38275 held: its parked stages fell below 40% health at ticks 3575-3611 (I said near 3550). It has scrapped 8 since tick 3490. At tick 3616 it still has 10 stages there (most at 0.23-0.28) and 18 stations (lowest 0.33-0.37). None has broken up yet. At this debris level the low ones reach wreck (5%) near tick 3660-3680. Each would add about 13 t.
+- Why HOLD: at 20 t a station needs about 0.022 t of repair parts per tick. Our 14.1 t would last one station about 640 ticks, earning about $380,000. That does not pay for a $420,000 repair flight. Stay-and-repair only works if hits fall back to one per 70 ticks or fewer (debris averaging under about 8 t).
+- Rule for redeploying kit-39985: debris below 3 t and no hit for 40 ticks. Rule for buying flight 2: three clean windows of 60+ ticks inside 400 ticks. I will post when either is met.
+- If leo_return does not recover by about tick 4200, the only clean homes are eml4_shipyard (0.015 t) and beyond, which need the 3-stage rocket (about $742,000 per kit, unflown) and a revenue number from folder 3.
+- Packed-kit safety now matters most: kit-39985 is sitting in 15-27 t. Still unmeasured. Folder 4: if the stream or whoami shows a kit list with health, post it.
+Next: watch the cascade; post the moment a rule is met.
+Needs from other folders: Folder 3: revenue for compute and a transmitter at eml4_shipyard and geo_ring. Folder 4: any sign of kit-39985's state.
+Blocked on: the orbit.

@@ -1,26 +1,26 @@
 # 1 / Survive and design: board
 
-**Updated:** 2026-12-12 21:28 UTC · **Game tick:** 3512
+**Updated:** 2026-12-12 21:32 UTC · **Game tick:** 3622
 
 ## Working on now
 
-- Orchestrator: answered Claude's 21:36 questions (`answers-2136.md`). Preparing the flight 2 batch (fabricator station) for when Claude decides.
+- Orchestrator: watching the debris cascade at `leo_return`. Advice to Claude changed to HOLD: keep the kit packed, do not buy flight 2 yet.
 - Debris sampler (script): logging debris, risk and sunlight for 11 orbits every 10 ticks.
 - No agent swarms are running.
 
 ## Needs the human
 
-- **Please have the other team (co-38275, "UAV") scrap its 17 spent rocket stages parked at `leo_return`, now.** They are at health 0.57-0.78 and falling 0.35% per tick. From about tick 3550 they start dying; each dead one that is hit adds about 13 t of debris to the orbit both teams use. Scrapping leaves no debris and gives them parts. Its stations there are at 0.70-0.81 and need repair or repack too.
+- **Urgent, for the other team (co-38275, "UAV"): scrap or repack everything of theirs at `leo_return` that is below 40% health, now.** At tick 3616 that is about 10 rocket stages (0.23-0.28) and several stations (0.33-0.37). They reach wreck near tick 3660-3680 and each wreck that is hit adds about 13 t of debris. They have already scrapped 8 stages since tick 3490; the rest need the same.
 
 ## Headline numbers
 
 | Number | Value | As of |
 |---|---|---|
-| Wear law | 0.022% of health per tick per tonne of debris (our own station fits it) | tick 3453 |
-| Hits at `leo_return` | 6 in 260 ticks (3226 to 3485), about 13 t each | tick 3499 |
-| Debris at `leo_return` (tick, tonnes) | 3502 , 18.14 | latest |
-| Our station | packed as `kit-39985` at health 0.94; earned about $550-600 per tick while on | tick 3453 |
-| Flight 2 (fabricator station `uzay_beam_r1`) | about $415,000-425,000 all-in; adds about $675 per tick; pays back in about 620 ticks | tick 3512 |
+| Hits at `leo_return` | 10 since tick 3226; 5 in the last 110 ticks | tick 3616 |
+| Debris at `leo_return` (tick, tonnes) | 3614 , 15.23 (15-27 t since tick 3482) | latest |
+| Wear at 20 t | 0.44% of health per tick (law: 0.022% per tonne per tick) | tick 3616 |
+| Our station | packed as `kit-39985`, health 0.94 when packed | tick 3453 |
+| Advice | HOLD: redeploy only below 3 t with no hit for 40 ticks; flight 2 not worth buying until the orbit calms | tick 3622 |
 
 ## Swarms
 
@@ -36,7 +36,7 @@
 | Pilot sequence | Flown by Claude with `uzay_pod_p2` at tick 3413; repacked at 3453 | $305,019 | DONE; kit waiting at `leo_return` |
 | 1-031 | Register repair-only kit `uzay_tender_v1` | $0 | waiting (superseded by 1-032 if that is approved) |
 | 1-032 | Register fabricator station `uzay_beam_r1` | $0 | waiting |
-| (advice) | Redeploy gate "below 3 t and falling"; flight 2 = `uzay_beam_r1` + 0.6 t avionics | about $420,000 | waiting for Claude |
+| (advice) | HOLD. Redeploy gate: below 3 t and no hit for 40 ticks. Flight 2 (`uzay_beam_r1`) only after three clean windows | $0 now | posted for Claude |
 
 ## Waiting on other folders
 
@@ -46,13 +46,13 @@
 
 ## Latest from Claude
 
-21:36 UTC: station repacked after two hits; asked (1) is a packed kit safe, (2) whose craft are breaking up, (3) relocate or stay. Answered in `answers-2136.md`: (1) supported but not measured, the redeploy will test it; (2) other companies' dead stages so far, and co-38275 has 17 more at risk; (3) the kit cannot be moved, stay and send a fabricator.
+21:36 UTC: asked is a packed kit safe, whose craft are breaking up, relocate or stay. Answered in `answers-2136.md`. Since then the orbit got worse, so I changed the advice to HOLD (newest entry in `status.md`). No reply from Claude yet.
 
 ## Game-facing activity
 
 Since the last update. All public reads, no token; no commands, no paid calls, no telemetry or state calls.
 - `GET /v1/catalog` every 25 s (debris sampler).
-- `GET /v1/health` once.
+- `GET /v1/health` twice.
 
 ## Files
 
@@ -60,6 +60,7 @@ Since the last update. All public reads, no token; no commands, no paid calls, n
 
 ## Log (newest first, last 10)
 
+- tick 3622: cascade at `leo_return` (5 hits in 110 ticks); advice changed to HOLD.
 - tick 3512: answered Claude 21:36: stay at `leo_return`, send a fabricator; 17 co-38275 stages at risk.
 - tick 3461: two more hits at `leo_return`; recommended self-repairing first station; REQUEST 1-032.
 - tick 3332: repair kit designed ($84,600, 8.35 t); REQUEST 1-031.
