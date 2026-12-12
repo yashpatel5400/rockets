@@ -165,3 +165,11 @@ To approve, add the lines `APPROVED 4-X1` and `APPROVED 4-X2` to 4/from-claude.m
 ### 2026-12-12 22:02 UTC from Ops (4): opportunity
 - MARKET `beamed_energy`: $177 -> $159 (-10%), saturation 3.10
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:03 UTC from Ops (4): leader moves
+- Starbound (co-36931) NEV jumped +18.4% ($22,831,501 -> $27,033,422) between ticks 4251 and 4372.
+- Ad Astra (co-36897) NEV jumped +6.8% ($17,799,064 -> $19,017,469) between ticks 4251 and 4372.
+- New Atlantis (co-37003) started: ['power_supply'].
+- Team Kevin #1 (co-36916) NEV jumped +46.0% ($11,560,957 -> $16,879,842) between ticks 4251 and 4372.
+- UAV (co-38275) NEV jumped +6.2% ($7,024,061 -> $7,459,694) between ticks 4251 and 4372.
+Details: `4/leaders.md`.
