@@ -415,3 +415,7 @@ Details: `4/leaders.md`.
 ### 2026-12-12 22:34 UTC from Ops (4): opportunity
 - MARKET `beamed_energy`: $219 -> $243 (+11%), saturation 1.50
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:37 UTC from Ops (4): opportunity
+- MARKET `beamed_energy`: $219 -> $247 (+13%), saturation 1.46
+Ops will write a REQUEST with exact actions if you want to pursue it.
