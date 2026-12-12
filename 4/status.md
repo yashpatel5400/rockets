@@ -1088,3 +1088,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:39 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_freeflyer, tick 5218: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.95, "ejecta_reserves_added_t": 0.0, "energy_gj": 28.3, "id": "imp-05208-26cb", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_freeflyer", "parent_body": "earth", "rel_vel_kms": 9.34, "summary": "Hypervelocity debris strike at leo_freeflyer: orbital craft struck at 9.3 km/s (28 GJ) \u00b7 +3; debris 27.3470 t
+
+### 2026-12-12 22:39 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-44098 health fell 14.00% in one tick (0.8500 -> 0.7100) at tick 5208
