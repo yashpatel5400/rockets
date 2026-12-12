@@ -475,3 +475,7 @@ Status: CYCLER
 ### 2026-12-12 22:02 UTC
 Status: CYCLER
 - CYCLER STOPPED: bind/switch-on not ok
+
+### 2026-12-12 22:02 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-41607 health fell 1.00% in one tick (0.9700 -> 0.9600) at tick 4332
