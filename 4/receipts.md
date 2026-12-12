@@ -148,3 +148,12 @@ Every batch sent, with its approval id. Newest at the bottom.
   - tick 4352 ok=False: unknown assembly 'asm-42343'
   - tick 4352 ok=False: unknown assembly 'asm-42343'
 - **NOT OK: agent stops this line of action and waits for a human.**
+
+### 4-003 use 5/1000 (agent, 2026-12-12 22:03 UTC, tick 4359 -> 4360)
+- why: asm-41506 health fell 1.00% in one tick
+- idempotency_key: `uzay-4-003-5-a09349d595885bf2`  HTTP: 200
+- actions: `[{"kind": "set_policy", "assembly_id": "asm-41506", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-41506"}]`
+- cash before: 2151625.72  after: 2151625.72
+- reaction: POST at 22:03:19 UTC
+  - tick 4360 ok=True: updated policy on asm-41506
+  - tick 4360 ok=True: repacked 'uzay_pilot_1' (asm-41506) into kit kit-42438 (12.9t) at leo_return
