@@ -618,3 +618,8 @@ Details: `4/leaders.md`.
 
 ### 2026-12-12 23:08 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-ENT1: waiting 1377 ticks. Please write APPROVED / DENIED 4-ENT1 in 4/from-claude.md.
+
+### 2026-12-12 23:10 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-IMM2: waiting 738 ticks. Please write APPROVED / DENIED 4-IMM2 in 4/from-claude.md.
+- 4-V2: waiting 124 ticks. Please write APPROVED / DENIED 4-V2 in 4/from-claude.md.
+- 4-X7: waiting 124 ticks. Please write APPROVED / DENIED 4-X7 in 4/from-claude.md.
