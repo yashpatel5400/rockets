@@ -260,3 +260,11 @@ Every batch sent, with its approval id. Newest at the bottom.
 - cash before: 2159108.57  after: 2060086.55
 - reaction: POST at 22:07:27 UTC
   - tick 4459 ok=True: packed payload kit 'uzay_yard_1' (kit-42649, blueprint uzay_yard_v1, 9.1t) at earth_tanegashima for $99000
+
+### RISK-1-1 use 5/60 (agent, 2026-12-12 22:08 UTC, tick 4472 -> 4474)
+- why: RISK 1-1 step 5: avionics 1.64 t (stop if > $56,000)
+- idempotency_key: `uzay-RISK-1-1-5-fd0f025c810616e6`  HTTP: 200
+- actions: `[{"kind": "spot_trade", "node_id": "earth_tanegashima", "commodity": "avionics", "delta_tonnes": 1.64}]`
+- cash before: 2060075.31  after: 2006929.97
+- reaction: POST at 22:08:04 UTC
+  - tick 4474 ok=True: bought 1.64t avionics at earth_tanegashima for $53145 ($32406/t)
