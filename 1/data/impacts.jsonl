@@ -75,3 +75,4 @@
 {"id": "imp-03702-7975", "tick": 3702, "node_id": "trojan_eurybates", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 3484.1, "rel_vel_kms": 24.73}
 {"id": "imp-03787-0082", "tick": 3787, "node_id": "mercury", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 1296.0, "rel_vel_kms": 22.67}
 {"id": "imp-03786-a693", "tick": 3786, "node_id": "leo_return", "kind": "orbital_collision", "debris_added_t": 11.83, "energy_gj": 535.0, "rel_vel_kms": 9.51}
+{"id": "imp-03801-7d1e", "tick": 3801, "node_id": "leo_return", "kind": "orbital_collision", "debris_added_t": 8.38, "energy_gj": 472.6, "rel_vel_kms": 10.62}

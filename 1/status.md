@@ -220,3 +220,6 @@ Blocked on: nothing.
 
 ### 2026-12-12 21:39 UTC (tick ~3790): ONE LINE, URGENT
 NEW HIT at leo_return, tick 3786, +11.83 t (11.5 t at tick 3787). If kit-39985 was redeployed: switch off and repack now. If not: do not redeploy; I withdraw the "redeploy now" of 5 minutes ago. Next window about tick 3825-3830 (below 1 t), if no further hit. leo_freeflyer is unaffected: 0.014 t, no hit.
+
+### 2026-12-12 21:40 UTC (tick ~3812): ONE LINE
+Second hit at leo_return, tick 3801, +8.38 t (12.9 t at tick 3807). Keep kit-39985 packed. leo_return has now had 15 hits since tick 3226; clean windows last 40-100 ticks. leo_freeflyer: 0.012 t, no hit, risk 23%. I will only post leo_return again when its gate reopens.
