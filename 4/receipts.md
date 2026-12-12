@@ -588,3 +588,12 @@ Every batch sent, with its approval id. Newest at the bottom.
 - cash before: 1112429.1  after: 1112429.1
 - reaction: POST at 23:26:20 UTC
   - tick 6335 ok=True: sent comms message msg-56885
+
+### 4-003 use 15/1000 (agent, 2026-12-12 23:48 UTC, tick 6852 -> 6853)
+- why: leo_freeflyer debris 2.555 t >= 0.15
+- idempotency_key: `uzay-4-003-15-bc9c0e60f0ce812b`  HTTP: 200
+- actions: `[{"kind": "set_policy", "assembly_id": "asm-63634", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-63634"}]`
+- cash before: 1113334.77  after: 1113334.77
+- reaction: POST at 23:48:12 UTC
+  - tick 6853 ok=True: updated policy on asm-63634
+  - tick 6853 ok=True: repacked 'uzay_trial_1' (asm-63634) into kit kit-63671 (12.9t) at leo_freeflyer
