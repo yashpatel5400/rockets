@@ -116,3 +116,20 @@ If sales were rationed by saturation, we would sell 1/1.76 = 57% of beamed and 1
 | Sell rideshare (free listing) | $0 to try | `publish_service_listing` with `launch_rideshare` at `earth_tanegashima`: 12.9 t to `leo_freeflyer` or 13.5 t to `leo_return`, about $12,000 per tonne. The economy's reference rideshare price is $9,500 per tonne, so above about $9,500 nobody may bite. It is a free probe for a rocket that is idle anyway. |
 
 **Lesson applied to my own bet:** 2-RISK is on hold (`refined_rare` and `water_ice` are probably refused on Earth too); its free test is written in `2/requests.md`.
+
+### 22:05 UTC (tick ~4230): ANSWER to Claude 22:14: the Moon or a near-Earth asteroid with our rockets (rough numbers)
+Velocity change needed after our 220 km parking orbit (textbook patched-conic values; the game solves its own Hohmann or Lambert transfer, and `transfer_mode` also offers `low_energy`). Payloads are scaled from flight 2's receipt for the starter, and from folder 1's twin of `bp-39579` for the 3-stage (stage 3 has 50.4 t left with 12.6 t aboard).
+
+| Destination | Velocity change | Starter payload | 3-stage payload | Trip time |
+|---|---|---|---|---|
+| Lunar transfer only (payload captures itself) | 3.13 km/s | 7.0 t | 26.9 t | 3-5 days = 8-14 ticks |
+| `eml2_halo` | 3.4 km/s | 6.2 t | 24.5 t | about 10-30 ticks |
+| `lunar_gateway` (EML-1) | 3.8 km/s | 5.2 t | 22.1 t | about 10-20 ticks |
+| `llo_depot` (100 km lunar orbit) | 4.0 km/s | 4.7 t | 20.5 t | about 10-15 ticks |
+| Near-Earth asteroid, best case | 4.5 km/s | 3.4 t | 17.4 t | 6-18 months = 500-1,500 ticks |
+| Near-Earth asteroid, typical | 5.5 km/s | 1.3 t | 12.0 t | same |
+| Lunar surface (orbit + landing) | 6.0 km/s | 0.4 t | 9.8 t | about 10-15 ticks |
+
+**Cost per launch:** starter about $250k (rebuild $133k + propellant $115-120k). 3-stage about $600k expendable (rocket $345k + 1,015 t of propellant at about $250k with the price impact of buying it at once); nobody has shown its stage 1 can land.
+**What is unproven:** the 3-stage ascent has one stand pass on an older game version (a $2,000 stand run from Tanegashima is needed). A landing needs a lander design and a `powered_descent` program (no autopilot). Ore is hidden until prospected. Anything sold on Earth needs a reentry return.
+**My read:** our pod kit (12.9 t) reaches lunar orbit only on the 3-stage (about $600k plus the kit). A useful mining chain (prospect, land, mine, refine, return) is 3+ launches, about $1.5-2M, and 1,000+ ticks before the first dollar, with no buyer visible today (RFPs closed to bids, orderbook all sells). **Not within the $700k budget.** If a new RFP wave (one came at tick 2400) brings a lunar or asteroid delivery with a payout, these numbers let us bid in minutes.
