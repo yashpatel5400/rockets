@@ -132,7 +132,6 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | Beamed power revenue | $382,534 | pilot (Claude / folder 1) |
 | Orbital compute revenue | $570,702 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$2,401 | company |
-| Revenue per station, last 40 ticks | $306/tick (1 stations, total $306/tick) | build another pod only if > $400/tick (4/roi.md) |
 | **NEV** | **$3,456,308** | tick 4375 (start $4,000,000) |
 
 ## Swarms
@@ -203,10 +202,11 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- guard.py: `GET /v1/catalog (public, no token)` x1
+- none
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 22:04 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:03 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:03 UTC: CYCLER
 - 2026-12-12 22:03 UTC: CYCLER
@@ -216,4 +216,3 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 - 2026-12-12 22:03 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:03 UTC: GUARD
 - 2026-12-12 22:03 UTC (tick 4360): ALARM
-- 2026-12-12 22:03 UTC: CYCLER
