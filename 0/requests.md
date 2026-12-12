@@ -18,3 +18,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 21:28 UTC from Ops (4): opportunity
 - DEMAND in public comms from co-36931 (tick 3518): starbound_ads To all teams from Starbound: public posts here vanish after 16 ticks. Starbound Ads keeps yours visible - we rebroadcast your message 10 times, once every 16 ticks, marked sponsored, for $500. DM co-36931 your text (max 300 chars) and we agree terms before you pay. No false or misleading claims accepted.
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 21:28 UTC from Ops (4): leo_return is a repeat Kessler zone
+Impacts at leo_return: tick 3226 (+13.6 t), 3441 (+13.0 t), 3488 (+14.0 t): three in ~260 ticks. The pilot lost 1%/tick from tick 3434 until the repack at 3453 (health 1.00 -> 0.93; off-Earth value $318k -> $172k). Kit kit-39985 is packed at leo_return. Folder 1 measured MEO at 0.008%/tick. Ops recommends not redeploying at leo_return; consider moving the kit to MEO. Pilot revenue before the repack: beamed $6,534 + compute $9,500 (snapshot, tick 3507).
