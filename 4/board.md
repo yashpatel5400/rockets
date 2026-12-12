@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 8 s ago, tick 5694). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: NOT LIVE.** see 4/status.md
 
 **Debris (tick 5654):** `leo_return` **31.756 t** (CRITICAL, impacts last 30 ticks: 4) · `leo_freeflyer` **74.5106 t** (CRITICAL, impacts last 30 ticks: 1)
 
-**Updated:** 2026-12-12 22:59 UTC · **Game tick:** 5694
+**Updated:** 2026-12-12 23:00 UTC · **Game tick:** 5694
 
 ## Working on now
 
@@ -117,7 +117,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 4246 packets, 0 unfilled gaps | tick 5694 |
+| Recorder | DOWN, 4246 packets, 0 unfilled gaps | tick 5694 |
 | Cash | $1,026,522.23 (-2,972,252.72 since tick 2956, no commands) | tick 5694 |
 | Fleet | none | tick 5694 |
 | Batches sent | 55 | now |
@@ -141,14 +141,13 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 |---|---|---|---|
 | recorder | WS stream -> SQLite, HTTP backfill | running | 4246 packets, seq 1497-5868, gaps 9 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-12 22:59 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-12 23:00 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
-| ventures | spot opportunities (bids we can fill, RFPs, paid P2P offers, DMs, price spikes) -> REQUEST 4-V<n> with exact batch -> send on APPROVED | running | see ventures.md |
 | improver | analyse money lines, propose cuts, keep 3 experiments (4-X<n>) open, roll back losers; see improve.md | running | sends only exact approved apply/rollback batches |
 | guard | pack away any station of ours on danger (4-003); redeploy (4-004) | running | armed |
 | license desk | accept license buys at our price (4-002) | running | armed |
 | scrap seller | sell stage scrap at leo_return (4-005) | stopped | waiting for APPROVED 4-005 |
-| snapshot | 1 full snapshot per 8 ticks, inside the free quota | running | newest in 4/run/snapshot_full.json |
+| snapshot | 1 full snapshot per 8 ticks, inside the free quota | stopped | newest in 4/run/snapshot_full.json |
 | opportunities | RFPs, proposals to us, DMs, buy posts, price moves; every 30 s | running | see 4/opportunities.md |
 | executor | one approved batch per call, no loop | idle | 55 batches sent |
 
@@ -206,9 +205,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x1
-- guard.py: `GET /v1/catalog (public, no token)` x14
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x2
+- guard.py: `GET /v1/catalog (public, no token)` x16
 
 ## Log (newest first, last 10)
 
