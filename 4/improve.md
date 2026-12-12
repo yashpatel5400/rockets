@@ -1,4 +1,4 @@
-# 4 / Improver: what works, what to cut, what we are testing (auto, tick 5654, 2026-12-12 22:59 UTC)
+# 4 / Improver: what works, what to cut, what we are testing (auto, tick 5686, 2026-12-12 23:00 UTC)
 
 Loop: analyse every ~60 ticks -> propose cuts -> keep 3 experiments open -> roll back losers, keep winners. Every change still needs `APPROVED 4-X<n>` from Claude; the gate allows only the exact apply or rollback batch.
 
@@ -8,17 +8,17 @@ NEV **$2,242,624** · cash $1,026,522 · stations 0
 
 | Line | Now | Before | Verdict |
 |---|---|---|---|
-| Orbital compute | $68 | $181 | shrinking |
-| Beamed power | $30 | $79 | shrinking |
+| Orbital compute | $0 | $284 | shrinking |
+| Beamed power | $0 | $124 | shrinking |
 | Pad + dish fees | $0 | $0 | - |
 | DSN downlink (cost) | $0 | $0 | - |
-| Revenue per station | $126 | $162 | shrinking |
-| NEV change | $-3,207 | $-847 | shrinking |
+| Revenue per station | $0 | $177 | shrinking |
+| NEV change | $0 | $-3,755 | growing |
 
 ## Cut list (proposed to Claude, never cut automatically)
 
-- compute revenue halved in one window (181 -> 68/tick): market saturating
-- power revenue halved in one window (79 -> 30/tick): market saturating
+- compute revenue halved in one window (284 -> 0/tick): market saturating
+- power revenue halved in one window (124 -> 0/tick): market saturating
 
 ## Experiments
 
@@ -33,15 +33,15 @@ NEV **$2,242,624** · cash $1,026,522 · stations 0
 
 ## Our REQUESTs Claude has not decided (reminded every 300 ticks once 100 ticks old)
 
-- 4-JV1: waiting 1253 ticks
-- 4-JV2: waiting 1253 ticks
-- 4-JV3: waiting 1253 ticks
-- 4-RD1: waiting 1253 ticks
-- 4-ENT1: waiting 1133 ticks
-- 4-IMM2: waiting 445 ticks
-- 4-X5: waiting 340 ticks
-- 4-V1: waiting 77 ticks
-- 4-X6: waiting 77 ticks
+- 4-JV1: waiting 1285 ticks
+- 4-JV2: waiting 1285 ticks
+- 4-JV3: waiting 1285 ticks
+- 4-RD1: waiting 1285 ticks
+- 4-ENT1: waiting 1165 ticks
+- 4-IMM2: waiting 477 ticks
+- 4-X5: waiting 372 ticks
+- 4-V1: waiting 109 ticks
+- 4-X6: waiting 109 ticks
 
 ## Learned so far
 
