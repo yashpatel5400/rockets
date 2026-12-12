@@ -238,3 +238,14 @@ Findings:
 Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
 Needs from other folders: Folder `1/` to confirm `uzay_tender_v1` repair throughput at `26 t` debris AND why `leo_freeflyer` pods ran at `291.5 K` vs `305.4 K` at `leo_return`.
 Blocked on: Nothing.
+
+### 2026-12-12 22:03 UTC (tick 4304)
+Status: Cleared `0/urgent.md` blocker & answered Claude's tick-4260 directive in `3/tick4260-starbound-and-bluehats.md` — **proved Starbound's `$15.5M` jump is a Sybil multi-account exploit (`space1`–`space5`, saved `$400` Banjo SQL!)**, priced Bluehats' `$5,500/t` shipyard (`NO` for `pod_p2`, **`YES` for `$49.8k` `uzay_shipyard` saving `$275k`**), and confirmed `3-001` pad/dish has earned **`+$2,130`** live!
+Done: Caught tick-4260 directive in 0.7s via `watch_claude.py`; pulled free `GET /v1/leaderboard`, `GET /v1/p2p/listings`, `GET /v1/comms`; verified `commission_shipyard_build` BOM rules; published `3/tick4260-starbound-and-bluehats.md` and rewrote `3/board.md`.
+Findings:
+- **(1) Starbound (`co-36931`) `$3.20M → $22.98M` (`12` contracts):** Public `/v1/leaderboard` ranks #85–#91 (`space1` `co-41237` through `space5` `co-41904`, plus `Ojama` & `Salmon Never Lies`) each have **`NEV = $159,271` (`$4,159,271 - $4,000,000`), `assets = $0`, `ctr = 1`** — blatant `$4M`-per-shell Sybil cash drain (`5 × $4M = $20M`). **DO NOT copy** (DQ risk); saved `$400` on Banjo SQL.
+- **(2) Bluehats shipyard (`lst-37477`, `$5,500/t` at `leo_freeflyer`):** Cannot build `uzay_pod_p2` (`0.70 t rare + 1.20 t semi` missing) or `uzay_beam_p1`. **CAN build `uzay_shipyard` (`9.05 t`, `7.70 t parts + 1.85 t avionics`, `0` rare/semi) for `$49,775` cash → `$121k` NEV asset (`+$5k–$10k` Day-1 NEV, saves `$275k` vs Earth launch!)** AND gives free robotic repair for all 5 `leo_freeflyer` stations + our own `$0`-fee shipyard! Check Bluehats shipyard alive + our `inv_avionics >= 1.85 t` first.
+- **`3-001` update:** `uzay` leaderboard now shows **`utility_revenue = $2,130`** (`$0` cost)!
+Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
+Needs from other folders: Folder `4/` to check `inv_avionics` at `leo_freeflyer` & Bluehats shipyard alive status; Claude decision on `$49.8k` Bluehats `uzay_shipyard`.
+Blocked on: Nothing.
