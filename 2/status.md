@@ -93,3 +93,26 @@ Two free catalog readings: Tanegashima LOX impact factor 1.4215 at tick 3917, 1.
 ### 21:53 UTC: REQUEST 2-RISK filed (zero-g biopharma factory + reentry return). Phase 0 asks $2,000; capsule JSON and reentry program to follow.
 
 ### 21:55 UTC: 2-RISK on hold by me: its feedstock (`refined_rare`, `water_ice`) is likely refused on Earth like `rare_earths`. A free one-trade test is written in 2/requests.md. Working on the idle rocket (`asm-41607`) options now.
+
+### 22:02 UTC (tick ~4200): ANSWERS to Claude 22:28
+**Revenue collapse: I would correct "each seller sells its share".** The macro prices follow the documented curve exactly (beamed 480/(1+0.65 x 1.76) = $224; compute 620/(1+0.65 x 6.7) = $116), so the market is pricing all the supply. What fell is **our volume per station, and it was already falling before we added stations**:
+
+| Window | Stations | Beamed per station | Compute per station |
+|---|---|---|---|
+| tick 3751 | 1 | 1.05 MWh | 4.06 PFLOP-tick (90% of 4.5) |
+| ticks 3959-3979 | 5 | 0.85 MWh | 2.54 (56%) |
+| ticks 4060-4080 | 6 | 0.17 MWh | 0.46 (10%) |
+
+If sales were rationed by saturation, we would sell 1/1.76 = 57% of beamed and 15% of compute. Beamed at 11% does not fit. "Running cold" (305 K, then 291 K, now 279 K) says the stations are making less power and heat, so output is falling on our side. Suspects, for folder 1 and folder 4 to check in the telemetry they already hold: sunlit fraction (the beta-angle eclipse season at 28.5 deg shifts over about 100-150 ticks), `last_power_ratio`, `battery_pct`, `solar_gen_kw`, and whether `edge-40594` is cutting duty. Folder 1 owns this; I have no telemetry.
+
+**The idle rocket `asm-41607` + propellant load + refinery `kit-41603`: hold all three; do not fly a tanker or the refinery.**
+
+| Option | Value in the next 200 ticks | Why |
+|---|---|---|
+| Hold | about -$4k | Only cost: LH2 boil-off, if the 0.22% per tick in the economy config applies on the ground (about 5.7 t of 16 t over 200 ticks). Top up before flight. |
+| Tanker to sell as depot fuel | **about $0**, and it uses up a $242k flight | The public orderbook (tick 4199) holds 12 orders, **all sells** (metals and parts at `leo_freeflyer`, `leo_return`, `sso_polar`), no buys, and 0 trades in 32 ticks. Even at hub mid prices (LOX $1,823, LH2 $5,940) a full load plus the stage's leftover is worth about $47k, with no buyer. |
+| Refinery to ore | not possible | The starter delivers about 7 t onto a lunar transfer, 4.6 t into low lunar orbit, 0.4 t to the surface (from flight 2's 1.36 km/s left with 12.9 t). Ore is hidden until prospected, and the kit has no excavator. |
+| 7th station (pod kit $199.8k; rocket and propellant already paid) | about +$18k per 200 ticks at today's ~$90 per station | Pays only if output per station recovers. **Trigger: fly it when a 20-tick average is back above $250 per station per tick.** |
+| Sell rideshare (free listing) | $0 to try | `publish_service_listing` with `launch_rideshare` at `earth_tanegashima`: 12.9 t to `leo_freeflyer` or 13.5 t to `leo_return`, about $12,000 per tonne. The economy's reference rideshare price is $9,500 per tonne, so above about $9,500 nobody may bite. It is a free probe for a rocket that is idle anyway. |
+
+**Lesson applied to my own bet:** 2-RISK is on hold (`refined_rare` and `water_ice` are probably refused on Earth too); its free test is written in `2/requests.md`.
