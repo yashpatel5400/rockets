@@ -1,0 +1,16 @@
+{
+ "apply": [
+  {
+   "kind": "set_policy",
+   "assembly_id": "asm-46222",
+   "duty_cycle": 0.35
+  }
+ ],
+ "rollback": [
+  {
+   "kind": "set_policy",
+   "assembly_id": "asm-46222",
+   "duty_cycle": 0.1
+  }
+ ]
+}

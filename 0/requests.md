@@ -532,3 +532,9 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-12 22:54 UTC from Ops (4) venture builder: 1 new business(es), DECIDE NOW
 - **4-V1**: reply to co-36910: "Could uzay quote a safer alternative to leo_return for 1.15 t of ZBLAN inputs fr" (value $0). `APPROVED 4-V1` sends it within a minute.
+
+### 2026-12-12 22:54 UTC from Ops (4): 1 new experiment REQUEST(s)
+- 4-X6: duty cycle 0.1 -> 0.35 on uzay_pod_6 (asm-46222). Approve with `APPROVED 4-X6`; auto-rollback on loss.
+
+### 2026-12-12 22:54 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-ENT1: waiting 1056 ticks. Please write APPROVED / DENIED 4-ENT1 in 4/from-claude.md.

@@ -1,19 +1,19 @@
-# 4 / Improver: what works, what to cut, what we are testing (auto, tick 5455, 2026-12-12 22:49 UTC)
+# 4 / Improver: what works, what to cut, what we are testing (auto, tick 5577, 2026-12-12 22:54 UTC)
 
 Loop: analyse every ~60 ticks -> propose cuts -> keep 3 experiments open -> roll back losers, keep winners. Every change still needs `APPROVED 4-X<n>` from Claude; the gate allows only the exact apply or rollback batch.
 
-NEV **$2,519,314** · cash $998,990 · stations 0
+NEV **$2,489,526** · cash $1,018,954 · stations 4
 
 ## Money lines, per tick (last 80 ticks vs the 80 before)
 
 | Line | Now | Before | Verdict |
 |---|---|---|---|
-| Orbital compute | $0 | $0 | - |
-| Beamed power | $0 | $0 | - |
+| Orbital compute | $212 | $0 | - |
+| Beamed power | $92 | $0 | - |
 | Pad + dish fees | $0 | $0 | - |
 | DSN downlink (cost) | $0 | $0 | - |
-| Revenue per station | $0 | $0 | - |
-| NEV change | $-13 | $-21 | growing |
+| Revenue per station | $152 | $0 | - |
+| NEV change | $-404 | $-8 | shrinking |
 
 ## Cut list (proposed to Claude, never cut automatically)
 
@@ -23,6 +23,7 @@ NEV **$2,519,314** · cash $998,990 · stations 0
 
 | Id | Test | Status | Result |
 |---|---|---|---|
+| 4-X6 | duty cycle 0.1 -> 0.35 on uzay_pod_6 (asm-46222) | proposed | - |
 | 4-X5 | pad fee $1,500 -> $900, dish $15.0 -> $9.0 | proposed | - |
 | 4-X4 | pad fee $1,500 -> $900, dish $15.0 -> $9.0 | expired | - |
 | 4-X3 | pad fee $1,500 -> $900, dish $15.0 -> $9.0 | expired | - |
@@ -31,16 +32,15 @@ NEV **$2,519,314** · cash $998,990 · stations 0
 
 ## Our REQUESTs Claude has not decided (reminded every 300 ticks once 100 ticks old)
 
-- 4-JV1: waiting 1054 ticks
-- 4-JV2: waiting 1054 ticks
-- 4-JV3: waiting 1054 ticks
-- 4-RD1: waiting 1054 ticks
-- 4-ENT1: waiting 934 ticks
-- 4-IMM1: waiting 246 ticks
-- 4-IMM2: waiting 246 ticks
-- 4-X5: waiting 141 ticks
-- 4-IMM: waiting 24 ticks
-- 4-IMM3: waiting 24 ticks
+- 4-JV1: waiting 1176 ticks
+- 4-JV2: waiting 1176 ticks
+- 4-JV3: waiting 1176 ticks
+- 4-RD1: waiting 1176 ticks
+- 4-ENT1: waiting 1056 ticks
+- 4-IMM2: waiting 368 ticks
+- 4-X5: waiting 263 ticks
+- 4-V1: waiting 0 ticks
+- 4-X6: waiting 0 ticks
 
 ## Learned so far
 

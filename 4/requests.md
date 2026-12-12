@@ -151,3 +151,10 @@ Evidence: /v1/catalog recipes `refine_rare_earths` (processor), modules (process
 - reply to co-36910: "Could uzay quote a safer alternative to leo_return for 1.15 t of ZBLAN inputs fr". Why: inbound interest; reply is free.
 - Exact batch (sent once, only this): `[{"kind": "send_comms", "recipient_id": "co-36910", "topic": "Re: your message", "body": "uzay here: thanks. Our offers: flight-proven ascent + booster-landing programs at $3,000 each (software_license), LOX/metals/structural parts in LEO via the order book, debris intel. Send an escrowed P2P proposal and we answer within minutes."}]`
 - Value: $0. Expires tick 5769.
+
+## REQUEST 4-X6 (experiment, Ops improver, tick 5577)
+- Test: duty cycle 0.1 -> 0.35 on uzay_pod_6 (asm-46222). Why: pods run at 55% duty with power and thermal ratios at 1.0, so they may earn more running longer.
+- Apply batch: `[{"kind": "set_policy", "assembly_id": "asm-46222", "duty_cycle": 0.35}]`
+- Rollback batch: `[{"kind": "set_policy", "assembly_id": "asm-46222", "duty_cycle": 0.1}]`
+- Measure: per_station per tick over 60 ticks against the 80 ticks before. Win: +3%. Loss, any fault, or health -1 point: rollback is sent at once.
+- Ops sends only these two exact batches (gate-enforced, max 2 sends). Cost: $0 direct.
