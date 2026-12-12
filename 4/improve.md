@@ -1,23 +1,23 @@
-# 4 / Improver: what works, what to cut, what we are testing (auto, tick 7096, 2026-12-12 23:58 UTC)
+# 4 / Improver: what works, what to cut, what we are testing (auto, tick 7120, 2026-12-12 23:59 UTC)
 
 Loop: analyse every ~60 ticks -> propose cuts -> keep 3 experiments open -> roll back losers, keep winners. Every change still needs `APPROVED 4-X<n>` from Claude; the gate allows only the exact apply or rollback batch.
 
-NEV **$2,796,370** · cash $1,563,715 · stations 6
+NEV **$2,861,281** · cash $1,630,646 · stations 6
 
 ## Money lines, per tick (last 80 ticks vs the 80 before)
 
 | Line | Now | Before | Verdict |
 |---|---|---|---|
-| Orbital compute | $1,301 | $1,651 | shrinking |
-| Beamed power | $989 | $1,241 | shrinking |
+| Orbital compute | $1,419 | $1,308 | growing |
+| Beamed power | $1,077 | $984 | growing |
 | Pad + dish fees | $0 | $0 | - |
 | DSN downlink (cost) | $0 | $0 | - |
-| Revenue per station | $432 | $643 | shrinking |
-| NEV change | $2,313 | $3,423 | shrinking |
+| Revenue per station | $450 | $458 | flat |
+| NEV change | $2,514 | $2,163 | growing |
 
 ## Cut list (proposed to Claude, never cut automatically)
 
-- revenue per station fell >30% two windows running (643 -> 432/tick): stop adding stations of this kind; shift to another product
+- Nothing to cut this cycle: every line earns more than it costs.
 
 ## Experiments
 
@@ -38,16 +38,16 @@ NEV **$2,796,370** · cash $1,563,715 · stations 6
 
 ## Our REQUESTs Claude has not decided (reminded every 300 ticks once 100 ticks old)
 
-- 4-JV1: waiting 2695 ticks
-- 4-JV2: waiting 2695 ticks
-- 4-JV3: waiting 2695 ticks
-- 4-RD1: waiting 2695 ticks
-- 4-V1: waiting 1519 ticks
-- 4-V2: waiting 1273 ticks
-- 4-V5: waiting 422 ticks
-- 4-X10: waiting 129 ticks
-- 4-X11: waiting 129 ticks
-- 4-X12: waiting 24 ticks
+- 4-JV1: waiting 2719 ticks
+- 4-JV2: waiting 2719 ticks
+- 4-JV3: waiting 2719 ticks
+- 4-RD1: waiting 2719 ticks
+- 4-V1: waiting 1543 ticks
+- 4-V2: waiting 1297 ticks
+- 4-V5: waiting 446 ticks
+- 4-X10: waiting 153 ticks
+- 4-X11: waiting 153 ticks
+- 4-X12: waiting 48 ticks
 
 ## Learned so far
 
