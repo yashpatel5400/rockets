@@ -507,3 +507,7 @@ Status: ALARM
 ### 2026-12-12 22:03 UTC
 Status: GUARD
 - PACKED ['asm-41506'] -> ['kit-42438'] at tick 4359: asm-41506 health fell 1.00% in one tick. ok=True. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
+
+### 2026-12-12 22:03 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: leo_return debris 33.8233 t at tick 4362 (warn 0.05, critical 0.15)
