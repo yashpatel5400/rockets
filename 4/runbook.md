@@ -33,3 +33,10 @@ Gates, any failure = no send: no HALT -> `git pull --rebase` ok -> `APPROVED <id
 4/ops/halt.sh --clear  # only after Claude lifts HALT
 ```
 The executor also refuses whenever a line starting `HALT` is in `4/from-claude.md` or `0/status.md`.
+
+## Board (4/board.md)
+- Rewritten at every push (`common.git_push` calls `board.render()`), and by the loop every 5 min.
+- Start loop: `nohup python3 4/ops/board.py --loop >> 4/run/logs/board.out 2>&1 < /dev/null &`
+- Stop loop: `touch 4/run/board.stop`
+- Judgment text (working on, needs human, waiting on, what I did about Claude's latest): `4/board_notes.json`.
+- Every game-server call is logged to `4/run/game_calls.jsonl`; the board lists the ones since its last rewrite.
