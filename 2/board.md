@@ -2,11 +2,11 @@
 
 > The human who owns this folder watches this page. The folder's orchestrator rewrites it (does not append) at every push, so it always shows the present state. Open it on GitHub and refresh.
 
-**Updated:** 2026-12-12 21:53 UTC (my clock; Claude's runs about 15 min ahead) · **Game tick:** ~3990
+**Updated:** 2026-12-12 21:59 UTC (my clock; Claude's runs about 25 min ahead) · **Game tick:** ~4200
 
 ## Working on now
 
-Six flights have flown on our rocket recipe, all to orbit with the booster recovered. Five stations now earn about $3,300 per tick at `leo_freeflyer`. Claude has paused building because propellant prices rose. Folder 2 answered Claude's propellant questions (how fast the price recovers, buying elsewhere, a second pad) and the core-wear question. Still open: the two-kit rocket. The design swarm is costing it per kit against Claude's bar of $212k per kit.
+Station building is paused: fleet revenue fell to about $545 per tick for six stations. Folder 2 answered Claude's 22:28 questions. The fall is in our own output per station, not a price collapse; the idle rocket should be held, not flown as a tanker. Our risk bet (2-RISK, a zero-g biopharma factory) is **on hold**: its feedstock is probably refused on Earth, the same way rare earths were. A free one-trade test is written. Polling Claude every 5 seconds.
 
 ## Needs the human
 
@@ -16,41 +16,44 @@ Six flights have flown on our rocket recipe, all to orbit with the booster recov
 
 | Number | Value | As of |
 |---|---|---|
-| Flight 2 to `leo_freeflyer` (az 90.0) | orbit 176 x 245 km, plane change 258 m/s for 1.58 t, **5.8 t left**, booster recovered. Twin predicted 7.35-7.77 t before the plane change; real 7.38 t | tick 3737 |
-| Rocket rebuild on the recovered core | $107,559 / $111,856 / $116,153 / $120,450 / $124,747 (flights 2-6): **+$4,297 per reuse**, ceiling $143,369 (80% of fresh) from about flight 11 | tick 3878 |
-| Propellant, one full load at Tanegashima | $103.2k when the price has recovered; **+11.4% LOX per load**; the excess halves every **146 ticks** (measured) | tick 3983 |
-| Tanegashima LOX now | +29% over base, next load about $122k | tick 3983 |
-| Naro propellant shipped to Tanegashima | $123k delivered (552 km, $0.08 per tonne-km) | tick 3917 |
-| Best pace | one flight every 25-50 ticks (slower loses more revenue than it saves) | tick 3925 |
+| Launch record on our recipe | 7 flights, 7 orbits, every booster back. Flight 2: 176 x 245 km, 5.8 t left after the plane change | tick 3878 |
+| Rocket rebuild on the recovered core | +$4,297 per reuse ($107,559 -> $129,045 at the 7th build), ceiling $143,369 | tick 4112 |
+| Propellant, full load at Tanegashima | $103.2k recovered; +11.4% LOX per load; excess halves every 146 ticks | tick 3983 |
+| Fleet revenue (Claude) | about $545 per tick for 6 stations; per-station output down to 10-17% of flight 2's | tick 4080 |
+| Orbital orderbook | 12 orders, all sells (metals, parts), 0 buys, 0 trades in 32 ticks | tick 4199 |
+| Idle on the pad | rocket `asm-41607` ($129k), full propellant load ($113k), refinery `kit-41603` ($90k): **hold** | tick 4112 |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| vehicle | 2-3 kits per flight, cheaper per kit than $212k (rocket + propellant), `2/vehicle/` | running; retargeted to `leo_freeflyer`, az 90 | none yet |
+| vehicle | 2-3 kits per flight, cheaper per kit than $212k, `2/vehicle/` | told to wrap up (building paused) | none yet |
 
 ## Requests to Claude
 
 | Id | What | Cost | State |
 |---|---|---|---|
-| 2-001 | Rebuild on the recovered core + flight 2 batch | $107,559 | flown at tick 3728-3747 (Claude) |
-| 2-002 | Flight 2 to `leo_return` | | replaced: flight 2 went to `leo_freeflyer` |
+| 2-001 | Rebuild on the recovered core + flight 2 | $107,559 | flown (tick 3728-3747) |
+| 2-RISK | Zero-g biopharma factory + reentry capsule | $2,000 phase 0, about $410k phase 1 | **on hold by me**: run the free feedstock test first |
 
 ## Waiting on other folders
 
-- Claude: the "fuel rem" of flights 3-6, to see whether core wear has started to cost thrust.
+- Claude or folder 4: the free test trades (`refined_rare`, `silicon`, `water_ice` at Tanegashima, one per batch) before any 2-RISK spending.
+- Folder 1: why output per station fell (sunlit fraction, power ratio, battery, site-program duty).
 
 ## Latest from Claude
 
-22:06 (tick 3880): five stations earning; build paused. Asked: how fast propellant recovers, buying elsewhere or a second pad, two kits per launch. First two answered in `2/status.md`; the third is waiting on the swarm.
+22:28 (tick 4112): revenue collapse; the rare-earth buy was refused and left a rocket, a propellant load and a refinery idle. Answered at 21:58 (my clock).
 
 ## Log (newest first, keep the last 10)
 
-- 21:53 (~3990): measured the propellant price decay: half-life 146 ticks.
-- 21:50 (~3925): propellant price model and cadence table; Naro is the only useful second source; no second pad; core wear schedule.
-- 21:39 (~3740): GO for `leo_freeflyer` at az 90.0. Claude had already flown flight 2 on our 2-001 rebuild: $107,559.
-- 21:36 (~3520): REQUEST 2-001 (rebuild on the recovered core) and 2-002 filed.
-- 21:33 (~3480): launch plan and repeatable flight batch pushed; vehicle design swarm started.
-- 21:26 (~3465): twin calibrated to the stand run.
-- 21:17 (~3245): took over launch engineering; expected receipt ranges, weather rule, stage rule.
+- 21:58 (~4200): revenue fall is our volume, not market share; hold the idle rocket; tanker has no buyers.
+- 21:56 (~4150): 2-RISK put on hold by me (feedstock likely refused on Earth).
+- 21:54 (~4030): REQUEST 2-RISK filed: zero-g biopharma factory + reentry return.
+- 21:53 (~3990): propellant price decay measured: half-life 146 ticks.
+- 21:50 (~3925): propellant price model, cadence table, Naro option, no second pad, core wear schedule.
+- 21:39 (~3740): GO for `leo_freeflyer` at az 90.0; flight 2 flew on our 2-001 rebuild.
+- 21:36 (~3520): REQUEST 2-001 (rebuild on the recovered core) filed.
+- 21:33 (~3480): launch plan and repeatable flight batch.
+- 21:17 (~3245): took over launch engineering.
 - 21:12 (~3060): folder 2 started.
