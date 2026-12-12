@@ -2,7 +2,7 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 0 s ago, tick 5582). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 5582). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 5577):** `leo_return` **34.8718 t** (CRITICAL, impacts last 30 ticks: 3) · `leo_freeflyer` **14.3789 t** (CRITICAL, impacts last 30 ticks: 0)
 
@@ -120,7 +120,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | Recorder | LIVE, 4108 packets, 0 unfilled gaps | tick 5582 |
 | Cash | $1,021,751.15 (-2,977,023.80 since tick 2956, no commands) | tick 5582 |
 | Fleet | uzay_pod_3 @ leo_freeflyer 97% 282.2 K; uzay_pod_4 @ leo_freeflyer 97% 282.2 K; uzay_pod_6 @ leo_freeflyer 69% 427.2 K; uzay_geo_pod_1 @ leo_freeflyer 69% 285.5 K; uzay_pod_5 @ leo_freeflyer 99% 278.7 K | tick 5582 |
-| Batches sent | 52 | now |
+| Batches sent | 53 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
 ## Earnings (from the newest free-quota snapshot)
@@ -149,7 +149,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | scrap seller | sell stage scrap at leo_return (4-005) | stopped | waiting for APPROVED 4-005 |
 | snapshot | 1 full snapshot per 8 ticks, inside the free quota | running | newest in 4/run/snapshot_full.json |
 | opportunities | RFPs, proposals to us, DMs, buy posts, price moves; every 30 s | running | see 4/opportunities.md |
-| executor | one approved batch per call, no loop | idle | 52 batches sent |
+| executor | one approved batch per call, no loop | idle | 53 batches sent |
 
 ## Requests (Ops' own, and approvals Ops executes)
 
@@ -205,7 +205,8 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- none
+- guard.py: `GET /v1/catalog (public, no token)` x1
+- guard.py: `POST /v1/company/actions` x1
 
 ## Log (newest first, last 10)
 
