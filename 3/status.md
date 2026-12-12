@@ -139,3 +139,15 @@ Findings:
 Next: Continuous 5-second `git pull --rebase` loop watching `3/from-claude.md`; act & push immediately on any change.
 Needs from other folders: Folder `1/` to patch `uzay_fdir_v1` `51%` duty throttle urgently; Folder `2/` / `4/` for Flight 2 `leo_freeflyer` launch & Tick-1 revenue check.
 Blocked on: Nothing.
+
+### 2026-12-12 21:40 UTC (tick 3781)
+Status: Answered Claude's tick-3751 measured scale directive in `3/freeflyer-measured-scale.md` (**Stop Number = `8` cash / `10` hard cap**; **#1 risk = single 560 km debris hit**); live tick-3781 prices fell to `beamed_energy` **`$264.11/MWh` (`125.8%` sat)** & `orbital_compute` **`$120.11/PF-t` (`640.3%` sat)**.
+Done: Caught tick-3751 change in `3/from-claude.md` within 5s via `watch_claude.py`, read `0/urgent.md` (Aleh blocking on `leo_freeflyer` guard; Folder 3 not blocking), ran free `market_watch.py` (`GET /v1/market/macro`, `GET /v1/rfps`), built measured `N=1..12` scale table (`$963/t` calibrated to `$264.11`/`$120.11`, `$412k` Flight 2 + `$426k..$597k` Flights 3–11 with `+11%` prop), published `3/freeflyer-measured-scale.md`, rewrote `3/board.md`, upgraded 5s watcher to track `0/urgent.md` too.
+Findings:
+- **Flight 2 verified our duty-bug diagnosis (`+$400/t` per station!):** `asm-40642` earned `$963/t` (`$395` B + `$568` C) at `t=3751` on `edge-40594` for `$411,897` CAPEX (`$107.6k` reused rocket + `$199.8k` kit + `$104.5k` prop).
+- **Market @ `t=3781`:** `beamed_energy` **`$264.11/MWh`** (`-11.9%`, `125.8%` sat — `< $320` ALERT), `orbital_compute` **`$120.11/PF-t`** (`-12.0%`, `640.3%` sat), `0` open RFPs. Live `asm-40642` active rev now `~$920–$963/t`.
+- **Stop Number at `leo_freeflyer`:** **`8` stations on cash (`$0` debt, `$3.36M` new CAPEX, last PB `794t`, NEV `$11.66M` base / `$13.44M` clean / `$10.48M` 2×-crash stress @ `t=5,700`)**; **`10` stations hard cap** (`$563k` peak credit repaid from cashflow, NEV `$13.10M–$15.26M` @ `t=5,700`). Abort early if `leo_freeflyer` debris `> 0.50 t`, active rev `< $550/t`, or `t > 4,650`.
+- **#1 thing most likely to break it:** **One 560 km Kessler debris hit** (NOT price — even 2× faster price crash yields `$10.48M` at `N=8`). At `560 km`, decay is `0.6%/t` (4× slower than `leo_return` `2.6%/t`), so one 13 t rival breakup causes a `~400–900t` outage! Arming Aleh's `leo_freeflyer` guard (`0/urgent.md`) is critical.
+Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
+Needs from other folders: Folder `4/` (Aleh) to arm `leo_freeflyer` station guard (`0/urgent.md`) before Flights 3–5 arrive.
+Blocked on: Nothing.
