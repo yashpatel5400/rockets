@@ -2,9 +2,9 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 0 s ago, tick 7108). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 3 s ago, tick 7108). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Debris (tick 7097):** `leo_return` **32.3009 t** (CRITICAL, impacts last 30 ticks: 4) · `leo_freeflyer` **0.5814 t** (CRITICAL, impacts last 30 ticks: 0)
+**Debris (tick 7108):** `leo_return` **36.4145 t** (CRITICAL, impacts last 30 ticks: 3) · `leo_freeflyer` **0.5442 t** (CRITICAL, impacts last 30 ticks: 0)
 
 **Updated:** 2026-12-12 23:58 UTC · **Game tick:** 7108
 
@@ -132,7 +132,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | Beamed power revenue | $593,458 | pilot (Claude / folder 1) |
 | Orbital compute revenue | $857,969 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$2,553 | company |
-| Revenue per station, last 40 ticks | $454/tick (6 stations, total $2,721/tick) | build another pod only if > $400/tick (4/roi.md) |
+| Revenue per station, last 40 ticks | $454/tick (6 stations, total $2,725/tick) | build another pod only if > $400/tick (4/roi.md) |
 | **NEV** | **$2,818,637** | tick 7104 (start $4,000,000) |
 
 ## Swarms
@@ -205,19 +205,17 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x1
-- guard.py: `GET /v1/catalog (public, no token)` x8
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
+- guard.py: `GET /v1/catalog (public, no token)` x1
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 23:58 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 23:58 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 23:58 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 23:58 UTC (tick 7092): ALARM
 - 2026-12-12 23:57 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 23:57 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 23:57 UTC (tick 7071): ALARM
-- 2026-12-12 23:56 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 23:56 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 23:56 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 23:56 UTC: CRITICAL DEBRIS ALARM
