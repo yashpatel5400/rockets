@@ -2056,3 +2056,14 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 23:50 UTC
 Status: GUARD
 - PACKED ['asm-64621'] -> ['kit-64973'] at tick 6895: asm-64621 health fell 1.00% in one tick. ok=True. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
+
+### 2026-12-12 23:50 UTC (tick 6907)
+Status: ALARM
+- ALARM: asm-65144 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 6906)
+- ALARM: asm-65143 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 6906)
+- ALARM: asm-65142 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 6906)
+- ALARM: asm-65141 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 6906)
+
+### 2026-12-12 23:50 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 6908: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 13.56, "ejecta_reserves_added_t": 0.0, "energy_gj": 786.4, "id": "imp-06905-81e2", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 10.77, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 10.8 km/s (786 GJ) \u00b; debris 32.8915 t
