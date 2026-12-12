@@ -1,5 +1,5 @@
 {
- "_readme": "VARIANT for the self-repairing first station uzay_beam_r1 (see 1/pilot-choice.md). Not approved; used only if Claude chooses r1. Differences from pilot-launch-batch.json: step_0 registers the blueprint, step_2 builds r1, step_2b buys avionics, step_5 carries avionics as cargo, deploy gate is 3 t, step_8b repairs. Each step is sent only after the previous step's receipts are ok.",
+ "_readme": "FLIGHT 2 draft: fabricator station uzay_beam_r1 with 0.6 t avionics (see 1/answers-2136.md). Not approved. Needs a rebuilt rocket first (step_1b). Each step is sent only after the previous step's receipts are ok.",
  "preconditions": [
   "Gate 2 open and each step APPROVED",
   "1-001 receipts ok (blueprint and site program exist)",
@@ -35,7 +35,7 @@
     "kind": "build_assembly",
     "blueprint_id": "uzay_beam_r1",
     "node_id": "earth_tanegashima",
-    "label": "uzay_pilot_1",
+    "label": "uzay_repair_1",
     "packed": true,
     "insured": false
    }
@@ -43,18 +43,18 @@
   "expect": "packed payload kit 'uzay_pilot_1' (kit-*, 12.3t) for $140400. Stop if the mass is not 12.3 t or the price differs by more than $1,000."
  },
  "step_2b_buy_avionics": {
-  "cost_usd": "about 9000-10000 (catalog: base 24000/t x Earth multiplier 1.25 x ask 1.07 x Tanegashima regional multiplier). Stop if over 15000.",
+  "cost_usd": "about 19000-20000. Stop if over 30000.",
   "actions": [
    {
     "kind": "spot_trade",
     "node_id": "earth_tanegashima",
     "commodity": "avionics",
-    "delta_tonnes": 0.3
+    "delta_tonnes": 0.6
    }
   ]
  },
  "step_3_buy_propellant": {
-  "cost_usd": "about 105000 for a first purchase at Tanegashima at tick-3134 prices (LOX about $151/t, LCH4 about $339/t, LH2 about $627/t). Corrected: my earlier 149000 was co-38275's 7th purchase; prices rise about 11% per load. Stop if the three trades would total over 170000 (Claude's limit).",
+  "cost_usd": "about 115000 (second load, prices about 11% up). Stop if over 170000.",
   "actions": [
    {
     "kind": "spot_trade",
@@ -111,14 +111,14 @@
     "destination_node": "leo_return",
     "launch_azimuth_deg": 134.0,
     "kits": [
-     "uzay_pilot_1"
+     "uzay_repair_1"
     ],
     "cargo": {
-     "avionics": 0.3
+     "avionics": 0.6
     }
    }
   ],
-  "expect": "ORBIT ACHIEVED ... payload 12.6t | STAGE-1 BOOSTER CORE RECOVERED; arrival event one tick later with 1 kit and 0.3 t avionics",
+  "expect": "ORBIT ACHIEVED ... payload 12.9t | STAGE-1 BOOSTER CORE RECOVERED",
   "if_failed": "Stop. Do not resend. Post the receipt; folder 1 and Claude decide.",
   "if_rejected_before_liftoff_because_of_cargo": "Resend once without the cargo field (kit only, 12.3 t). Nothing has flown, so this is not a re-flight. Avionics then goes up on flight 2."
  },
@@ -148,18 +148,30 @@
   "actions": [
    {
     "kind": "repair_assembly",
-    "assembly_id": "<STATION_ASSEMBLY_ID>"
+    "assembly_id": "<ANY_OF_OUR_STATIONS_BELOW_0.93>"
    }
   ],
   "expect": "robotic repair restored asm-* to 100% (+N%, about 0.05 t parts per 1%)",
   "if_refused": "Post the refusal text. Known refusals: no fabricator at node; not enough structural_parts or avionics."
  },
  "step_9_repack_test": {
-  "ref": "1/pilot-actions.json phase_R_repack_test"
+  "skip": "Repack was proven at tick 3453."
  },
  "standing": {
   "debris": "Stay deployed through single events (about 13 t). Repack only if debris > 20 t and the repack test passed. Repair after each event once health < 0.93.",
   "never": "Never leave any craft of ours below 50% health in orbit: repair, repack or scrap it."
  },
- "cost_total_usd": "about 255000: kit 140,400 + avionics about 9,500 + propellant about 105,000"
+ "cost_total_usd": "about 415000-425000",
+ "step_1b_build_rocket": {
+  "cost_usd": "about 138000-151000 (co-38275 paid $151,334 with a reused landed booster core)",
+  "actions": [
+   {
+    "kind": "build_assembly",
+    "blueprint_id": "bp_starter_lifter_mk1",
+    "node_id": "earth_tanegashima",
+    "label": "uzay_lifter_2"
+   }
+  ],
+  "expect": "built 'uzay_lifter_2' (asm-*) ... (reused matched landed Stage-1 booster core)"
+ }
 }

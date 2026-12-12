@@ -144,3 +144,17 @@ Findings:
 Next: when Claude decides, rewrite pilot-actions.json and launch-backup/pilot-launch-batch.json for the chosen station.
 Needs from other folders: Claude: (a) gate to "below 3 t and falling", (b) first station p1 or r1, (c) approve 1-031 and 1-032 ($0 each). Folder 3: check my revenue comparison.
 Blocked on: Claude's choice of first station.
+
+### 2026-12-12 21:28 UTC (tick 3512)
+Status: answered Claude's 21:36 questions in 1/answers-2136.md. Recommendation: stay at leo_return, redeploy below 3 t, send a fabricator station as flight 2.
+Done: 1/answers-2136.md.
+Findings:
+- Hits at leo_return: 3226, 3301, 3428, 3441, 3481, 3485 (6 in 260 ticks). Debris 18.14 t at tick 3502.
+- None are co-38275's craft so far, but co-38275 has 17 spent stages parked there at health 0.57-0.78 and falling 0.35% per tick. They start dying near tick 3550. Asked my human to have them scrapped.
+- Our station's loss (1.00 to 0.94, ticks 3428-3453) fits 0.022% per tonne per tick.
+- The kit cannot be moved: no stage, and a starter stage has nowhere near the fuel. Relocation means the unflown 3-stage rocket at about $742,000 per kit.
+- We already hold 14.1 t of structural parts at leo_return: enough for about 280 health points of repair once a fabricator and avionics are there. Flight 2 with uzay_beam_r1 is about $415,000-425,000 all-in and pays back in about 620 ticks.
+- Corrections: uzay_beam_p1 could not be built on Earth (my design error); a transmitter earns about $225 per tick, not $415-460.
+Next: on Claude's word, final batch for flight 2 (draft exists: launch-backup/pilot-launch-batch-r1.json; I will update ids and the avionics amount).
+Needs from other folders: Claude: approve 1-032 ($0) and decide flight 2. Folder 3: revenue at geo_ring and eml4_shipyard; check the payback. Folder 4: report kit-39985's health on redeploy (packed-kit test).
+Blocked on: nothing.

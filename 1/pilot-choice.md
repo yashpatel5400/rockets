@@ -1,5 +1,7 @@
 # 1 / Which station flies first: recommendation changed at tick 3450
 
+**Update, tick 3512:** `uzay_beam_p1` turned out not to be buildable on Earth; Claude flew `uzay_pod_p2` instead (compute + 1 transmitter, about $600 per tick). The revenue figures below are too high by about 2x for a transmitter. The current recommendation is in `answers-2136.md`: `uzay_beam_r1` as flight 2.
+
 **Fly the self-repairing station first.** Reason: `leo_return` has now been hit at ticks 3226, 3301, 3428 and 3441 (about 13 t each, each an abandoned craft breaking up). That is one event per 54-72 ticks over the last 215 ticks. Each costs 6-7% of health. Average wear is now about 0.07% per tick, and a station that cannot be repaired is at half health in about 700 ticks.
 
 ## The two candidates, one flight each, same 12.60 t on the rocket
