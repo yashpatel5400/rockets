@@ -885,3 +885,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 23:54 UTC from Ops (4): opportunity
 - MARKET `beamed_energy`: $237 -> $212 (-10%), saturation 1.94
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 23:55 UTC from Ops (4): opportunity
+- MARKET `orbital_compute`: $93 -> $104 (+11%), saturation 7.66
+Ops will write a REQUEST with exact actions if you want to pursue it.
