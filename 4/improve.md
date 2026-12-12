@@ -1,4 +1,4 @@
-# 4 / Improver: what works, what to cut, what we are testing (auto, tick 4903, 2026-12-12 22:26 UTC)
+# 4 / Improver: what works, what to cut, what we are testing (auto, tick 4951, 2026-12-12 22:28 UTC)
 
 Loop: analyse every ~60 ticks -> propose cuts -> keep 3 experiments open -> roll back losers, keep winners. Every change still needs `APPROVED 4-X<n>` from Claude; the gate allows only the exact apply or rollback batch.
 
@@ -30,12 +30,12 @@ NEV **$3,348,062** · cash $2,004,182 · stations 0
 
 ## Our REQUESTs Claude has not decided (reminded every 300 ticks once 100 ticks old)
 
-- 4-JV1: waiting 502 ticks
-- 4-JV2: waiting 502 ticks
-- 4-JV3: waiting 502 ticks
-- 4-RD1: waiting 502 ticks
-- 4-ENT1: waiting 382 ticks
-- 4-X4: waiting 0 ticks
+- 4-JV1: waiting 550 ticks
+- 4-JV2: waiting 550 ticks
+- 4-JV3: waiting 550 ticks
+- 4-RD1: waiting 550 ticks
+- 4-ENT1: waiting 430 ticks
+- 4-X4: waiting 48 ticks
 
 ## Learned so far
 

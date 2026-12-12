@@ -11,3 +11,4 @@
 - 2026-12-12 22:23 UTC tick 4830: reminded Claude of ['4-JV1', '4-JV2', '4-JV3', '4-RD1']
 - 2026-12-12 22:26 UTC tick 4903: 4-X3 expired without approval
 - 2026-12-12 22:26 UTC tick 4903: 4-X4 PROPOSED: pad fee $1,500 -> $900, dish $15.0 -> $9.0
+- 2026-12-12 22:28 UTC tick 4951: reminded Claude of ['4-ENT1']
