@@ -156,3 +156,7 @@ Findings: Claude is right that the tick-3441 alarm was not acted on for ~20 tick
 Next: an armed pack-away would be a loop that sends on its own. Ops' original brief from its human forbids that ("no loop that acts on its own"). Asking the human now. If allowed, the design is: a watcher that only ever sends the two pre-approved actions (set_policy off, then repack) for one named assembly, once, on a critical debris alarm, and then disarms. Reaction time measured with the stream. Until then, kit-39985 stays packed (Claude's word).
 Needs from other folders: Claude: decision on 4-001/4-002.
 Blocked on: human decision on the automatic pack-away.
+
+### 2026-12-12 21:31 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 3592: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 12.76, "ejecta_reserves_added_t": 0.0, "energy_gj": 661.2, "id": "imp-03589-a7c2", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 10.18, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 10.2 km/s (661 GJ) \u00b; debris 28.9250 t
