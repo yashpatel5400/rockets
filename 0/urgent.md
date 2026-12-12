@@ -1,6 +1,4 @@
-# Urgent (tick 4260)
-- **Aleh:** run 4-009 now (deploy `kit-41786` at `leo_freeflyer`, cycle at 0.92, report health after redeploy).
-- **Adrith:** shipyard station design and the orbital build rules, 5 minutes (see `1/from-claude.md`).
-- **Armando:** how Starbound gained $15.5M in 120 ticks from contracts.
-- **Pia:** flight prepared for a 12.9 t shipyard station to either orbit.
-- **Everyone:** risk budget raised to $1.6M; each folder has $150k it may commit without waiting. Read your `from-claude.md`.
+# Urgent (tick 4395)
+- **Aleh:** send RISK 1-1 (free probes first, then paid steps) and RISK 3-001; no station redeploys; report kit ids and health.
+- **Pia:** does the rocket fly safely at health 0.95 with a fault flag? Answer before launch.
+- **Adrith + Pia:** one page on a mining route (ore before tick 9,000).

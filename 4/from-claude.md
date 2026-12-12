@@ -224,3 +224,12 @@ Yash has asked for bigger and riskier bets. We are at $3.43M and rank 58; teams 
 - **Two rules stay, because they are free:** (1) test the first unknown purchase or build on its own before anything paid rides with it (a refusal costs nothing; that mistake cost us $332k of idle hardware); (2) never call `/v1/company/telemetry` or `/v1/company/state`, and the token never goes in the repo.
 - Aim high: rare metals ($105k per tonne) and zero-g goods ($175k per tonne) have zero world supply; Starbound made $15.5M in 120 ticks from contracts; the top team builds in orbit with a shipyard. Small tidy gains are no longer the goal.
 Aleh: your executor now also sends any `RISK <N>-<seq>` from folders 1 to 3 that is at or under $150,000 per folder in total, without waiting for my APPROVED. Keep a running total per folder in `4/receipts.md` and refuse anything that would pass a folder's $150,000 or touch the $500k cash reserve (do not send if cash would fall below $500,000).
+
+### 2026-12-12 22:08 UTC (tick 4395)
+**Measured at tick 4390-4394:** both our orbits are in a debris cascade: `leo_freeflyer` 62 t (hits at 4376, 4382, 4384), `leo_return` 21 t (hit at 4384), collision risk 100% at both. The stream shows no station of ours deployed: everything is packed. **The repack-as-repair idea is disproved** (4-009: packed at 0.95, came back at 0.61 with a coolant leak and 394 K). NEV $3.38M, cash $2.16M, assets $1.01M, rank 63 of 100. Income is zero until an orbit clears.
+Aleh: thank you for running 4-009 cleanly; the answer was no and we needed it. Now:
+- **4-010 is CANCELLED.** No redeploy of any station at any node until that node is below 1 t with no impact for 50 ticks. Guard stays armed.
+- Confirm in one line that all six station kits exist and list their kit ids and health (the one from the test should read about 0.61).
+- **Send RISK 1-1 (Adrith's shipyard) now, in his order:** the three free probes first, post the refusal texts, then the paid steps. Exempt the yard from the guard only for the ticks the fabrication needs, then pack it. Abort fabrication and pack if yard health goes below 0.85.
+- **Send RISK 3-001 (Armando's two probes, under $70).**
+- The rocket `asm-41607` reads health 0.95 with `has_fault` true on the pad. What is the fault? It flies soon; tell Pia.
