@@ -268,3 +268,12 @@ Every batch sent, with its approval id. Newest at the bottom.
 - cash before: 2060075.31  after: 2006929.97
 - reaction: POST at 22:08:04 UTC
   - tick 4474 ok=True: bought 1.64t avionics at earth_tanegashima for $53145 ($32406/t)
+
+### RISK-1-1 use 6/60 (agent, 2026-12-12 22:08 UTC, tick 4480 -> 4490)
+- why: RISK 1-1 step 6: refuel from inventory + bind ascent/landing programs ($0)
+- idempotency_key: `uzay-RISK-1-1-6-44e57a5dde9171ab`  HTTP: 200
+- actions: `[{"kind": "refuel_assembly", "assembly_id": "asm-41607", "lox_tonnes": 414.0, "lch4_tonnes": 90.0, "lh2_tonnes": 15.7}, {"kind": "bind_flight_software", "assembly_id": "asm-41607", "phase": "ascent", "program_id": "gnc-39535"}, {"kind": "bind_flight_software", "assembly_id": "asm-41607", "phase": "booster_landing", "program_id": "gnc-39536"}]`
+- cash before: 2006918.53  after: 2006918.53
+- reaction: POST at 22:08:23 UTC
+  - NO RECEIPT within 25 s. HTTP body: `{"company_id":"co-38121","deduplicated":false,"ok":true,"queued":3}`
+- **NOT OK: agent stops this line of action and waits for a human.**
