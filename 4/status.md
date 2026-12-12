@@ -569,3 +569,7 @@ Status: ALARM
 ### 2026-12-12 22:04 UTC
 Status: CYCLER
 - 4-009 DEPLOYED asm-42475 at leo_freeflyer, health after deploy 0.61, bind+on ok=True, receipt cost lines: none ($0)
+
+### 2026-12-12 22:04 UTC
+Status: CYCLER
+- 4-009 RESULT: health after redeploy 0.61 (before pack [0.95]); receipt costs $0 -> NOT restored: other four stay packed
