@@ -2,9 +2,9 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 2 s ago, tick 3478). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 0 s ago, tick 3488). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Updated:** 2026-12-12 21:26 UTC · **Game tick:** 3478
+**Updated:** 2026-12-12 21:27 UTC · **Game tick:** 3488
 
 ## Working on now
 
@@ -18,9 +18,9 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 552 packets, 0 unfilled gaps | tick 3478 |
-| Cash | $3,709,919.96 (-288,854.99 since tick 2956, no commands) | tick 3478 |
-| Fleet | none | tick 3478 |
+| Recorder | LIVE, 562 packets, 0 unfilled gaps | tick 3488 |
+| Cash | $3,709,919.96 (-288,854.99 since tick 2956, no commands) | tick 3488 |
+| Fleet | none | tick 3488 |
 | Batches sent | 0 | now |
 | Open alarms | CRITICAL leo_return debris 6.0 t (gate 0.05 t) | now |
 
@@ -28,9 +28,9 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 552 packets, seq 1497-2048, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 562 packets, seq 1497-2058, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-12 21:26 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-12 21:27 UTC |
 | executor | one approved batch per call, no loop | idle | 0 batches sent |
 
 ## Requests (Ops' own, and approvals Ops executes)
@@ -76,11 +76,12 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x2
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x2
+- debris.py: `GET /v1/catalog (public, no token)` x1
+- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 21:27 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC (tick 3450): snapshot puller live, within the FREE quota
@@ -89,5 +90,4 @@ CRITICAL: Kessler collision at leo_return (tick 3226, +13.6 t). Debris 6.0 t at 
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
-- 2026-12-12 21:24 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:24 UTC: CRITICAL DEBRIS ALARM
