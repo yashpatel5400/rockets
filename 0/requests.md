@@ -138,3 +138,12 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 21:58 UTC from Ops (4) improver: cut proposal(s)
 - compute revenue halved in one window (1591 -> 220/tick): market saturating
 - power revenue halved in one window (1074 -> 145/tick): market saturating
+
+### 2026-12-12 21:58 UTC from Ops (4): leader moves
+- Starbound (co-36931) NEV jumped +214.1% ($7,269,819 -> $22,831,501) between ticks 4129 and 4251.
+- Orbital Foundry (co-36918) NEV jumped +9.1% ($20,088,707 -> $21,925,605) between ticks 4129 and 4251.
+- New Atlantis (co-37003) NEV jumped +24.6% ($14,945,697 -> $18,625,497) between ticks 4129 and 4251.
+- New Atlantis (co-37003) started: ['launch_rideshare', 'survey_intel'].
+- Ad Astra (co-36897) NEV jumped +11.6% ($15,944,913 -> $17,799,064) between ticks 4129 and 4251.
+- UAV (co-38275) NEV jumped +10.2% ($6,374,483 -> $7,024,061) between ticks 4129 and 4251.
+Details: `4/leaders.md`.
