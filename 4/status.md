@@ -187,3 +187,14 @@ Status: (1) 1-031 and 1-032 SENT, both ok: bp-40528 uzay_tender_v1 (tick 3703), 
 ### 2026-12-12 21:37 UTC
 Status: WARN DEBRIS ALARM
 - WARN: leo_return debris 0.0936 t at tick 3737 (warn 0.05, critical 0.15)
+
+### 2026-12-12 21:37 UTC (tick 3741)
+Status: ALARM
+- ALARM: asm-40595 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 3738)
+- ALARM: EVENT subsystem_fault at tick 3739: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [cryo_ullage] on uzay_lifter_2 (asm-40595) at leo_freeflyer: Cryogenic tank ullage self-pressurizing (315.0 kPa; relief vents >285 kPa) \u2014 raise cryocooler_kw for Carnot ZBO", "severity": "warning", "tick": 3
+- ALARM: asm-40595 FAULT true, tick 3739
+- ALARM: cash down 11.1% in 20 ticks: 3,711,433 -> 3,299,519 at tick 3740
+
+### 2026-12-12 21:37 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-40595 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 3742
