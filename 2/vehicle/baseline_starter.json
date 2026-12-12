@@ -1,0 +1,214 @@
+{
+ "design": {
+  "name": "starter",
+  "kits": 1,
+  "p1": "methalox",
+  "m1": 410.0,
+  "n1": 9,
+  "f1": 890.0,
+  "e1": 16.0,
+  "p2": "hydrolox",
+  "m2": 110.0,
+  "n2": 2,
+  "f2": 580.0,
+  "e2": 78.0,
+  "fairing": {
+   "diameter_m": 4.8,
+   "length_m": 12.5,
+   "mass_t": 1.6153846,
+   "max_q_pa": 54000.0
+  }
+ },
+ "cost": {
+  "dry_t": 47.443,
+  "s1_dry_t": 31.627,
+  "s2_dry_t": 9.989,
+  "s1_cost_share": 0.6666,
+  "rebuild_off": 0.4,
+  "list_usd": 199025,
+  "build_new_usd": 179122,
+  "build_rebuild_usd": 107474,
+  "build_rebuild_floor_usd": 143298,
+  "prop_usd": 106692,
+  "prop_with_in_load_rise_usd": 110771,
+  "prop_t": {
+   "lox": 414.1,
+   "lch4": 90.2,
+   "lh2": 15.7
+  },
+  "fresh_flight_usd": 285814,
+  "rebuild_flight_usd": 214166,
+  "rebuild_floor_flight_usd": 249989,
+  "fresh_per_kit_usd": 285814,
+  "rebuild_per_kit_usd": 214166,
+  "rebuild_floor_per_kit_usd": 249989,
+  "rec_per_kit_usd": 249989,
+  "first_per_kit_usd": 285814
+ },
+ "full": {
+  "primary": {
+   "n": 50,
+   "orbit_ok": 50,
+   "booster_ok": 50,
+   "peri_km": [
+    170.1,
+    173.3,
+    176.4
+   ],
+   "apo_km": [
+    230.2,
+    236.4,
+    247.4
+   ],
+   "ecc": [
+    0.0045,
+    0.0048,
+    0.0054
+   ],
+   "fuel_t": [
+    7.29,
+    7.54,
+    7.79
+   ],
+   "pc_fuel_t": [
+    1.9,
+    1.91,
+    1.92
+   ],
+   "fuel_after_pc_t": [
+    5.39,
+    5.63,
+    5.87
+   ],
+   "maxq_kpa": [
+    24.6,
+    25.2,
+    26.41
+   ],
+   "qalpha_frac": [
+    0.01,
+    0.011,
+    0.024
+   ],
+   "g": [
+    3.92,
+    3.95,
+    3.99
+   ],
+   "v_td": [
+    0.63,
+    0.71,
+    0.83
+   ],
+   "booster_q_kpa": [
+    62.74,
+    63.9,
+    65.31
+   ],
+   "booster_g": [
+    8.0,
+    8.06,
+    8.11
+   ],
+   "booster_dr_km": [
+    470.0,
+    474.0,
+    479.0
+   ],
+   "booster_fuel_t": [
+    1.8,
+    2.49,
+    3.66
+   ],
+   "sep_fuel_t": [
+    34.5,
+    35.2,
+    36.3
+   ],
+   "fail_reasons": {}
+  },
+  "pessimistic": {
+   "n": 50,
+   "orbit_ok": 50,
+   "booster_ok": 49,
+   "peri_km": [
+    158.3,
+    161.6,
+    165.8
+   ],
+   "apo_km": [
+    340.1,
+    389.2,
+    464.9
+   ],
+   "ecc": [
+    0.0132,
+    0.017,
+    0.0229
+   ],
+   "fuel_t": [
+    2.57,
+    3.2,
+    3.6
+   ],
+   "pc_fuel_t": [
+    1.64,
+    1.67,
+    1.69
+   ],
+   "fuel_after_pc_t": [
+    0.93,
+    1.53,
+    1.9
+   ],
+   "maxq_kpa": [
+    21.16,
+    21.64,
+    22.6
+   ],
+   "qalpha_frac": [
+    0.008,
+    0.021,
+    0.039
+   ],
+   "g": [
+    3.47,
+    3.51,
+    3.54
+   ],
+   "v_td": [
+    0.73,
+    1.11,
+    1.13
+   ],
+   "booster_q_kpa": [
+    69.93,
+    71.19,
+    71.92
+   ],
+   "booster_g": [
+    7.52,
+    7.6,
+    7.69
+   ],
+   "booster_dr_km": [
+    397.0,
+    408.0,
+    414.0
+   ],
+   "booster_fuel_t": [
+    3.5,
+    4.04,
+    4.67
+   ],
+   "sep_fuel_t": [
+    33.0,
+    33.6,
+    34.0
+   ],
+   "fail_reasons": {
+    "booster_rud_entry_q": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,1802 @@
+[
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 360.0,
+   "n1": 14,
+   "f1": 820.0,
+   "e1": 12.0,
+   "p2": "hydrolox",
+   "m2": 160.0,
+   "n2": 2,
+   "f2": 1275.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.7,
+   "twr2": 1.25
+  },
+  "res_mult": 1.0,
+  "asc_params": {
+   "RES0": 34.65,
+   "RESK": 0.056,
+   "RESMAX": 14.27,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": true,
+  "prim_fuel_min": 2.882989469740873,
+  "pess_fuel_min": 1.5883727784142225,
+  "g_max": 5.415899583274285,
+  "qa_max": 0.061125090701545495,
+  "best": {
+   "score": [
+    12,
+    12,
+    -58698.23633630701
+   ],
+   "boo_params": {
+    "NENT": 5,
+    "VENT": 1150.0,
+    "FENT": 14.27,
+    "FQB": 10.34,
+    "TENT": 1.0,
+    "QB": 40000.0,
+    "QB2": 32000.0
+   },
+   "land": {
+    "primary": 12,
+    "pessimistic": 12
+   },
+   "qmax_kpa": {
+    "primary": 58.7,
+    "pessimistic": 60.12
+   },
+   "booster_fuel_min": 0.65
+  },
+  "cost": {
+   "dry_t": 54.092,
+   "s1_dry_t": 32.229,
+   "s2_dry_t": 15.115,
+   "list_usd": 226917,
+   "build_new_usd": 204225,
+   "build_rec_usd": 157253,
+   "prop_usd": 104217,
+   "prop_t": {
+    "lox": 417.9,
+    "lch4": 79.2,
+    "lh2": 22.9
+   },
+   "first_flight_usd": 308442,
+   "rec_flight_usd": 261471,
+   "first_per_kit_usd": 154221,
+   "rec_per_kit_usd": 130735
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 360.0,
+   "n1": 14,
+   "f1": 820.0,
+   "e1": 12.0,
+   "p2": "hydrolox",
+   "m2": 160.0,
+   "n2": 2,
+   "f2": 1275.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.7,
+   "twr2": 1.25
+  },
+  "res_mult": 1.2,
+  "asc_params": {
+   "RES0": 41.58,
+   "RESK": 0.0673,
+   "RESMAX": 17.12,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": true,
+  "prim_fuel_min": 1.9122033930293254,
+  "pess_fuel_min": 0.523056621931676,
+  "g_max": 5.5,
+  "qa_max": 0.061125090701545495,
+  "best": {
+   "score": [
+    12,
+    12,
+    -61927.934319506094
+   ],
+   "boo_params": {
+    "NENT": 5,
+    "VENT": 1150.0,
+    "FENT": 14.27,
+    "FQB": 10.34,
+    "TENT": 1.0,
+    "QB": 40000.0,
+    "QB2": 32000.0
+   },
+   "land": {
+    "primary": 12,
+    "pessimistic": 12
+   },
+   "qmax_kpa": {
+    "primary": 61.93,
+    "pessimistic": 63.43
+   },
+   "booster_fuel_min": 6.25
+  },
+  "cost": {
+   "dry_t": 54.092,
+   "s1_dry_t": 32.229,
+   "s2_dry_t": 15.115,
+   "list_usd": 226917,
+   "build_new_usd": 204225,
+   "build_rec_usd": 157253,
+   "prop_usd": 104217,
+   "prop_t": {
+    "lox": 417.9,
+    "lch4": 79.2,
+    "lh2": 22.9
+   },
+   "first_flight_usd": 308442,
+   "rec_flight_usd": 261471,
+   "first_per_kit_usd": 154221,
+   "rec_per_kit_usd": 130735
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 360.0,
+   "n1": 14,
+   "f1": 865.0,
+   "e1": 18.0,
+   "p2": "hydrolox",
+   "m2": 160.0,
+   "n2": 2,
+   "f2": 1275.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.7,
+   "twr2": 1.25
+  },
+  "res_mult": 1.0,
+  "asc_params": {
+   "RES0": 35.26,
+   "RESK": 0.057,
+   "RESMAX": 14.52,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": true,
+  "prim_fuel_min": 2.9926215330481583,
+  "pess_fuel_min": 1.7274944642936945,
+  "g_max": 5.38508273275839,
+  "qa_max": 0.06399514919582411,
+  "best": {
+   "score": [
+    12,
+    12,
+    -59109.65321696996
+   ],
+   "boo_params": {
+    "NENT": 5,
+    "VENT": 1450.0,
+    "FENT": 14.52,
+    "FQB": 10.53,
+    "TENT": 0.8,
+    "QB": 40000.0,
+    "QB2": 32000.0
+   },
+   "land": {
+    "primary": 12,
+    "pessimistic": 12
+   },
+   "qmax_kpa": {
+    "primary": 59.11,
+    "pessimistic": 60.87
+   },
+   "booster_fuel_min": 1.94
+  },
+  "cost": {
+   "dry_t": 54.664,
+   "s1_dry_t": 32.8,
+   "s2_dry_t": 15.115,
+   "list_usd": 229316,
+   "build_new_usd": 206384,
+   "build_rec_usd": 158916,
+   "prop_usd": 104217,
+   "prop_t": {
+    "lox": 417.9,
+    "lch4": 79.2,
+    "lh2": 22.9
+   },
+   "first_flight_usd": 310601,
+   "rec_flight_usd": 263133,
+   "first_per_kit_usd": 155301,
+   "rec_per_kit_usd": 131567
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 360.0,
+   "n1": 14,
+   "f1": 865.0,
+   "e1": 18.0,
+   "p2": "hydrolox",
+   "m2": 160.0,
+   "n2": 2,
+   "f2": 1275.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.7,
+   "twr2": 1.25
+  },
+  "res_mult": 1.2,
+  "asc_params": {
+   "RES0": 42.31,
+   "RESK": 0.0684,
+   "RESMAX": 17.42,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": true,
+  "prim_fuel_min": 1.9507869507209012,
+  "pess_fuel_min": 0.6881858338529345,
+  "g_max": 5.500000000000001,
+  "qa_max": 0.06399514919582411,
+  "best": {
+   "score": [
+    12,
+    12,
+    -62531.84789971994
+   ],
+   "boo_params": {
+    "NENT": 5,
+    "VENT": 1860.0,
+    "FENT": 14.52,
+    "FQB": 10.53,
+    "TENT": 0.8,
+    "QB": 40000.0,
+    "QB2": 32000.0
+   },
+   "land": {
+    "primary": 12,
+    "pessimistic": 12
+   },
+   "qmax_kpa": {
+    "primary": 62.53,
+    "pessimistic": 63.47
+   },
+   "booster_fuel_min": 7.13
+  },
+  "cost": {
+   "dry_t": 54.664,
+   "s1_dry_t": 32.8,
+   "s2_dry_t": 15.115,
+   "list_usd": 229316,
+   "build_new_usd": 206384,
+   "build_rec_usd": 158916,
+   "prop_usd": 104217,
+   "prop_t": {
+    "lox": 417.9,
+    "lch4": 79.2,
+    "lh2": 22.9
+   },
+   "first_flight_usd": 310601,
+   "rec_flight_usd": 263133,
+   "first_per_kit_usd": 155301,
+   "rec_per_kit_usd": 131567
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 400.0,
+   "n1": 12,
+   "f1": 920.0,
+   "e1": 18.0,
+   "p2": "hydrolox",
+   "m2": 140.0,
+   "n2": 1,
+   "f2": 2280.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.5,
+   "twr2": 1.25
+  },
+  "res_mult": 1.0,
+  "asc_params": {
+   "RES0": 36.33,
+   "RESK": 0.0588,
+   "RESMAX": 14.96,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": true,
+  "prim_fuel_min": 2.7956254909291824,
+  "pess_fuel_min": 0.9349786935986565,
+  "g_max": 5.015831194929825,
+  "qa_max": 0.049081176879917233,
+  "best": {
+   "score": [
+    12,
+    12,
+    -56999.72523656309
+   ],
+   "boo_params": {
+    "NENT": 5,
+    "VENT": 1860.0,
+    "FENT": 14.96,
+    "FQB": 10.84,
+    "TENT": 0.8,
+    "QB": 40000.0,
+    "QB2": 32000.0
+   },
+   "land": {
+    "primary": 12,
+    "pessimistic": 12
+   },
+   "qmax_kpa": {
+    "primary": 57.0,
+    "pessimistic": 57.79
+   },
+   "booster_fuel_min": 0.49
+  },
+  "cost": {
+   "dry_t": 53.919,
+   "s1_dry_t": 33.79,
+   "s2_dry_t": 13.381,
+   "list_usd": 226189,
+   "build_new_usd": 203570,
+   "build_rec_usd": 156749,
+   "prop_usd": 107674,
+   "prop_t": {
+    "lox": 432.0,
+    "lch4": 88.0,
+    "lh2": 20.0
+   },
+   "first_flight_usd": 311245,
+   "rec_flight_usd": 264424,
+   "first_per_kit_usd": 155622,
+   "rec_per_kit_usd": 132212
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 400.0,
+   "n1": 12,
+   "f1": 920.0,
+   "e1": 18.0,
+   "p2": "hydrolox",
+   "m2": 140.0,
+   "n2": 1,
+   "f2": 2280.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.5,
+   "twr2": 1.25
+  },
+  "res_mult": 1.2,
+  "asc_params": {
+   "RES0": 43.59,
+   "RESK": 0.0705,
+   "RESMAX": 17.95,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": true,
+  "prim_fuel_min": 1.7120953456909127,
+  "pess_fuel_min": 0.07710866302341395,
+  "g_max": 5.146423083762325,
+  "qa_max": 0.049081176879917233,
+  "best": {
+   "score": [
+    12,
+    12,
+    -57984.70355182136
+   ],
+   "boo_params": {
+    "NENT": 5,
+    "VENT": 1150.0,
+    "FENT": 14.96,
+    "FQB": 10.84,
+    "TENT": 0.8,
+    "QB": 40000.0,
+    "QB2": 32000.0
+   },
+   "land": {
+    "primary": 12,
+    "pessimistic": 12
+   },
+   "qmax_kpa": {
+    "primary": 57.98,
+    "pessimistic": 60.31
+   },
+   "booster_fuel_min": 2.49
+  },
+  "cost": {
+   "dry_t": 53.919,
+   "s1_dry_t": 33.79,
+   "s2_dry_t": 13.381,
+   "list_usd": 226189,
+   "build_new_usd": 203570,
+   "build_rec_usd": 156749,
+   "prop_usd": 107674,
+   "prop_t": {
+    "lox": 432.0,
+    "lch4": 88.0,
+    "lh2": 20.0
+   },
+   "first_flight_usd": 311245,
+   "rec_flight_usd": 264424,
+   "first_per_kit_usd": 155622,
+   "rec_per_kit_usd": 132212
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 400.0,
+   "n1": 14,
+   "f1": 850.0,
+   "e1": 12.0,
+   "p2": "hydrolox",
+   "m2": 140.0,
+   "n2": 1,
+   "f2": 2280.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.7,
+   "twr2": 1.25
+  },
+  "res_mult": 1.0,
+  "asc_params": {
+   "RES0": 37.1,
+   "RESK": 0.06,
+   "RESMAX": 15.28,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": true,
+  "prim_fuel_min": 2.9698854002174486,
+  "pess_fuel_min": 1.7928487241738993,
+  "g_max": 4.997621639628945,
+  "qa_max": 0.06157928189821693,
+  "best": {
+   "score": [
+    12,
+    12,
+    -57650.581426801065
+   ],
+   "boo_params": {
+    "NENT": 5,
+    "VENT": 1860.0,
+    "FENT": 15.28,
+    "FQB": 11.08,
+    "TENT": 1.0,
+    "QB": 40000.0,
+    "QB2": 32000.0
+   },
+   "land": {
+    "primary": 12,
+    "pessimistic": 12
+   },
+   "qmax_kpa": {
+    "primary": 57.65,
+    "pessimistic": 58.98
+   },
+   "booster_fuel_min": 0.21
+  },
+  "cost": {
+   "dry_t": 54.643,
+   "s1_dry_t": 34.514,
+   "s2_dry_t": 13.381,
+   "list_usd": 229226,
+   "build_new_usd": 206303,
+   "build_rec_usd": 158854,
+   "prop_usd": 107674,
+   "prop_t": {
+    "lox": 432.0,
+    "lch4": 88.0,
+    "lh2": 20.0
+   },
+   "first_flight_usd": 313978,
+   "rec_flight_usd": 266528,
+   "first_per_kit_usd": 156989,
+   "rec_per_kit_usd": 133264
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 400.0,
+   "n1": 14,
+   "f1": 850.0,
+   "e1": 12.0,
+   "p2": "hydrolox",
+   "m2": 140.0,
+   "n2": 1,
+   "f2": 2280.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.7,
+   "twr2": 1.25
+  },
+  "res_mult": 1.2,
+  "asc_params": {
+   "RES0": 44.52,
+   "RESK": 0.072,
+   "RESMAX": 18.33,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": true,
+  "prim_fuel_min": 2.0577559879763374,
+  "pess_fuel_min": 0.7548259871778557,
+  "g_max": 5.105462596313876,
+  "qa_max": 0.06157928189821693,
+  "best": {
+   "score": [
+    12,
+    12,
+    -59925.97280716089
+   ],
+   "boo_params": {
+    "NENT": 5,
+    "VENT": 1450.0,
+    "FENT": 15.28,
+    "FQB": 11.08,
+    "TENT": 1.0,
+    "QB": 40000.0,
+    "QB2": 32000.0
+   },
+   "land": {
+    "primary": 12,
+    "pessimistic": 12
+   },
+   "qmax_kpa": {
+    "primary": 59.93,
+    "pessimistic": 60.52
+   },
+   "booster_fuel_min": 3.99
+  },
+  "cost": {
+   "dry_t": 54.643,
+   "s1_dry_t": 34.514,
+   "s2_dry_t": 13.381,
+   "list_usd": 229226,
+   "build_new_usd": 206303,
+   "build_rec_usd": 158854,
+   "prop_usd": 107674,
+   "prop_t": {
+    "lox": 432.0,
+    "lch4": 88.0,
+    "lh2": 20.0
+   },
+   "first_flight_usd": 313978,
+   "rec_flight_usd": 266528,
+   "first_per_kit_usd": 156989,
+   "rec_per_kit_usd": 133264
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 400.0,
+   "n1": 14,
+   "f1": 850.0,
+   "e1": 12.0,
+   "p2": "hydrolox",
+   "m2": 140.0,
+   "n2": 1,
+   "f2": 2280.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.7,
+   "twr2": 1.25
+  },
+  "res_mult": 1.4,
+  "asc_params": {
+   "RES0": 51.94,
+   "RESK": 0.084,
+   "RESMAX": 21.39,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": true,
+  "prim_fuel_min": 1.0495626698875289,
+  "pess_fuel_min": 0.0,
+  "g_max": 5.23177256097104,
+  "qa_max": 0.06157928189821693,
+  "best": {
+   "score": [
+    12,
+    12,
+    -62761.28807912507
+   ],
+   "boo_params": {
+    "NENT": 5,
+    "VENT": 1450.0,
+    "FENT": 15.28,
+    "FQB": 11.08,
+    "TENT": 1.0,
+    "QB": 40000.0,
+    "QB2": 32000.0
+   },
+   "land": {
+    "primary": 12,
+    "pessimistic": 12
+   },
+   "qmax_kpa": {
+    "primary": 62.76,
+    "pessimistic": 63.86
+   },
+   "booster_fuel_min": 7.15
+  },
+  "cost": {
+   "dry_t": 54.643,
+   "s1_dry_t": 34.514,
+   "s2_dry_t": 13.381,
+   "list_usd": 229226,
+   "build_new_usd": 206303,
+   "build_rec_usd": 158854,
+   "prop_usd": 107674,
+   "prop_t": {
+    "lox": 432.0,
+    "lch4": 88.0,
+    "lh2": 20.0
+   },
+   "first_flight_usd": 313978,
+   "rec_flight_usd": 266528,
+   "first_per_kit_usd": 156989,
+   "rec_per_kit_usd": 133264
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 400.0,
+   "n1": 13,
+   "f1": 965.0,
+   "e1": 18.0,
+   "p2": "hydrolox",
+   "m2": 140.0,
+   "n2": 1,
+   "f2": 1820.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.7,
+   "twr2": 1.0
+  },
+  "res_mult": 1.0,
+  "asc_params": {
+   "RES0": 37.73,
+   "RESK": 0.061,
+   "RESMAX": 15.54,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": true,
+  "prim_fuel_min": 2.796678088921499,
+  "pess_fuel_min": 0.8710147000915445,
+  "g_max": 4.997529973236901,
+  "qa_max": 0.06443427990680659,
+  "best": {
+   "score": [
+    12,
+    12,
+    -58091.86590951771
+   ],
+   "boo_params": {
+    "NENT": 5,
+    "VENT": 1860.0,
+    "FENT": 15.54,
+    "FQB": 11.26,
+    "TENT": 0.8,
+    "QB": 40000.0,
+    "QB2": 32000.0
+   },
+   "land": {
+    "primary": 12,
+    "pessimistic": 12
+   },
+   "qmax_kpa": {
+    "primary": 58.09,
+    "pessimistic": 58.61
+   },
+   "booster_fuel_min": 0.04
+  },
+  "cost": {
+   "dry_t": 54.828,
+   "s1_dry_t": 35.099,
+   "s2_dry_t": 12.981,
+   "list_usd": 230001,
+   "build_new_usd": 207001,
+   "build_rec_usd": 159391,
+   "prop_usd": 107674,
+   "prop_t": {
+    "lox": 432.0,
+    "lch4": 88.0,
+    "lh2": 20.0
+   },
+   "first_flight_usd": 314676,
+   "rec_flight_usd": 267065,
+   "first_per_kit_usd": 157338,
+   "rec_per_kit_usd": 133533
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 400.0,
+   "n1": 13,
+   "f1": 965.0,
+   "e1": 18.0,
+   "p2": "hydrolox",
+   "m2": 140.0,
+   "n2": 1,
+   "f2": 1820.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.7,
+   "twr2": 1.0
+  },
+  "res_mult": 1.2,
+  "asc_params": {
+   "RES0": 45.28,
+   "RESK": 0.0732,
+   "RESMAX": 18.64,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": true,
+  "prim_fuel_min": 1.8239636154572456,
+  "pess_fuel_min": 0.0,
+  "g_max": 4.844493273726685,
+  "qa_max": 0.06443427990680659,
+  "best": {
+   "score": [
+    12,
+    12,
+    -60289.11678111939
+   ],
+   "boo_params": {
+    "NENT": 5,
+    "VENT": 1450.0,
+    "FENT": 15.54,
+    "FQB": 11.26,
+    "TENT": 1.0,
+    "QB": 40000.0,
+    "QB2": 32000.0
+   },
+   "land": {
+    "primary": 12,
+    "pessimistic": 12
+   },
+   "qmax_kpa": {
+    "primary": 60.29,
+    "pessimistic": 60.27
+   },
+   "booster_fuel_min": 3.79
+  },
+  "cost": {
+   "dry_t": 54.828,
+   "s1_dry_t": 35.099,
+   "s2_dry_t": 12.981,
+   "list_usd": 230001,
+   "build_new_usd": 207001,
+   "build_rec_usd": 159391,
+   "prop_usd": 107674,
+   "prop_t": {
+    "lox": 432.0,
+    "lch4": 88.0,
+    "lh2": 20.0
+   },
+   "first_flight_usd": 314676,
+   "rec_flight_usd": 267065,
+   "first_per_kit_usd": 157338,
+   "rec_per_kit_usd": 133533
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 400.0,
+   "n1": 13,
+   "f1": 965.0,
+   "e1": 18.0,
+   "p2": "hydrolox",
+   "m2": 140.0,
+   "n2": 1,
+   "f2": 2280.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.7,
+   "twr2": 1.25
+  },
+  "res_mult": 1.0,
+  "asc_params": {
+   "RES0": 37.73,
+   "RESK": 0.061,
+   "RESMAX": 15.54,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": true,
+  "prim_fuel_min": 3.163654176230013,
+  "pess_fuel_min": 2.04163103304072,
+  "g_max": 4.989387907198913,
+  "qa_max": 0.06435979159189885,
+  "best": {
+   "score": [
+    12,
+    12,
+    -57191.54366382067
+   ],
+   "boo_params": {
+    "NENT": 5,
+    "VENT": 1860.0,
+    "FENT": 15.54,
+    "FQB": 11.26,
+    "TENT": 1.0,
+    "QB": 40000.0,
+    "QB2": 32000.0
+   },
+   "land": {
+    "primary": 12,
+    "pessimistic": 12
+   },
+   "qmax_kpa": {
+    "primary": 57.19,
+    "pessimistic": 58.11
+   },
+   "booster_fuel_min": 0.14
+  },
+  "cost": {
+   "dry_t": 55.228,
+   "s1_dry_t": 35.099,
+   "s2_dry_t": 13.381,
+   "list_usd": 231679,
+   "build_new_usd": 208511,
+   "build_rec_usd": 160554,
+   "prop_usd": 107674,
+   "prop_t": {
+    "lox": 432.0,
+    "lch4": 88.0,
+    "lh2": 20.0
+   },
+   "first_flight_usd": 316186,
+   "rec_flight_usd": 268228,
+   "first_per_kit_usd": 158093,
+   "rec_per_kit_usd": 134114
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 400.0,
+   "n1": 13,
+   "f1": 965.0,
+   "e1": 18.0,
+   "p2": "hydrolox",
+   "m2": 140.0,
+   "n2": 1,
+   "f2": 2280.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.7,
+   "twr2": 1.25
+  },
+  "res_mult": 1.2,
+  "asc_params": {
+   "RES0": 45.28,
+   "RESK": 0.0732,
+   "RESMAX": 18.64,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": true,
+  "prim_fuel_min": 2.1843934469630275,
+  "pess_fuel_min": 1.0401529214501366,
+  "g_max": 5.096869993030664,
+  "qa_max": 0.06435979159189885,
+  "best": {
+   "score": [
+    12,
+    12,
+    -60731.616648983865
+   ],
+   "boo_params": {
+    "NENT": 3,
+    "VENT": 1150.0,
+    "FENT": 15.54,
+    "FQB": 11.26,
+    "TENT": 0.8,
+    "QB": 40000.0,
+    "QB2": 32000.0
+   },
+   "land": {
+    "primary": 12,
+    "pessimistic": 12
+   },
+   "qmax_kpa": {
+    "primary": 60.73,
+    "pessimistic": 61.83
+   },
+   "booster_fuel_min": 3.69
+  },
+  "cost": {
+   "dry_t": 55.228,
+   "s1_dry_t": 35.099,
+   "s2_dry_t": 13.381,
+   "list_usd": 231679,
+   "build_new_usd": 208511,
+   "build_rec_usd": 160554,
+   "prop_usd": 107674,
+   "prop_t": {
+    "lox": 432.0,
+    "lch4": 88.0,
+    "lh2": 20.0
+   },
+   "first_flight_usd": 316186,
+   "rec_flight_usd": 268228,
+   "first_per_kit_usd": 158093,
+   "rec_per_kit_usd": 134114
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 400.0,
+   "n1": 13,
+   "f1": 965.0,
+   "e1": 18.0,
+   "p2": "hydrolox",
+   "m2": 140.0,
+   "n2": 1,
+   "f2": 2280.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.7,
+   "twr2": 1.25
+  },
+  "res_mult": 1.4,
+  "asc_params": {
+   "RES0": 52.82,
+   "RESK": 0.0855,
+   "RESMAX": 21.75,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": true,
+  "prim_fuel_min": 1.177231714452609,
+  "pess_fuel_min": 0.0,
+  "g_max": 5.209084820212804,
+  "qa_max": 0.06435979159189885,
+  "best": {
+   "score": [
+    12,
+    12,
+    -63371.63613074557
+   ],
+   "boo_params": {
+    "NENT": 3,
+    "VENT": 1150.0,
+    "FENT": 15.54,
+    "FQB": 11.26,
+    "TENT": 1.0,
+    "QB": 40000.0,
+    "QB2": 32000.0
+   },
+   "land": {
+    "primary": 12,
+    "pessimistic": 12
+   },
+   "qmax_kpa": {
+    "primary": 63.37,
+    "pessimistic": 64.89
+   },
+   "booster_fuel_min": 9.15
+  },
+  "cost": {
+   "dry_t": 55.228,
+   "s1_dry_t": 35.099,
+   "s2_dry_t": 13.381,
+   "list_usd": 231679,
+   "build_new_usd": 208511,
+   "build_rec_usd": 160554,
+   "prop_usd": 107674,
+   "prop_t": {
+    "lox": 432.0,
+    "lch4": 88.0,
+    "lh2": 20.0
+   },
+   "first_flight_usd": 316186,
+   "rec_flight_usd": 268228,
+   "first_per_kit_usd": 158093,
+   "rec_per_kit_usd": 134114
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 360.0,
+   "n1": 13,
+   "f1": 810.0,
+   "e1": 12.0,
+   "p2": "hydrolox",
+   "m2": 180.0,
+   "n2": 2,
+   "f2": 1405.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.5,
+   "twr2": 1.25
+  },
+  "res_mult": 1.0,
+  "asc_params": {
+   "RES0": 33.76,
+   "RESK": 0.0546,
+   "RESMAX": 13.9,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": true,
+  "prim_fuel_min": 3.667457790685438,
+  "pess_fuel_min": 1.5605651607092783,
+  "g_max": 5.500000000000001,
+  "qa_max": 0.04623088276460141,
+  "best": {
+   "score": [
+    12,
+    12,
+    -60353.291620765296
+   ],
+   "boo_params": {
+    "NENT": 5,
+    "VENT": 1150.0,
+    "FENT": 13.9,
+    "FQB": 10.08,
+    "TENT": 1.0,
+    "QB": 40000.0,
+    "QB2": 32000.0
+   },
+   "land": {
+    "primary": 12,
+    "pessimistic": 12
+   },
+   "qmax_kpa": {
+    "primary": 60.35,
+    "pessimistic": 61.62
+   },
+   "booster_fuel_min": 3.76
+  },
+  "cost": {
+   "dry_t": 54.992,
+   "s1_dry_t": 31.403,
+   "s2_dry_t": 16.841,
+   "list_usd": 230692,
+   "build_new_usd": 207623,
+   "build_rec_usd": 159870,
+   "prop_usd": 108753,
+   "prop_t": {
+    "lox": 435.1,
+    "lch4": 79.2,
+    "lh2": 25.7
+   },
+   "first_flight_usd": 316376,
+   "rec_flight_usd": 268622,
+   "first_per_kit_usd": 158188,
+   "rec_per_kit_usd": 134311
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 360.0,
+   "n1": 13,
+   "f1": 810.0,
+   "e1": 12.0,
+   "p2": "hydrolox",
+   "m2": 180.0,
+   "n2": 2,
+   "f2": 1405.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.5,
+   "twr2": 1.25
+  },
+  "res_mult": 1.2,
+  "asc_params": {
+   "RES0": 40.51,
+   "RESK": 0.0655,
+   "RESMAX": 16.68,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": true,
+  "prim_fuel_min": 2.6043874907502653,
+  "pess_fuel_min": 0.5677915272481613,
+  "g_max": 5.500000000000001,
+  "qa_max": 0.04623088276460141,
+  "best": {
+   "score": [
+    12,
+    12,
+    -62872.27325046914
+   ],
+   "boo_params": {
+    "NENT": 5,
+    "VENT": 1150.0,
+    "FENT": 13.9,
+    "FQB": 10.08,
+    "TENT": 1.0,
+    "QB": 40000.0,
+    "QB2": 32000.0
+   },
+   "land": {
+    "primary": 12,
+    "pessimistic": 12
+   },
+   "qmax_kpa": {
+    "primary": 62.87,
+    "pessimistic": 64.98
+   },
+   "booster_fuel_min": 8.48
+  },
+  "cost": {
+   "dry_t": 54.992,
+   "s1_dry_t": 31.403,
+   "s2_dry_t": 16.841,
+   "list_usd": 230692,
+   "build_new_usd": 207623,
+   "build_rec_usd": 159870,
+   "prop_usd": 108753,
+   "prop_t": {
+    "lox": 435.1,
+    "lch4": 79.2,
+    "lh2": 25.7
+   },
+   "first_flight_usd": 316376,
+   "rec_flight_usd": 268622,
+   "first_per_kit_usd": 158188,
+   "rec_per_kit_usd": 134311
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 360.0,
+   "n1": 13,
+   "f1": 850.0,
+   "e1": 18.0,
+   "p2": "hydrolox",
+   "m2": 180.0,
+   "n2": 2,
+   "f2": 1405.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.5,
+   "twr2": 1.25
+  },
+  "res_mult": 1.0,
+  "asc_params": {
+   "RES0": 34.27,
+   "RESK": 0.0554,
+   "RESMAX": 14.11,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": true,
+  "prim_fuel_min": 3.8595241059415573,
+  "pess_fuel_min": 1.8503889448386346,
+  "g_max": 5.500000000000001,
+  "qa_max": 0.04890367514933526,
+  "best": {
+   "score": [
+    12,
+    12,
+    -60751.32141611085
+   ],
+   "boo_params": {
+    "NENT": 5,
+    "VENT": 1450.0,
+    "FENT": 14.11,
+    "FQB": 10.23,
+    "TENT": 0.8,
+    "QB": 40000.0,
+    "QB2": 32000.0
+   },
+   "land": {
+    "primary": 12,
+    "pessimistic": 12
+   },
+   "qmax_kpa": {
+    "primary": 60.75,
+    "pessimistic": 62.14
+   },
+   "booster_fuel_min": 4.66
+  },
+  "cost": {
+   "dry_t": 55.468,
+   "s1_dry_t": 31.879,
+   "s2_dry_t": 16.841,
+   "list_usd": 232690,
+   "build_new_usd": 209421,
+   "build_rec_usd": 161254,
+   "prop_usd": 108753,
+   "prop_t": {
+    "lox": 435.1,
+    "lch4": 79.2,
+    "lh2": 25.7
+   },
+   "first_flight_usd": 318173,
+   "rec_flight_usd": 270007,
+   "first_per_kit_usd": 159087,
+   "rec_per_kit_usd": 135003
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 360.0,
+   "n1": 13,
+   "f1": 850.0,
+   "e1": 18.0,
+   "p2": "hydrolox",
+   "m2": 180.0,
+   "n2": 2,
+   "f2": 1405.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.5,
+   "twr2": 1.25
+  },
+  "res_mult": 1.2,
+  "asc_params": {
+   "RES0": 41.12,
+   "RESK": 0.0665,
+   "RESMAX": 16.93,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": true,
+  "prim_fuel_min": 2.797476648067994,
+  "pess_fuel_min": 0.8077650947466535,
+  "g_max": 5.500000000000001,
+  "qa_max": 0.04890367514933526,
+  "best": {
+   "score": [
+    12,
+    12,
+    -64039.67870144537
+   ],
+   "boo_params": {
+    "NENT": 3,
+    "VENT": 1150.0,
+    "FENT": 14.11,
+    "FQB": 10.23,
+    "TENT": 1.0,
+    "QB": 40000.0,
+    "QB2": 32000.0
+   },
+   "land": {
+    "primary": 12,
+    "pessimistic": 12
+   },
+   "qmax_kpa": {
+    "primary": 64.04,
+    "pessimistic": 66.56
+   },
+   "booster_fuel_min": 11.47
+  },
+  "cost": {
+   "dry_t": 55.468,
+   "s1_dry_t": 31.879,
+   "s2_dry_t": 16.841,
+   "list_usd": 232690,
+   "build_new_usd": 209421,
+   "build_rec_usd": 161254,
+   "prop_usd": 108753,
+   "prop_t": {
+    "lox": 435.1,
+    "lch4": 79.2,
+    "lh2": 25.7
+   },
+   "first_flight_usd": 318173,
+   "rec_flight_usd": 270007,
+   "first_per_kit_usd": 159087,
+   "rec_per_kit_usd": 135003
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 360.0,
+   "n1": 13,
+   "f1": 850.0,
+   "e1": 18.0,
+   "p2": "hydrolox",
+   "m2": 180.0,
+   "n2": 2,
+   "f2": 1405.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.5,
+   "twr2": 1.25
+  },
+  "res_mult": 1.4,
+  "asc_params": {
+   "RES0": 47.98,
+   "RESK": 0.0776,
+   "RESMAX": 19.76,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": true,
+  "prim_fuel_min": 1.7911673126218757,
+  "pess_fuel_min": 0.0,
+  "g_max": 5.500000000000001,
+  "qa_max": 0.04890367514933526,
+  "best": {
+   "score": [
+    12,
+    12,
+    -66740.24075316549
+   ],
+   "boo_params": {
+    "NENT": 5,
+    "VENT": 1860.0,
+    "FENT": 14.11,
+    "FQB": 10.23,
+    "TENT": 0.8,
+    "QB": 40000.0,
+    "QB2": 32000.0
+   },
+   "land": {
+    "primary": 12,
+    "pessimistic": 12
+   },
+   "qmax_kpa": {
+    "primary": 66.74,
+    "pessimistic": 68.95
+   },
+   "booster_fuel_min": 5.54
+  },
+  "cost": {
+   "dry_t": 55.468,
+   "s1_dry_t": 31.879,
+   "s2_dry_t": 16.841,
+   "list_usd": 232690,
+   "build_new_usd": 209421,
+   "build_rec_usd": 161254,
+   "prop_usd": 108753,
+   "prop_t": {
+    "lox": 435.1,
+    "lch4": 79.2,
+    "lh2": 25.7
+   },
+   "first_flight_usd": 318173,
+   "rec_flight_usd": 270007,
+   "first_per_kit_usd": 159087,
+   "rec_per_kit_usd": 135003
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 360.0,
+   "n1": 14,
+   "f1": 820.0,
+   "e1": 12.0,
+   "p2": "hydrolox",
+   "m2": 160.0,
+   "n2": 2,
+   "f2": 1275.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.7,
+   "twr2": 1.25
+  },
+  "res_mult": 1.4,
+  "asc_params": {
+   "RES0": 48.51,
+   "RESK": 0.0785,
+   "RESMAX": 19.97,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": false,
+  "prim_fuel_min": 0.9371432531701831,
+  "pess_fuel_min": 0.0,
+  "g_max": 5.500000000000001,
+  "qa_max": 0.061125090701545495,
+  "best": null,
+  "cost": {
+   "dry_t": 54.092,
+   "s1_dry_t": 32.229,
+   "s2_dry_t": 15.115,
+   "list_usd": 226917,
+   "build_new_usd": 204225,
+   "build_rec_usd": 157253,
+   "prop_usd": 104217,
+   "prop_t": {
+    "lox": 417.9,
+    "lch4": 79.2,
+    "lh2": 22.9
+   },
+   "first_flight_usd": 308442,
+   "rec_flight_usd": 261471,
+   "first_per_kit_usd": 154221,
+   "rec_per_kit_usd": 130735
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 360.0,
+   "n1": 14,
+   "f1": 865.0,
+   "e1": 18.0,
+   "p2": "hydrolox",
+   "m2": 160.0,
+   "n2": 2,
+   "f2": 1275.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.7,
+   "twr2": 1.25
+  },
+  "res_mult": 1.4,
+  "asc_params": {
+   "RES0": 49.37,
+   "RESK": 0.0799,
+   "RESMAX": 20.33,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": false,
+  "prim_fuel_min": 0.9781853211878817,
+  "pess_fuel_min": 0.0,
+  "g_max": 5.500000000000002,
+  "qa_max": 0.06399514919582411,
+  "best": null,
+  "cost": {
+   "dry_t": 54.664,
+   "s1_dry_t": 32.8,
+   "s2_dry_t": 15.115,
+   "list_usd": 229316,
+   "build_new_usd": 206384,
+   "build_rec_usd": 158916,
+   "prop_usd": 104217,
+   "prop_t": {
+    "lox": 417.9,
+    "lch4": 79.2,
+    "lh2": 22.9
+   },
+   "first_flight_usd": 310601,
+   "rec_flight_usd": 263133,
+   "first_per_kit_usd": 155301,
+   "rec_per_kit_usd": 131567
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 400.0,
+   "n1": 12,
+   "f1": 920.0,
+   "e1": 18.0,
+   "p2": "hydrolox",
+   "m2": 140.0,
+   "n2": 1,
+   "f2": 2280.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.5,
+   "twr2": 1.25
+  },
+  "res_mult": 1.4,
+  "asc_params": {
+   "RES0": 50.86,
+   "RESK": 0.0823,
+   "RESMAX": 20.94,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": false,
+  "prim_fuel_min": 0.7450910937563958,
+  "pess_fuel_min": 0.0,
+  "g_max": 5.237914852703065,
+  "qa_max": 0.049081176879917233,
+  "best": null,
+  "cost": {
+   "dry_t": 53.919,
+   "s1_dry_t": 33.79,
+   "s2_dry_t": 13.381,
+   "list_usd": 226189,
+   "build_new_usd": 203570,
+   "build_rec_usd": 156749,
+   "prop_usd": 107674,
+   "prop_t": {
+    "lox": 432.0,
+    "lch4": 88.0,
+    "lh2": 20.0
+   },
+   "first_flight_usd": 311245,
+   "rec_flight_usd": 264424,
+   "first_per_kit_usd": 155622,
+   "rec_per_kit_usd": 132212
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 400.0,
+   "n1": 13,
+   "f1": 965.0,
+   "e1": 18.0,
+   "p2": "hydrolox",
+   "m2": 140.0,
+   "n2": 1,
+   "f2": 1820.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.7,
+   "twr2": 1.0
+  },
+  "res_mult": 1.4,
+  "asc_params": {
+   "RES0": 52.82,
+   "RESK": 0.0855,
+   "RESMAX": 21.75,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": false,
+  "prim_fuel_min": 0.717486524483378,
+  "pess_fuel_min": 0.0,
+  "g_max": 4.7177387637593995,
+  "qa_max": 0.06443427990680659,
+  "best": null,
+  "cost": {
+   "dry_t": 54.828,
+   "s1_dry_t": 35.099,
+   "s2_dry_t": 12.981,
+   "list_usd": 230001,
+   "build_new_usd": 207001,
+   "build_rec_usd": 159391,
+   "prop_usd": 107674,
+   "prop_t": {
+    "lox": 432.0,
+    "lch4": 88.0,
+    "lh2": 20.0
+   },
+   "first_flight_usd": 314676,
+   "rec_flight_usd": 267065,
+   "first_per_kit_usd": 157338,
+   "rec_per_kit_usd": 133533
+  }
+ },
+ {
+  "design": {
+   "name": "c",
+   "kits": 2,
+   "p1": "methalox",
+   "m1": 360.0,
+   "n1": 13,
+   "f1": 810.0,
+   "e1": 12.0,
+   "p2": "hydrolox",
+   "m2": 180.0,
+   "n2": 2,
+   "f2": 1405.0,
+   "e2": 120.0,
+   "fairing": {
+    "diameter_m": 6.0,
+    "length_m": 15.7,
+    "mass_t": 2.5362,
+    "max_q_pa": 54000.0
+   },
+   "twr1": 1.5,
+   "twr2": 1.25
+  },
+  "res_mult": 1.4,
+  "asc_params": {
+   "RES0": 47.26,
+   "RESK": 0.0765,
+   "RESMAX": 19.46,
+   "PDROP": 54.0,
+   "PEXP": 0.78
+  },
+  "asc_ok": false,
+  "prim_fuel_min": 1.5778440616193445,
+  "pess_fuel_min": 0.0,
+  "g_max": 5.500000000000001,
+  "qa_max": 0.04623088276460141,
+  "best": null,
+  "cost": {
+   "dry_t": 54.992,
+   "s1_dry_t": 31.403,
+   "s2_dry_t": 16.841,
+   "list_usd": 230692,
+   "build_new_usd": 207623,
+   "build_rec_usd": 159870,
+   "prop_usd": 108753,
+   "prop_t": {
+    "lox": 435.1,
+    "lch4": 79.2,
+    "lh2": 25.7
+   },
+   "first_flight_usd": 316376,
+   "rec_flight_usd": 268622,
+   "first_per_kit_usd": 158188,
+   "rec_per_kit_usd": 134311
+  }
+ }
+]

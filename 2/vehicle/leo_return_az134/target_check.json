@@ -1,0 +1,98 @@
+{
+ "2kit_pessimistic_220km": {
+  "orbit_ok": 20,
+  "booster_ok": 20,
+  "n": 20,
+  "reasons": {
+   "success_cmd_cut": 20
+  },
+  "fuel_t_min_max": [
+   1.56,
+   1.93
+  ]
+ },
+ "2kit_pessimistic_400km": {
+  "orbit_ok": 20,
+  "booster_ok": 20,
+  "n": 20,
+  "reasons": {
+   "success_cmd_cut": 20
+  },
+  "fuel_t_min_max": [
+   1.16,
+   1.57
+  ]
+ },
+ "2kit_primary_220km": {
+  "orbit_ok": 20,
+  "booster_ok": 20,
+  "n": 20,
+  "reasons": {
+   "success_cmd_cut": 20
+  },
+  "fuel_t_min_max": [
+   3.64,
+   4.06
+  ]
+ },
+ "2kit_primary_400km": {
+  "orbit_ok": 20,
+  "booster_ok": 20,
+  "n": 20,
+  "reasons": {
+   "success_cmd_cut": 20
+  },
+  "fuel_t_min_max": [
+   3.17,
+   3.59
+  ]
+ },
+ "3kit_pessimistic_220km": {
+  "orbit_ok": 20,
+  "booster_ok": 20,
+  "n": 20,
+  "reasons": {
+   "success_cmd_cut": 20
+  },
+  "fuel_t_min_max": [
+   1.8,
+   2.43
+  ]
+ },
+ "3kit_pessimistic_400km": {
+  "orbit_ok": 20,
+  "booster_ok": 20,
+  "n": 20,
+  "reasons": {
+   "success_cmd_cut": 20
+  },
+  "fuel_t_min_max": [
+   1.22,
+   1.96
+  ]
+ },
+ "3kit_primary_220km": {
+  "orbit_ok": 20,
+  "booster_ok": 20,
+  "n": 20,
+  "reasons": {
+   "success_cmd_cut": 20
+  },
+  "fuel_t_min_max": [
+   4.77,
+   5.42
+  ]
+ },
+ "3kit_primary_400km": {
+  "orbit_ok": 20,
+  "booster_ok": 20,
+  "n": 20,
+  "reasons": {
+   "success_cmd_cut": 20
+  },
+  "fuel_t_min_max": [
+   4.12,
+   4.83
+  ]
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "_readme": "Flight for a 12.9 t shipyard station on rocket asm-41607 (starter, 7th flight of the recovered core). Two variants: A = leo_freeflyer az 90.0, B = leo_return az 134.0; Claude picks on the debris reading at launch. Placeholders in <ANGLE_BRACKETS>. Each step only after the previous receipts are ok. Drafted by folder 2; nothing here is approved until Claude says so.",
+ "preconditions": [
+  "Kit packed at earth_tanegashima: <SHIPYARD_KIT> (folder 1's design, <= 12.9 t unless flights 3-6 show no wear, see payload_limit)",
+  "Weather (free whoami): clearance 'clear', or 'caution' with lightning_risk 0. Never weather_override.",
+  "Debris gate at the chosen orbit (Claude's rule at launch and again at deploy)."
+ ],
+ "payload_limit": {
+  "note": "Twin, 20 seeds each, fuel left after the game's plane change. Fresh = thrust x1.00 (flights 1-2 flew this). Worn = x0.88 (co-38275's cores at their 8th-12th flights).",
+  "leo_freeflyer_az90": {
+   "12.9t": "fresh 5.8-6.2 t / worn 1.4-2.3 t",
+   "14.0t": "fresh 4.7-5.2 t / worn 0.1-1.1 t",
+   "15.0t": "fresh 3.8-4.3 t / worn fails",
+   "16.0t": "fresh 3.0-3.4 t / worn fails"
+  },
+  "leo_return_az134": {
+   "12.9t": "fresh 6.3-6.7 t / worn 1.5-2.6 t",
+   "14.0t": "fresh 5.3-5.7 t / worn 0.1-1.4 t",
+   "15.0t": "fresh 4.3-4.8 t / worn 11 of 20 reach orbit",
+   "16.0t": "fresh 3.5-4.0 t / worn fails"
+  },
+  "rule": "Up to 12.9 t always. Up to 15.0 t only if flights 3-6 left at least 5.0 t after the plane change (no wear yet)."
+ },
+ "step_1_lh2_topup": {
+  "when": "the tick before launch (T-1), same batch as step 2 or the one before it",
+  "why": "economy config: lh2_boiloff_per_tick 0.0022. The load bought near tick 4100 had 16.0 t LH2; the rocket needs 15.7 t. If boil-off does not apply on the ground, the extra LH2 simply stays in inventory.",
+  "formula": "buy_lh2 = 15.9 - 16.0 * 0.9978^(T_launch - 1 - T_buy), rounded up to 0.1 t (T_buy = the tick the load was bought, about 4100)",
+  "table": [
+   {
+    "launch_tick": 4300,
+    "lh2_left_t": 10.32,
+    "buy_lh2_t": 5.6,
+    "cost_usd_about": 3507
+   },
+   {
+    "launch_tick": 4350,
+    "lh2_left_t": 9.25,
+    "buy_lh2_t": 6.7,
+    "cost_usd_about": 4195
+   },
+   {
+    "launch_tick": 4400,
+    "lh2_left_t": 8.28,
+    "buy_lh2_t": 7.7,
+    "cost_usd_about": 4821
+   },
+   {
+    "launch_tick": 4450,
+    "lh2_left_t": 7.42,
+    "buy_lh2_t": 8.5,
+    "cost_usd_about": 5322
+   },
+   {
+    "launch_tick": 4500,
+    "lh2_left_t": 6.64,
+    "buy_lh2_t": 9.3,
+    "cost_usd_about": 5823
+   }
+  ],
+  "actions": [
+   {
+    "kind": "spot_trade",
+    "node_id": "earth_tanegashima",
+    "commodity": "lh2",
+    "delta_tonnes": "<BUY_LH2_T>"
+   }
+  ]
+ },
+ "step_2_fuel_and_bind": {
+  "actions": [
+   {
+    "kind": "refuel_assembly",
+    "assembly_id": "asm-41607",
+    "lox_tonnes": 414.0,
+    "lch4_tonnes": 90.0,
+    "lh2_tonnes": 15.7
+   },
+   {
+    "kind": "bind_flight_software",
+    "assembly_id": "asm-41607",
+    "phase": "ascent",
+    "program_id": "gnc-39535"
+   },
+   {
+    "kind": "bind_flight_software",
+    "assembly_id": "asm-41607",
+    "phase": "booster_landing",
+    "program_id": "gnc-39536"
+   }
+  ],
+  "expect": "onboard now 519.70t total (LOX 414.0, LH2 15.7, LCH4 90.0); two bound receipts. If LH2 shows under 15.7, buy the difference and refuel again before launch.",
+  "booster_option": "If flights 3-6 left under 4.5 t after the plane change (core wear), bind booster v2 instead: upload 2/flight/booster_v2_1800.py first (free, see upload_booster_v2.json) and bind its gnc id. v2 lands 50 of 50 with wear, v1 48 of 50."
+ },
+ "step_3_launch": {
+  "variant_A_leo_freeflyer": {
+   "actions": [
+    {
+     "kind": "launch_transit",
+     "assembly_id": "asm-41607",
+     "destination_node": "leo_freeflyer",
+     "launch_azimuth_deg": 90.0,
+     "kits": [
+      "<SHIPYARD_KIT>"
+     ]
+    }
+   ],
+   "expect": "ORBIT ACHIEVED ... about 170-180 x 230-250 km | az=90.0, inc=30.4->28.5 (plane-change dv=258 m/s, about 1.6 t) | payload 12.9t, fuel rem 5.6-6.2 t | STAGE-1 BOOSTER CORE RECOVERED (flight 2: 176.1 x 245.4 km, 5.8 t)"
+  },
+  "variant_B_leo_return": {
+   "actions": [
+    {
+     "kind": "launch_transit",
+     "assembly_id": "asm-41607",
+     "destination_node": "leo_return",
+     "launch_azimuth_deg": 134.0,
+     "kits": [
+      "<SHIPYARD_KIT>"
+     ]
+    }
+   ],
+   "expect": "ORBIT ACHIEVED ... about 170-177 x 234-250 km | az=134.0, inc=51.7->51.6 (plane-change dv about 2 m/s) | payload 12.9t, fuel rem 6.2-6.7 t | STAGE-1 BOOSTER CORE RECOVERED (pilot: 171.0 x 234.3 km, 6.2 t)"
+  },
+  "stop_rule": "If the orbit fails, or fuel rem is under 1.0 t: stop, do not resend, post the receipt. Fuel rem 1.0-4.5 t means the core has worn: switch to booster v2 on the next flight.",
+  "no_weather_override": true
+ },
+ "step_4_arrival_deploy_scrap": {
+  "when": "arrival tick (next tick after launch)",
+  "actions_arrival": [
+   {
+    "kind": "bind_site_autonomy",
+    "assembly_id": "asm-41607",
+    "program_id": "<STAGE_GUARD_PROGRAM, as on flights 2-7>"
+   }
+  ],
+  "actions_deploy_when_gate_passes": [
+   {
+    "kind": "deploy_kit",
+    "kit_id": "<SHIPYARD_KIT>"
+   }
+  ],
+  "actions_next_tick": [
+   {
+    "kind": "bind_site_autonomy",
+    "assembly_id": "<STATION_ID>",
+    "program_id": "<SITE_PROGRAM from folder 1>"
+   },
+   {
+    "kind": "set_policy",
+    "assembly_id": "<STATION_ID>",
+    "enabled": true,
+    "duty_cycle": 1.0,
+    "priority": 1
+   },
+   {
+    "kind": "scrap_assembly",
+    "assembly_id": "asm-41607"
+   }
+  ],
+  "note": "Scrapping the stage adds about 21.2 t metals + 14.1 t structural_parts at the node. At leo_return those sit at a market hub; at leo_freeflyer they join the 106 t + 71 t already there (feedstock for a shipyard's fabricator, folder 1)."
+ }
+}

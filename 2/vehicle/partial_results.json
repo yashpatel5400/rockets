@@ -1,0 +1,195 @@
+{
+ "3kit_design_2kit_flown": {
+  "design_kits": 3,
+  "kits_flown": 2,
+  "payload_t": 25.8,
+  "primary": {
+   "n": 50,
+   "orbit_ok": 50,
+   "booster_ok": 50,
+   "peri_km": [
+    170.1,
+    174.9,
+    177.3
+   ],
+   "apo_km": [
+    247.1,
+    266.6,
+    281.3
+   ],
+   "ecc": [
+    0.0058,
+    0.007,
+    0.0079
+   ],
+   "fuel_t": [
+    18.77,
+    19.09,
+    19.37
+   ],
+   "pc_fuel_t": [
+    3.88,
+    3.9,
+    3.92
+   ],
+   "fuel_after_pc_t": [
+    14.88,
+    15.19,
+    15.45
+   ],
+   "maxq_kpa": [
+    35.38,
+    35.69,
+    36.15
+   ],
+   "qalpha_frac": [
+    0.041,
+    0.051,
+    0.066
+   ],
+   "g": [
+    5.42,
+    5.48,
+    5.5
+   ],
+   "v_td": [
+    0.63,
+    0.72,
+    1.13
+   ],
+   "booster_q_kpa": [
+    57.98,
+    60.03,
+    62.12
+   ],
+   "booster_g": [
+    8.54,
+    8.72,
+    9.04
+   ],
+   "booster_dr_km": [
+    274.0,
+    279.0,
+    283.0
+   ],
+   "booster_fuel_t": [
+    2.82,
+    3.98,
+    5.16
+   ],
+   "sep_fuel_t": [
+    44.3,
+    45.5,
+    46.6
+   ],
+   "fail_reasons": {}
+  },
+  "pessimistic": {
+   "n": 50,
+   "orbit_ok": 50,
+   "booster_ok": 50,
+   "peri_km": [
+    170.6,
+    175.1,
+    177.0
+   ],
+   "apo_km": [
+    249.8,
+    265.1,
+    276.5
+   ],
+   "ecc": [
+    0.006,
+    0.0068,
+    0.0076
+   ],
+   "fuel_t": [
+    16.94,
+    17.3,
+    17.6
+   ],
+   "pc_fuel_t": [
+    3.79,
+    3.81,
+    3.82
+   ],
+   "fuel_after_pc_t": [
+    13.16,
+    13.5,
+    13.78
+   ],
+   "maxq_kpa": [
+    32.22,
+    32.58,
+    33.15
+   ],
+   "qalpha_frac": [
+    0.029,
+    0.036,
+    0.05
+   ],
+   "g": [
+    4.9,
+    4.94,
+    4.99
+   ],
+   "v_td": [
+    0.83,
+    1.06,
+    1.12
+   ],
+   "booster_q_kpa": [
+    58.59,
+    60.54,
+    63.25
+   ],
+   "booster_g": [
+    7.44,
+    7.7,
+    7.85
+   ],
+   "booster_dr_km": [
+    258.0,
+    262.0,
+    266.0
+   ],
+   "booster_fuel_t": [
+    3.63,
+    4.65,
+    5.95
+   ],
+   "sep_fuel_t": [
+    44.5,
+    45.5,
+    46.6
+   ],
+   "fail_reasons": {}
+  },
+  "cost": {
+   "dry_t": 73.983,
+   "s1_dry_t": 43.379,
+   "s2_dry_t": 23.048,
+   "s1_cost_share": 0.5863,
+   "rebuild_off": 0.3518,
+   "list_usd": 310358,
+   "build_new_usd": 279322,
+   "build_rebuild_usd": 181051,
+   "build_rebuild_floor_usd": 223458,
+   "prop_usd": 156385,
+   "prop_with_in_load_rise_usd": 165036,
+   "prop_t": {
+    "lox": 604.2,
+    "lch4": 110.0,
+    "lh2": 35.8
+   },
+   "fresh_flight_usd": 435707,
+   "rebuild_flight_usd": 337437,
+   "rebuild_floor_flight_usd": 379843,
+   "fresh_per_kit_usd": 217854,
+   "rebuild_per_kit_usd": 168718,
+   "rebuild_floor_per_kit_usd": 189922,
+   "rec_per_kit_usd": 189922,
+   "first_per_kit_usd": 217854
+  }
+ }
+}

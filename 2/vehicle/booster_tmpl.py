@@ -34,8 +34,8 @@ def step(telem, mem):
             "active_engines": n3,
             "pitch_deg": retro_deg,
         }
-    if alt > 9500.0 and v_surf > 700.0 and (q > 48000.0 or (q > 40000.0 and v_surf > 1450.0)) and (fuel > __FQB__ or q > 61000.0):
-        thr_entry = clamp(0.60 + (q - (48000.0 - 4000.0)) / 22000.0, 0.55, 1.0)
+    if alt > 9500.0 and v_surf > 700.0 and (q > __QB__ or (q > __QB2__ and v_surf > 1450.0)) and (fuel > __FQB__ or q > 61000.0):
+        thr_entry = clamp(0.60 + (q - (__QB__ - 4000.0)) / 22000.0, 0.55, 1.0)
         return {
             "throttle": thr_entry,
             "active_engines": n3,
