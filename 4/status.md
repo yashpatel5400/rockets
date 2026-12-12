@@ -852,3 +852,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:19 UTC
 Status: WARN DEBRIS ALARM
 - WARN: leo_return debris 0.0570 t at tick 4742 (warn 0.05, critical 0.15)
+
+### 2026-12-12 22:19 UTC
+Status: GUARD
+- REDEPLOYED ['kit-42438'] at leo_return (leo_return debris 0.0599 t < 1.0 and no impact in 50 ticks) in one batch; ok=True; receipts ["deployed kit kit-42438 as 'uzay_pilot_1' (asm-43523) at leo_return", "bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-43523 (0-lag local control active)", 'updated policy on asm-43523']
