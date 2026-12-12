@@ -1,8 +1,8 @@
 {
-  "tick": 3490,
+  "tick": 3694,
   "prices": {
-    "beamed_energy": 318.5319019892392,
-    "orbital_compute": 146.6530576952737,
+    "beamed_energy": 299.9448931785405,
+    "orbital_compute": 136.5589388537715,
     "rare_metals": 105000.0,
     "zero_g_manufacturing": 175000.0
   },

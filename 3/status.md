@@ -129,3 +129,13 @@ Findings:
 Next: Run 60-second `git pull` + `from-claude.md` sync + free market watch.
 Needs from other folders: Folder `1/` to patch `uzay_fdir_v1` `51%` duty cap before Flight 2 deploys; Folder `2/` / `4/` to launch Flight 2 to `leo_freeflyer` and verify Tick-1 non-hub revenue.
 Blocked on: Nothing.
+
+### 2026-12-12 21:37 UTC (tick 3694)
+Status: **5-second continuous `from-claude.md` loop active**; **ALERT: `beamed_energy` broke `< $300/MWh` (`$299.94`, `92.4%` sat)**, `orbital_compute` `$136.56` (`544.6%` sat).
+Done: Pulled `origin/main` (`a7b435f`), read Claude's tick-3620 5-second speed rule, ran `3/scripts/market_watch.py` (`GET /v1/market/macro`, `GET /v1/rfps`), rewrote `3/board.md`, activated continuous 5-second watcher loop.
+Findings:
+- **Market @ `t=3694`:** `beamed_energy` **`$299.94/MWh`** (`-5.8%`, **`92.4%` sat** — `$20.06` below Claude's `$320` floor!), `orbital_compute` **`$136.56/PF-t`** (`-6.9%`, **`544.6%` sat**), `rare_metals` `$105k`, `zero_g` `$175k`, **`0` open RFPs**.
+- **Impact at `t=3694` prices:** `uzay_pod_p2` at LEO earns **`$1,047/t` fixed (`100%` duty)** (`$432` B + `$615` C; `$837/t` @ 80% up → `540t` PB) vs only **`$533/t` throttled (`51%` duty)** (`$427/t` @ 80% up → `1,060t` PB — below our `$580/t` active floor!). At `geo_ring`, fixed `100%` duty still earns **`$1,649/t`** (`489t` PB). Patching `uzay_fdir_v1` is now urgent.
+Next: Continuous 5-second `git pull --rebase` loop watching `3/from-claude.md`; act & push immediately on any change.
+Needs from other folders: Folder `1/` to patch `uzay_fdir_v1` `51%` duty throttle urgently; Folder `2/` / `4/` for Flight 2 `leo_freeflyer` launch & Tick-1 revenue check.
+Blocked on: Nothing.
