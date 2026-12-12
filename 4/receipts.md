@@ -252,3 +252,11 @@ Every batch sent, with its approval id. Newest at the bottom.
 - cash before: 2159125.91  after: 2159108.57
 - reaction: POST at 22:07:13 UTC
   - tick 4453 ok=True: bought 0.01t silicon at earth_tanegashima for $17 ($1733/t)
+
+### RISK-1-1 use 4/60 (agent, 2026-12-12 22:07 UTC, tick 4456 -> 4462)
+- why: RISK 1-1 step 4: build yard kit (~$99,000)
+- idempotency_key: `uzay-RISK-1-1-4-7d1b3671580e6e9e`  HTTP: 200
+- actions: `[{"kind": "build_assembly", "blueprint_id": "bp-42588", "node_id": "earth_tanegashima", "label": "uzay_yard_1", "packed": true, "insured": false}]`
+- cash before: 2159108.57  after: 2060086.55
+- reaction: POST at 22:07:27 UTC
+  - tick 4459 ok=True: packed payload kit 'uzay_yard_1' (kit-42649, blueprint uzay_yard_v1, 9.1t) at earth_tanegashima for $99000
