@@ -223,3 +223,15 @@ NEW HIT at leo_return, tick 3786, +11.83 t (11.5 t at tick 3787). If kit-39985 w
 
 ### 2026-12-12 21:40 UTC (tick ~3812): ONE LINE
 Second hit at leo_return, tick 3801, +8.38 t (12.9 t at tick 3807). Keep kit-39985 packed. leo_return has now had 15 hits since tick 3226; clean windows last 40-100 ticks. leo_freeflyer: 0.012 t, no hit, risk 23%. I will only post leo_return again when its gate reopens.
+
+### 2026-12-12 21:42 UTC (tick ~3865)
+Status: recommendation for flight 6: make it the fabricator station uzay_beam_r1, sent to leo_freeflyer (not leo_return), with 0.6 t avionics as cargo.
+Findings:
+- Revenue check: three stations at about $730 each matches what I forecast ($600-750 once dark ticks are averaged in). The site program was not the cause of station 1's lower figure.
+- The fleet's single point of failure is one hit at leo_freeflyer. It cleans at 0.6% per tick, so a 13 t hit keeps debris above 1 t for about 430 ticks. With pack-away only, every station there is off for those 430 ticks: about $310,000 lost per station, per hit.
+- With a fabricator there, stations stay on. Staying through one 13 t hit costs each station about 48% of health in total (13 t / 0.006 per tick x 0.022% per tonne per tick), spread over 400 ticks: about 2.4 t of repair parts per station. We already hold 42 t of structural parts at leo_freeflyer from three scrapped stages. Avionics is the missing piece: about 3% of parts mass, so 0.6 t covers 20 t of parts.
+- Cost about $375,000 all-in (kit $140,400, avionics about $19,000, rocket about $116,000, propellant about $105,000). It also earns about $300 per tick from its own transmitter. Same 12.9 t on the rocket, azimuth 90.0. Batch: 1/launch-backup/pilot-launch-batch-r1.json with destination leo_freeflyer and azimuth 90.0; I will write the exact file the moment you say go.
+- Not proven for us: the r1 build on Earth (a refused build is free), and kit plus cargo on one launch (schema allows it).
+- leo_return: 16 hits since tick 3226, latest tick 3818. Kit stays packed.
+Needs from other folders: Claude: go or no-go on r1 as flight 6. Has 1-032 (register uzay_beam_r1) been sent? No receipt seen.
+Blocked on: nothing.

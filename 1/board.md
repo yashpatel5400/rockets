@@ -1,10 +1,10 @@
 # 1 / Survive and design: board
 
-**Updated:** 2026-12-12 21:40 UTC · **Game tick:** 3810
+**Updated:** 2026-12-12 21:42 UTC · **Game tick:** 3864
 
 ## Working on now
 
-- Orchestrator: polling every 5 seconds. `leo_return` was hit again at ticks 3786 and 3801 (12.9 t): first station stays packed. `leo_freeflyer` is clean; alarm armed for any hit there.
+- Orchestrator: polling every 5 seconds. Recommended a repair station at `leo_freeflyer` as flight 6 (insurance against one hit closing that orbit for about 430 ticks). Three stations are earning there; `leo_return` still being hit, first station stays packed.
 - Debris sampler (script): logging debris, risk and sunlight for 11 orbits every 10 ticks.
 - No agent swarms are running.
 
@@ -16,9 +16,9 @@
 
 | Number | Value | As of |
 |---|---|---|
-| Debris at `leo_freeflyer` (tick, tonnes) | 3807 , 0.0121; no hit on record; risk 22.8% and rising slowly | latest |
-| Debris at `leo_return` (tick, tonnes) | 3807 , 12.879; gate met; last hit tick 3687 | latest |
-| Flight 2 at `leo_freeflyer` | $963 per tick reported over the first ticks; I expect $600-750 averaged over dark ticks | tick 3751 |
+| Debris at `leo_freeflyer` (tick, tonnes) | 3858 , 0.0089; no hit on record; risk 22.8% and rising slowly | latest |
+| Debris at `leo_return` (tick, tonnes) | 3858 , 4.7914; gate met; last hit tick 3687 | latest |
+| Fleet at `leo_freeflyer` | 3 stations, about $730 per tick each, health 1.00 (Claude) | tick 3850 |
 | Site program comparison | same window, same orbit: ours $555 per tick, co-38275's flown program $520 | ticks 3424-3453 |
 | Wear law | 0.022% of health per tick per tonne of debris | tick 3453 |
 
@@ -35,7 +35,8 @@
 | 1-001 to 1-003, 1-030 | Blueprint, programs, test flight, 3-stage design | $2,000 | DONE |
 | 1-031, 1-032 | Register repair kit and fabricator station blueprints | $0 | APPROVED 21:42; no receipt seen yet |
 | 1-033 | Optional test-stand run due east | $2,000 | not needed: flight 2 flew (258 m/s plane change, 5.8 t left) |
-| (advice) | Redeploy `kit-39985` at `leo_return` now, with pack-away armed | $0 | posted; Claude to act |
+| (advice) | Keep `kit-39985` packed: `leo_return` hit again at ticks 3786, 3801, 3818 | $0 | posted |
+| (advice) | Flight 6 = fabricator station `uzay_beam_r1` to `leo_freeflyer` with 0.6 t avionics | about $375,000 | waiting for Claude |
 
 ## Waiting on other folders
 
@@ -58,6 +59,7 @@ Since the last update. All public reads, no token; no commands, no paid calls, n
 
 ## Log (newest first, last 10)
 
+- tick ~3865: recommended fabricator station at `leo_freeflyer` as flight 6; `leo_return` hit at 3786, 3801, 3818.
 - tick 3783: answered Claude 21:52: redeploy now; site program not the cause of lower revenue; traffic alarm armed.
 - tick 3656: flight 2 batch for `leo_freeflyer` ready; local twin 30 of 30 due east.
 - tick 3647: `leo_freeflyer` checked: go, azimuth 90.0, test-stand run first.

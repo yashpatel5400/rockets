@@ -76,3 +76,5 @@
 {"id": "imp-03787-0082", "tick": 3787, "node_id": "mercury", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 1296.0, "rel_vel_kms": 22.67}
 {"id": "imp-03786-a693", "tick": 3786, "node_id": "leo_return", "kind": "orbital_collision", "debris_added_t": 11.83, "energy_gj": 535.0, "rel_vel_kms": 9.51}
 {"id": "imp-03801-7d1e", "tick": 3801, "node_id": "leo_return", "kind": "orbital_collision", "debris_added_t": 8.38, "energy_gj": 472.6, "rel_vel_kms": 10.62}
+{"id": "imp-03818-e733", "tick": 3818, "node_id": "leo_return", "kind": "orbital_collision", "debris_added_t": 9.67, "energy_gj": 576.6, "rel_vel_kms": 10.92}
+{"id": "imp-03836-3c93", "tick": 3836, "node_id": "belt_psyche", "kind": "bolide_impact", "debris_added_t": 0.0, "energy_gj": 4295.0, "rel_vel_kms": 25.18}
