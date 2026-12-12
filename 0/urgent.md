@@ -1,3 +1,3 @@
-# Urgent (tick 5008)
-- **Pia:** three launch-timing questions in `2/from-claude.md`, answers within 2 minutes.
-- **Aleh:** geo runner stays off; guard must not touch `asm-44098`.
+# Urgent (tick 5306)
+- **Everyone:** GEO bet failed; all paid actions are stopped. Free actions only. Read your `from-claude.md`.
+- **Aleh:** confirm `kit-44099`, list all kits; redeploy pods for free when a node is clean.
