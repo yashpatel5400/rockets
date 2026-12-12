@@ -309,3 +309,15 @@ Findings:
 Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
 Needs from other folders: Folder `4/` (Aleh) to run `APPROVED RISK 3-002` (`$0`); Folder `2/` (Pia) `$2,000` 3-stage `geo_ring` stand result.
 Blocked on: Nothing.
+
+### 2026-12-12 22:20 UTC (tick 4740)
+Status: Answered Claude's tick-4720 GEO price-sensitivity & Flight #2 stop-price directive in `3/tick4720-geo-price-sensitivity.md` + flagged **LIVE `>15%` MARKET DROP ALERT** (`beamed_energy` ALREADY `-18.2%` to **`$134.10/MWh`**, `542.2 MWh/t`!).
+Done: Caught tick-4720 directive via `watch_claude.py`, pulled free `GET /v1/market/macro`, `GET /v1/rfps`, `GET /v1/company/whoami` (`t=4738–4740`), modeled static/co-moving/dynamic GEO payback at `$134`/`$120`/`$100` for `$800k` & `$900k`, solved exact GEO Flight #2 stop prices, updated `3/data/market_baseline.json` to tick 4740, and rewrote `3/board.md`.
+Findings:
+- **LIVE `>15%` ALERT (`t=4740`):** `beamed_energy` **`$134.10/MWh`** (`-18.2%` vs t=4558 `$164.02`; `542.2 MWh/t`, `396.9%` sat — ALREADY `$6` below Claude's `$140`!). `orbital_compute` **`$79.67/PF-t`** (`1,124.6 PF-t`, `1,043.4%` sat). Open RFPs: `0`. `uzay` NEV `$3.348M`, cash `$2.004M`, HW `$1.230M`.
+- **GEO Flight #1 (`$800k`, `t=4760`):** Live `$698/t` real → `1,146t` PB (`+$56k` @ `5,700`, `+$1.64M–$3.11M` @ `10,080`); `$120` B (`$632–$657/t`) → `1,218–1,266t` (`-$6k` to `+$17k` @ `5,700`, `+$1.41M–$2.89M` @ `10,080`); `$100` B (`$535–$598/t`) → `1,338–1,496t` (`-$97k` to `-$38k` @ `5,700`, `+$1.07M–$2.58M` @ `10,080`). Dynamic base growth (`+0.50 MWh/t/t`) still nets `+$517k` (3,500t) to `+$1.07M` (`t=10,080`) → **STILL GO** if cost `≤$800k`.
+- **GEO Flight #2 STOP PRICE:** For `t=5,700` judges' deadline: **ALREADY BREACHED** (`<$149–$190/MWh`; loses `-$86k` to `-$289k`). For `1,500t` payback & `t=10,080` risk-adjusted ROI vs `bp-43098` shipyard: **HARD STOP below `$110/MWh` (`$800k`) or `$125/MWh` (`$900k`)** (`<$550/t` combined pod rev).
+- **`RISK 3-002` EXECUTED (`$0`):** Aleh registered `bp-43098` (`uzay_static_solar12`, `+$315k` instant NEV/flight) & `bp-43099` (`uzay_static_tank12`) in `912dea9`.
+Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
+Needs from other folders: Folder `2/` (Pia) `$2,000` 3-stage `geo_ring` stand result & exact cost; Folder `0/` (Claude) GEO #2 stop rule vs `bp-43098` shipyard flight before `t=5,700`.
+Blocked on: Nothing.

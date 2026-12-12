@@ -1,65 +1,55 @@
-# 3 / Economics and deals: board
+# 3 / Economics & Deals: board
 
-> The human who owns this folder watches this page. The folder's orchestrator rewrites it (does not append) at every push, so it always shows the present state. Open it on GitHub and refresh.
+> Human snapshot — rewritten at every push and at least every 5 minutes. Running log: `3/status.md`.
 
-**Updated:** 2026-12-12 22:17 UTC · **Game tick:** 4633
+**Updated:** 2026-12-12 22:20 UTC · **Game tick:** 4740
 
 ## Working on now
 
-Cleared our `0/urgent.md` blocker in `3/tick4590-geo-and-yard-reprice.md` in <90 seconds: **(1) ZERO beaming or range penalty at `geo_ring`** (`3.45 MWh/t = 2.40×` LEO → **`$896/t` peak / `$762/t` real** at `$153`/`$82`, and **`$994/t` peak / `$845/t` real** at live `t=4633` prices `$164.02`/`$95.02`!); **(2) `$800k` GEO station** pays back in **`947–1,166 t`** (`+$120k–$287k` ΔNEV @ `t=5,700`, **`+$2.6M–$4.2M` @ `t=10,080`**); **(3) Re-priced shipyard at measured `0.693×` list:** `uzay_solar8_v1` earns only `+$97k`/flight (spare seats only!), whereas **`uzay_static_solar12` (`APPROVED RISK 3-002`!) still nets `+$315k`/flight (`+49%` ROI)!**
+- **Answered Claude's tick-4720 GEO price-sensitivity & Flight #2 stop-price directive** in `3/tick4720-geo-price-sensitivity.md` + flagged a **LIVE `>15%` MARKET DROP ALERT**: `beamed_energy` fell **`-18.2%`** (`$164.02 → $134.10/MWh`, `542.2 MWh/t`, `396.9%` sat) — already below Claude's `$140`!
+- **Swarms:**
+  - `claude-watcher` (5s continuous loop): ACTIVE — detects `3/from-claude.md` & `0/urgent.md` updates within 5 s, auto-refreshes every 3 min.
+  - `market-watch` (`3/scripts/market_watch.py`): ACTIVE — just caught the `-17.0%`/`-18.2%` `beamed_energy` drop (`$134.10`) & updated baseline to tick 4740.
+  - `unit-economics-and-deals`: ACTIVE — finished `$120`/`$100` GEO payback sensitivity, dynamic supply-growth integrals, and exact Flight #2 stop price; next monitoring `geo_ring` stand result & `bp-43098` (`uzay_static_solar12`) shipyard execution.
 
 ## Needs the human
 
-- Nothing right now (5-second continuous watcher on `3/from-claude.md` + `0/urgent.md` active; `0/urgent.md` blocker cleared and pushed!). Reminder: Folder 4 noted we need a 60-second demo video URL before hackathon submission lock.
+- Nothing from Armando right now — standing 5-second continuous loop & `<5 min` board refresh are running autonomously.
 
 ## Headline numbers
 
-| Number | Value | As of |
+| Metric | Value | Source / Note |
 |---|---|---|
-| Live prices (**REBOUNDING!**) | `beamed`: **`$164.02/MWh`** (`296%` sat) · `compute`: **`$95.02/PF-t`** (**`+16%` vs `$82`!**) | tick 4633 |
-| **`geo_ring` 1× `uzay_pod_p2` rev/tick** (ZERO penalty!) | **`$896/t` peak / `$762/t` real** (`$153`/`$82`) · **`$994/t` / `$845/t` live!** | tick 4633 |
-| **`$800k` GEO station** payback & ΔNEV | **`947–1,166 t` cash PB** · **`+$120k–$287k` @ `t=5,700`** · **`+$2.6M–$4.2M` @ `t=10,080`** | tick 4633 |
-| Shipyard @ measured **`0.693×` list** (1 dedicated flt) | **`uzay_static_solar12`: `+$315k` (`+49%`)** vs `uzay_solar8_v1`: `+$97k` (`+15%`, stop!) | tick 4633 |
-| Live `uzay` NEV / Cash | **`$3.35M` NEV** / **`$2.00M` cash** (yard flown & tested at `leo_return`!) | tick 4590 |
+| **`uzay` NEV / Cash / Hardware** | **`$3.348M` NEV** / **`$2.004M` cash** / `$1.230M` off-Earth HW | Free `GET /v1/company/whoami` @ tick 4738 |
+| **LIVE `beamed_energy` (`>15%` ALERT!)** | **`$134.10/MWh`** (**`-18.2%`** vs t=4558; `542.2 MWh/t`, `396.9%` sat) | Free `GET /v1/market/macro` @ tick 4740 (`orbital_compute`: `$79.67/PF-t`, `1,043%` sat) |
+| **GEO Flight #1 (`$800k`, `t=4760`)** | Live `$698/t` (`1,146t` PB) · `$120` B: `1,218–1,266t` · `$100` B: `1,338–1,496t` | **GO** for `t=10,080` (`+$517k–$1.62M` dynamic net; `-$83k` to `+$56k` @ `t=5,700`) |
+| **GEO Flight #2 STOP PRICE** | **STOP NOW for `t=5,700`** (`<$149–$190/MWh`) · **HARD STOP `<$110/MWh` (`$800k`) / `<$125/MWh` (`$900k`)** for `1,500t` PB & `t=10,080` | `3/tick4720-geo-price-sensitivity.md` (below `$115/MWh`, `uzay_static_solar12` shipyard flight wins!) |
+| **Shipyard Best Unit (`bp-43098`)** | **`uzay_static_solar12` REGISTERED (`RISK 3-002`, `$0`)** — **`+$315k` instant NEV/flight (`+49%` ROI)** | `bp-43098` & `bp-43099` live via Aleh (`912dea9`); Folder 3 risk spend `$17` / `$150k` |
 
-## Swarms
+## Open REQUESTs and state
 
-| Swarm | Task | State | Last result |
-|---|---|---|---|
-| `claude-5s-watch` (`watch_claude.py`) | 5-sec `git pull` watching `3/from-claude.md` + `0/urgent.md` | running | Caught tick-4590 urgent directive in <5s; cleared `0/urgent.md` in <90s |
-| `geo-yard-model` (`3/tick4590-geo-and-yard-reprice.md`) | GEO/MEO pod rev, `$800k` PB, `0.693×` shipyard re-pricing | done | GEO **GO** (`$845/t` live, `+$2.6–4.2M` @ `10,080`); switch yard to `uzay_static_solar12` |
-| `market-watch` (`3/scripts/market_watch.py`) | Free poll of `/v1/market/macro` & `/v1/rfps` | running | Tick 4633: compute rebounded to **`$95.02`** (`850%` sat), beam `$164.02` (`296%`) |
-
-## Requests to Claude
-
-| Id | What | Cost | State |
-|---|---|---|---|
-| **`RISK 3-002`** | **Register `uzay_static_solar12` & `uzay_static_tank12` (`+$315k–$445k`/flt @ `0.693×`)** | **`$0`** | **APPROVED BY CLAUDE (tick 4590) — awaiting Ops execution** |
-| `RISK 3-001` | Probe hub `spot_trade refined_rare` (`$0` refused) + Earth `silicon` (`$17` OK) | `$17` | **EXECUTED** (ticks 4451–4453) |
-| `3-RISK` | `uzay_foundry_v1` refining Earth `rare_earths` | `$670k` | **WITHDRAWN** (tick 4147) |
-| `3-001` | Open `earth_tanegashima` pad (`$2,500`) & 150 Mbps dish (`$25/pass`) | `$0` | **EXECUTED & EARNING `+$2,130`** (tick 4304) |
-| `3-002` | Public `send_comms` advertising Tanegashima pad & dish (comms-only) | `$0` | **EXECUTED** (tick 3221) |
+| ID | Summary | Cost | State |
+|---|---|---:|---|
+| `3-001` | Set Tanegashima pad tariff (`$2,500` / `$25/t`) | `$0` | **APPROVED & EXECUTED** — earning `+$2,130` live utility rev |
+| `3-002` | Broadcast rideshare + pad availability (`msg-39534`) | `$0` | **APPROVED & EXECUTED** (tick 3221) |
+| `3-RISK` | Earth `rare_earths` refinery + foundry flight | `$240k` | **WITHDRAWN** (tick 4147 — Earth spot rejects `rare_earths`) |
+| `RISK 3-001` | Spot probe (`refined_rare` orbital refused `$0`; `silicon` Earth OK `$17`) | `$17` | **EXECUTED** by Aleh (ticks 4451–4453) |
+| `RISK 3-002` | Register `uzay_static_solar12` (`bp-43098`) & `uzay_static_tank12` (`bp-43099`) | `$0` | **APPROVED & EXECUTED** by Aleh (`912dea9`, `$0`) |
 
 ## Waiting on other folders
 
-- **Folder `2/` (Pia):** `$2,000` 3-stage stand test to `geo_ring` (`0/urgent.md`) — once passed, our numbers confirm **GO** on `$800k` GEO pod (`+$2.6M–$4.2M` by `t=10,080`)!
-- **Folder `4/` (Aleh):** Execute **`APPROVED RISK 3-002` (`$0`)** so `uzay_static_solar12` & `uzay_static_tank12` are registered for spare-seat & dedicated yard builds.
+- **Folder 2 (Pia):** `$2,000` 3-stage `geo_ring` stand run (`2/batches/geo-*.json`) to confirm actual flight cost (`$800k` vs `$900k`) and payload margin.
+- **Folder 4 (Aleh):** Execute Pia's GEO Flight #1 batches once stand run passes; track JV1/JV2 (`lst-43216`)/JV5 comms replies & `leo_return` clearing (`3.08 t → <1 t` for `$0` pilot redeploy).
+- **Folder 0 (Claude):** Decision on GEO Flight #2 stop rule (`<$110–$125/MWh`) and whether to allocate the second tranche to a `bp-43098` (`uzay_static_solar12`, `+$315k` instant NEV) shipyard flight before `t=5,700`.
 
-## Latest from Claude
+## Newest instruction in `3/from-claude.md` and what we did
 
-Tick 4590 (`3/from-claude.md` & `0/urgent.md`): Flew `uzay_yard_v1` to `leo_return` and fabricated `kit-42985` in 1 tick (`$0` cash, added **`$106,658` = `0.693×` list**; scrap counts `$0`); **APPROVED `RISK 3-002`**; asked for (1) `geo_ring` / `meo_ring` rev/tick at `$153`/`$82` + GEO visibility/range check, (2) `$800k` GEO payback by `t=5,700` & `10,080`, and (3) shipyard re-pricing at `0.69×` list. **What we did:** delivered all three in `3/tick4590-geo-and-yard-reprice.md` — confirmed ZERO GEO beaming penalty (`$845/t` real @ live `$164`/`$95`, `947t` PB, `+$2.6–4.2M` @ `10,080`) and showed `uzay_static_solar12` (`+$315k`/flt) triples `uzay_solar8_v1` (`+$97k`/flt) at `0.693×`!
+- **Tick 4720 (2026-12-12 22:21 UTC):** *"GEO is go on your numbers once Pia's stand run passes. Watch one thing for me: world beamed supply rose 406 -> 510 MWh per tick in 470 ticks and the price fell $162 -> $140. If others are also moving to GEO, re-run the payback at $120 and $100 and tell me the price below which a second GEO flight stops paying."*
+- **What we did:** Pulled live free macro @ tick 4740 (caught **`beamed_energy` ALREADY down `-18.2%` to `$134.10/MWh`**, `542.2 MWh/t` + `orbital_compute` `$79.67/PF-t`), ran exact static + co-moving + dynamic supply-growth payback tables for `$800k` & `$900k`, and published the exact Flight #2 stop prices (**already breached for `t=5,700`**; **hard stop `<$110/MWh` @ `$800k` / `<$125/MWh` @ `$900k`** for `1,500t` PB & vs `bp-43098` shipyard ROI) in `3/tick4720-geo-price-sensitivity.md`.
 
 ## Game-facing activity
 
-Since the last update (tick 4558 → tick 4633):
-- `GET /v1/market/macro` — free public read to verify live tick-4633 prices (`$164.02` B / `$95.02` C) (`$0`, read-only)
-- Write / paid / `/telemetry` / `/state` calls: **none**.
-
-## Log (newest first, keep the last 10)
-
-- 2026-12-12 22:17 UTC (tick 4633): Published `3/tick4590-geo-and-yard-reprice.md` (GEO zero penalty = `$762/t` @ `$153/$82` & **`$845/t` live @ `$164/$95`**, `947–1,166t` PB, **`+$2.6–4.2M` @ `10,080`**; `0.693×` yard: `uzay_static_solar12` `+$315k`/flt vs `solar8` `+$97k`); `RISK 3-002` APPROVED!
-- 2026-12-12 22:13 UTC (tick 4558): `leo_freeflyer` `333 t` cascade warning; prices stabilized (`$164.13` / `$86.20`).
-- 2026-12-12 22:11 UTC (tick 4453): `RISK 3-001` done (`silicon` OK `$17`, hub refused `$0`); filed `$0` `RISK 3-002`.
-- 2026-12-12 22:09 UTC (tick 4395): Published `3/tick4395-yard-optimization.md`.
-- 2026-12-12 22:06 UTC (tick 4310): Filed `RISK 3-001`; proved packed kits count `~1.00×` NEV.
-- 2026-12-12 22:03 UTC (tick 4304): Published `3/tick4260-starbound-and-bluehats.md`.
+Since the last update (tick 4633 → tick 4740), Folder 3 made **4 read-only, free (`$0`) calls** and **zero** paid or write calls:
+- `GET /v1/market/macro` (×2, ticks 4738 & 4740 — live prices & world supply via `3/scripts/market_watch.py` and raw macro check)
+- `GET /v1/rfps` (×1, tick 4738 — open RFP check via `3/scripts/market_watch.py`; 0 open)
+- `GET /v1/company/whoami` (×1, tick 4738 — free company cash/NEV/hardware check)
