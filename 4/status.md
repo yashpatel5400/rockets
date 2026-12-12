@@ -392,3 +392,7 @@ Status: ALARM
 ### 2026-12-12 21:53 UTC (tick 4112)
 Status: ALARM
 - ALARM: cash down 3.8% in 20 ticks: 2,285,151 -> 2,197,939 at tick 4111
+
+### 2026-12-12 21:53 UTC (tick 4121)
+Status: ALARM
+- ALARM: cash down 13.3% in 20 ticks: 2,285,151 -> 1,980,835 at tick 4120
