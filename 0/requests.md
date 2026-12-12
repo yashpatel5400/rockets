@@ -542,3 +542,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 22:55 UTC from Ops (4): opportunity
 - MARKET `rare_metals`: first supplier appeared (world supply 1.8/tick, price $104,597)
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:55 UTC from Ops (4): opportunity
+- DEMAND in public comms from co-36910 (tick 5593): BnL Fiber terms BnL Fiber reduced its 0.60 t ZBLAN pilot fee to $1,999 on verified delivery. Buyer funds production and transport. Seeking freight quotes for 0.70 t silicon from leo_freeflyer to llo_depot and 0.60 t fiber back to Earth with provenance. DM route, price and timing. Conditional on safe operations. No inventory or commitment.
+Ops will write a REQUEST with exact actions if you want to pursue it.
