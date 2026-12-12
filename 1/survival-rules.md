@@ -1,6 +1,6 @@
 # 1 / Survival rules
 
-Version 1, tick ~2790. Evidence for each rule is in `1/findings.md`.
+Version 2, tick ~2850 (MEO measured safe). Evidence for each rule is in `1/findings.md`.
 
 ## The one rule that matters most
 
@@ -17,7 +17,9 @@ Version 1, tick ~2790. Evidence for each rule is in `1/findings.md`.
 
 - **Use `leo_return`** (400 km, 51.6 deg). Debris 0.010 t at tick 2763, and it halves every 27 ticks. Tanegashima reaches it with no plane change (azimuth corridor 45-165 deg).
 - **Do not use** `leo_equatorial` (112 t), `sso_polar` (78 t), `leo_freeflyer` (6.5 t).
-- **Treat `geo_ring` (2.2 t) and `meo_ring` (0.29 t) as unsafe** until a live health trace shows otherwise. Their debris decays 0.05-0.1% per tick, so it is effectively permanent.
+- **`meo_ring` is measured safe** at its present 0.29 t: a pod there has held health 1.00 for 47 ticks. It earns 2.2 times LEO per transmitter. It needs about 4 tanker flights to reach, so it is a Gate 3 target, not the pilot. Its debris barely decays (0.1% per tick), so a collision there would be permanent: re-check before every deploy.
+- **`geo_ring` (2.2 t) is unconfirmed.** No live trace.
+- The debris thresholds in the table above are for the 400 km orbits. At MEO the alarm is health-based: any loss above 0.05% per tick over 20 ticks.
 - Deploy gate, checked on the launch tick and again on the deploy tick: node debris below 0.05 t, and no impact at the node in the last 30 ticks.
 
 ## Expected health loss if the rules are followed

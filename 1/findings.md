@@ -1,6 +1,6 @@
 # 1 / Findings: what removes health in orbit
 
-Version 1, tick ~2790. Rows are marked **measured** (seen in live data), **documented** (stated by the game), **stand** (seen only on the autonomy test stand), or **unconfirmed**.
+Version 2, tick ~2850 (adds live MEO evidence). Rows are marked **measured** (seen in live data), **documented** (stated by the game), **stand** (seen only on the autonomy test stand), or **unconfirmed**.
 
 ## The answer to the top question
 
@@ -12,7 +12,7 @@ It is not the same thing as conjunction passes. Site autonomy handles passes ("e
 
 | Question | Answer |
 |---|---|
-| Which orbit is safe? | **`leo_return` only, and only while its debris is below about 0.05 t.** It is at 0.010 t now (tick 2763) and is the only Earth orbit that cleans itself quickly. Every other Earth orbit holds 0.3 t to 112 t. Whether the high orbits hurt as much per tonne is not confirmed (see "Open"). |
+| Which orbit is safe? | **`leo_return` while its debris is below about 0.05 t** (0.010 t at tick 2763; it cleans itself, halving every 27 ticks), **and `meo_ring`, measured**: a teammate's pod deployed there at tick 2749 has held health 1.00 for 47 ticks at 0.29 t of debris. The LEO rate would have taken it to 0.82. `geo_ring` (2.2 t) is still unconfirmed. `leo_equatorial`, `sso_polar` and `leo_freeflyer` are lethal. |
 | How long does a station live? | In a clean node: past the end of the match (no measurable loss over 60 ticks). After a debris event at its node: a 1 t event costs about half its health over 100 ticks; a 10 t event kills it in about 100 ticks. `leo_return` has had such an event roughly every 150-250 ticks. So: **about 150-250 ticks if it just sits there; indefinite if it is repacked into a kit during each event** (repack in orbit is not yet proven). |
 
 ## Evidence
@@ -34,7 +34,9 @@ It is not the same thing as conjunction passes. Site autonomy handles passes ("e
 2. **Old pod at `leo_equatorial`** (43 t of debris): 0.94% per tick, steady, while every conjunction was logged as evaded. So the loss flattens at about 1% per tick once debris is above roughly 0.7 t.
 3. **Stations at `leo_return` earlier today** (debris 7-21 t at the time): "about 2% per tick", from the protocol's lessons. Same regime; I do not have that raw data.
 
-**Fit: health lost per tick = min(about 1%, 1.35% x debris tonnes), and nothing measurable below about 0.03 t.**
+4. **Pod at `meo_ring`** (co-38275's `uav_kit_9`, ticks 2749-2796, debris 0.29 t): health 1.00 throughout, bus 319 K. The rocket that carried it: 0.98 throughout. So a tonne of debris at MEO does at least 20 times less damage than a tonne at 400 km. The game appears to scale by the size of the orbit shell.
+
+**Fit for the 400 km orbits: health lost per tick = min(about 1%, 1.35% x debris tonnes), and nothing measurable below about 0.03 t. At MEO: under 0.02% per tick at 0.29 t.**
 
 ## Every mechanism
 
@@ -55,7 +57,11 @@ It is not the same thing as conjunction passes. Site autonomy handles passes ("e
 | 13 | Residual propellant on spent stages | Cryogenic ullage above 285 kPa; unscrubbed upsets | About 0.03% per tick extra on bare rockets (they ended at 0.48 against 0.53 for stations) | Vent tanks, or scrap the stage | measured |
 | 14 | Brownout | Power ratio below 1 | Not stated; heater and evasion may stop | Battery covers dark ticks; cut duty when battery is low | unconfirmed |
 
-Not a health mechanism, but it matters: **revenue falls faster than health.** Stations at 54% health earned 37% of their full-health beamed revenue.
+Not health mechanisms, but they matter for revenue:
+- **Revenue falls faster than health.** Stations at 54% health earned 37% of their full-health beamed revenue.
+- **Measured beamed revenue per transmitter at full health:** about $500 per tick at `leo_return`, about $1,150 per tick at `meo_ring` (2.2 times LEO), at $444-460/MWh.
+- **Unexplained:** the seven LEO pods' revenue fell to 19% for ticks 2712-2747 and then recovered, with no health change and no command sent. Cause unknown (possibly a long eclipse season at that orbit). The MEO pod showed no such dip in its first 47 ticks.
+- Reaching MEO: co-38275 refuelled the upper stage at `leo_return` (45 t of propellant, about 4 tanker flights) and flew stage plus 12.9 t kit to MEO (4,467 m/s). Each extra rocket cost them about $150k with a reused booster.
 
 ## Things that looked like causes and are not
 
@@ -82,7 +88,7 @@ Collision risk is not the same as debris: `leo_return` shows 37% risk at 0.01 t,
 
 ## Open (cannot be settled from docs or free data)
 
-1. **Does 1.35% per tonne hold at MEO and GEO?** If yes, GEO (2.2 t) costs 1% per tick and MEO (0.29 t) 0.4% per tick, and their debris barely decays, so they are worse than `leo_return`. If the game scales by shell size they could be fine. No rival's health is visible to us. Cheapest check: none is free; the pilot at `leo_return` does not depend on it. Treat high orbits as unsafe until someone shows a live health trace there.
+1. **GEO.** MEO is now measured safe at 0.29 t (above). GEO holds 2.2 t, 7.5 times more, in a larger shell; no live trace exists. Treat GEO as unconfirmed. The MEO pod keeps reporting for free, so the MEO number firms up every tick.
 2. **Does `repack_assembly` work in orbit, and how healthy is "healthy"?** Docs: "Repacks a healthy idle assembly into a transportable PayloadKit." Check: the pilot itself, one free command, with approval.
 3. **Self-repair.** `repair_assembly` is free with a fabricator, shipyard core or rover at the node plus `structural_parts`. Tonnes of parts per health point are not published (`repair_parts_needed_t` in telemetry would tell us).
 4. **Exact shape between 1 t and 40 t.** Only the two ends are measured.
