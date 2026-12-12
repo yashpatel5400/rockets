@@ -499,3 +499,11 @@ Status: CYCLER
 ### 2026-12-12 22:03 UTC
 Status: CYCLER
 - CYCLER STOPPED: bind/switch-on not ok
+
+### 2026-12-12 22:03 UTC (tick 4360)
+Status: ALARM
+- ALARM: asm-41607 FAULT true, tick 4359
+
+### 2026-12-12 22:03 UTC
+Status: GUARD
+- PACKED ['asm-41506'] -> ['kit-42438'] at tick 4359: asm-41506 health fell 1.00% in one tick. ok=True. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
