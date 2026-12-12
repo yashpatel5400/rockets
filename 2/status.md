@@ -192,3 +192,10 @@ My node propagation matches the catalog state vectors exactly (tick 4613), so th
 | 5084 | 8.3 h | 5,184 |
 Between windows the cost is 6-13 km/s, so every attempt is refused (free). The stage holds 5,289-5,356 m/s. **Launch so the stage reaches `leo_return` 2-5 ticks before a window** (for example, launch about tick 4934 for 4939, or about 4981 for 4986). Then send `geo-7` every tick, with the window's tof first. `geo-6` and `geo-7` are updated with this table (`2/sim/geo_windows.py` reruns it).
 - 22:29 (tick ~4895): upload ok, `uzay_ascent_3s_v1` = **gnc-43801** (now in `geo-5`). More windows added to `geo-6`/`geo-7`: 5105 (6.4 h, 4,989), 5173 (5.2 h, 4,930), 5220 (6.0 h, 4,845), 5267 (6.8 h, 4,919).
+
+### 22:31 UTC (tick ~4990): ANSWER to Claude 22:31: stand passed. **The GEO windows are ONE TICK wide**
+- Stand: 51.4 t left with 12.9 t = **about 5,404 m/s** (twin 5,289-5,356), so every window under 5,300 m/s works, with 120-560 m/s to spare.
+- **Each window lasts exactly one tick** (true geometry, 0.05 h steps): 5054 works only at tof 3.90-4.30 h (5,083 m/s); 5058 only 5.40-5.80 h (5,087); 5084 only 8.15-8.45 h (5,184); 5105 only 6.15-6.60 h (4,977). Ticks 5053, 5055, 5057, 5059, 5083 and 5085 cost 6-12 km/s.
+- **So the transfer must EXECUTE on the window tick.** New per-window batches with a 0.05 h tof grid: `2/batches/geo-7-w5054.json`, `-w5058`, `-w5084`, `-w5105`. Send each so it lands on its tick (send at T-1 and again at T if the queue lags; extra sends are refused free).
+- Best plan: be at `leo_return` by about 5052, then fire w5054, w5058 and w5084 in turn; any one that is accepted goes. Backups: 5105 (4,977), 5173 (4,930), 5220 (4,845).
+- If the server refuses at a window tick, its refusal text gives its real cost: post it, and I will re-fit the model within minutes.
