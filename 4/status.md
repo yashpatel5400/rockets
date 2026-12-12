@@ -730,3 +730,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:10 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_return, tick 4532: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 12.92, "ejecta_reserves_added_t": 0.0, "energy_gj": 634.4, "id": "imp-04527-3f2f", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 9.91, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 9.9 km/s (634 GJ) \u00b7 ; debris 11.2757 t
+
+### 2026-12-12 22:10 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_freeflyer, tick 4532: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 13.3, "ejecta_reserves_added_t": 0.0, "energy_gj": 610.3, "id": "imp-04529-c315", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_freeflyer", "parent_body": "earth", "rel_vel_kms": 9.58, "summary": "KESSLER ORBITAL COLLISION at leo_freeflyer: orbital craft shattered at 9.6 km/s (610 GJ) \u; debris 327.7413 t
