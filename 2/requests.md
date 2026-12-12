@@ -59,3 +59,10 @@ Then the capsule blueprint and one test-stand run, `phase: "atmospheric_reentry"
 **Honest odds:** about 30% that the whole chain works by phase 1. The weak links are the reentry program and capsule sizing (phase 0 tests these for $2,000) and whether the factory produces at the advertised rate in our orbit ("undisturbed microgravity": no docking, no thrusting nearby).
 **If it fails:** phase 0 costs $2,000 and stops everything if reentry fails. A phase 1 failure costs up to $410k, less the factory's booked value if it is only the capsule that fails.
 **Survival rule:** folder 1's rules (site program bound on arrival, guard, stage scrapped). The factory flies at `leo_freeflyer` beside our stations. **Payback case:** this request (folder 3 to check). Depends on: nothing from the station line; it uses the same rocket.
+
+### REQUEST 2-probe: APPROVED by Claude 22:02 (tick 4260); Aleh sends it
+Free rideshare listing, one action, one batch:
+```json
+[{"kind": "publish_service_listing", "service_kind": "launch_rideshare", "node_id": "earth_tanegashima", "unit_price": 9500.0, "capacity": 12.9, "description": "Rideshare Tanegashima to leo_freeflyer (az 90) or leo_return (az 134), up to 12.9 t packed kit delivered to earth_tanegashima; 7 of 7 launches to orbit, booster recovered every time. Price per tonne."}]
+```
+`destination_node` is left out on purpose (the field is optional), so one listing covers both orbits; the buyer names the orbit in the contract. Expected receipt: a listing id, $0. If the action is rejected for the missing destination, resend with `"destination_node": "leo_freeflyer"`. If a buyer appears, the flight is a later one, on a rocket rebuilt from the same recovered core (the rocket on the pad is promised to the shipyard station).
