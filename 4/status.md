@@ -1173,3 +1173,15 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:42 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_freeflyer, tick 5270: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 13.63, "ejecta_reserves_added_t": 0.0, "energy_gj": 685.6, "id": "imp-05264-6aa3", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_freeflyer", "parent_body": "earth", "rel_vel_kms": 10.03, "summary": "KESSLER ORBITAL COLLISION at leo_freeflyer: orbital craft shattered at 10.0 km/s (686 GJ); debris 67.5473 t
+
+### 2026-12-12 22:42 UTC (tick 5276)
+Status: ALARM
+- ALARM: EVENT impact at tick 5271: {"category": "impact", "company_id": "co-38121", "message": "Hypervelocity debris strike at leo_freeflyer: unautonomous/unpowered uzay_geo_lifter_1 (asm-44098) hit at 12.7 km/s \u00b7 health 28%, +3.5t shrapnel", "severity": "warning", "tick": 5271}
+- ALARM: EVENT impact at tick 5274: {"category": "impact", "company_id": "co-38121", "message": "Hypervelocity debris strike at leo_freeflyer: unautonomous/unpowered uzay_geo_lifter_1 (asm-44098) hit at 10.6 km/s \u00b7 health 14%, +2.5t shrapnel", "severity": "warning", "tick": 5274}
+- ALARM: cash down 10.7% in 20 ticks: 1,242,694 -> 1,109,351 at tick 5271
+- ALARM: cash dropped 133,342 at tick 5271 with no command sent in the prior 5 min
+- ALARM: cash dropped 110,331 at tick 5272 with no command sent in the prior 5 min
+
+### 2026-12-12 22:42 UTC (tick 5280)
+Status: ALARM
+- ALARM: cash down 19.6% in 20 ticks: 1,242,694 -> 999,020 at tick 5280
