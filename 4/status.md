@@ -1214,3 +1214,7 @@ Status: GUARD
 ### 2026-12-12 22:42 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-44098 health fell 14.00% in one tick (0.4200 -> 0.2800) at tick 5271
+
+### 2026-12-12 22:42 UTC (tick 5289)
+Status: ALARM
+- ALARM: EVENT impact at tick 5285: {"category": "impact", "company_id": "co-38121", "message": "Conjunction avoided at leo_freeflyer: uzay_geo_lifter_1 (asm-44098) evaded 7.9 km/s pass (attitude dodge executed, 0% damage)", "severity": "info", "tick": 5285}
