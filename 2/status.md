@@ -199,3 +199,4 @@ Between windows the cost is 6-13 km/s, so every attempt is refused (free). The s
 - **So the transfer must EXECUTE on the window tick.** New per-window batches with a 0.05 h tof grid: `2/batches/geo-7-w5054.json`, `-w5058`, `-w5084`, `-w5105`. Send each so it lands on its tick (send at T-1 and again at T if the queue lags; extra sends are refused free).
 - Best plan: be at `leo_return` by about 5052, then fire w5054, w5058 and w5084 in turn; any one that is accepted goes. Backups: 5105 (4,977), 5173 (4,930), 5220 (4,845).
 - If the server refuses at a window tick, its refusal text gives its real cost: post it, and I will re-fit the model within minutes.
+- 22:31 (tick ~5000): **Send each window batch on T-1, T and T+1** (for example w5054 on 5053, 5054 and 5055). This covers a one-tick offset between my clock convention and the server's `depart_sim_hours`; the sends that miss are refused at no cost. The first acceptance wins; stop sending after it.
