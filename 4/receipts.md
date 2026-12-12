@@ -597,3 +597,11 @@ Every batch sent, with its approval id. Newest at the bottom.
 - reaction: POST at 23:48:12 UTC
   - tick 6853 ok=True: updated policy on asm-63634
   - tick 6853 ok=True: repacked 'uzay_trial_1' (asm-63634) into kit kit-63671 (12.9t) at leo_freeflyer
+
+### 4-V6 use 1/2 (agent, 2026-12-12 23:48 UTC, tick 6859 -> 6860)
+- why: venture 4-V6: sell 0.96 t avionics into a $33,500/t bid at leo_return
+- idempotency_key: `uzay-4-V6-1-38b02d3ca8e33eee`  HTTP: 200
+- actions: `[{"kind": "post_market_order", "node_id": "leo_return", "commodity": "avionics", "side": "sell", "quantity": 0.96, "limit_price": 33500.0, "ttl_ticks": 60}]`
+- cash before: 1113334.77  after: 1123501.18
+- reaction: POST at 23:48:31 UTC
+  - tick 6860 ok=True: queued SELL batch order ord-63864 @ leo_return: 0.96t avionics >= $33500.00/t (clears end-of-tick)
