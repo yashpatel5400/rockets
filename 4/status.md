@@ -427,3 +427,7 @@ Status: ALARM
 - **Recommended single bet: the lunar rare-earth route, tested step by step at $0 first**, per your rule: (a) find a rare_earths deposit with `geo_scan` data/free catalog; (b) folder 1 designs a lander kit and runs the test stand only when (a) passes; (c) the idle refinery kit `kit-41603` then has an input. Until (a) and (b) pass, spend nothing.
 - **Idle $332k:** the propellant load is losing value if it holds LH2 (boil-off 0.22%/tick per the rules, ~40% over 230 ticks). Use it on the next flight soon or check its composition; the rocket and kit keep their value.
 **3. Free and reversible now:** Ops' new improver proposes 3 experiments as REQUESTs 4-X1..4-X3 (one pod's duty cycle 0.55 -> 0.80 to test whether our share grows; a public power tariff on one pod; a cheaper pad fee). Each has an exact apply and rollback batch and auto-rollback on loss.
+
+### 2026-12-12 21:57 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_freeflyer, tick 4213: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.44, "ejecta_reserves_added_t": 0.0, "energy_gj": 36.9, "id": "imp-04205-1592", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_freeflyer", "parent_body": "earth", "rel_vel_kms": 11.73, "summary": "Hypervelocity debris strike at leo_freeflyer: orbital craft struck at 11.7 km/s (37 GJ) \u00b7 ; debris 19.8630 t
