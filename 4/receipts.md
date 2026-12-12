@@ -572,3 +572,11 @@ Every batch sent, with its approval id. Newest at the bottom.
 - cash before: 1026522.23  after: 1026522.23
 - reaction: POST at 23:09:47 UTC
   - tick 5938 ok=True: queued SELL batch order ord-49969 @ leo_return: 17.92t structural_parts >= $4798.00/t (clears end-of-tick)
+
+### 4-CANCEL2 use 1/1 (agent, 2026-12-12 23:26 UTC, tick 6328 -> 6329)
+- why: cancel rideshare listing lst-43216 (Claude 23:27)
+- idempotency_key: `uzay-4-CANCEL2-1-b036f4686a736d1d`  HTTP: 200
+- actions: `[{"kind": "cancel_listing", "listing_id": "lst-43216"}]`
+- cash before: 1112429.1  after: 1112429.1
+- reaction: POST at 23:26:06 UTC
+  - tick 6329 ok=True: cancelled service listing lst-43216
