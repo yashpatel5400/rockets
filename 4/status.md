@@ -479,3 +479,7 @@ Status: CYCLER
 ### 2026-12-12 22:02 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-41607 health fell 1.00% in one tick (0.9700 -> 0.9600) at tick 4332
+
+### 2026-12-12 22:02 UTC (tick 4350)
+Status: ALARM
+- ALARM: asm-42343 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 4349)
