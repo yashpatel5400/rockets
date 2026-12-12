@@ -1117,3 +1117,21 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:40 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-44098 health fell 14.00% in one tick (0.7100 -> 0.5700) at tick 5220
+
+### 2026-12-12 22:40 UTC (tick 5234)
+Status: ALARM
+- ALARM: cash dropped 132 at tick 5233 with no command sent in the prior 5 min
+
+### 2026-12-12 22:40 UTC (tick 5238)
+Status: ALARM
+- ALARM: cash dropped 132 at tick 5237 with no command sent in the prior 5 min
+- ALARM: cash dropped 132 at tick 5238 with no command sent in the prior 5 min
+
+### 2026-12-12 22:40 UTC (tick 5242)
+Status: ALARM
+- ALARM: cash dropped 132 at tick 5241 with no command sent in the prior 5 min
+- ALARM: cash dropped 132 at tick 5242 with no command sent in the prior 5 min
+
+### 2026-12-12 22:40 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 5244: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 13.35, "ejecta_reserves_added_t": 0.0, "energy_gj": 735.9, "id": "imp-05244-7e8f", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 10.5, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 10.5 km/s (736 GJ) \u00b7; debris 63.3830 t
