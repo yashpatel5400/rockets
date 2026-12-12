@@ -2,9 +2,9 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 1 s ago, tick 3106). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 3219). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Updated:** 2026-12-12 21:11 UTC · **Game tick:** 3106
+**Updated:** 2026-12-12 21:15 UTC · **Game tick:** 3219
 
 ## Working on now
 
@@ -18,9 +18,9 @@ Recorder and alarms are live in Ops' cloud container. Next: send the three appro
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 151 packets, 0 unfilled gaps | tick 3106 |
-| Cash | $3,998,756.04 (-18.91 since tick 2956, no commands) | tick 3106 |
-| Fleet | Starter Lifter Mk-I @ earth_tanegashima 100% 296.7 K | tick 3106 |
+| Recorder | LIVE, 264 packets, 0 unfilled gaps | tick 3219 |
+| Cash | $3,998,692.89 (-82.06 since tick 2956, no commands) | tick 3219 |
+| Fleet | Starter Lifter Mk-I @ earth_tanegashima 100% 296.5 K | tick 3219 |
 | Batches sent | 0 | now |
 | Open alarms | none | now |
 
@@ -28,9 +28,9 @@ Recorder and alarms are live in Ops' cloud container. Next: send the three appro
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 151 packets, seq 1497-1647, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 264 packets, seq 1497-1760, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-12 21:11 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-12 21:15 UTC |
 | executor | one approved batch per call, no loop | idle | 0 batches sent |
 
 ## Requests (Ops' own, and approvals Ops executes)
