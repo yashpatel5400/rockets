@@ -368,3 +368,7 @@ Status: ALARM
 ### 2026-12-12 21:51 UTC
 Status: WARN DEBRIS ALARM
 - WARN: leo_return debris 0.0591 t at tick 4069 (warn 0.05, critical 0.15)
+
+### 2026-12-12 21:51 UTC
+Status: GUARD
+- REDEPLOYED ['asm-41506'] at leo_return (leo_return debris 0.1454 t < 0.15 and falling (was 1.0863 10+ ticks ago), no impact in 20 ticks); bind+on ok=True; cycle 1 at leo_return; health at pack {'kit-41282': 1.0} -> after deploy {'asm-41506': 1.0}
