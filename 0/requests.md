@@ -442,3 +442,8 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - DM TO US (seq 5193): {'body': 'URGENT - collaborate with Starbound. The leo_return debris cascade is destroying fleets (New Atlantis lost theirs). We survived: on-site repair, deep reserves (rank #2), proven CargoTug-2. We help your team survive & rebuild - repair, blueprint licenses, capital co-funding - and take just a small 5% of what we help you earn. No upfront cost to you. Alone, your fleet is at risk; together 
 - MARKET `beamed_energy`: $247 -> $295 (+20%), saturation 0.96
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:42 UTC from Ops (4): leader moves
+- Team Kevin #1 (co-36916) NEV jumped +15.4% ($32,526,814 -> $37,530,886) between ticks 5168 and 5291.
+- Starbound (co-36931) started: ['commodity_supply'].
+Details: `4/leaders.md`.
