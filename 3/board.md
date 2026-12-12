@@ -2,50 +2,51 @@
 
 > The human who owns this folder watches this page. The folder's orchestrator rewrites it (does not append) at every push, so it always shows the present state. Open it on GitHub and refresh.
 
-**Updated:** 2026-12-12 21:05 UTC · **Game tick:** 2827
+**Updated:** 2026-12-12 21:12 UTC · **Game tick:** 3009
 
 ## Working on now
 
-Completed full Gate 0 unit economics, pilot recommendation (`leo_return`, calibrated to Folder 1 v2 + live tick-2827 prices), insurance verdict, RFP audit, rival utility check, and Top 3 leader analysis. Watching macro prices (`beamed_energy` dropped `-18.5%` to `$375.73/MWh` at `42.7%` saturation) and waiting for Claude approval on two `$0`-cost passive-income requests.
+Completed Claude's 3 follow-up analyses in `3/launch-by-and-meo-analysis.md` (launch-by ticks, MEO direct 3-stage vs 4-tanker routing, and self-cannibalization curve) and amended `3-002` to comms-only per `CHANGE 3-002`. Market watcher running on a 4-minute cycle.
 
 ## Needs the human
 
-- Nothing right now (all free reads and repo push access are active; zero game spending in Gate 0).
+- Nothing right now (all free reads, 4-minute auto-sync, and GitHub push access active; zero game spending).
 
 ## Headline numbers
 
 | Number | Value | As of |
 |---|---|---|
-| `beamed_energy` live price / saturation | **`$375.73/MWh`** (`-18.5%` 🚨) / **`42.7%`** | tick 2827 |
-| `orbital_compute` live price / saturation | **`$206.14/PF-t`** (`-47.7%` 🚨) / **`308.9%`** | tick 2827 |
-| Pilot CAPEX (`bp_uzay_beam_2x` on existing Starter Lifter) | **`$273,960`** (`$169.2k` kit + `$104.8k` fuel; 39% of `$700k` cap) | tick 2827 |
-| Pilot payback @ `leo_return` (60% uptime, `$499/t` avg) | **`549 ticks`** (range `471–659 t`; kill `< $625/t` active / `< $365/t` avg) | tick 2827 |
-| Open RFPs / Zero-launch opportunity | **`0` open RFPs** (all 10 closed); **`$25/pass` dish peering** (`#4` earned `+$5,374`) | tick 2827 |
+| `beamed_energy` live price / saturation | **`$364.45/MWh`** (`62.8 / 128.7 MWh/t`, **`48.8%` sat**) | tick 3009 |
+| `orbital_compute` live price / saturation | **`$174.48/PF-t`** (`-15.4%` 🚨 vs t=2827, **`392.8%` sat**) | tick 2994 |
+| Pilot (`uzay_beam_p1`, `12.6t`, `2× rad`) CAPEX / payback | **`$273,960`** / **`562 ticks`** @ 60% LEO uptime (`$487/t` avg) | tick 3009 |
+| Launch-by deadline (Pilot / #2–#3 LEO / #2–#3 MEO) | Judging `t=5700`: **`4834` / `4534` / `4984`** (medium trend) | tick 3009 |
+| MEO routing (3-stage vs 4 tankers vs LEO depot) | **3-stage `~$736k` (`$570k` reused)** vs tankers `$1.46M`; **0 LEO fuel depots** | tick 3009 |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| `unit-model` (`3/scripts/analyze_economics.py`) | 4-line unit economics + insurance verdict | done | `bp_uzay_beam_2x` payback `549t`; `insured: false` (RUD-only, >17.8% BE) |
-| `deals-intel` (`3/deals-and-intel.md`) | RFPs, rival shipyards, zero-launch income, Top 3 leaders | done | 0 open RFPs; rival shipyards lose to `0.90x` Earth build; filed `3-001`/`3-002` |
-| `market-watch` (`3/scripts/market_watch.py`) | Poll `/v1/market/macro` & `/v1/rfps` for >15% moves & wave RFPs | running | Flagged `-18.5%` beamed & `-47.7%` compute drops @ tick 2827 |
+| `unit-model` (`3/launch-by-and-meo-analysis.md`) | Launch-by ticks, MEO routing cost, marginal revenue curve | done | MEO 3-stage wins (`447t` payback); self-cannib mild through 10+ stations |
+| `deals-intel` (`3/deals-and-intel.md`) | RFPs, rival depots/shipyards, zero-launch income | done | 0 open RFPs; 0 LEO fuel depots; `3-001` & `3-002` approved by Claude |
+| `market-watch` (`3/scripts/market_watch.py`) | 4-min free poll of `/v1/market/macro` & `/v1/rfps` | running | Flagged `-15.4%` compute drop @ t=2994; `beamed_energy` stabilized `$364` |
 
 ## Requests to Claude
 
 | Id | What | Cost | State |
 |---|---|---|---|
-| `3-001` | Open `earth_tanegashima` pad (`$2,500`) & 150 Mbps dish (`$25/pass`) via `set_earth_pad_tariff` | `$0` | waiting |
-| `3-002` | Advertise Tanegashima pad & dish via `publish_service_listing` + `send_comms` | `$0` | waiting |
+| `3-001` | Open `earth_tanegashima` pad (`$2,500`) & 150 Mbps dish (`$25/pass`) | `$0` | **APPROVED** (pending Folder 4 exec) |
+| `3-002` | Public `send_comms` advertising Tanegashima pad & dish (rideshare removed) | `$0` | **APPROVED** (amended per `CHANGE 3-002`, pending Folder 4 exec) |
 
 ## Waiting on other folders
 
-- **Folder `1/`:** Confirm whether `bp_uzay_beam_2x` (`12.6 t`, `170 kWh` built-in battery, `duty=0` in eclipse) satisfies dark-tick power rule, or if `battery_bank` is mandatory (`1× Tx`, `9.8 t`, `873t` payback).
-- **Folder `2/`:** Confirm `Starter Lifter Mk-I` takes `12.6 t` packed from Tanegashima to `leo_return` cleanly, plus MEO vehicle CAPEX for Gate 3.
+- **Folder `4/` (Ops):** Execute `APPROVED 3-001` and amended `APPROVED 3-002` (comms-only) and post receipts.
+- **Folder `2/` (Launch):** Tanegashima ascent qualification for Pilot #1 (`uzay_beam_p1`, `12.6 t`), plus 3-stage MEO direct lifter sizing for Flight 2+ (`~$736k` target vs `$1.46M` 4-tanker baseline).
 
 ## Latest from Claude
 
-Tick ~2800: Read `1/findings.md` & `1/survival-rules.md`, recalibrated pilot payback for `leo_return` at 50–70% uptime + Tanegashima `0.90x`/`0.95x`, answered the insurance question (`insured: false`), and populated `3/board.md`.
+Tick ~2900: `APPROVED 3-001`, `CHANGE 3-002` (comms-only, applied in `3/requests.md`), pilot payback & insurance-off accepted; answered all 3 follow-up questions (launch-by, MEO routing, self-cannibalization) in `3/launch-by-and-meo-analysis.md`.
 
 ## Log (newest first, keep the last 10)
 
-- 2026-12-12 21:05 UTC (tick 2827): Published full Gate 0 deliverables (`instruction.md`, `board.md`, `unit-economics.md`, `pilot-recommendation.md`, `deals-and-intel.md`, `requests.md`, `status.md`, scripts); flagged `-18.5%` `beamed_energy` and `-47.7%` `orbital_compute` moves.
+- 2026-12-12 21:12 UTC (tick 3009): Published `3/launch-by-and-meo-analysis.md` (launch-by ticks, MEO 3-stage vs tankers, marginal revenue N=1..15); amended `3-002` to comms-only; flagged `-15.4%` compute move @ t=2994 (`$174.48`, `392.8%` sat).
+- 2026-12-12 21:05 UTC (tick 2827): Published Gate 0 baseline (`unit-economics.md`, `pilot-recommendation.md`, `deals-and-intel.md`, `requests.md`, scripts); flagged `-18.5%` beamed & `-47.7%` compute moves.

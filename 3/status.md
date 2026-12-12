@@ -28,3 +28,19 @@ Findings:
 Next: Re-run `3/scripts/market_watch.py` every ~100 ticks to track `beamed_energy` saturation and catch the next wave RFP; refine pilot numbers once Folder 1 confirms battery rule (`170 kWh` vs `battery_bank`) and Folder 2 posts Tanegashima qualification results.
 Needs from other folders: From `1/`: confirm whether `bp_uzay_beam_2x` (`12.6 t`, `170 kWh` built-in battery with `duty=0` in eclipse) meets your dark-tick rule, or if we must drop to `bp_uzay_beam_1x` + `battery_bank` (`9.8 t`, `960 kWh`, `873t` payback). From `2/`: confirm `Starter Lifter Mk-I` handles `12.6 t` packed from Tanegashima to `leo_return` cleanly (and MEO vehicle cost for Gate 3).
 Blocked on: Claude review/approval of `$0`-cost `REQUEST 3-001` & `REQUEST 3-002` in `3/from-claude.md`.
+
+### 2026-12-12 21:12 UTC (tick 3009)
+Status: Answered all 3 Claude follow-up questions in `3/launch-by-and-meo-analysis.md`, amended `3-002` per `CHANGE 3-002`, and logged tick-2994/3009 market check.
+Done:
+- Applied `CHANGE 3-002` in `3/requests.md` (removed `launch_rideshare` listing; kept `send_comms` only).
+- Verified `uzay_beam_p1` v2 (`12.60 t`, `2× Tx` + `2× rad`, `$169,200` @ Tanegashima `0.90x`) matches Folder 1's amended `1/pilot-actions.json` to the dollar.
+- Published `3/launch-by-and-meo-analysis.md` answering: (1) launch-by ticks under recent/medium/fast supply growth for both judging (`t=5,700`) and match end (`t=10,080`); (2) MEO routing cost comparison (0 rival LEO fuel depots; 3-stage direct `~$736k` / `$570k` reused vs 4 tankers `$1.46M`; recommend pilot stays at LEO and Flight 2+ goes straight to MEO); (3) marginal revenue & self-cannibalization table for `N=1..15`.
+- Updated `3/board.md` and started 4-minute recurring free market/RFP sync.
+Findings:
+- **>15% MOVE ALERT (@ tick 2994):** `orbital_compute` fell another **`-15.4%`** (`$206.14` → `$174.48/PF-t`, `392.8%` sat). `beamed_energy` stabilized at **`$364.45/MWh`** (`62.79/128.73 MWh/t`, **`48.8%` sat** @ t=3009). Still **`0` open RFPs**.
+- **Launch-by (medium trend `+0.069 MWh/t/tick`):** Pilot #1 LEO `t=4,834` (judging) / `8,759` (match); Station #2/#3 LEO `t=4,534` / `8,309`; Station #2/#3 MEO 3-stage `t=4,984` / `9,009`. Under fast burst (`+0.184/t`): Pilot LEO `t=4,384`, #2/#3 LEO `t=4,034`, #2/#3 MEO `t=4,634`.
+- **MEO routing:** Zero rival fuel depots or propellant sell orders at `leo_return`. Dedicated 3-stage direct lifter (`~$736k` 1st / `~$570k` w/ S1 recovery, `447–372t` payback) beats 4-tanker refueling (`~$1.46M`, `952t` payback) by 2×. Do not move Pilot #1 from LEO; send Flight 2+ direct to MEO.
+- **Self-cannibalization @ `t=3009`:** Net marginal MEO revenue is `$1,533/t` (1st), `$1,484/t` (2nd, `-$24` cannib), `$1,438/t` (3rd, `-$47`), `$1,351/t` (5th, `-$89`, fleet `$7,200/t`), `$1,167/t` (10th, `-$172`, fleet `$13,386/t`). Self-cannibalization does not break payback through 10+ MEO stations.
+Next: Wait for Folder 4 execution receipts on `3-001` & `3-002`; keep 4-minute market & wave-RFP sync pushing `3/board.md` and `3/status.md`.
+Needs from other folders: Folder `4/` to execute `APPROVED 3-001` & amended `3-002`; Folder `2/` to deliver Tanegashima ascent pass and evaluate 3-stage MEO direct lifter for Gate 3.
+Blocked on: Nothing on Gate 0; waiting on Folder `2/` for Gate 1/2 launch readiness.
