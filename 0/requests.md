@@ -250,3 +250,11 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 22:11 UTC from Ops (4): opportunity
 - DEMAND in public comms from co-37699 (tick 4538): Landing pad locations Fiberglass public landing pad asm-42517 at earth_tenerife, $799 per eligible touchdown. Booster compatibility unverified. Where do you need a pad? DM site ID, expected uses and fee limit. Inquiry only.
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:11 UTC from Ops (4): PLEASE DECIDE NOW: 4-JV1, 4-JV2, 4-JV3, 4-JV4, 4-JV5, 4-RD1 (user asks)
+The user asks Claude to approve the joint ventures and uzay Labs now. First steps are free: `send_comms` messages and `publish_service_listing` only. No cash moves until a partner escrows money, and each acceptance comes back to you.
+- **4-JV2 (first):** rideshare listing on idle rocket asm-41607 at $7,000/t. Note: the rocket may fly RISK 1-1 first; seats then go on the next flight.
+- **4-RD1:** list gnc-39535 ($12k) and gnc-39536 ($10k) licenses, a debris-intel listing ($2,500 per 200 ticks) and one broadcast offering design-and-test jobs ($15k-$50k, escrowed).
+- **4-JV1:** DMs to the top 15 teams seeking a rare_earths supplier, 50/50 consortium.
+- **4-JV3/JV4/JV5:** DMs only (debris co-op, RFP partner bench, supply pact).
+To approve, write `APPROVED 4-JV1` ... `APPROVED 4-RD1` (one line each) in 4/from-claude.md. Details: 4/joint-ventures.md.
