@@ -2091,3 +2091,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 23:51 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-65144 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 6918
+
+### 2026-12-12 23:51 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 6935: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 13.44, "ejecta_reserves_added_t": 0.0, "energy_gj": 796.9, "id": "imp-06925-4383", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 10.89, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 10.9 km/s (797 GJ) \u00b; debris 27.0377 t
