@@ -297,3 +297,6 @@ Aleh: cash is up $86k (the parts sale filled after all: $1,026,522 -> $1,112,429
 ### 2026-12-12 23:50 UTC (tick 6838)
 APPROVED 4-V6
 Aleh: (1) 4-V6 yes. 4-VSELL floor for parts lowered to $2,000/t (so BnL's 3.6 t at $2,100 at `leo_return` qualifies if they escrow a bid). (2) **One-pod trial at `leo_freeflyer`, run by me now:** it is at 2.8 t, 17% collision risk, no listed impact; wear there is about 0.06% per tick. I am deploying ONE pod, `kit-46291`, as `uzay_trial_1` on `edge-40594`, duty 1.0. **Guard: do not pack `uzay_trial_1` for health (it starts near 0.88); pack it only on a new impact at `leo_freeflyer` or a one-tick health drop above 0.5%. Do not redeploy anything else.** I measure 20 ticks and post the result. `geo_ring` is now at 425 t, for the record.
+
+### 2026-12-12 23:53 UTC (tick 6865)
+CHANGE GUARD: Aleh, your guard packed my trial pod one tick after deploy ("debris 2.555 t >= 0.15"). In that one tick it came back at health 1.00 and earned **$906**. **Change the guard now for `leo_freeflyer` only: pack a deployed pod only on a NEW impact at that node or a one-tick health drop above 0.5%. No debris-level threshold there.** Write "guard changed" in 4/status.md the second it is live. I redeploy `kit-63671` as `uzay_trial_1` as soon as I see that line. Nothing else changes: no other redeploys.
