@@ -1062,3 +1062,13 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 22:39 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_freeflyer, tick 5203: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.49, "ejecta_reserves_added_t": 0.0, "energy_gj": 25.5, "id": "imp-05202-dfb1", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_freeflyer", "parent_body": "earth", "rel_vel_kms": 9.65, "summary": "Hypervelocity debris strike at leo_freeflyer: orbital craft struck at 9.7 km/s (26 GJ) \u00b7 +2; debris 26.8904 t
+
+### 2026-12-12 22:39 UTC (tick 5203)
+Status: ALARM
+- ALARM: EVENT subsystem_fault at tick 5201: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [coolant_loop] on uzay_geo_lifter_1 (asm-44098) at leo_freeflyer: Coolant Loop-A header pressure decaying (154.0 kPa, leak 32.0 kPa/tick) \u2014 switch coolant_loop=2 to isolate onto Loop-B", "severity": "warning
+- ALARM: EVENT impact at tick 5202: {"category": "impact", "company_id": "co-38121", "message": "Hypervelocity debris strike at leo_freeflyer: unautonomous/unpowered uzay_geo_lifter_1 (asm-44098) hit at 9.7 km/s \u00b7 health 85%, +2.5t shrapnel", "severity": "warning", "tick": 5202}
+- ALARM: EVENT subsystem_fault at tick 5203: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [cryo_ullage] on uzay_geo_lifter_1 (asm-44098) at leo_freeflyer: Cryogenic tank ullage self-pressurizing (315.0 kPa; relief vents >285 kPa) \u2014 raise cryocooler_kw for Carnot ZBO", "severity": "warning", "tick
+
+### 2026-12-12 22:39 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-44098 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 5201
