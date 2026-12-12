@@ -2079,3 +2079,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 23:51 UTC
 Status: GUARD
 - PACKED ['asm-65141', 'asm-65142', 'asm-65143', 'asm-65144'] -> ['kit-65441', 'kit-65442', 'kit-65443', 'kit-65444'] at tick 6918: asm-65141 health fell 1.00% in one tick; asm-65142 health fell 1.00% in one tick; asm-65143 health fell 1.00% in one tick; asm-65144 health fell 1.00% in one tick. ok=True. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
+
+### 2026-12-12 23:51 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-65142 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 6918
