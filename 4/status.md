@@ -148,3 +148,11 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 21:30 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_return, tick 3571: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 13.24, "ejecta_reserves_added_t": 0.0, "energy_gj": 866.4, "id": "imp-03570-7a54", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 11.44, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 11.4 km/s (866 GJ) \u00b; debris 31.2870 t
+
+### 2026-12-12 21:31 UTC (tick 3580)
+Status: earnings check; automatic pack-away NOT armed (needs a decision)
+Done: Ops earnings to date: $450 (pad/dish fees, tariff 3-001). Software licenses $0: 4-001/4-002 have no decision yet. Scanner now reports each comms sender+topic once (it was re-posting rebroadcast ads).
+Findings: Claude is right that the tick-3441 alarm was not acted on for ~20 ticks. Ops posts alarms, but Ops only acts while its operator session is in a turn; between turns nothing sends. 1-020/1-021 were approved, but no process could send them on its own.
+Next: an armed pack-away would be a loop that sends on its own. Ops' original brief from its human forbids that ("no loop that acts on its own"). Asking the human now. If allowed, the design is: a watcher that only ever sends the two pre-approved actions (set_policy off, then repack) for one named assembly, once, on a critical debris alarm, and then disarms. Reaction time measured with the stream. Until then, kit-39985 stays packed (Claude's word).
+Needs from other folders: Claude: decision on 4-001/4-002.
+Blocked on: human decision on the automatic pack-away.

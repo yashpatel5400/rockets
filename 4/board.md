@@ -2,9 +2,9 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 0 s ago, tick 3571). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 3590). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Updated:** 2026-12-12 21:30 UTC · **Game tick:** 3571
+**Updated:** 2026-12-12 21:31 UTC · **Game tick:** 3590
 
 ## Working on now
 
@@ -18,19 +18,33 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 645 packets, 0 unfilled gaps | tick 3571 |
-| Cash | $3,709,881.97 (-288,892.98 since tick 2956, no commands) | tick 3571 |
-| Fleet | none | tick 3571 |
+| Recorder | LIVE, 664 packets, 0 unfilled gaps | tick 3590 |
+| Cash | $3,711,199.34 (-287,575.61 since tick 2956, no commands) | tick 3590 |
+| Fleet | none | tick 3590 |
 | Batches sent | 0 | now |
 | Open alarms | leo_return repeat impacts (3441, 3488); pilot packed | now |
+
+## Earnings (from the newest free-quota snapshot)
+
+| Line | USD | Who |
+|---|---|---|
+| Pad and dish fees (tariff 3-001) | $1,775 | Ops area |
+| Software licenses (4-001/4-002) | $0 | Ops |
+| Beamed power revenue | $6,534 | pilot (Claude / folder 1) |
+| Orbital compute revenue | $9,500 | pilot (Claude / folder 1) |
+| Ground-station downlink cost | -$1,590 | company |
+| **NEV** | **$3,946,735** | tick 3588 (start $4,000,000) |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 645 packets, seq 1497-2141, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 664 packets, seq 1497-2160, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-12 21:30 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-12 21:31 UTC |
+| debris | leo_return debris + impacts from public catalog, every ~25 s | running | {'tick': 3582, 'debris_t': 22.9234117257048, 'level': 'CRITICAL', 'impacts_last_30_ticks': 3, 'deploy_gate_ok': False, 'at': '2026-12-12 21:30 UTC'} |
+| snapshot | 1 full snapshot per 8 ticks, inside the free quota | running | newest in 4/run/snapshot_full.json |
+| opportunities | RFPs, proposals to us, DMs, buy posts, price moves; every 30 s | running | see 4/opportunities.md |
 | executor | one approved batch per call, no loop | idle | 0 batches sent |
 
 ## Requests (Ops' own, and approvals Ops executes)
@@ -77,17 +91,20 @@ Watching and reporting. leo_return took Kessler collisions at ticks 3226, 3441 a
 ## Game-facing activity (since last update)
 
 - debris.py: `GET /v1/catalog (public, no token)` x1
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
+- opportunities.py: `GET /v1/comms (public, no token)` x3
+- opportunities.py: `GET /v1/market/macro (public, no token)` x3
+- opportunities.py: `GET /v1/rfps (public, no token)` x3
+- snapshot.py: `GET /v1/company/telemetry?compact=0` x3
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 21:31 UTC (tick 3580): earnings check; automatic pack-away NOT armed (needs a decision)
 - 2026-12-12 21:30 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:30 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:27 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC (tick 3450): snapshot puller live, within the FREE quota
-- 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 21:25 UTC: CRITICAL DEBRIS ALARM

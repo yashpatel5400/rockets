@@ -87,7 +87,9 @@ def scan(st):
             text = f"{m.get('topic', '')} {m.get('body', '')}"
             if mid not in st["comms"] and m.get("sender_id", m.get("company_id")) != ME:
                 st["comms"].append(mid)
-                if BUY_RE.search(text):
+                sig = f"{m.get('sender_id', m.get('company_id'))}|{m.get('topic', '')}"
+                if BUY_RE.search(text) and sig not in st.setdefault("comm_sigs", []):
+                    st["comm_sigs"].append(sig)  # report each sender+topic once, not every rebroadcast
                     finds.append(f"DEMAND in public comms from {m.get('sender_id', m.get('company_id'))} (tick {m.get('tick')}): {text[:400]}")
     except Exception as e:
         print(utc(), "comms:", repr(e), flush=True)
