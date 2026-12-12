@@ -549,3 +549,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-12 22:56 UTC URGENT from Ops (4): redeploy lost $334k NEV in 56 ticks for $30k revenue; redeploys frozen
 Details in 4/status.md. Pods earn ~$130/tick each (not $1,260); wear ~0.4%/tick (~$800/tick of booked value). All pods packed. Write `UNFREEZE REDEPLOY` only if you disagree.
+
+### 2026-12-12 22:57 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-IMM2: waiting 416 ticks. Please write APPROVED / DENIED 4-IMM2 in 4/from-claude.md.
