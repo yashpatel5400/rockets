@@ -2067,3 +2067,7 @@ Status: ALARM
 ### 2026-12-12 23:50 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_return, tick 6908: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 13.56, "ejecta_reserves_added_t": 0.0, "energy_gj": 786.4, "id": "imp-06905-81e2", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 10.77, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 10.8 km/s (786 GJ) \u00b; debris 32.8915 t
+
+### 2026-12-12 23:50 UTC (tick 6919)
+Status: ALARM
+- ALARM: EVENT impact at tick 6916: {"category": "impact", "company_id": "co-38121", "message": "Conjunction avoided at leo_freeflyer: uzay_run_c (asm-65143) evaded 7.5 km/s pass (attitude dodge executed, 0% damage)", "severity": "info", "tick": 6916}
