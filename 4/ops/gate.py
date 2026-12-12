@@ -38,16 +38,37 @@ def uses():
     return json.loads(USES.read_text()) if USES.exists() else {}
 
 
-def check(aid, actions):
-    """Return None if sending is allowed, else the reason."""
+WATCH = "/home/user/rockets-watch"   # refreshed every 5 s by 4/ops/watch_claude.sh
+
+
+def fast_approval(aid):
+    """approval_state() over origin/main as last fetched by the watcher (no network)."""
+    import re
+    import subprocess
+    pat = re.compile(rf"\b(APPROVED|DENIED|CHANGE)\s+{re.escape(aid)}\b")
+    words = []
+    for n in range(5):
+        r = subprocess.run(["git", "-C", WATCH, "show", f"origin/main:{n}/from-claude.md"], capture_output=True, text=True)
+        words += [m.group(1) for m in pat.finditer(r.stdout)]
+    if not words:
+        return f"no 'APPROVED {aid}' in any */from-claude.md (watch clone)"
+    return "approved" if words[-1] == "APPROVED" else f"{aid} has a later {words[-1]}"
+
+
+def check(aid, actions, fast=False):
+    """Return None if sending is allowed, else the reason. fast=True: no git pull (guard emergencies);
+    HALT is still caught within 5 s because the watcher runs the kill switch itself."""
     if (r := halt_reason()):
         return f"HALT: {r}"
-    ok, txt = git_pull()
-    if not ok:
-        return f"git pull failed: {txt[:200]}"
-    if (r := halt_reason()):
-        return f"HALT after pull: {r}"
-    st = approval_state(aid)
+    if fast:
+        st = fast_approval(aid)
+    else:
+        ok, txt = git_pull()
+        if not ok:
+            return f"git pull failed: {txt[:200]}"
+        if (r := halt_reason()):
+            return f"HALT after pull: {r}"
+        st = approval_state(aid)
     if st != "approved":
         return st
     bad = [a.get("kind") for a in actions if a.get("kind") not in ALLOWED.get(aid, set())]
@@ -61,8 +82,8 @@ def check(aid, actions):
     return None
 
 
-def send(aid, actions, why, dry_run=False):
-    reason = check(aid, actions)
+def send(aid, actions, why, dry_run=False, fast=False):
+    reason = check(aid, actions, fast=fast)
     if reason:
         print(utc(), f"NO SEND {aid}: {reason}", flush=True)
         return False, [], []

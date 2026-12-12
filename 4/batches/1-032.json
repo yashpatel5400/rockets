@@ -1,0 +1,1 @@
+{"actions": [{"kind": "register_blueprint", "name": "uzay_beam_r1", "frame": "frame_orbital", "modules": ["solar_power_transmitter", "fabricator", "radiator", "radiator"]}]}

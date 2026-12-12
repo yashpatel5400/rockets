@@ -121,6 +121,16 @@ def earnings():
             f"| **NEV** | **${sc.get('net_economic_value', 0):,.0f}** | tick {t} (start $4,000,000) |")
 
 
+def debris_line():
+    try:
+        d = json.loads((RUN / "debris_now.json").read_text())
+        parts = [f"`{n}` **{v['debris_t']} t** ({v['level']}, impacts last 30 ticks: {v['impacts_last_30_ticks']})"
+                 for n, v in d.items() if isinstance(v, dict)]
+        return f"**Debris (tick {d.get('tick')}):** " + " · ".join(parts)
+    except Exception:
+        return "**Debris:** no sample yet"
+
+
 def render():
     notes = json.loads(NOTES.read_text()) if NOTES.exists() else {}
     last = json.loads(LAST.read_text())["t"] if LAST.exists() else 0
@@ -140,7 +150,10 @@ def render():
         f"| recorder | WS stream -> SQLite, HTTP backfill | {'running' if alive('recorder') else 'stopped'} | {s.get('n', 0)} packets, seq {s.get('lo')}-{s.get('hi')}, gaps {s.get('gaps', 0)} ({s.get('unfilled', 0)} unfilled) |",
         f"| alarms | scan stream every 10 s -> 4/status.md | {'running' if alive('alarms') else 'stopped'} | {notes.get('alarms_last', 'no alarms')} |",
         f"| board | rewrite this page every 5 min | {'running' if alive('board') else 'stopped'} | {utc()} |",
-        f"| debris | leo_return debris + impacts from public catalog, every ~25 s | {'running' if alive('debris') else 'stopped'} | {json.loads((RUN / 'debris_now.json').read_text()) if (RUN / 'debris_now.json').exists() else '-'} |",
+        f"| debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | {'running' if alive('debris') else 'stopped'} | see top of page |",
+        f"| guard | pack away any station of ours on danger (4-003); redeploy (4-004) | {'running' if alive('guard') else 'stopped'} | {'armed' if 'APPROVED 4-003' in open(REPO / '4' / 'from-claude.md').read() else 'built, waiting for APPROVED 4-003'} |",
+        f"| license desk | accept license buys at our price (4-002) | {'running' if alive('license') else 'stopped'} | {'armed' if 'APPROVED 4-002' in open(REPO / '4' / 'from-claude.md').read() else 'waiting for APPROVED 4-001/4-002'} |",
+        f"| scrap seller | sell stage scrap at leo_return (4-005) | {'running' if alive('scrap') else 'stopped'} | {'armed' if 'APPROVED 4-005' in open(REPO / '4' / 'from-claude.md').read() else 'waiting for APPROVED 4-005'} |",
         f"| snapshot | 1 full snapshot per 8 ticks, inside the free quota | {'running' if alive('snapshot') else 'stopped'} | newest in 4/run/snapshot_full.json |",
         f"| opportunities | RFPs, proposals to us, DMs, buy posts, price moves; every 30 s | {'running' if alive('opps') else 'stopped'} | see 4/opportunities.md |",
         f"| executor | one approved batch per call, no loop | {'SENDING' if alive('executor') else 'idle'} | {s.get('sends', 0)} batches sent |",
@@ -152,6 +165,8 @@ def render():
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
 {rec_line}
+
+{debris_line()}
 
 **Updated:** {utc()} · **Game tick:** {s.get('tick', 'unknown')}
 

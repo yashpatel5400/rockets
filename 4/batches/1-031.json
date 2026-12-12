@@ -1,0 +1,1 @@
+{"actions": [{"kind": "register_blueprint", "name": "uzay_tender_v1", "frame": "frame_orbital", "modules": ["fabricator", "solar_array", "radiator"]}]}

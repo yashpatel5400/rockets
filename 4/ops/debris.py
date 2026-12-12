@@ -1,4 +1,4 @@
-"""Debris watch at leo_return (folder 1 survival rules). Public GET /v1/catalog, no token, $0.
+"""Debris watch at leo_return and leo_freeflyer (folder 1 survival rules). Public GET /v1/catalog, no token, $0.
 
 Every ~25 s (about 10 ticks): read nodes[leo_return].orbital_debris_t and recent_impacts.
   warn      debris >= 0.05 t
@@ -22,6 +22,7 @@ from common import FOLDER, RUN, append, db, git_push, log_call, utc  # noqa: E40
 
 URL = "https://space-race.durableintel.com/v1/catalog"
 NODE = "leo_return"
+NODES = ["leo_return", "leo_freeflyer"]
 WARN, CRIT = 0.05, 0.15
 STATUS = FOLDER / "status.md"
 NOW = RUN / "debris_now.json"
@@ -67,37 +68,42 @@ def main():
     con.execute("CREATE TABLE IF NOT EXISTS impacts (id TEXT PRIMARY KEY, tick INTEGER, node_id TEXT, raw TEXT)")
     con.commit()
     (RUN / "debris.pid").write_text(str(os.getpid()))
-    level_prev, seen_health = "ok", set()
+    level_prev, seen_health = {n: "ok" for n in NODES}, set()
     seen_imp = {r[0] for r in con.execute("SELECT id FROM impacts")}
-    first = not seen_imp
+    first = True
     while not (RUN / "debris.stop").exists():
         try:
             c = fetch()
             tick = c.get("tick")
-            n = next((x for x in c.get("nodes", []) if x.get("id") == NODE), {})
-            d = float(n.get("orbital_debris_t", 0.0))
-            con.execute("INSERT INTO debris VALUES(?,?,?,?,?)", (tick, NODE, d, n.get("collision_risk_pct"), time.time()))
+            by = {x.get("id"): x for x in c.get("nodes", [])}
             new_imp = []
             for i in c.get("recent_impacts", []):
                 iid = str(i.get("id"))
                 if iid not in seen_imp:
                     seen_imp.add(iid)
                     con.execute("INSERT OR IGNORE INTO impacts VALUES(?,?,?,?)", (iid, i.get("tick"), i.get("node_id"), json.dumps(i)))
-                    if i.get("node_id") == NODE and not first:
+                    if not first:
                         new_imp.append(i)
+            now = {"tick": tick, "at": utc()}
+            for node in NODES:
+                n = by.get(node, {})
+                d = float(n.get("orbital_debris_t", 0.0))
+                con.execute("INSERT INTO debris VALUES(?,?,?,?,?)", (tick, node, d, n.get("collision_risk_pct"), time.time()))
+                recent = [r[0] for r in con.execute("SELECT tick FROM impacts WHERE node_id=? AND tick>=?", (node, (tick or 0) - 30))]
+                hits = [i for i in new_imp if i.get("node_id") == node]
+                level = "CRITICAL" if (d >= CRIT or hits) else ("WARN" if d >= WARN else "ok")
+                now[node] = {"debris_t": round(d, 4), "risk_pct": n.get("collision_risk_pct"), "level": level,
+                             "impacts_last_30_ticks": len(recent), "deploy_gate_ok": d < WARN and not recent}
+                if hits:
+                    alarm("CRITICAL", f"new impact at {node}, tick {tick}: {json.dumps(hits)[:400]}; debris {d:.4f} t")
+                elif level != level_prev[node] and level != "ok":
+                    alarm(level, f"{node} debris {d:.4f} t at tick {tick} (warn {WARN}, critical {CRIT})")
+                elif level == "ok" and level_prev[node] != "ok":
+                    alarm("CLEARED", f"{node} debris back to {d:.4f} t at tick {tick}")
+                level_prev[node] = level
             con.commit()
-            recent = [r[0] for r in con.execute("SELECT tick FROM impacts WHERE node_id=? AND tick>=?", (NODE, (tick or 0) - 30))]
-            level = "CRITICAL" if (d >= CRIT or new_imp) else ("WARN" if d >= WARN else "ok")
-            NOW.write_text(json.dumps({"tick": tick, "debris_t": d, "level": level,
-                                       "impacts_last_30_ticks": len(recent),
-                                       "deploy_gate_ok": d < WARN and not recent, "at": utc()}))
-            if new_imp:
-                alarm("CRITICAL", f"new impact at {NODE}, tick {tick}: {json.dumps(new_imp)[:400]}; debris {d:.4f} t")
-            elif level != level_prev and level != "ok":
-                alarm(level, f"{NODE} debris {d:.4f} t at tick {tick} (warn {WARN}, critical {CRIT})")
-            elif level == "ok" and level_prev != "ok":
-                alarm("CLEARED", f"{NODE} debris back to {d:.4f} t at tick {tick}")
-            level_prev, first = level, False
+            NOW.write_text(json.dumps(now))
+            first = False
             for t, i, a, b in health_drops(con, (tick or 0) - 15):
                 if (t, i) not in seen_health:
                     seen_health.add((t, i))
