@@ -14,3 +14,7 @@
 ### 2026-12-12 22:52 UTC test stand uzay_immortal_v3.py|kessler_debris|42
 - HTTP 200
 - health start 1.0 min 1.0 end 1.0; {"brownout_ticks": 0, "execution_backend": "worker", "fee_charged_usd": 750.0, "final_battery_kwh": 480.0, "final_bus_temp_k": 271.84936502769847, "final_health": 1.0, "final_mem": {"last_h": 1.0, "n": 72.0, "parts": 4.0}, "max_bus_temp_k": 288.0, "min_bus_temp_k": 271.84911096991044, "ok": true, "overheat_ticks": 0, "remaining_cash_est_usd": 997490.3202102592, "scenario": "kessler_debris", "survived": true, "ticks_simulated": 72, "total_boiloff_t": 1.5157164874750215, "total_mined_t": 0.0, "vm_fault": null}
+
+### 2026-12-12 22:52 UTC test stand uzay_immortal_v3.py|orbital_conjunction|42
+- HTTP 200
+- health start 1.0 min 1.0 end 1.0; {"brownout_ticks": 0, "execution_backend": "worker", "fee_charged_usd": 750.0, "final_battery_kwh": 480.0, "final_bus_temp_k": 271.84936502769847, "final_health": 1.0, "final_mem": {"last_h": 1.0, "n": 72.0, "parts": 4.0}, "max_bus_temp_k": 288.0, "min_bus_temp_k": 271.84911096991044, "ok": true, "overheat_ticks": 0, "remaining_cash_est_usd": 996740.3202102592, "scenario": "orbital_conjunction", "survived": true, "ticks_simulated": 72, "total_boiloff_t": 1.5157164874750215, "total_mined_t": 0.0, "vm_fault": null}
