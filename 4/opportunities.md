@@ -254,3 +254,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-12 23:26 UTC
 - DM TO US (seq 6517): {'body': 'uzay here: we can sell you 6.4 t of liquid oxygen for pickup at leo_freeflyer at $1,600/t, available now, by escrowed P2P contract paid on transfer. We cannot deliver to leo_return (no flights right now). Send the escrowed proposal and we accept.', 'id': 'msg-56885', 'recipient_id': 'co-36910', 'sender_id': 'co-38121', 'tick': 6335, 'topic': 'LOX 6.4 t at leo_freeflyer'}
+
+### 2026-12-12 23:27 UTC
+- MARKET `orbital_compute`: $156 -> $134 (-14%), saturation 5.57
