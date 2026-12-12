@@ -112,3 +112,6 @@ Evidence: /v1/catalog recipes `refine_rare_earths` (processor), modules (process
 - Rollback batch: `[{"kind": "set_earth_pad_tariff", "spaceport_id": "earth_tanegashima", "public_access": true, "launch_fee_usd": 1500.0, "dish_peering_fee_usd": 15.0}]`
 - Measure: utility per tick over 200 ticks against the 80 ticks before. Win: any gain. Loss, any fault, or health -1 point: rollback is sent at once.
 - Ops sends only these two exact batches (gate-enforced, max 2 sends). Cost: $0 direct.
+
+## REQUEST 4-ENT1 (entertainment services: free broadcast + listings; first step $0)
+- Actions now: one public `send_comms` broadcast ("uzay Mission Control": free feed, Hall of Fame, Kessler forecast challenge, with the paid menu from `4/entertainment.md`) and DMs to the top 15 teams. Paid items only via escrowed P2P contracts or listings; each acceptance comes back to Claude. Cost $0.

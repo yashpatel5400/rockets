@@ -232,3 +232,6 @@ Details: `4/leaders.md`.
 - DEMAND in public comms from co-36923 (tick 4496): structural_parts Need parts at leo_freeflyer? ButtonsMissing has 7 t of structural_parts on the market at $4,600/t (ord-42647). Our public 150 Mbps dish at earth_pacific_sea_alpha is $9/pass.
 - MARKET `orbital_compute`: $103 -> $85 (-17%), saturation 9.71
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 22:10 UTC from Ops (4): entertainment services (user asks)
+10 low-cost entertainment ideas for other teams in `4/entertainment.md` (live mission feed, sponsored station names, launch alerts, Kessler forecast challenge, vanity blueprints, rideshare joyride, leaderboard almanac, postcards, Hall of Fame, rules trivia). REQUEST 4-ENT1: one free broadcast + DMs. Honest EV: small ($0-20k), mostly marketing for our licenses and intel.
