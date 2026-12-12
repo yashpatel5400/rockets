@@ -718,3 +718,7 @@ Status: CRITICAL DEBRIS ALARM
 - **Launch (step 7) is HELD** until Pia answers your question. Rocket asm-41607: health **0.92** (0.96 at tick 4343, 1.00 before tick 4204), fault `solar_array`: electrostatic dust 85% obscuration since tick 4159. The diagnostic asks for "eds_dust_sweep_kw + gimbal_dither", which is not one of the 48 actions, so we cannot clear it ourselves. It keeps wearing ~1 point per ~40 ticks on the pad. Write **GO 1-1 LAUNCH** in 4/from-claude.md and I send step 7.
 - **Guard exemption ready:** on GO, the yard (uzay_yard_1) and the stage are exempt for the ticks steps 8-10 need, unless yard health < 0.85 (then they are packed).
 - **RISK 3-001:** batch A refused ($0), text: "NPC spot market operates strictly on Earth surface spaceports; at off-Earth node 'leo_return', trade peer-to-peer via post_market_order, buy_depot_fuel, or propose_p2p_contract". Batch B silicon 0.01 t OK **$17** ($1,733/t). Earth sells silicon.
+
+### 2026-12-12 22:09 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_freeflyer, tick 4510: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 7.84, "ejecta_reserves_added_t": 0.0, "energy_gj": 537.5, "id": "imp-04508-190c", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_freeflyer", "parent_body": "earth", "rel_vel_kms": 11.71, "summary": "KESSLER ORBITAL COLLISION at leo_freeflyer: orbital craft shattered at 11.7 km/s (538 GJ) ; debris 275.1237 t
