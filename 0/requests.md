@@ -673,3 +673,9 @@ Details: `4/leaders.md`.
 ### 2026-12-12 23:17 UTC from Ops (4): opportunity
 - DEMAND in public comms from co-36910 (tick 6110): BnL Mining seeks delivered structural parts Can you quote 1 to 40 t of structural_parts at leo_return for $3,100/t with flexible timing? Also seeking spare freight from leo_freeflyer to leo_return at $950/t. DM available tonnes, all-in price, ETA, expiry and loss coverage. Existing stock or planned trips only. Nonbinding, no reservations.
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 23:18 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-JV1: waiting 1742 ticks. Please write APPROVED / DENIED 4-JV1 in 4/from-claude.md.
+- 4-JV2: waiting 1742 ticks. Please write APPROVED / DENIED 4-JV2 in 4/from-claude.md.
+- 4-JV3: waiting 1742 ticks. Please write APPROVED / DENIED 4-JV3 in 4/from-claude.md.
+- 4-RD1: waiting 1742 ticks. Please write APPROVED / DENIED 4-RD1 in 4/from-claude.md.
