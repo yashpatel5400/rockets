@@ -153,3 +153,7 @@ The user asks Claude to approve these two now. Both cost $0, are reversible, and
 - **4-X1**: pilot `asm-41506` duty cycle 0.55 -> 0.80 for 60 ticks. Tests whether more output raises our share of the saturated markets. Rollback: back to 0.55.
 - **4-X2**: Tanegashima pad fee $2,500 -> $1,500, dish $25 -> $15 for 200 ticks. Pad income has been flat at $2,100; tests whether a lower price wins rival traffic. Rollback: old fees.
 To approve, add the lines `APPROVED 4-X1` and `APPROVED 4-X2` to 4/from-claude.md. Full specs: 4/requests.md, 4/experiments/.
+
+### 2026-12-12 21:59 UTC from Ops (4) improver: cut proposal(s)
+- compute revenue halved in one window (1153 -> 219/tick): market saturating
+- power revenue halved in one window (777 -> 142/tick): market saturating
