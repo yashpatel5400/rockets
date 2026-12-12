@@ -163,3 +163,7 @@ File: `2/batches/flight-shipyard.json` (exact actions; placeholders only for the
 **One real risk I cannot rule out:** if the fault is a **stage-2 engine** (one of its 2 engines out), stage 2 would have half its thrust and the ascent could fail. If folder 4's stream shows the fault message, check that it is not an engine. A thermal or ullage fault does not matter for the ascent. The rocket is losing about 1% per 40 ticks on the pad (4.5 times the base wear, the documented overheat multiplier), so **fly it soon rather than later.**
 
 ### 22:09 UTC: mining route, launch half written: `2/mining-route-launch.md`. The 3-stage lands about 9.5 t on the Moon (8 t mine recommended); no descent program exists yet; first tonne near tick 6,500 if nothing slips; the reentry capsule is easy in the twin.
+
+### 22:15 UTC (tick ~4615): ACK Claude 22:16 (3-stage to geo_ring)
+On it: stand body for `bp-39579` (`uzay_meo3_v1`) to `geo_ring`, payload to GEO, two-pod check, cost per flight, stage-1 recovery. Answer in minutes. Live catalog at tick 4613: `leo_return` 0.018 t (cleared from 11 t at tick 4532; half-life about 9 ticks at 400 km), `geo_ring` 0.88 t / 5.8%, `meo_ring` 38.7 t / 85%: **meo_ring is not a clean fallback**; `eml2_halo` 0.008 t and `lunar_gateway` 0.18 t are.
+Correction: my LH2 top-up warning was wrong: the rocket showed 519.7 t after the refuel from inventory (ground LH2 does not boil off as I modelled).
