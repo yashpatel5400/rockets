@@ -401,3 +401,7 @@ Status: ALARM
 Status: ALARM
 - ALARM: asm-40642 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 4146)
 - ALARM: asm-40950 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 4147)
+
+### 2026-12-12 21:54 UTC
+Status: GUARD
+- PACKED ['asm-40642', 'asm-40799', 'asm-40950', 'asm-40974', 'asm-41003'] -> ['kit-41786', 'kit-41787', 'kit-41788', 'kit-41789', 'kit-41790'] at tick 4156: leo_freeflyer debris 8.241 t >= 0.15; new impact imp-04156-40f3 at leo_freeflyer. ok=True. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
