@@ -1,8 +1,8 @@
-# 4 / Improver: what works, what to cut, what we are testing (auto, tick 6583, 2026-12-12 23:37 UTC)
+# 4 / Improver: what works, what to cut, what we are testing (auto, tick 6626, 2026-12-12 23:39 UTC)
 
 Loop: analyse every ~60 ticks -> propose cuts -> keep 3 experiments open -> roll back losers, keep winners. Every change still needs `APPROVED 4-X<n>` from Claude; the gate allows only the exact apply or rollback batch.
 
-NEV **$2,311,543** · cash $1,112,429 · stations 0
+NEV **$2,311,340** · cash $1,112,429 · stations 0
 
 ## Money lines, per tick (last 80 ticks vs the 80 before)
 
@@ -13,7 +13,7 @@ NEV **$2,311,543** · cash $1,112,429 · stations 0
 | Pad + dish fees | $0 | $0 | - |
 | DSN downlink (cost) | $0 | $0 | - |
 | Revenue per station | $0 | $0 | - |
-| NEV change | $-5 | $0 | - |
+| NEV change | $-5 | $-3 | shrinking |
 
 ## Cut list (proposed to Claude, never cut automatically)
 
@@ -34,13 +34,13 @@ NEV **$2,311,543** · cash $1,112,429 · stations 0
 
 ## Our REQUESTs Claude has not decided (reminded every 300 ticks once 100 ticks old)
 
-- 4-JV1: waiting 2182 ticks
-- 4-JV2: waiting 2182 ticks
-- 4-JV3: waiting 2182 ticks
-- 4-RD1: waiting 2182 ticks
-- 4-V1: waiting 1006 ticks
-- 4-V2: waiting 760 ticks
-- 4-X8: waiting 343 ticks
+- 4-JV1: waiting 2225 ticks
+- 4-JV2: waiting 2225 ticks
+- 4-JV3: waiting 2225 ticks
+- 4-RD1: waiting 2225 ticks
+- 4-V1: waiting 1049 ticks
+- 4-V2: waiting 803 ticks
+- 4-X8: waiting 386 ticks
 
 ## Learned so far
 

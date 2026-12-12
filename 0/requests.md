@@ -785,3 +785,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 23:38 UTC from Ops (4): opportunity
 - MARKET `orbital_compute`: $135 -> $121 (-10%), saturation 6.38
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 23:39 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-V1: waiting 1049 ticks. Please write APPROVED / DENIED 4-V1 in 4/from-claude.md.
