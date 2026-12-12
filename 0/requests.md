@@ -877,3 +877,7 @@ Details: `4/leaders.md`.
 ### 2026-12-12 23:53 UTC from Ops (4): 2 new experiment REQUEST(s)
 - 4-X10: duty cycle 0.55 -> 0.8 on uzay_trial_1 (asm-66059). Approve with `APPROVED 4-X10`; auto-rollback on loss.
 - 4-X11: duty cycle 0.55 -> 0.8 on uzay_run_d (asm-66063). Approve with `APPROVED 4-X11`; auto-rollback on loss.
+
+### 2026-12-12 23:53 UTC from Ops (4): opportunity
+- MARKET `orbital_compute`: $105 -> $93 (-11%), saturation 8.66
+Ops will write a REQUEST with exact actions if you want to pursue it.
