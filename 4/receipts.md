@@ -277,3 +277,13 @@ Every batch sent, with its approval id. Newest at the bottom.
 - reaction: POST at 22:08:23 UTC
   - NO RECEIPT within 25 s. HTTP body: `{"company_id":"co-38121","deduplicated":false,"ok":true,"queued":3}`
 - **NOT OK: agent stops this line of action and waits for a human.**
+
+### 4-003 use 6/1000 (agent, 2026-12-12 22:12 UTC, tick 4569 -> 4570)
+- why: leo_return debris 2.666 t >= 0.15
+- idempotency_key: `uzay-4-003-6-be5594daa3c9314d`  HTTP: 200
+- actions: `[{"kind": "set_policy", "assembly_id": "asm-41607", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-41607"}]`
+- cash before: 2004075.92  after: 2004061.92
+- reaction: POST at 22:12:23 UTC
+  - tick 4570 ok=True: updated policy on asm-41607
+  - tick 4570 ok=False: drain onboard propellant via refuel_assembly before repacking
+- **NOT OK: agent stops this line of action and waits for a human.**
