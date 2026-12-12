@@ -61,3 +61,20 @@ Every batch sent, with its approval id. Newest at the bottom.
 - reaction: POST at 21:51:10 UTC
   - tick 4068 ok=True: bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-41506 (0-lag local control active)
   - tick 4068 ok=True: updated policy on asm-41506
+
+### 4-003 use 2/1000 (agent, 2026-12-12 21:54 UTC, tick 4156 -> 4157)
+- why: leo_freeflyer debris 8.241 t >= 0.15; new impact imp-04156-40f3 at leo_freeflyer
+- idempotency_key: `uzay-4-003-2-3c03833baf7d2d53`  HTTP: 200
+- actions: `[{"kind": "set_policy", "assembly_id": "asm-40642", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-40642"}, {"kind": "set_policy", "assembly_id": "asm-40799", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-40799"}, {"kind": "set_policy", "assembly_id": "asm-40950", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-40950"}, {"kind": "set_policy", "assembly_id": "asm-40974", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-40974"}, {"kind": "set_policy", "assembly_id": "asm-41003", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly"`
+- cash before: 2078415.59  after: 2078636.2
+- reaction: POST at 21:54:54 UTC
+  - tick 4157 ok=True: updated policy on asm-40642
+  - tick 4157 ok=True: repacked 'uzay_pod_2' (asm-40642) into kit kit-41786 (12.9t) at leo_freeflyer
+  - tick 4157 ok=True: updated policy on asm-40799
+  - tick 4157 ok=True: repacked 'uzay_pod_3' (asm-40799) into kit kit-41787 (12.9t) at leo_freeflyer
+  - tick 4157 ok=True: updated policy on asm-40950
+  - tick 4157 ok=True: repacked 'uzay_pod_4' (asm-40950) into kit kit-41788 (12.9t) at leo_freeflyer
+  - tick 4157 ok=True: updated policy on asm-40974
+  - tick 4157 ok=True: repacked 'uzay_pod_5' (asm-40974) into kit kit-41789 (12.9t) at leo_freeflyer
+  - tick 4157 ok=True: updated policy on asm-41003
+  - tick 4157 ok=True: repacked 'uzay_pod_6' (asm-41003) into kit kit-41790 (12.9t) at leo_freeflyer

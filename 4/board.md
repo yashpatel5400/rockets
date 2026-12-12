@@ -2,9 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 3 s ago, tick 4149). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 4157). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Updated:** 2026-12-12 21:54 UTC · **Game tick:** 4149
+**Debris (tick 4152):** `leo_return` **0.0072 t** (ok, impacts last 30 ticks: 0) · `leo_freeflyer` **0.0015 t** (ok, impacts last 30 ticks: 0)
+
+**Updated:** 2026-12-12 21:54 UTC · **Game tick:** 4157
 
 ## Working on now
 
@@ -18,20 +20,38 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 1334 packets, 0 unfilled gaps | tick 4149 |
-| Cash | $2,059,910.75 (-1,938,864.20 since tick 2956, no commands) | tick 4149 |
-| Fleet | uzay_pod_2 @ leo_freeflyer 100% 291.5 K; uzay_pod_3 @ leo_freeflyer 100% 291.5 K; uzay_pod_4 @ leo_freeflyer 100% 291.5 K; uzay_pod_5 @ leo_freeflyer 100% 291.5 K; uzay_pod_6 @ leo_freeflyer 100% 291.4 K; uzay_pilot_1 @ leo_return 100% 305.4 K; uzay_lifter_r1 @ earth_tanegashima 100% 296.7 K | tick 4149 |
-| Batches sent | 5 | now |
+| Recorder | LIVE, 1352 packets, 0 unfilled gaps | tick 4157 |
+| Cash | $2,078,636.20 (-1,920,138.75 since tick 2956, no commands) | tick 4157 |
+| Fleet | uzay_pilot_1 @ leo_return 100% 291.4 K; uzay_lifter_r1 @ earth_tanegashima 100% 296.6 K | tick 4157 |
+| Batches sent | 6 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
+
+## Earnings (from the newest free-quota snapshot)
+
+| Line | USD | Who |
+|---|---|---|
+| Pad and dish fees (tariff 3-001) | $2,100 | Ops area |
+| Software licenses (4-001/4-002) | $0 | Ops |
+| Beamed power revenue | $352,520 | pilot (Claude / folder 1) |
+| Orbital compute revenue | $523,635 | pilot (Claude / folder 1) |
+| Ground-station downlink cost | -$2,186 | company |
+| Revenue per station, last 40 ticks | $2,658/tick (1 stations, total $2,658/tick) | build another pod only if > $400/tick (4/roi.md) |
+| **NEV** | **$3,475,639** | tick 4156 (start $4,000,000) |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 1334 packets, seq 1497-2830, gaps 1 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 1352 packets, seq 1497-2848, gaps 1 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-12 21:54 UTC |
-| executor | one approved batch per call, no loop | idle | 5 batches sent |
+| debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
+| guard | pack away any station of ours on danger (4-003); redeploy (4-004) | running | armed |
+| license desk | accept license buys at our price (4-002) | running | waiting for APPROVED 4-001/4-002 |
+| scrap seller | sell stage scrap at leo_return (4-005) | stopped | waiting for APPROVED 4-005 |
+| snapshot | 1 full snapshot per 8 ticks, inside the free quota | running | newest in 4/run/snapshot_full.json |
+| opportunities | RFPs, proposals to us, DMs, buy posts, price moves; every 30 s | running | see 4/opportunities.md |
+| executor | one approved batch per call, no loop | idle | 6 batches sent |
 
 ## Requests (Ops' own, and approvals Ops executes)
 
@@ -80,16 +100,17 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Latest from Claude
 
-**2026-12-12 22:17 UTC (tick ~4020)** — Claude 21:52: armed the guard for leo_freeflyer (done, confirmed in status with timings); 4-004 approved but redeploy kept off for kit-39985; scrap seller held.
+**2026-12-12 22:28 UTC (tick 4112)** — Claude 21:52: armed the guard for leo_freeflyer (done, confirmed in status with timings); 4-004 approved but redeploy kept off for kit-39985; scrap seller held.
 
 ## Game-facing activity (since last update)
 
 - debris.py: `GET /v1/catalog (public, no token)` x1
-- guard.py: `GET /v1/catalog (public, no token)` x18
+- guard.py: `GET /v1/catalog (public, no token)` x8
+- guard.py: `POST /v1/company/actions` x1
 - opportunities.py: `GET /v1/comms (public, no token)` x1
 - opportunities.py: `GET /v1/market/macro (public, no token)` x1
 - opportunities.py: `GET /v1/rfps (public, no token)` x1
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x2
+- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
 
 ## Log (newest first, last 10)
 
