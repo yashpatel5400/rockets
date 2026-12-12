@@ -1,0 +1,33 @@
+[
+ {
+  "kind": "design_parametric_vehicle",
+  "name": "uzay_lift2k_v1",
+  "cargo_capacity_t": 26.7,
+  "stages": [
+   {
+    "name": "S1",
+    "propellant": "methalox",
+    "propellant_mass_t": 340.0,
+    "engine_count": 15,
+    "thrust_per_engine_kn": 785.0,
+    "nozzle_expansion_ratio": 12.0,
+    "reusable": true
+   },
+   {
+    "name": "S2",
+    "propellant": "hydrolox",
+    "propellant_mass_t": 190.0,
+    "engine_count": 2,
+    "thrust_per_engine_kn": 1475.0,
+    "nozzle_expansion_ratio": 120.0,
+    "reusable": false
+   }
+  ],
+  "fairing": {
+   "diameter_m": 6.0,
+   "length_m": 15.7,
+   "mass_t": 2.5362,
+   "max_q_pa": 54000.0
+  }
+ }
+]

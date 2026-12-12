@@ -1,0 +1,10 @@
+{
+ "blueprint_id": "uzay_lift2k_v1",
+ "phase": "ascent",
+ "spaceport_id": "earth_tanegashima",
+ "launch_azimuth_deg": 90.0,
+ "payload_mass_t": 25.8,
+ "program_id": "uzay_ascent_2k",
+ "booster_program_id": "uzay_booster_2k",
+ "dispersion_seed": 7
+}

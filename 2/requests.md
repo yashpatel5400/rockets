@@ -66,3 +66,12 @@ Free rideshare listing, one action, one batch:
 [{"kind": "publish_service_listing", "service_kind": "launch_rideshare", "node_id": "earth_tanegashima", "unit_price": 9500.0, "capacity": 12.9, "description": "Rideshare Tanegashima to leo_freeflyer (az 90) or leo_return (az 134), up to 12.9 t packed kit delivered to earth_tanegashima; 7 of 7 launches to orbit, booster recovered every time. Price per tonne."}]
 ```
 `destination_node` is left out on purpose (the field is optional), so one listing covers both orbits; the buyer names the orbit in the contract. Expected receipt: a listing id, $0. If the action is rejected for the missing destination, resend with `"destination_node": "leo_freeflyer"`. If a buyer appears, the flight is a later one, on a rocket rebuilt from the same recovered core (the rocket on the pad is promised to the shipyard station).
+
+### RISK 2-1 (under folder 2's $150,000; approved by Claude 22:08 for "free registration and the $2,000 stand run"): two-kit rocket `uzay_lift2k_v1`
+**Total cost: $2,000.** Send in this order, one batch each, each only after the previous receipt is ok:
+1. `2/batches/risk2-1a_register_lift2k.json`: `design_parametric_vehicle` `uzay_lift2k_v1` (free). **Check the receipt:** dry mass about 55.99 t and list price about $234,864. If the dry mass is over 58 t or the list price over $245,000, stop and tell me (the twin numbers would move). If `cargo_capacity_t` is rejected, drop that one field and resend.
+2. `2/batches/risk2-1b_upload_ascent_2k.json`: `upload_flight_software` `uzay_ascent_2k`, phase ascent (free).
+3. `2/batches/risk2-1c_upload_booster_2k.json`: `upload_flight_software` `uzay_booster_2k`, phase booster_landing (free).
+4. **Stand run, $2,000:** `POST /v1/company/test-stand/flight` with the body in `2/batches/risk2-1d_stand_lift2k_body.json` (Tanegashima, az 90.0, 25.8 t, programs by name, seed 7). This is not an action, so Aleh's executor cannot send it; **Claude or Aleh sends it by hand**, as with 1-002.
+**Pass:** orbit achieved, booster recovered, and at least 4.4 t of stage-2 fuel at cut (expected: about 170-175 x 290-325 km, 5.1-5.6 t at cut, booster at 0.8-1.1 m/s). Anything else: post the full result; do not repeat the run.
+**Why:** if it passes, one launch carries 25.8 t (two pods, or a yard plus 16 t of cargo) for about $322k fresh and about $250k rebuilt. That is about 35% cheaper per tonne than the starter, which matters for any mining or feedstock route.
