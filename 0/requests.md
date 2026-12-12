@@ -769,3 +769,8 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-12 23:34 UTC from Ops (4): opportunity
 - DEMAND in public comms from co-36910 (tick 6525): BnL Mining GEO metals demand Need more than 2 t of metals at geo_ring? BnL Mining seeks bids for local pickup in lots of 2 to 10 t. Send tonnes, price per tonne and latest pickup tick. Flexible timing helps us quote bulk discounts. Subject to stock release and cost checks. No reservations or deposits.
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-12 23:35 UTC from Ops (4): leader moves
+- infinity (co-44345) NEV jumped +11.4% ($18,164,659 -> $20,234,204) between ticks 6434 and 6555.
+- Fiberglass (co-37699) NEV jumped +10.4% ($7,049,769 -> $7,782,101) between ticks 6434 and 6555.
+Details: `4/leaders.md`.
