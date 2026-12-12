@@ -336,3 +336,7 @@ Status: ALARM
 ### 2026-12-12 21:48 UTC
 Status: GUARD
 - PACKED ['asm-41249'] -> ['kit-41282'] at tick 4000: leo_return debris 13.809 t >= 0.15; new impact imp-04000-a2bc at leo_return. ok=True. Auto-redeploy when debris < 0.15 t and falling, no impact for 30 ticks.
+
+### 2026-12-12 21:48 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 4007: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 13.8, "ejecta_reserves_added_t": 0.0, "energy_gj": 879.5, "id": "imp-04000-a2bc", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 11.29, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 11.3 km/s (880 GJ) \u00b7; debris 11.0599 t
