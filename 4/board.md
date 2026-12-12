@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 0 s ago, tick 4768). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 4768). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 4755):** `leo_return` **12.841 t** (CRITICAL, impacts last 30 ticks: 1) · `leo_freeflyer` **141.9214 t** (CRITICAL, impacts last 30 ticks: 1)
 
-**Updated:** 2026-12-12 22:20 UTC · **Game tick:** 4768
+**Updated:** 2026-12-12 22:21 UTC · **Game tick:** 4768
 
 ## Working on now
 
@@ -140,7 +140,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 |---|---|---|---|
 | recorder | WS stream -> SQLite, HTTP backfill | running | 2204 packets, seq 1497-3779, gaps 3 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-12 22:20 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-12 22:21 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
 | guard | pack away any station of ours on danger (4-003); redeploy (4-004) | stopped | armed |
 | license desk | accept license buys at our price (4-002) | running | waiting for APPROVED 4-001/4-002 |
@@ -202,14 +202,11 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x1
-- opportunities.py: `GET /v1/comms (public, no token)` x1
-- opportunities.py: `GET /v1/market/macro (public, no token)` x1
-- opportunities.py: `GET /v1/rfps (public, no token)` x1
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
+- none
 
 ## Log (newest first, last 10)
 
+- 2026-12-12 22:21 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:20 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:20 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 22:20 UTC: CRITICAL DEBRIS ALARM
@@ -219,4 +216,3 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 - 2026-12-12 22:19 UTC (tick 4744): ALARM
 - 2026-12-12 22:19 UTC: GUARD
 - 2026-12-12 22:19 UTC: WARN DEBRIS ALARM
-- 2026-12-12 22:19 UTC: CRITICAL DEBRIS ALARM
