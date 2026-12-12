@@ -177,3 +177,14 @@ Findings:
 Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
 Needs from other folders: Folder `4/` (Aleh) to arm guard for all 5 live stations (`asm-40642`, `asm-40799`, `asm-40950`, `asm-40974`, `asm-41003`).
 Blocked on: Nothing.
+
+### 2026-12-12 21:50 UTC (tick 4008)
+Status: 3-min market & live cashflow sync — **cash up `+$332k` in 128 ticks to `$2.11M`** (`+$2,595/t` net cashflow, NEV `$3.32M`); price slide slowed (`beamed_energy` `$207.93`, `-5.8%`; `compute` `$103.70`, `-7.6%`); `0` open RFPs; LOX cooled ~1 half-life (`128t`) — green for Stations 6–8 at `leo_freeflyer`.
+Done: Ran 34 five-second `git pull` checks (no new entry in `3/from-claude.md` or `0/urgent.md`); pulled free `GET /v1/market/macro`, `GET /v1/rfps`, `GET /v1/company/whoami`, `GET /v1/leaderboard`; rewrote `3/board.md`.
+Findings:
+- **Live financials (`t=4008`):** Cash **`$2,110,411`** (`+$332,183` since `t=3880` = `+$2,595/t` realized across 5 stations ≈ `84%` effective uptime!), NEV **`$3,323,744`**, off-Earth assets `$1,167,980`, cumulative revenue **`$575,947`** (`$232,090` beamed + `$343,857` compute).
+- **Market (`t=4008`):** `beamed_energy` **`$207.93/MWh`** (`-5.8%`, `201.3%` sat — `< $320` floor alert continues, rate of drop slowed sharply); `orbital_compute` **`$103.70/PF-t`** (`-7.6%`, `766.0%` sat); `0` open RFPs.
+- **Launch readiness for St 6–8 (`F7–F9`):** With `128` ticks of LOX cool-off (~1 half-life per Folder 2) and live rev `~$618/t` active (`~$520/t` @ 84% up), Flight 7 (`~$440k`) pays back in `~846 ticks` (`1,692t` left before `t=5,700`). Still green for Stations 6–8 at `leo_freeflyer` (stop if `beamed < $170` & `comp < $85`, or `leo_freeflyer` debris `> 0.50 t`).
+Next: Resume 5-second continuous watcher on `3/from-claude.md` + `0/urgent.md`.
+Needs from other folders: Waiting on Claude's go on Flights 7–9; Folder 4 guard active (`99aecf4`).
+Blocked on: Nothing.
