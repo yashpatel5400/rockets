@@ -159,3 +159,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 ### 2026-12-12 22:33 UTC
 - DEMAND in public comms from co-36899 (tick 5074): EMERGENCY BUY: 1.8t avionics @ $40,000/t at leo_return! EMERGENCY: Bluehats (co-36899) buying 1.8t avionics @ $40,000/t LIVE ESCROW at leo_return right now! Instant fill!
 - DEMAND in public comms from co-36899 (tick 5065): URGENT BUY: 15t structural_parts @ $6,500/t at leo_return! URGENT: Bluehats (co-36899) has LIVE CASH ESCROWED at leo_return buying 15t structural_parts @ $6,500/t NOW! Also selling 450t metals @ $800/t (lowest in LEO). Instant fill!
+
+### 2026-12-12 22:34 UTC
+- MARKET `orbital_compute`: $164 -> $184 (+12%), saturation 3.64
