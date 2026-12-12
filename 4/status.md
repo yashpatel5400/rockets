@@ -1542,3 +1542,13 @@ Status: GUARD
 ### 2026-12-12 22:54 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-46119 health fell 1.00% in one tick (0.9100 -> 0.9000) at tick 5563
+
+### 2026-12-12 22:55 UTC (tick 5583)
+Status: ALARM
+- ALARM: asm-46223 at 428 K (> 370 K), tick 5581
+- ALARM: EVENT subsystem_fault at tick 5582: {"category": "subsystem_fault", "company_id": "co-38121", "message": "TELEMETRY ANOMALY [thermal_bus] on uzay_geo_pod_1 (asm-46223) at leo_freeflyer: Thermal bus overheating at 428.5K (>395K triggers avionics meltdown) \u2014 engage active coolant_loop & throttle duty_cycle", "severity": "warning", 
+- ALARM: asm-46222 at 427 K (> 370 K), tick 5582
+
+### 2026-12-12 22:55 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-46120 health fell 1.00% in one tick (0.9100 -> 0.9000) at tick 5563
