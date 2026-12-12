@@ -435,3 +435,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-12 21:57 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-41607 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 4204
+
+### 2026-12-12 21:57 UTC (tick ~4185)
+- **Guard save #2:** impact `imp-04156-40f3` at leo_freeflyer (debris 8.24 t) at tick 4156. All 5 pods (asm-40642/40799/40950/40974/41003) packed in ONE batch, 4.5 s from detection, receipts ok -> kits kit-41786..41790. Auto-redeploy when debris < 0.15 t and falling with no impact for 30 ticks (cycle 1 of 3 there). The clean orbit is no longer clean.
+- **Improver started** (user's standing order while they are away): every ~60 ticks it scores each money line, posts cuts, and keeps 3 experiments open as REQUESTs 4-X<n>. Sends only the exact apply/rollback batch after APPROVED; report in 4/improve.md, log in 4/experiments.md. Proposed so far: 4-X1 (pilot duty 0.55 -> 0.80), 4-X2 (pad/dish fee -40%).

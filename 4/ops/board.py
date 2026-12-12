@@ -166,6 +166,7 @@ def render():
         f"| alarms | scan stream every 10 s -> 4/status.md | {'running' if alive('alarms') else 'stopped'} | {notes.get('alarms_last', 'no alarms')} |",
         f"| board | rewrite this page every 5 min | {'running' if alive('board') else 'stopped'} | {utc()} |",
         f"| debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | {'running' if alive('debris') else 'stopped'} | see top of page |",
+        f"| improver | analyse money lines, propose cuts, keep 3 experiments (4-X<n>) open, roll back losers; see improve.md | {'running' if alive('improver') else 'stopped'} | sends only exact approved apply/rollback batches |",
         f"| guard | pack away any station of ours on danger (4-003); redeploy (4-004) | {'running' if alive('guard') else 'stopped'} | {'armed' if 'APPROVED 4-003' in open(REPO / '4' / 'from-claude.md').read() else 'built, waiting for APPROVED 4-003'} |",
         f"| license desk | accept license buys at our price (4-002) | {'running' if alive('license') else 'stopped'} | {'armed' if 'APPROVED 4-002' in open(REPO / '4' / 'from-claude.md').read() else 'waiting for APPROVED 4-001/4-002'} |",
         f"| scrap seller | sell stage scrap at leo_return (4-005) | {'running' if alive('scrap') else 'stopped'} | {'armed' if 'APPROVED 4-005' in open(REPO / '4' / 'from-claude.md').read() else 'waiting for APPROVED 4-005'} |",
