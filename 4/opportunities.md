@@ -178,3 +178,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 ### 2026-12-12 22:42 UTC
 - DM TO US (seq 5193): {'body': 'URGENT - collaborate with Starbound. The leo_return debris cascade is destroying fleets (New Atlantis lost theirs). We survived: on-site repair, deep reserves (rank #2), proven CargoTug-2. We help your team survive & rebuild - repair, blueprint licenses, capital co-funding - and take just a small 5% of what we help you earn. No upfront cost to you. Alone, your fleet is at risk; together 
 - MARKET `beamed_energy`: $247 -> $295 (+20%), saturation 0.96
+
+### 2026-12-12 22:43 UTC
+- MARKET `orbital_compute`: $184 -> $162 (-12%), saturation 4.35

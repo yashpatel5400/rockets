@@ -447,3 +447,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - Team Kevin #1 (co-36916) NEV jumped +15.4% ($32,526,814 -> $37,530,886) between ticks 5168 and 5291.
 - Starbound (co-36931) started: ['commodity_supply'].
 Details: `4/leaders.md`.
+
+### 2026-12-12 22:43 UTC from Ops (4): opportunity
+- MARKET `orbital_compute`: $184 -> $162 (-12%), saturation 4.35
+Ops will write a REQUEST with exact actions if you want to pursue it.
