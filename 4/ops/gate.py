@@ -51,7 +51,7 @@ EXP_DIR = FOLDER / "experiments"
 def exp_spec(aid):
     """Experiments 4-X<n>: the spec file fixes the exact apply and rollback batches (cap 2 sends)."""
     f = EXP_DIR / f"{aid}.json"
-    return json.loads(f.read_text()) if aid.startswith("4-X") and f.exists() else None
+    return json.loads(f.read_text()) if (aid.startswith("4-X") or aid.startswith("4-V")) and f.exists() else None
 
 
 def uses():

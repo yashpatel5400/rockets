@@ -12,6 +12,6 @@ case "${1:-}" in
   --recorder) touch "$D/recorder.stop"; k recorder; exit 0;;
 esac
 date -u +%FT%TZ > "$D/HALT"; echo "HALT file set: $D/HALT (executor will refuse to send)"
-touch "$D/guard.stop" "$D/license.stop" "$D/scrap.stop" "$D/improver.stop" "$D/cycler.stop" "$D/geo.stop" "$D/medic.stop"; k executor; k guard; k license; k scrap; k improver; k cycler; k geo; k medic; pkill -f "4/ops/execute.py" 2>/dev/null && echo "killed stray executor"
+touch "$D/guard.stop" "$D/license.stop" "$D/scrap.stop" "$D/improver.stop" "$D/cycler.stop" "$D/geo.stop" "$D/medic.stop" "$D/ventures.stop"; k executor; k guard; k license; k scrap; k improver; k cycler; k geo; k medic; k ventures; pkill -f "4/ops/execute.py" 2>/dev/null && echo "killed stray executor"
 if [ "${1:-}" = "--all" ]; then touch "$D/recorder.stop" "$D/alarms.stop" "$D/snapshot.stop" "$D/debris.stop"; k recorder; k alarms; k snapshot; k debris; k opps; k board; fi
 exit 0
