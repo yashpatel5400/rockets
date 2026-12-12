@@ -314,3 +314,21 @@ Every batch sent, with its approval id. Newest at the bottom.
 - reaction: POST at 22:15:16 UTC
   - tick 4639 ok=False: unknown assembly 'asset:iss'
 - **NOT OK: agent stops this line of action and waits for a human.**
+
+### 4-JV1 use 1/5 (agent, 2026-12-12 22:15 UTC, tick 4653 -> 4654)
+- why: JV1 first step: broadcast + DMs to top 10 (free)
+- idempotency_key: `uzay-4-JV1-1-645ee27618c7d6e3`  HTTP: 200
+- actions: `[{"kind": "send_comms", "recipient_id": null, "topic": "JV: rare_earths supplier wanted (50/50)", "body": "uzay seeks a rare_earths supplier. We hold a processor refinery kit ready for orbit and a working shipyard at leo_return. Deliver rare_earths at leo_return; we refine to refined_rare (0.48 t per 1.6 t) and sell it (bids up to $120k/t; rare-metals demand ~258 t/tick, zero supply). Proposal: 50/50 of sale value, paid by an engine-enforced consortium split. Reply with tonnes and timing."}, {"kind": "send_comms", "recipient_id": "co-36927", "topic": "JV offer from uzay: rare_earths -> refined_rare, 50/50", "body": "uzay seeks a rare_earths supplier. We hold a processor refinery kit ready fo`
+- cash before: 2004061.92  after: 2004061.92
+- reaction: POST at 22:15:53 UTC
+  - tick 4654 ok=True: sent comms message msg-43193
+  - tick 4654 ok=True: sent comms message msg-43194
+  - tick 4654 ok=True: sent comms message msg-43195
+  - tick 4654 ok=True: sent comms message msg-43196
+  - tick 4654 ok=True: sent comms message msg-43197
+  - tick 4654 ok=True: sent comms message msg-43198
+  - tick 4654 ok=True: sent comms message msg-43199
+  - tick 4654 ok=True: sent comms message msg-43200
+  - tick 4654 ok=True: sent comms message msg-43201
+  - tick 4654 ok=True: sent comms message msg-43202
+  - tick 4654 ok=True: sent comms message msg-43203
