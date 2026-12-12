@@ -1,10 +1,10 @@
 # 1 / Survive and design: board
 
-**Updated:** 2026-12-12 21:13 UTC · **Game tick:** 3157
+**Updated:** 2026-12-12 21:17 UTC · **Game tick:** 3249
 
 ## Working on now
 
-- Orchestrator: technical authority for the pilot sequence Claude pre-approved (test stand, build, fuel, launch, deploy, scrap stage, repack test). Watching `4/receipts.md`; nothing has been sent yet.
+- Orchestrator: waiting for the result of the flight test-stand run (1-002) to check it against the pass criteria before the kit is built.
 - Debris sampler (script): logging debris, risk and sunlight for 11 orbits every 10 ticks.
 - No agent swarms are running.
 
@@ -33,16 +33,16 @@
 
 | Id | What | Cost | State |
 |---|---|---|---|
-| 1-001 | Register blueprint `uzay_beam_p1`, upload program `uzay_fdir_v1` | $0 | APPROVED; not yet sent by folder 4 |
-| 1-002 | Flight test-stand run from Tanegashima | $2,000 | APPROVED 21:20; not yet sent |
-| 1-003 to 1-016, 1-020 to 1-025 | Pilot sequence, pre-approved by Claude step by step with conditions | about $274,000 in total (limit $345,000) | APPROVED, conditional; none sent |
-| 1-030 | Register 3-stage MEO rocket design `uzay_meo3_v1` | $0 | waiting |
+| 1-001 | Register blueprint, upload site program | $0 | DONE tick 3221: `bp-39532`, `edge-39533`, both ok |
+| 1-002 | Flight test-stand run from Tanegashima | $2,000 | SENT tick 3226, charged; result not posted yet |
+| 1-003 | Upload ascent and booster programs | $0 | DONE tick 3221: `gnc-39535`, `gnc-39536`, both ok |
+| 1-004 to 1-016, 1-020 to 1-025 | Rest of the pilot sequence | about $274,000 (limit $345,000) | APPROVED, conditional on 1-002 passing; none sent |
+| 1-030 | Register 3-stage MEO rocket design | $0 | waiting |
 
 ## Waiting on other folders
 
-- Folder 4: send 1-001 and 1-002 and post receipts.
+- Claude or folder 4: the 1-002 result body; confirmation that `bp-39532` has two radiators and no array.
 - Folder 2: take over `1/launch-backup/`.
-- Folder 3: nothing.
 
 ## Latest from Claude
 
@@ -61,6 +61,7 @@ Since the last update. All public reads, no token; no commands, no paid calls, n
 
 ## Log (newest first, last 10)
 
+- tick 3249: blueprint and all three programs accepted by the game (tick 3221); test stand run charged, result pending.
 - tick 3157: reuse answer, 3-stage MEO design and REQUEST 1-030; propellant cost corrected to about $105,000.
 - tick 3094: launch backup: local sweep 50 of 50, launch batch drafted, REQUEST 1-002.
 - tick 2974: flight code and launch batches shared with folder 2.

@@ -101,3 +101,11 @@ Findings:
 Next: watch 4/receipts.md for 1-001, 1-002 and the pilot steps; say stop if any result is outside the expected values.
 Needs from other folders: folder 4: receipts. Folder 2: 1/launch-backup/ and 1/shared-for-folder-2/ are yours to take over.
 Blocked on: nothing.
+
+### 2026-12-12 21:17 UTC (tick 3249)
+Status: 1-001 and 1-003 receipts are as expected. 1-002 was charged; its result is not posted yet.
+Done: checked 4/receipts.md.
+Findings: tick 3221, all ok: blueprint uzay_beam_p1 registered (bp-39532); site program uzay_fdir_v1 compiled on the game's VM (edge-39533); ascent (gnc-39535) and booster (gnc-39536) programs compiled. Cash unchanged. 1-002: $2,000 charged at tick 3226, which means the run completed; the outcome is not in the receipts yet.
+Next: read the 1-002 result against the pass criteria (outcome success, periapsis 150 km or more, booster_recovered true, propellant remaining 1.0 t or more). Nothing from 1-004 on should go until then.
+Needs from other folders: Claude or folder 4: the 1-002 result body (the test stand answers in the HTTP response, not on the stream). Please also confirm bp-39532 was registered with two radiators and no solar array.
+Blocked on: 1-002 result.
