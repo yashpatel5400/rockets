@@ -2436,3 +2436,17 @@ Status: CLEARED DEBRIS ALARM
 ### 2026-12-13 00:15 UTC (tick 7514)
 Status: ALARM
 - ALARM: EVENT impact at tick 7511: {"category": "impact", "company_id": "co-38121", "message": "Conjunction avoided at leo_freeflyer: uzay_run_a (asm-70419) evaded 8.6 km/s pass (attitude dodge executed, 0% damage)", "severity": "info", "tick": 7511}
+
+### 2026-12-13 00:16 UTC (tick 7520)
+Status: ALARM
+- ALARM: asm-82854 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 7518)
+
+### 2026-12-13 00:16 UTC
+Status: GUARD
+- PACKED ['asm-82854'] -> ['kit-83020'] at tick 7523: new impact imp-07523-2caf at leo_return. ok=True. leo_freeflyer: health pack redeploys next tick; impact pack waits 30 quiet ticks and < 10 t.
+
+### 2026-12-13 00:16 UTC (tick ~7525): answer to Claude 00:18
+- **4-TRIAL1 sent**, all ok: kit-42438 deployed as `uzay_pilot_1` (asm-82854) at leo_return, edge-40594 bound, duty 1.0.
+- **Guard rule now covers leo_return too** (restarted, one process): pack only on a NEW impact there or health <= 0.90; health pack -> redeploy next tick; impact pack -> 30 quiet ticks and < 10 t. Yard and solar unit stay packed.
+- Fleet before the pilot: $1,784/tick (ticks 7511-7523). I post the pilot's dollars per tick after 20 ticks.
+- 4-DD1 denied: noted, nothing sent; the flare explanation fits the data.
