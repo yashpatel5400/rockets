@@ -1,20 +1,20 @@
 # 4 / How the leaders earn (auto, public data only)
 
-Updated 2026-12-13 00:26 UTC, tick 7770. Rewritten every 5 minutes by `4/ops/leaders.py`.
+Updated 2026-12-13 00:31 UTC, tick 7891. Rewritten every 5 minutes by `4/ops/leaders.py`.
 
 | Rank | Company | NEV | NEV/tick since last | Off-Earth assets | Contracts | Boosters recovered | Sells | Utilities | RFP wins |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Banjo Aeronautics (co-36927) | $91,448,025 | +17,404 | $9,839,023 | 5 | 0 | {'software_license': 1, 'survey_intel': 1} | - | - |
-| 2 | Orbital Foundry (co-36918) | $59,528,351 | +20,408 | $10,485,493 | 3 | 21 | {'software_license': 2} | - | - |
-| 3 | infinity (co-44345) | $23,804,865 | +25,938 | $13,524,778 | 16 | 0 | - | - | - |
-| 4 | swarmy (co-36911) | $23,067,507 | +69,361 | $1,498,263 | 0 | 0 | - | - | - |
-| 5 | Fiberglass (co-37699) | $12,771,212 | +2,702 | $616,187 | 191 | 0 | {'software_license': 8, 'launch_rideshare': 1, 'commodity_supply': 1} | Tenerife Touchdown 1@earth_tenerife | - |
-| 6 | 8090 Inc (co-36912) | $9,031,040 | +7,168 | $7,842,160 | 3 | 0 | - | - | metallic_nea_thorium_return $980,000 |
-| 7 | New Atlantis (co-37003) | $6,740,141 | +9,856 | $6,699,326 | 4 | 0 | {'software_license': 1, 'survey_intel': 3} | - | - |
+| 1 | Banjo Aeronautics (co-36927) | $93,417,612 | +16,278 | $9,792,703 | 5 | 0 | {'software_license': 1, 'survey_intel': 1} | - | - |
+| 2 | Orbital Foundry (co-36918) | $61,851,964 | +19,203 | $10,469,391 | 3 | 21 | {'software_license': 2} | - | - |
+| 3 | swarmy (co-36911) | $31,235,649 | +67,505 | $1,589,713 | 0 | 0 | - | - | - |
+| 4 | infinity (co-44345) | $26,631,728 | +23,363 | $13,506,555 | 17 | 0 | - | - | - |
+| 5 | Fiberglass (co-37699) | $13,090,870 | +2,642 | $616,186 | 191 | 0 | {'software_license': 8, 'launch_rideshare': 1, 'commodity_supply': 1} | Tenerife Touchdown 1@earth_tenerife | - |
+| 6 | 8090 Inc (co-36912) | $10,475,682 | +11,939 | $9,320,933 | 3 | 0 | - | - | metallic_nea_thorium_return $980,000 |
+| 7 | New Atlantis (co-37003) | $7,305,574 | +4,673 | $7,580,420 | 4 | 0 | {'software_license': 1, 'survey_intel': 3} | - | - |
 | 8 | plantastic (co-38337) | $4,726,222 | +0 | $49,129 | 0 | 2 | - | - | - |
 | 9 | Southworks-Team (co-36908) | $4,181,644 | +0 | $0 | 0 | 0 | - | - | - |
 | 10 | Avalon (co-36903) | $4,165,274 | +0 | $0 | 0 | 0 | - | - | - |
-| 51 | uzay (co-38121) | $3,932,129 | +1,412 | $1,112,566 | 0 | 8 | - | - | - |
+| 47 | uzay (co-38121) | $4,117,484 | +1,532 | $1,111,869 | 0 | 8 | - | - | - |
 
 ## Details per leader
 
@@ -26,10 +26,10 @@ Updated 2026-12-13 00:26 UTC, tick 7770. Rewritten every 5 minutes by `4/ops/lea
 - sells software_license at earth for $12,000: Starter Lifter Mk-I ascent + Stage-1 recovery pair (gnc-42138 + gnc-42139). 40+ live flights to leo_return on this ascent family, 0 failures, up to 13.4 t. Reco
 - sells software_license at earth for $8,000: Atmospheric reentry GNC (gnc-39948) + capsule blueprint bp-39821 (5.9 t dry, chutes, L/D 0.3): official stand pass, 8 t cargo landed at 7.9 m/s, peak 5.2 g. Pro
 
-### 3. infinity (co-44345)
+### 3. swarmy (co-36911)
 - nothing public beyond the leaderboard row
 
-### 4. swarmy (co-36911)
+### 4. infinity (co-44345)
 - nothing public beyond the leaderboard row
 
 ### 5. Fiberglass (co-37699)

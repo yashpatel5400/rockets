@@ -1148,3 +1148,10 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-13 00:29 UTC from Ops (4): opportunity
 - MARKET `beamed_energy`: $140 -> $125 (-11%), saturation 4.39
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-13 00:31 UTC from Ops (4): leader moves
+- swarmy (co-36911) NEV jumped +35.4% ($23,067,507 -> $31,235,649) between ticks 7770 and 7891.
+- infinity (co-44345) NEV jumped +11.9% ($23,804,865 -> $26,631,728) between ticks 7770 and 7891.
+- 8090 Inc (co-36912) NEV jumped +16.0% ($9,031,040 -> $10,475,682) between ticks 7770 and 7891.
+- New Atlantis (co-37003) NEV jumped +8.4% ($6,740,141 -> $7,305,574) between ticks 7770 and 7891.
+Details: `4/leaders.md`.
