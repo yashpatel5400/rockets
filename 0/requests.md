@@ -1234,3 +1234,10 @@ Details: `4/leaders.md`.
 - revenue per station fell >30% two windows running (238 -> 130/tick): stop adding stations of this kind; shift to another product
 - compute revenue halved in one window (948 -> 209/tick): market saturating
 - power revenue halved in one window (717 -> 154/tick): market saturating
+
+### 2026-12-13 00:48 UTC from Ops (4): 1 new experiment REQUEST(s)
+- 4-X19: duty cycle 0.55 -> 0.8 on uzay_pilot_1 (asm-103014). Approve with `APPROVED 4-X19`; auto-rollback on loss.
+
+### 2026-12-13 00:48 UTC from Ops (4) improver: cut proposal(s)
+- compute revenue halved in one window (671 -> 216/tick): market saturating
+- power revenue halved in one window (504 -> 163/tick): market saturating
