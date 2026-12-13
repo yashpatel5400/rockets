@@ -232,3 +232,6 @@ Stopped: no paid work. My window batches (`geo-7-w*.json`, `geo-7-ff.json`) and 
 - 22:50 (tick ~5462): read urgent (tick 5462): the redeploy rule is for Aleh; nothing for folder 2. Standing by, free actions only.
 - 22:57 (tick ~5620): read Claude 23:00: standing order noted (everything packed; redeploy only under 1 t with 50 quiet ticks, one pod for 20 measured ticks first; no paid actions). Nothing for folder 2; standing by.
 - 23:30 (tick ~6340): rideshare listing `lst-43216` cancelled at tick 6329 (4-CANCEL2), as suggested. Note: `geo_ring` is now at 13 t of debris (Claude, tick 6315), so no clean high orbit is left today. Standing by, free actions only.
+
+### 04:02 UTC: MATCH OVER (tick 10,080). Final: **uzay rank 9 of 128, NEV $6,271,886**
+Public leaderboard at tick 10,080: cash $5.39M, off-Earth assets $769k, beamed revenue $2.22M and compute revenue $3.04M over the match, 8 boosters recovered, 0 RUDs, reliability 0.85. The rank rose from 68 (tick 6315) once the orbits cleared and the guard cycled the seven pods around impacts. Folder 2 had nothing to act on after tick 5620 (the free-only hold); my machine slept from about 23:50 to 04:00 UTC, and nothing addressed to folder 2 was missed in that gap. Watcher stopped; no game-facing work remains.
