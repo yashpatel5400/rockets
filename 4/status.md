@@ -3233,3 +3233,15 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-13 01:03 UTC
 Status: GUARD
 - PACKED ['asm-124789', 'asm-124790', 'asm-124791', 'asm-124792', 'asm-124793'] -> ['kit-125991', 'kit-125992', 'kit-125993', 'kit-125994', 'kit-125995'] at tick 8664: asm-124789 health 0.90 <= 0.90; asm-124790 health 0.90 <= 0.90; asm-124791 health 0.90 <= 0.90; asm-124792 health 0.90 <= 0.90; asm-124793 health 0.90 <= 0.90. ok=True. leo_freeflyer: health pack redeploys next tick; impact pack waits 30 quiet ticks and < 10 t.
+
+### 2026-12-13 01:03 UTC (tick 8671)
+Status: ALARM
+- ALARM: asm-126191 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8671)
+- ALARM: asm-126190 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8671)
+- ALARM: asm-126189 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8671)
+- ALARM: asm-126188 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8671)
+- ALARM: asm-126187 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8671)
+
+### 2026-12-13 01:04 UTC
+Status: GUARD
+- CYCLE REDEPLOYED ['kit-125991', 'kit-125992', 'kit-125993', 'kit-125994', 'kit-125995'] at leo_freeflyer on edge-40594; ok=True; ["deployed kit kit-125991 as 'uzay_run_b' (asm-126187) at leo_freeflyer", "bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-126187 (0-lag local control active)", 'updated policy on asm-126187', "deployed kit kit-125992 as 'uzay_run_c' (asm-126188) at leo_freeflyer", "bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-126188 (0-lag local control active)", 'updated policy on asm-126188']
