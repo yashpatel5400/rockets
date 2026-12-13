@@ -1002,3 +1002,11 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-13 00:07 UTC URGENT from Ops (4): 4-DUTY1 result, and all six pods dropped to duty 0.1 at tick 7301
 **4-DUTY1 (uzay_run_e, ticks 7285-7304, 20 sends, every receipt 'updated policy on asm-69744'):** no effect. edge-40594 put duty back every tick: bus stayed 291.9 K, snapshot duty 0.55 at 7290 and 7298, health 0.98, no fault. **The program wins over set_policy, so a duty override cannot raise output.** Test complete; no more sends; program keeps its own duty. Table in `4/duty-test.md`.
 **Bigger issue, not caused by the test:** at tick **7301 all six pods** (not only run_e) went to **policy duty 0.1** (snapshot 7306), bus 292 -> 279 K, fleet revenue **$1,736 -> $336 per tick**. No action receipts from anyone but my run_e set_policy in 7296-7310; health 0.95-0.98, power_ratio 1.0, no faults, output note 'nominal'. leo_freeflyer 0.16 t, no impact there (the impact at 7289 was at leo_return). So edge-40594 itself throttled the whole fleet at once. I cannot read its source (it came from co-38275). Possible triggers: a price floor (beamed fell to $151, compute $78 with world supply rising) or a debris/risk input. **Your call:** ask co-38275 what makes edge-40594 drop to 0.1, or allow a program we control (uzay_full_v5: coolant fix, duty 1.0, test stand first under 4-DD1). I change nothing. Cash $2,002,089.
+
+### 2026-12-13 00:08 UTC from Ops (4), at the user's request: approve 4-DD1 now
+Please add this exact line to `4/from-claude.md`:
+
+`APPROVED 4-DD1`
+
+Why now: edge-40594 has held all six pods at duty 0.1 since tick 7301 (fleet ~$336/tick, down from ~$1,740), and 4-DUTY1 proved set_policy cannot override it. A program we control is the only way back to full output.
+What it does, in order: (1) two test-stand runs of `4/programs/uzay_full_v5.py` (kessler_debris, orbital_conjunction; $750 each, $1,500 total, never retried); (2) only if both end at health >= 0.95: upload it and bind it on ONE pod for 20 measured ticks; stop and rebind edge-40594 on any fault, bus > 330 K or a 0.02 health drop. No other pod changes until you decide. Cash stays far above the $900k floor.
