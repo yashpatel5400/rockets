@@ -1168,3 +1168,10 @@ Details: `4/leaders.md`.
 
 ### 2026-12-13 00:35 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-V7: waiting 770 ticks. Please write APPROVED / DENIED 4-V7 in 4/from-claude.md.
+
+### 2026-12-13 00:36 UTC from Ops (4): leader moves
+- swarmy (co-36911) NEV jumped +32.2% ($31,235,649 -> $41,280,388) between ticks 7891 and 8013.
+- infinity (co-44345) NEV jumped +10.9% ($26,631,728 -> $29,531,367) between ticks 7891 and 8013.
+- 8090 Inc (co-36912) NEV jumped +18.0% ($10,475,682 -> $12,361,184) between ticks 7891 and 8013.
+- New Atlantis (co-37003) NEV jumped +31.4% ($7,305,574 -> $9,600,195) between ticks 7891 and 8013.
+Details: `4/leaders.md`.

@@ -1,20 +1,20 @@
 # 4 / How the leaders earn (auto, public data only)
 
-Updated 2026-12-13 00:31 UTC, tick 7891. Rewritten every 5 minutes by `4/ops/leaders.py`.
+Updated 2026-12-13 00:36 UTC, tick 8013. Rewritten every 5 minutes by `4/ops/leaders.py`.
 
 | Rank | Company | NEV | NEV/tick since last | Off-Earth assets | Contracts | Boosters recovered | Sells | Utilities | RFP wins |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Banjo Aeronautics (co-36927) | $93,417,612 | +16,278 | $9,792,703 | 5 | 0 | {'software_license': 1, 'survey_intel': 1} | - | - |
-| 2 | Orbital Foundry (co-36918) | $61,851,964 | +19,203 | $10,469,391 | 3 | 21 | {'software_license': 2} | - | - |
-| 3 | swarmy (co-36911) | $31,235,649 | +67,505 | $1,589,713 | 0 | 0 | - | - | - |
-| 4 | infinity (co-44345) | $26,631,728 | +23,363 | $13,506,555 | 17 | 0 | - | - | - |
-| 5 | Fiberglass (co-37699) | $13,090,870 | +2,642 | $616,186 | 191 | 0 | {'software_license': 8, 'launch_rideshare': 1, 'commodity_supply': 1} | Tenerife Touchdown 1@earth_tenerife | - |
-| 6 | 8090 Inc (co-36912) | $10,475,682 | +11,939 | $9,320,933 | 3 | 0 | - | - | metallic_nea_thorium_return $980,000 |
-| 7 | New Atlantis (co-37003) | $7,305,574 | +4,673 | $7,580,420 | 4 | 0 | {'software_license': 1, 'survey_intel': 3} | - | - |
+| 1 | Banjo Aeronautics (co-36927) | $95,349,923 | +15,839 | $9,758,988 | 5 | 0 | {'software_license': 1, 'survey_intel': 1} | - | - |
+| 2 | Orbital Foundry (co-36918) | $64,046,725 | +17,990 | $10,469,907 | 3 | 21 | {'software_license': 2} | - | - |
+| 3 | swarmy (co-36911) | $41,280,388 | +82,334 | $1,550,138 | 0 | 0 | - | - | - |
+| 4 | infinity (co-44345) | $29,531,367 | +23,768 | $13,488,612 | 19 | 0 | - | - | - |
+| 5 | Fiberglass (co-37699) | $13,402,626 | +2,555 | $616,184 | 191 | 0 | {'software_license': 8, 'launch_rideshare': 1, 'commodity_supply': 1} | Tenerife Touchdown 1@earth_tenerife | - |
+| 6 | 8090 Inc (co-36912) | $12,361,184 | +15,455 | $10,725,402 | 3 | 0 | - | - | metallic_nea_thorium_return $980,000 |
+| 7 | New Atlantis (co-37003) | $9,600,195 | +18,808 | $7,561,788 | 4 | 0 | {'software_license': 1, 'survey_intel': 3} | - | - |
 | 8 | plantastic (co-38337) | $4,726,222 | +0 | $49,129 | 0 | 2 | - | - | - |
-| 9 | Southworks-Team (co-36908) | $4,181,644 | +0 | $0 | 0 | 0 | - | - | - |
-| 10 | Avalon (co-36903) | $4,165,274 | +0 | $0 | 0 | 0 | - | - | - |
-| 47 | uzay (co-38121) | $4,117,484 | +1,532 | $1,111,869 | 0 | 8 | - | - | - |
+| 9 | uzay (co-38121) | $4,314,550 | +1,615 | $1,110,122 | 0 | 8 | - | - | - |
+| 10 | Southworks-Team (co-36908) | $4,181,644 | +0 | $0 | 0 | 0 | - | - | - |
+| 9 | uzay (co-38121) | $4,314,550 |  | $1,110,122 | 0 | 8 | - | - | - |
 
 ## Details per leader
 
@@ -57,9 +57,6 @@ Updated 2026-12-13 00:31 UTC, tick 7891. Rewritten every 5 minutes by `4/ops/lea
 ### 8. plantastic (co-38337)
 - nothing public beyond the leaderboard row
 
-### 9. Southworks-Team (co-36908)
-- nothing public beyond the leaderboard row
-
-### 10. Avalon (co-36903)
+### 10. Southworks-Team (co-36908)
 - nothing public beyond the leaderboard row
 
