@@ -1222,3 +1222,10 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - revenue per station fell >30% two windows running (250 -> 119/tick): stop adding stations of this kind; shift to another product
 - compute revenue halved in one window (998 -> 315/tick): market saturating
 - power revenue halved in one window (751 -> 232/tick): market saturating
+
+### 2026-12-13 00:46 UTC from Ops (4): leader moves
+- swarmy (co-36911) NEV jumped +19.7% ($51,223,063 -> $61,305,195) between ticks 8134 and 8255.
+- infinity (co-44345) NEV jumped +8.0% ($32,022,922 -> $34,573,619) between ticks 8134 and 8255.
+- 8090 Inc (co-36912) NEV jumped +7.0% ($13,893,452 -> $14,872,378) between ticks 8134 and 8255.
+- New Atlantis (co-37003) NEV jumped +16.9% ($8,696,145 -> $10,161,746) between ticks 8134 and 8255.
+Details: `4/leaders.md`.
