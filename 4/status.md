@@ -2555,3 +2555,7 @@ Status: ALARM
 ### 2026-12-13 00:21 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-86427 health fell 1.00% in one tick (0.9900 -> 0.9800) at tick 7659
+
+### 2026-12-13 00:22 UTC (tick 7669)
+Status: ALARM
+- ALARM: asm-69744 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7668)
