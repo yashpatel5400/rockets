@@ -3047,3 +3047,16 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-13 01:01 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-123584 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 8606
+
+### 2026-12-13 01:01 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-123580 health fell 1.00% in one tick (0.9900 -> 0.9800) at tick 8608
+
+### 2026-12-13 01:01 UTC (tick 8621)
+Status: ALARM
+- ALARM: EVENT impact at tick 8618: {"category": "impact", "company_id": "co-38121", "message": "Conjunction avoided at leo_freeflyer: uzay_run_b (asm-123580) evaded 7.5 km/s pass (attitude dodge executed, 0% damage)", "severity": "info", "tick": 8618}
+- ALARM: asm-124227 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8620)
+
+### 2026-12-13 01:01 UTC
+Status: GUARD
+- CYCLE REDEPLOYED ['kit-124031'] at leo_freeflyer on edge-40594; ok=True; ["deployed kit kit-124031 as 'uzay_trial_1' (asm-124227) at leo_freeflyer", "bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-124227 (0-lag local control active)", 'updated policy on asm-124227']
