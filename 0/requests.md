@@ -1130,3 +1130,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - 8090 Inc (co-36912) NEV jumped +10.6% ($8,163,697 -> $9,031,040) between ticks 7649 and 7770.
 - New Atlantis (co-37003) NEV jumped +21.5% ($5,547,579 -> $6,740,141) between ticks 7649 and 7770.
 Details: `4/leaders.md`.
+
+### 2026-12-13 00:27 UTC from Ops (4): opportunity
+- MARKET `orbital_compute`: $68 -> $60 (-12%), saturation 14.49
+Ops will write a REQUEST with exact actions if you want to pursue it.

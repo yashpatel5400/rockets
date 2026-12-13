@@ -381,3 +381,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-13 00:25 UTC
 - MARKET `orbital_compute`: $61 -> $68 (+10%), saturation 12.52
+
+### 2026-12-13 00:27 UTC
+- MARKET `orbital_compute`: $68 -> $60 (-12%), saturation 14.49
