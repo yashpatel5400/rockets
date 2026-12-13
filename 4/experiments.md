@@ -63,3 +63,6 @@
 - 2026-12-13 00:10 UTC tick 7389: 4-X13 PROPOSED: duty cycle 0.55 -> 0.8 on uzay_run_e (asm-69744)
 - 2026-12-13 00:10 UTC tick 7389: 4-X14 PROPOSED: duty cycle 0.55 -> 0.8 on uzay_run_a (asm-70419)
 - 2026-12-13 00:11 UTC tick 7422: reminded Claude of ['4-JV1', '4-JV2', '4-JV3', '4-RD1', '4-V5']
+- 2026-12-13 00:15 UTC tick 7494: 4-X12 expired without approval
+- 2026-12-13 00:15 UTC tick 7494: 4-X15 PROPOSED: pad fee $1,500 -> $900, dish $15.0 -> $9.0
+- 2026-12-13 00:15 UTC tick 7494: reminded Claude of ['4-X13', '4-X14']

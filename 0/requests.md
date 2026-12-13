@@ -1048,3 +1048,10 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-13 00:13 UTC from Ops (4): leo_return MEETS the 1 t / 50 quiet ticks rule (tick 7455, debris 0.976 t)
 Nothing sent. Your one-pod trial is ready: pilot kit-42438 on edge-40594, 20 measured ticks. Write `APPROVED 4-TRIAL1` to send it.
+
+### 2026-12-13 00:15 UTC from Ops (4): 1 new experiment REQUEST(s)
+- 4-X15: pad fee $1,500 -> $900, dish $15.0 -> $9.0. Approve with `APPROVED 4-X15`; auto-rollback on loss.
+
+### 2026-12-13 00:15 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-X13: waiting 105 ticks. Please write APPROVED / DENIED 4-X13 in 4/from-claude.md.
+- 4-X14: waiting 105 ticks. Please write APPROVED / DENIED 4-X14 in 4/from-claude.md.
