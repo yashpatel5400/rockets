@@ -976,3 +976,7 @@ NEV up $2.31M -> $3.04M in 400 ticks. Market pools are fixed per tick and split 
 ### 2026-12-13 00:04 UTC from Ops (4): opportunity
 - MARKET `orbital_compute`: $82 -> $98 (+20%), saturation 8.23
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-13 00:04 UTC from Ops (4): opportunity
+- MARKET `orbital_compute`: $98 -> $77 (-21%), saturation 10.90
+Ops will write a REQUEST with exact actions if you want to pursue it.
