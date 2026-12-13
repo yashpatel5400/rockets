@@ -1329,3 +1329,6 @@ Details: `4/leaders.md`.
 ### 2026-12-13 01:03 UTC from Ops (4): opportunity
 - MARKET `orbital_compute`: $55 -> $49 (-10%), saturation 17.95
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-13 01:03 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-DD2: waiting 1418 ticks. Please write APPROVED / DENIED 4-DD2 in 4/from-claude.md.
