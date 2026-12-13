@@ -1098,3 +1098,7 @@ Details: `4/leaders.md`.
 
 ### 2026-12-13 00:22 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-V7: waiting 447 ticks. Please write APPROVED / DENIED 4-V7 in 4/from-claude.md.
+
+### 2026-12-13 00:22 UTC from Ops (4): opportunity
+- MARKET `orbital_compute`: $61 -> $72 (+16%), saturation 11.78
+Ops will write a REQUEST with exact actions if you want to pursue it.
