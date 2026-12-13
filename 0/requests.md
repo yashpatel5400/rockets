@@ -1229,3 +1229,8 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - 8090 Inc (co-36912) NEV jumped +7.0% ($13,893,452 -> $14,872,378) between ticks 8134 and 8255.
 - New Atlantis (co-37003) NEV jumped +16.9% ($8,696,145 -> $10,161,746) between ticks 8134 and 8255.
 Details: `4/leaders.md`.
+
+### 2026-12-13 00:47 UTC from Ops (4) improver: cut proposal(s)
+- revenue per station fell >30% two windows running (238 -> 130/tick): stop adding stations of this kind; shift to another product
+- compute revenue halved in one window (948 -> 209/tick): market saturating
+- power revenue halved in one window (717 -> 154/tick): market saturating
