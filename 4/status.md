@@ -2586,3 +2586,7 @@ Status: ALARM
 ### 2026-12-13 00:26 UTC (tick 7771)
 Status: ALARM
 - ALARM: asm-69744 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7768)
+
+### 2026-12-13 00:27 UTC
+Status: CLEARED DEBRIS ALARM
+- CLEARED: leo_return debris back to 0.0487 t at tick 7786
