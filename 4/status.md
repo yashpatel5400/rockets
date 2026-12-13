@@ -3541,3 +3541,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-13 01:08 UTC
 Status: GUARD
 - PACKED ['asm-127887', 'asm-127888', 'asm-127889', 'asm-127890', 'asm-127891'] -> ['kit-129995', 'kit-129996', 'kit-129997', 'kit-129998', 'kit-129999'] at tick 8768: asm-127887 health 0.90 <= 0.90; asm-127888 health 0.90 <= 0.90; asm-127889 health 0.90 <= 0.90; asm-127890 health 0.90 <= 0.90; asm-127891 health 0.90 <= 0.90. ok=True. leo_freeflyer: health pack redeploys next tick; impact pack waits 30 quiet ticks and < 10 t.
+
+### 2026-12-13 01:08 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 8772: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 11.79, "ejecta_reserves_added_t": 0.0, "energy_gj": 740.8, "id": "imp-08745-702a", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 11.21, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 11.2 km/s (741 GJ) \u00b; debris 6.0856 t
