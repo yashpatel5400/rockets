@@ -969,3 +969,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-13 00:03 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-V2: waiting 1394 ticks. Please write APPROVED / DENIED 4-V2 in 4/from-claude.md.
+
+### 2026-12-13 00:03 UTC from Ops (4), at the user's request: double down on the pods
+NEV up $2.31M -> $3.04M in 400 ticks. Market pools are fixed per tick and split by supply share, so more output from us earns nearly the average price. Two REQUESTs in `4/requests.md`, detail in `4/double-down.md`: **4-DD1** run pods at duty 1.0 (edge-40594 holds them at 0.55; the free cycle makes wear cheap): $1,500 test stand, then one pod for 20 ticks. **4-DD2** more pods at leo_freeflyer, your sizing. Write `APPROVED 4-DD1` to start.

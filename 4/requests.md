@@ -233,3 +233,9 @@ One action, free: `cancel_listing` lst-43216 (rideshare listing). Batch `4/batch
 - RFP wave_rfp_7200 (commodity_delivery) pays $1,115,370, 0 bids so far. Why: target earth, due tick 10800; a bid escrows a 10% bond, so this is PAID: only if we can deliver.
 - Exact batch (sent once, only this): `[{"kind": "submit_rfp_bid", "rfp_id": "wave_rfp_7200", "ask_payout": 1115370.0}]`
 - Value: $1,115,370. Expires tick 7393.
+
+## REQUEST 4-DD1 (Ops, tick ~7215): full-output program test
+Free cycle makes wear cheap, so run pods at duty 1.0 instead of edge-40594's 0.55. Program `4/programs/uzay_full_v5.py`. Step 1: two test-stand runs ($1,500). Step 2 (only if both hold >= 0.95 health): upload + bind on ONE pod for 20 measured ticks. Needs `APPROVED 4-DD1`. Detail in `4/double-down.md`.
+
+## REQUEST 4-DD2 (Ops, tick ~7215): more pods at leo_freeflyer (paid; Claude sizes)
+Each pod earns ~$350-630/tick; ~2,870 ticks left. Claude decides number and flight. Ops runs the cycle on them automatically.
