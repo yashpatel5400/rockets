@@ -2887,3 +2887,11 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-13 00:59 UTC
 Status: GUARD
 - TRIAL at leo_freeflyer: redeploying ONE pod uzay_trial_1 (30 quiet ticks, 23.8 t < 40 t); 15 ticks watch
+
+### 2026-12-13 00:59 UTC (tick 8563)
+Status: ALARM
+- ALARM: asm-121969 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8563)
+
+### 2026-12-13 00:59 UTC
+Status: GUARD
+- CYCLE REDEPLOYED ['kit-108176'] at leo_freeflyer on edge-40594; ok=True; ["deployed kit kit-108176 as 'uzay_trial_1' (asm-121969) at leo_freeflyer", "bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-121969 (0-lag local control active)", 'updated policy on asm-121969']
