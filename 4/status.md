@@ -2528,3 +2528,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-13 00:20 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-66059 health fell 1.00% in one tick (0.9500 -> 0.9400) at tick 7617
+
+### 2026-12-13 00:20 UTC
+Status: GUARD
+- CYCLE REDEPLOYED ['kit-85435'] at leo_return on edge-40594; ok=True; ["deployed kit kit-85435 as 'uzay_pilot_1' (asm-86427) at leo_return", "bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-86427 (0-lag local control active)", 'updated policy on asm-86427']
