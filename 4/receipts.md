@@ -1117,3 +1117,12 @@ Every batch sent, with its approval id. Newest at the bottom.
   - tick 8741 ok=True: deployed kit kit-128784 as 'uzay_trial_1' (asm-128938) at leo_freeflyer
   - tick 8741 ok=True: bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-128938 (0-lag local control active)
   - tick 8741 ok=True: updated policy on asm-128938
+
+### 4-003 use 37/1000 (agent, 2026-12-13 01:07 UTC, tick 8745 -> 8747)
+- why: new impact imp-08745-702a at leo_return
+- idempotency_key: `uzay-4-003-37-54d4a0ae7c98fe3b`  HTTP: 200
+- actions: `[{"kind": "set_policy", "assembly_id": "asm-124467", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-124467"}]`
+- cash before: 3627597.17  after: 3628157.29
+- reaction: POST at 01:07:06 UTC
+  - tick 8747 ok=True: updated policy on asm-124467
+  - tick 8747 ok=True: repacked 'uzay_pilot_1' (asm-124467) into kit kit-129133 (12.9t) at leo_return
