@@ -2,7 +2,7 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 0 s ago, tick 8625). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 8625). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 8609):** `leo_return` **8.3029 t** (CRITICAL, impacts last 30 ticks: 1) · `leo_freeflyer` **17.825 t** (CRITICAL, impacts last 30 ticks: 0)
 
@@ -120,7 +120,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | Recorder | LIVE, 7427 packets, 0 unfilled gaps | tick 8625 |
 | Cash | $3,484,733.99 (-514,040.96 since tick 2956, no commands) | tick 8625 |
 | Fleet | uzay_run_b @ leo_freeflyer 92% 293.5 K; uzay_run_c @ leo_freeflyer 92% 293.5 K; uzay_run_d @ leo_freeflyer 92% 293.5 K; uzay_run_e @ leo_freeflyer 92% 293.5 K; uzay_run_a @ leo_freeflyer 92% 293.5 K; uzay_trial_1 @ leo_freeflyer 98% 291.6 K | tick 8625 |
-| Batches sent | 90 | now |
+| Batches sent | 91 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
 ## Earnings (from the newest free-quota snapshot)
@@ -149,7 +149,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | scrap seller | sell stage scrap at leo_return (4-005) | stopped | waiting for APPROVED 4-005 |
 | snapshot | 1 full snapshot per 8 ticks, inside the free quota | running | newest in 4/run/snapshot_full.json |
 | opportunities | RFPs, proposals to us, DMs, buy posts, price moves; every 30 s | running | see 4/opportunities.md |
-| executor | one approved batch per call, no loop | idle | 90 batches sent |
+| executor | one approved batch per call, no loop | idle | 91 batches sent |
 
 ## Requests (Ops' own, and approvals Ops executes)
 
@@ -205,10 +205,11 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- none
+- guard.py: `POST /v1/company/actions` x1
 
 ## Log (newest first, last 10)
 
+- 2026-12-13 01:02 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 01:02 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 01:01 UTC: GUARD
 - 2026-12-13 01:01 UTC (tick 8621): ALARM
@@ -218,4 +219,3 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 - 2026-12-13 01:01 UTC: GUARD
 - 2026-12-13 01:01 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 01:01 UTC: CRITICAL DEBRIS ALARM
-- 2026-12-13 01:01 UTC (tick ~8600): trial numbers, leo_freeflyer back up: 
