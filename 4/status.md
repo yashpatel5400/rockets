@@ -2950,3 +2950,7 @@ Status: GUARD
 ### 2026-12-13 01:00 UTC
 Status: GUARD
 - PACKED ['asm-121427'] -> ['kit-122853'] at tick 8586: new impact imp-08584-2f3a at leo_return. ok=True. leo_freeflyer: health pack redeploys next tick; impact pack waits 30 quiet ticks and < 10 t.
+
+### 2026-12-13 01:00 UTC
+Status: GUARD
+- TRIAL at leo_freeflyer FAILED: uzay_trial_1 packed during the trial; back to the 10 t rule
