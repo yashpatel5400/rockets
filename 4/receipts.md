@@ -892,3 +892,25 @@ Every batch sent, with its approval id. Newest at the bottom.
   - tick 8591 ok=True: deployed kit kit-122732 as 'uzay_trial_1' (asm-123021) at leo_freeflyer
   - tick 8591 ok=True: bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-123021 (0-lag local control active)
   - tick 8591 ok=True: updated policy on asm-123021
+
+### 4-004 use 20/100000 (agent, 2026-12-13 01:01 UTC, tick 8603 -> 8605)
+- why: leo_freeflyer cycle
+- idempotency_key: `uzay-4-004-20-cd49178576553ba8`  HTTP: 200
+- actions: `[{"kind": "deploy_kit", "kit_id": "kit-108177", "label": "uzay_run_b"}, {"kind": "bind_site_autonomy", "assembly_id": "uzay_run_b", "program_id": "edge-40594"}, {"kind": "set_policy", "assembly_id": "uzay_run_b", "enabled": true, "duty_cycle": 1.0, "priority": 1}, {"kind": "deploy_kit", "kit_id": "kit-108178", "label": "uzay_run_c"}, {"kind": "bind_site_autonomy", "assembly_id": "uzay_run_c", "program_id": "edge-40594"}, {"kind": "set_policy", "assembly_id": "uzay_run_c", "enabled": true, "duty_cycle": 1.0, "priority": 1}, {"kind": "deploy_kit", "kit_id": "kit-108179", "label": "uzay_run_d"}, {"kind": "bind_site_autonomy", "assembly_id": "uzay_run_d", "program_id": "edge-40594"}, {"kind": "s`
+- cash before: 3457290.78  after: 3459764.16
+- reaction: POST at 01:01:11 UTC
+  - tick 8605 ok=True: deployed kit kit-108177 as 'uzay_run_b' (asm-123580) at leo_freeflyer
+  - tick 8605 ok=True: bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-123580 (0-lag local control active)
+  - tick 8605 ok=True: updated policy on asm-123580
+  - tick 8605 ok=True: deployed kit kit-108178 as 'uzay_run_c' (asm-123581) at leo_freeflyer
+  - tick 8605 ok=True: bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-123581 (0-lag local control active)
+  - tick 8605 ok=True: updated policy on asm-123581
+  - tick 8605 ok=True: deployed kit kit-108179 as 'uzay_run_d' (asm-123582) at leo_freeflyer
+  - tick 8605 ok=True: bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-123582 (0-lag local control active)
+  - tick 8605 ok=True: updated policy on asm-123582
+  - tick 8605 ok=True: deployed kit kit-108180 as 'uzay_run_e' (asm-123583) at leo_freeflyer
+  - tick 8605 ok=True: bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-123583 (0-lag local control active)
+  - tick 8605 ok=True: updated policy on asm-123583
+  - tick 8605 ok=True: deployed kit kit-108181 as 'uzay_run_a' (asm-123584) at leo_freeflyer
+  - tick 8605 ok=True: bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-123584 (0-lag local control active)
+  - tick 8605 ok=True: updated policy on asm-123584
