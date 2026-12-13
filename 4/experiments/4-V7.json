@@ -1,0 +1,16 @@
+{
+ "apply": [
+  {
+   "kind": "submit_rfp_bid",
+   "rfp_id": "wave_rfp_7200",
+   "ask_payout": 1115370.0
+  }
+ ],
+ "rollback": [
+  {
+   "kind": "submit_rfp_bid",
+   "rfp_id": "wave_rfp_7200",
+   "ask_payout": 1115370.0
+  }
+ ]
+}

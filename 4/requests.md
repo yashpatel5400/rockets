@@ -228,3 +228,8 @@ One action, free: `cancel_listing` lst-43216 (rideshare listing). Batch `4/batch
 - Rollback batch: `[{"kind": "set_earth_pad_tariff", "spaceport_id": "earth_tanegashima", "public_access": true, "launch_fee_usd": 1500.0, "dish_peering_fee_usd": 15.0}]`
 - Measure: utility per tick over 200 ticks against the 80 ticks before. Win: any gain. Loss, any fault, or health -1 point: rollback is sent at once.
 - Ops sends only these two exact batches (gate-enforced, max 2 sends). Cost: $0 direct.
+
+## REQUEST 4-V7 (venture, auto-drafted tick 7193)
+- RFP wave_rfp_7200 (commodity_delivery) pays $1,115,370, 0 bids so far. Why: target earth, due tick 10800; a bid escrows a 10% bond, so this is PAID: only if we can deliver.
+- Exact batch (sent once, only this): `[{"kind": "submit_rfp_bid", "rfp_id": "wave_rfp_7200", "ask_payout": 1115370.0}]`
+- Value: $1,115,370. Expires tick 7393.
