@@ -2,7 +2,7 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 0 s ago, tick 8668). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 8668). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 8640):** `leo_return` **3.7877 t** (CRITICAL, impacts last 30 ticks: 0) · `leo_freeflyer` **14.7913 t** (CRITICAL, impacts last 30 ticks: 0)
 
