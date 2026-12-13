@@ -2883,3 +2883,7 @@ Status: GUARD
 ### 2026-12-13 00:59 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-121427 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 8552
+
+### 2026-12-13 00:59 UTC
+Status: GUARD
+- TRIAL at leo_freeflyer: redeploying ONE pod uzay_trial_1 (30 quiet ticks, 23.8 t < 40 t); 15 ticks watch
