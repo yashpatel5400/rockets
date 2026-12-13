@@ -2,9 +2,9 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 0 s ago, tick 8207). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 3 s ago, tick 8207). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Debris (tick 8196):** `leo_return` **0.0486 t** (ok, impacts last 30 ticks: 0) · `leo_freeflyer` **0.0008 t** (ok, impacts last 30 ticks: 0)
+**Debris (tick 8207):** `leo_return` **0.0368 t** (ok, impacts last 30 ticks: 0) · `leo_freeflyer` **39.2793 t** (CRITICAL, impacts last 30 ticks: 1)
 
 **Updated:** 2026-12-13 00:44 UTC · **Game tick:** 8207
 
@@ -132,7 +132,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | Beamed power revenue | $1,328,739 | pilot (Claude / folder 1) |
 | Orbital compute revenue | $1,911,424 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$2,553 | company |
-| Revenue per station, last 40 ticks | $92/tick (7 stations, total $641/tick) | build another pod only if > $400/tick (4/roi.md) |
+| Revenue per station, last 40 ticks | $599/tick (1 stations, total $599/tick) | build another pod only if > $400/tick (4/roi.md) |
 | **NEV** | **$4,593,403** | tick 8206 (start $4,000,000) |
 
 ## Swarms
@@ -205,15 +205,12 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x1
-- guard.py: `GET /v1/catalog (public, no token)` x12
-- opportunities.py: `GET /v1/comms (public, no token)` x1
-- opportunities.py: `GET /v1/market/macro (public, no token)` x1
-- opportunities.py: `GET /v1/rfps (public, no token)` x1
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x2
+- guard.py: `GET /v1/catalog (public, no token)` x1
+- guard.py: `POST /v1/company/actions` x1
 
 ## Log (newest first, last 10)
 
+- 2026-12-13 00:44 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 00:44 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 00:44 UTC: CLEARED DEBRIS ALARM
 - 2026-12-13 00:44 UTC (tick 8193): ALARM
@@ -223,4 +220,3 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 - 2026-12-13 00:42 UTC (tick 8147): ALARM
 - 2026-12-13 00:40 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 00:39 UTC (tick 8090): ALARM
-- 2026-12-13 00:39 UTC: GUARD
