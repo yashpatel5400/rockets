@@ -2719,3 +2719,7 @@ Status: ALARM
 ### 2026-12-13 00:44 UTC
 Status: CLEARED DEBRIS ALARM
 - CLEARED: leo_return debris back to 0.0486 t at tick 8196
+
+### 2026-12-13 00:44 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_freeflyer, tick 8207: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 39.51564347826086, "ejecta_reserves_added_t": 0.0, "energy_gj": 1678.04, "id": "imp-08207-1c3d", "kind": "kinetic_crash", "lat_deg": null, "lon_deg": null, "node_id": "leo_freeflyer", "parent_body": "earth", "rel_vel_kms": 7.43, "summary": "Kinetic crash at leo_freeflyer: spacecraft impacted at 7.43 km/s (1678.0 GJ)", "; debris 39.2793 t
