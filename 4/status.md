@@ -2512,3 +2512,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-13 00:19 UTC
 Status: GUARD
 - PACKED ['asm-84902'] -> ['kit-85435'] at tick 7594: new impact imp-07594-2c0c at leo_return. ok=True. leo_freeflyer: health pack redeploys next tick; impact pack waits 30 quiet ticks and < 10 t.
+
+### 2026-12-13 00:19 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-84902 health fell 1.00% in one tick (0.9900 -> 0.9800) at tick 7592
