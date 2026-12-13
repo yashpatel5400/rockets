@@ -2559,3 +2559,11 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-13 00:22 UTC (tick 7669)
 Status: ALARM
 - ALARM: asm-69744 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7668)
+
+### 2026-12-13 00:23 UTC (tick 7690)
+Status: ALARM
+- ALARM: asm-70419 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7690)
+
+### 2026-12-13 00:24 UTC (tick 7726)
+Status: ALARM
+- ALARM: asm-86427 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 7725)
