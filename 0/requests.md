@@ -1296,3 +1296,14 @@ Details: `4/leaders.md`.
 - 8090 Inc (co-36912) NEV jumped +15.3% ($16,892,804 -> $19,469,181) between ticks 8377 and 8498.
 - New Atlantis (co-37003) NEV jumped +23.8% ($12,523,274 -> $15,508,017) between ticks 8377 and 8498.
 Details: `4/leaders.md`.
+
+### 2026-12-13 00:57 UTC from Ops (4): 1 new experiment REQUEST(s)
+- 4-X21: duty cycle 0.55 -> 0.8 on uzay_pilot_1 (asm-119901). Approve with `APPROVED 4-X21`; auto-rollback on loss.
+
+### 2026-12-13 00:57 UTC from Ops (4) improver: cut proposal(s)
+- revenue per station fell >30% two windows running (421 -> 255/tick): stop adding stations of this kind; shift to another product
+- compute revenue halved in one window (167 -> 58/tick): market saturating
+- power revenue halved in one window (128 -> 44/tick): market saturating
+
+### 2026-12-13 00:57 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-V1: waiting 2938 ticks. Please write APPROVED / DENIED 4-V1 in 4/from-claude.md.
