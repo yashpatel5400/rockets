@@ -2500,3 +2500,15 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-13 00:18 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-84902 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 7583
+
+### 2026-12-13 00:18 UTC (tick 7590)
+Status: ALARM
+- ALARM: asm-70419 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7590)
+
+### 2026-12-13 00:19 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 7596: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.01, "ejecta_reserves_added_t": 0.0, "energy_gj": 18.8, "id": "imp-07594-2c0c", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 9.23, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 9.2 km/s (19 GJ) \u00b7 +2.0t sh; debris 5.9806 t
+
+### 2026-12-13 00:19 UTC
+Status: GUARD
+- PACKED ['asm-84902'] -> ['kit-85435'] at tick 7594: new impact imp-07594-2c0c at leo_return. ok=True. leo_freeflyer: health pack redeploys next tick; impact pack waits 30 quiet ticks and < 10 t.
