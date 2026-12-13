@@ -2699,3 +2699,7 @@ Status: ALARM
 - ALARM: asm-66062 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8144)
 - ALARM: asm-66061 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8144)
 - ALARM: asm-66059 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8144)
+
+### 2026-12-13 00:42 UTC
+Status: WARN DEBRIS ALARM
+- WARN: leo_return debris 0.1374 t at tick 8155 (warn 0.05, critical 0.15)
