@@ -2404,3 +2404,7 @@ Status: ALARM
 ### 2026-12-13 00:13 UTC
 Status: GUARD
 - leo_return meets the 1 t / 50 quiet ticks rule at tick 7455 (0.976 t); told Claude, nothing sent
+
+### 2026-12-13 00:13 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-69744 health fell 1.00% in one tick (0.9800 -> 0.9700) at tick 7456
