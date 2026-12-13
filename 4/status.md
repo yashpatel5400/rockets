@@ -2855,3 +2855,11 @@ Status: GUARD
 ### 2026-12-13 00:57 UTC (tick 8513)
 Status: ALARM
 - ALARM: asm-119901 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 8510)
+
+### 2026-12-13 00:57 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 8521: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 12.49, "ejecta_reserves_added_t": 0.0, "energy_gj": 556.5, "id": "imp-08519-3157", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 9.44, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 9.4 km/s (556 GJ) \u00b7 ; debris 18.9525 t
+
+### 2026-12-13 00:57 UTC
+Status: GUARD
+- PACKED ['asm-119901'] -> ['kit-120302'] at tick 8519: new impact imp-08519-3157 at leo_return. ok=True. leo_freeflyer: health pack redeploys next tick; impact pack waits 30 quiet ticks and < 10 t.
