@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 0 s ago, tick 8155). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 1 s ago, tick 8166). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Debris (tick 8145):** `leo_return` **0.1769 t** (CRITICAL, impacts last 30 ticks: 0) · `leo_freeflyer` **0.0011 t** (ok, impacts last 30 ticks: 0)
+**Debris (tick 8166):** `leo_return` **0.104 t** (WARN, impacts last 30 ticks: 0) · `leo_freeflyer` **0.0009 t** (ok, impacts last 30 ticks: 0)
 
-**Updated:** 2026-12-13 00:42 UTC · **Game tick:** 8155
+**Updated:** 2026-12-13 00:42 UTC · **Game tick:** 8166
 
 ## Working on now
 
@@ -117,9 +117,9 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 6894 packets, 0 unfilled gaps | tick 8155 |
-| Cash | $3,328,959.02 (-669,815.93 since tick 2956, no commands) | tick 8155 |
-| Fleet | uzay_pilot_1 @ leo_return 99% 305.7 K; uzay_trial_1 @ leo_freeflyer 94% 293.3 K; uzay_run_b @ leo_freeflyer 94% 293.3 K; uzay_run_c @ leo_freeflyer 94% 293.3 K; uzay_run_d @ leo_freeflyer 94% 293.3 K; uzay_run_e @ leo_freeflyer 97% 292.4 K; uzay_run_a @ leo_freeflyer 97% 292.2 K | tick 8155 |
+| Recorder | LIVE, 6905 packets, 0 unfilled gaps | tick 8166 |
+| Cash | $3,348,318.45 (-650,456.50 since tick 2956, no commands) | tick 8166 |
+| Fleet | uzay_pilot_1 @ leo_return 99% 305.7 K; uzay_trial_1 @ leo_freeflyer 94% 293.3 K; uzay_run_b @ leo_freeflyer 94% 293.3 K; uzay_run_c @ leo_freeflyer 94% 293.3 K; uzay_run_d @ leo_freeflyer 94% 293.3 K; uzay_run_e @ leo_freeflyer 97% 292.3 K; uzay_run_a @ leo_freeflyer 97% 292.2 K | tick 8166 |
 | Batches sent | 74 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
@@ -129,17 +129,17 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 |---|---|---|
 | Pad and dish fees (tariff 3-001) | $2,445 | Ops area |
 | Software licenses (4-001/4-002) | $0 | Ops |
-| Beamed power revenue | $1,304,500 | pilot (Claude / folder 1) |
-| Orbital compute revenue | $1,878,634 | pilot (Claude / folder 1) |
+| Beamed power revenue | $1,316,548 | pilot (Claude / folder 1) |
+| Orbital compute revenue | $1,894,786 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$2,553 | company |
-| Revenue per station, last 40 ticks | $253/tick (7 stations, total $1,773/tick) | build another pod only if > $400/tick (4/roi.md) |
-| **NEV** | **$4,536,749** | tick 8149 (start $4,000,000) |
+| Revenue per station, last 40 ticks | $254/tick (7 stations, total $1,776/tick) | build another pod only if > $400/tick (4/roi.md) |
+| **NEV** | **$4,564,771** | tick 8165 (start $4,000,000) |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 6894 packets, seq 1497-8560, gaps 12 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 6905 packets, seq 1497-8571, gaps 12 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-13 00:42 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
@@ -206,8 +206,11 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 ## Game-facing activity (since last update)
 
 - debris.py: `GET /v1/catalog (public, no token)` x1
-- guard.py: `GET /v1/catalog (public, no token)` x9
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
+- guard.py: `GET /v1/catalog (public, no token)` x12
+- opportunities.py: `GET /v1/comms (public, no token)` x1
+- opportunities.py: `GET /v1/market/macro (public, no token)` x1
+- opportunities.py: `GET /v1/rfps (public, no token)` x1
+- snapshot.py: `GET /v1/company/telemetry?compact=0` x2
 
 ## Log (newest first, last 10)
 
