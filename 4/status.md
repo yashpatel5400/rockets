@@ -3437,3 +3437,11 @@ Status: ALARM
 ### 2026-12-13 01:06 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-126191 health fell 1.00% in one tick (0.9200 -> 0.9100) at tick 8705
+
+### 2026-12-13 01:06 UTC (tick 8735)
+Status: ALARM
+- ALARM: EVENT impact at tick 8734: {"category": "impact", "company_id": "co-38121", "message": "Conjunction avoided at leo_freeflyer: uzay_trial_1 (asm-127029) evaded 10.9 km/s pass (attitude dodge executed, 0% damage)", "severity": "info", "tick": 8734}
+
+### 2026-12-13 01:06 UTC
+Status: GUARD
+- PACKED ['asm-127029'] -> ['kit-128784'] at tick 8737: asm-127029 health 0.90 <= 0.90. ok=True. leo_freeflyer: health pack redeploys next tick; impact pack waits 30 quiet ticks and < 10 t.
