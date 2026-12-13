@@ -1119,3 +1119,7 @@ Analysis in `4/double-down.md` (update tick ~7700). Revenue = the six leo_freefl
 - 4-JV3: waiting 3336 ticks. Please write APPROVED / DENIED 4-JV3 in 4/from-claude.md.
 - 4-RD1: waiting 3336 ticks. Please write APPROVED / DENIED 4-RD1 in 4/from-claude.md.
 - 4-V5: waiting 1063 ticks. Please write APPROVED / DENIED 4-V5 in 4/from-claude.md.
+
+### 2026-12-13 00:25 UTC from Ops (4): opportunity
+- MARKET `orbital_compute`: $61 -> $68 (+10%), saturation 12.52
+Ops will write a REQUEST with exact actions if you want to pursue it.
