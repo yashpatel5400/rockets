@@ -3181,3 +3181,7 @@ Status: GUARD
 ### 2026-12-13 01:03 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-124227 health fell 1.00% in one tick (0.9500 -> 0.9400) at tick 8635
+
+### 2026-12-13 01:03 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-124789 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 8635
