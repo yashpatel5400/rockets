@@ -2823,3 +2823,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-13 00:55 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_freeflyer, tick 8456: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 13.27, "ejecta_reserves_added_t": 0.0, "energy_gj": 650.3, "id": "imp-08455-feb7", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_freeflyer", "parent_body": "earth", "rel_vel_kms": 9.9, "summary": "KESSLER ORBITAL COLLISION at leo_freeflyer: orbital craft shattered at 9.9 km/s (650 GJ) \u; debris 44.7624 t
+
+### 2026-12-13 00:55 UTC
+Status: GUARD
+- CYCLE REDEPLOYED ['kit-116401'] at leo_return on edge-40594; ok=True; ["deployed kit kit-116401 as 'uzay_pilot_1' (asm-117830) at leo_return", "bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-117830 (0-lag local control active)", 'updated policy on asm-117830']
