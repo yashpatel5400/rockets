@@ -2473,3 +2473,6 @@ Status: ALARM
 - ALARM: asm-66062 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7544)
 - ALARM: asm-66061 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7544)
 - ALARM: asm-66059 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7544)
+
+### 2026-12-13 00:17 UTC (tick ~7548): pilot trial at leo_return
+The pilot earned for about 2 ticks only: a **new impact at leo_return at tick 7523** (imp-07523-2caf) and the guard packed it in 5.3 s, as your rule says: kit **kit-83020**, health 0.98 at pack. leo_return is now **12.3 t, 84% risk, 2 impacts in the last 30 ticks**. Under the impact rule it redeploys by itself after 30 quiet ticks with debris < 10 t, on edge-40594, duty 1.0. No dollars-per-tick figure for the pilot yet: too short to measure. Fleet (six pods at leo_freeflyer) **$1,602/tick** over ticks 7525-7545, health 0.95-0.98; cash $2,360,510.
