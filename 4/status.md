@@ -3165,3 +3165,15 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-13 01:03 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-124467 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 8630
+
+### 2026-12-13 01:03 UTC (tick 8652)
+Status: ALARM
+- ALARM: asm-125453 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8652)
+
+### 2026-12-13 01:03 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-124227 health fell 1.00% in one tick (0.9600 -> 0.9500) at tick 8632
+
+### 2026-12-13 01:03 UTC
+Status: GUARD
+- CYCLE REDEPLOYED ['kit-125293'] at leo_freeflyer on edge-40594; ok=True; ["deployed kit kit-125293 as 'uzay_trial_1' (asm-125453) at leo_freeflyer", "bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-125453 (0-lag local control active)", 'updated policy on asm-125453']
