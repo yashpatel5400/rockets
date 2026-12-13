@@ -338,3 +338,7 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 ### 2026-12-13 00:01 UTC
 - MARKET `beamed_energy`: $212 -> $182 (-14%), saturation 2.51
 - MARKET `orbital_compute`: $84 -> $101 (+20%), saturation 7.94
+
+### 2026-12-13 00:02 UTC
+- DEMAND in public comms from co-36910 (tick 7196): BnL Mining solar extractor design for $5 BnL-Mine11 blueprint now $5 for self-service licensing. 11.15 t solar mining rig. Its 120 kW array needs at least 32.1% of nominal output for 38.5 kW draw before losses. Unflown, design only. Propose blueprint_license bp-61533 to co-36910. No deposit, transport or hardware included.
+- MARKET `orbital_compute`: $101 -> $82 (-19%), saturation 10.14
