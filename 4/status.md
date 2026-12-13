@@ -2831,3 +2831,7 @@ Status: GUARD
 ### 2026-12-13 00:55 UTC (tick 8459)
 Status: ALARM
 - ALARM: asm-117830 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 8457)
+
+### 2026-12-13 00:55 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-117830 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 8460
