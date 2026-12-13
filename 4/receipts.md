@@ -778,3 +778,12 @@ Every batch sent, with its approval id. Newest at the bottom.
   - tick 8208 ok=True: repacked 'uzay_run_e' (asm-69744) into kit kit-108180 (12.9t) at leo_freeflyer
   - tick 8208 ok=True: updated policy on asm-70419
   - tick 8208 ok=True: repacked 'uzay_run_a' (asm-70419) into kit kit-108181 (12.9t) at leo_freeflyer
+
+### 4-003 use 24/1000 (agent, 2026-12-13 00:48 UTC, tick 8307 -> 8308)
+- why: new impact imp-08307-a3b6 at leo_return
+- idempotency_key: `uzay-4-003-24-f5d80cd3495be0de`  HTTP: 200
+- actions: `[{"kind": "set_policy", "assembly_id": "asm-103014", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-103014"}]`
+- cash before: 3410468.3  after: 3410467.4
+- reaction: POST at 00:48:50 UTC
+  - tick 8308 ok=True: updated policy on asm-103014
+  - tick 8308 ok=True: repacked 'uzay_pilot_1' (asm-103014) into kit kit-112080 (12.9t) at leo_return
