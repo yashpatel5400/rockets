@@ -345,3 +345,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-13 00:03 UTC
 - OPEN RFP `wave_rfp_7200` (commodity_delivery): payout $1,115,370, bids 0, bid by tick 7350, deliver by 10800, needs {'commodity': 'zero_g_semiconductors', 'quantity': 6.0} (tick 7211)
+
+### 2026-12-13 00:04 UTC
+- MARKET `orbital_compute`: $82 -> $98 (+20%), saturation 8.23
