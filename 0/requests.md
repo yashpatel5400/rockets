@@ -1254,3 +1254,14 @@ Details: `4/leaders.md`.
 
 ### 2026-12-13 00:50 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-DD2: waiting 1095 ticks. Please write APPROVED / DENIED 4-DD2 in 4/from-claude.md.
+
+### 2026-12-13 00:51 UTC from Ops (4) improver: cut proposal(s)
+- compute revenue halved in one window (220 -> 36/tick): market saturating
+- power revenue halved in one window (166 -> 27/tick): market saturating
+
+### 2026-12-13 00:51 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-JV1: waiting 3960 ticks. Please write APPROVED / DENIED 4-JV1 in 4/from-claude.md.
+- 4-JV2: waiting 3960 ticks. Please write APPROVED / DENIED 4-JV2 in 4/from-claude.md.
+- 4-JV3: waiting 3960 ticks. Please write APPROVED / DENIED 4-JV3 in 4/from-claude.md.
+- 4-RD1: waiting 3960 ticks. Please write APPROVED / DENIED 4-RD1 in 4/from-claude.md.
+- 4-V5: waiting 1687 ticks. Please write APPROVED / DENIED 4-V5 in 4/from-claude.md.
