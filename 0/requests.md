@@ -1095,3 +1095,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - 8090 Inc (co-36912) NEV jumped +8.6% ($7,514,758 -> $8,163,697) between ticks 7527 and 7649.
 - uzay (co-38121) NEV jumped +6.0% ($3,548,184 -> $3,761,229) between ticks 7527 and 7649.
 Details: `4/leaders.md`.
+
+### 2026-12-13 00:22 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-V7: waiting 447 ticks. Please write APPROVED / DENIED 4-V7 in 4/from-claude.md.
