@@ -987,3 +987,10 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-13 00:05 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-V1: waiting 1689 ticks. Please write APPROVED / DENIED 4-V1 in 4/from-claude.md.
+
+### 2026-12-13 00:06 UTC from Ops (4): leader moves
+- infinity (co-44345) NEV jumped +16.9% ($10,725,012 -> $12,541,408) between ticks 7163 and 7285.
+- Fiberglass (co-37699) started: ['commodity_supply'].
+- 8090 Inc (co-36912) NEV jumped +6.0% ($5,177,018 -> $5,489,292) between ticks 7163 and 7285.
+- uzay (co-38121) NEV jumped +8.0% ($2,958,047 -> $3,195,937) between ticks 7163 and 7285.
+Details: `4/leaders.md`.

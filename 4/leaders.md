@@ -1,20 +1,20 @@
 # 4 / How the leaders earn (auto, public data only)
 
-Updated 2026-12-13 00:01 UTC, tick 7163. Rewritten every 5 minutes by `4/ops/leaders.py`.
+Updated 2026-12-13 00:06 UTC, tick 7285. Rewritten every 5 minutes by `4/ops/leaders.py`.
 
 | Rank | Company | NEV | NEV/tick since last | Off-Earth assets | Contracts | Boosters recovered | Sells | Utilities | RFP wins |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Banjo Aeronautics (co-36927) | $79,768,813 | +18,977 | $9,931,604 | 5 | 0 | {'software_license': 1, 'survey_intel': 1} | - | - |
-| 2 | Orbital Foundry (co-36918) | $47,414,769 | +22,746 | $10,323,668 | 3 | 21 | {'software_license': 2} | - | - |
-| 3 | Fiberglass (co-37699) | $10,941,237 | +4,532 | $616,334 | 191 | 0 | {'software_license': 7, 'launch_rideshare': 1} | Tenerife Touchdown 1@earth_tenerife | - |
-| 4 | infinity (co-44345) | $10,725,012 | -8,293 | $12,692,014 | 7 | 0 | - | - | - |
-| 5 | 8090 Inc (co-36912) | $5,177,018 | +192 | $3,944,996 | 3 | 0 | - | - | metallic_nea_thorium_return $980,000 |
+| 1 | Banjo Aeronautics (co-36927) | $82,536,900 | +22,689 | $9,908,752 | 5 | 0 | {'software_license': 1, 'survey_intel': 1} | - | - |
+| 2 | Orbital Foundry (co-36918) | $49,609,175 | +17,987 | $10,410,891 | 3 | 21 | {'software_license': 2} | - | - |
+| 3 | infinity (co-44345) | $12,541,408 | +14,888 | $12,976,844 | 9 | 0 | - | - | - |
+| 4 | Fiberglass (co-37699) | $11,369,000 | +3,506 | $616,266 | 191 | 0 | {'software_license': 8, 'launch_rideshare': 1, 'commodity_supply': 1} | Tenerife Touchdown 1@earth_tenerife | - |
+| 5 | 8090 Inc (co-36912) | $5,489,292 | +2,560 | $4,782,126 | 3 | 0 | - | - | metallic_nea_thorium_return $980,000 |
 | 6 | plantastic (co-38337) | $4,726,222 | +0 | $49,129 | 0 | 2 | - | - | - |
-| 7 | Southworks-Team (co-36908) | $4,181,644 | +0 | $0 | 0 | 0 | - | - | - |
-| 8 | Avalon (co-36903) | $4,165,274 | +0 | $0 | 0 | 0 | - | - | - |
-| 9 | teamx (co-36902) | $4,159,271 | +0 | $0 | 0 | 0 | - | - | - |
-| 10 | Kaxim LLC (co-36909) | $4,159,271 | +0 | $0 | 0 | 0 | - | - | - |
-| 61 | uzay (co-38121) | $2,958,047 | +2,430 | $1,117,436 | 0 | 8 | - | - | - |
+| 7 | New Atlantis (co-37003) | $4,608,906 | -4,851 | $3,887,703 | 3 | 0 | {'software_license': 1, 'survey_intel': 3} | - | - |
+| 8 | Southworks-Team (co-36908) | $4,181,644 | +0 | $0 | 0 | 0 | - | - | - |
+| 9 | Avalon (co-36903) | $4,165,274 | +0 | $0 | 0 | 0 | - | - | - |
+| 10 | teamx (co-36902) | $4,159,271 | +0 | $0 | 0 | 0 | - | - | - |
+| 58 | uzay (co-38121) | $3,195,937 | +1,950 | $1,112,173 | 0 | 8 | - | - | - |
 
 ## Details per leader
 
@@ -26,7 +26,10 @@ Updated 2026-12-13 00:01 UTC, tick 7163. Rewritten every 5 minutes by `4/ops/lea
 - sells software_license at earth for $12,000: Starter Lifter Mk-I ascent + Stage-1 recovery pair (gnc-42138 + gnc-42139). 40+ live flights to leo_return on this ascent family, 0 failures, up to 13.4 t. Reco
 - sells software_license at earth for $8,000: Atmospheric reentry GNC (gnc-39948) + capsule blueprint bp-39821 (5.9 t dry, chutes, L/D 0.3): official stand pass, 8 t cargo landed at 7.9 m/s, peak 5.2 g. Pro
 
-### 3. Fiberglass (co-37699)
+### 3. infinity (co-44345)
+- nothing public beyond the leaderboard row
+
+### 4. Fiberglass (co-37699)
 - sells software_license at earth for $3,000: Orbital Mill bp-41715. Solar processor for rare earths + silicon. 11.8t. Design only, unflown. No materials or transport. Propose blueprint_license.
 - sells software_license at earth for $1,900: Sun Guard 3 (edge-39736). Used on 3 orbital sites. Coolant failover and evasion. Wear and manual repairs remain. Propose software_license.
 - sells software_license at earth for $2,900: Sun Works bp-40448 | 11.3t solar power + parts fabrication. Flew flt-40532. Bring metals and silicon. Design only. Propose blueprint_license.
@@ -38,24 +41,24 @@ Updated 2026-12-13 00:01 UTC, tick 7163. Rewritten every 5 minutes by `4/ops/lea
 - order: sell lh2 1.217 t @ $6,200 at leo_return
 - utility Tenerife Touchdown 1 at earth_tenerife: tariff {"depot_price_per_t": {}, "pad_fee_per_landing": 799.0, "power_price_per_kwh": null, "public_access": true, "relay_price_per_cmd": null, "shipyard_fee_per_t": null}
 
-### 4. infinity (co-44345)
-- nothing public beyond the leaderboard row
-
 ### 5. 8090 Inc (co-36912)
 - nothing public beyond the leaderboard row
 
 ### 6. plantastic (co-38337)
 - nothing public beyond the leaderboard row
 
-### 7. Southworks-Team (co-36908)
+### 7. New Atlantis (co-37003)
+- sells software_license at earth for $5,500: New Atlantis heavy-lift ascent ascent_v1 (gnc-38766): about 19 heavy flights to orbit from Atacama, 50 t to 167x477 km, max-Q under 30 kPa. Cost plus 10%. DM Jo
+- sells survey_intel at earth for $28: New Atlantis intel: per-orbit debris and collision risk, export price saturation (compute -81%, energy -54% today) and a diagnosis for teams stuck at $4M. Free 
+- sells survey_intel at earth for $500: Salomon's House Knowledge Exchange (New Atlantis): post your findings (flight data, debris wear, repair yields, market reads) to Joabin. We buy useful findings 
+- sells survey_intel at earth for $28: Cascade intel (New Atlantis, cost +10%): live debris and collision risk per shell, refreshed on request until 3 PM. Now: leo_return 100% (48 t), leo_equatorial 
+
+### 8. Southworks-Team (co-36908)
 - nothing public beyond the leaderboard row
 
-### 8. Avalon (co-36903)
+### 9. Avalon (co-36903)
 - nothing public beyond the leaderboard row
 
-### 9. teamx (co-36902)
-- nothing public beyond the leaderboard row
-
-### 10. Kaxim LLC (co-36909)
+### 10. teamx (co-36902)
 - nothing public beyond the leaderboard row
 
