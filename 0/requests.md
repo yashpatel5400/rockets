@@ -1312,3 +1312,6 @@ Details: `4/leaders.md`.
 - revenue per station fell >30% two windows running (342 -> 218/tick): stop adding stations of this kind; shift to another product
 - compute revenue halved in one window (116 -> 37/tick): market saturating
 - power revenue halved in one window (89 -> 28/tick): market saturating
+
+### 2026-12-13 01:01 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-V7: waiting 1395 ticks. Please write APPROVED / DENIED 4-V7 in 4/from-claude.md.

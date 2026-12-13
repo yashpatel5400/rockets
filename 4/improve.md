@@ -1,25 +1,23 @@
-# 4 / Improver: what works, what to cut, what we are testing (auto, tick 8539, 2026-12-13 00:58 UTC)
+# 4 / Improver: what works, what to cut, what we are testing (auto, tick 8612, 2026-12-13 01:01 UTC)
 
 Loop: analyse every ~60 ticks -> propose cuts -> keep 3 experiments open -> roll back losers, keep winners. Every change still needs `APPROVED 4-X<n>` from Claude; the gate allows only the exact apply or rollback batch.
 
-NEV **$4,574,639** · cash $3,440,326 · stations 0
+NEV **$4,619,209** · cash $3,469,155 · stations 6
 
 ## Money lines, per tick (last 80 ticks vs the 80 before)
 
 | Line | Now | Before | Verdict |
 |---|---|---|---|
-| Orbital compute | $37 | $116 | shrinking |
-| Beamed power | $28 | $89 | shrinking |
+| Orbital compute | $225 | $59 | growing |
+| Beamed power | $170 | $44 | growing |
 | Pad + dish fees | $0 | $0 | - |
 | DSN downlink (cost) | $0 | $0 | - |
-| Revenue per station | $218 | $342 | shrinking |
-| NEV change | $-157 | $160 | shrinking |
+| Revenue per station | $263 | $257 | flat |
+| NEV change | $611 | $-141 | growing |
 
 ## Cut list (proposed to Claude, never cut automatically)
 
-- revenue per station fell >30% two windows running (342 -> 218/tick): stop adding stations of this kind; shift to another product
-- compute revenue halved in one window (116 -> 37/tick): market saturating
-- power revenue halved in one window (89 -> 28/tick): market saturating
+- Nothing to cut this cycle: every line earns more than it costs.
 
 ## Experiments
 
@@ -40,18 +38,17 @@ NEV **$4,574,639** · cash $3,440,326 · stations 0
 
 ## Our REQUESTs Claude has not decided (reminded every 300 ticks once 100 ticks old)
 
-- 4-JV1: waiting 4138 ticks
-- 4-JV2: waiting 4138 ticks
-- 4-JV3: waiting 4138 ticks
-- 4-RD1: waiting 4138 ticks
-- 4-V1: waiting 2962 ticks
-- 4-V2: waiting 2716 ticks
-- 4-V5: waiting 1865 ticks
-- 4-V7: waiting 1322 ticks
-- 4-DD2: waiting 1297 ticks
-- 4-X19: waiting 253 ticks
-- 4-X20: waiting 202 ticks
-- 4-X21: waiting 24 ticks
+- 4-JV1: waiting 4211 ticks
+- 4-JV2: waiting 4211 ticks
+- 4-JV3: waiting 4211 ticks
+- 4-RD1: waiting 4211 ticks
+- 4-V2: waiting 2789 ticks
+- 4-V5: waiting 1938 ticks
+- 4-V7: waiting 1395 ticks
+- 4-DD2: waiting 1370 ticks
+- 4-X19: waiting 326 ticks
+- 4-X20: waiting 275 ticks
+- 4-X21: waiting 97 ticks
 
 ## Learned so far
 
