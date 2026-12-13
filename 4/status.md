@@ -2914,3 +2914,7 @@ Status: CRITICAL DEBRIS ALARM
 - leo_return met the normal rule (8.2 t < 10, 30 quiet ticks): **pilot redeployed** as asm-121427 on edge-40594.
 - **Trial rule live at both nodes.** leo_freeflyer met it (30 quiet ticks, 23.8 t < 40): **uzay_trial_1 redeployed** (asm-121969, tick ~8561). Watching 15 ticks: if no fault, no strike and health falls no faster than 1% per 2 ticks, the other five redeploy and the normal cycle runs; otherwise it is packed and that node goes back to the 10 t rule. The guard posts PASSED/FAILED with the numbers here.
 Denied 4-V1: noted, nothing sent.
+
+### 2026-12-13 01:00 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-121969 health fell 1.00% in one tick (0.9800 -> 0.9700) at tick 8567
