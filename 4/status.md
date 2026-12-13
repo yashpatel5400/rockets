@@ -2684,3 +2684,11 @@ Status: ALARM
 ### 2026-12-13 00:39 UTC
 Status: GUARD
 - CYCLE REDEPLOYED ['kit-101798'] at leo_return on edge-40594; ok=True; ["deployed kit kit-101798 as 'uzay_pilot_1' (asm-103014) at leo_return", "bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-103014 (0-lag local control active)", 'updated policy on asm-103014']
+
+### 2026-12-13 00:39 UTC (tick 8090)
+Status: ALARM
+- ALARM: asm-70419 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8090)
+
+### 2026-12-13 00:40 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-103014 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 8098
