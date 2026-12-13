@@ -176,6 +176,46 @@ def main():
                 if not ok:
                     stop(f"pack batch not fully ok: {datas}")
                     continue
+        # --- TRIAL MONITOR (Claude 01:00) ---
+        for cn, tr in list(cfg.get("trial", {}).items()):
+            if tr.get("passed") or tr.get("failed"):
+                continue
+            pod = [(asm, a) for asm, a in sts.items() if a.get("label") == tr["label"] and a.get("node_id") == cn]
+            if not pod:
+                if any(k.get("label") == tr["label"] and k.get("node") == cn and (k.get("packed_tick") or 0) > (tr.get("start") or 0) for k in cfg["packed"]):
+                    tr["failed"] = "packed during trial (strike or health)"
+                    cfg.setdefault("fallback", {})[cn] = True
+                    note(f"TRIAL at {cn} FAILED: {tr['label']} packed during the trial; back to the 10 t rule")
+                    CFG.write_text(json.dumps(cfg))
+                continue
+            asm, a = pod[0]
+            tr.setdefault("asm", asm)
+            tr.setdefault("h0", a.get("health", 1.0))
+            tr.setdefault("t0", ptick)
+            el = (ptick or 0) - tr["t0"]
+            drop = tr["h0"] - a.get("health", 1.0)
+            bad = None
+            if a.get("has_fault"):
+                bad = "fault"
+            elif drop > el / 200.0 + 0.0101:
+                bad = f"health {a.get('health')} fell faster than 1% per 2 ticks ({drop:.2f} in {el} ticks)"
+            if bad:
+                tr["failed"] = bad
+                cfg.setdefault("fallback", {})[cn] = True
+                CFG.write_text(json.dumps(cfg))
+                ok, datas, created = gate.send("4-003", [{"kind": "set_policy", "assembly_id": asm, "enabled": False, "duty_cycle": 0.0},
+                                                        {"kind": "repack_assembly", "assembly_id": asm}], f"trial failed at {cn}: {bad}", fast=True)
+                kit = [c for c in created if c and str(c).startswith("kit-")]
+                if kit:
+                    cfg["packed"].append({"kit": kit[0], "node": cn, "label": tr["label"], "from": asm, "health_at_pack": a.get("health"),
+                                          "packed_tick": ptick, "redeploy": True, "cycle": "impact"})
+                CFG.write_text(json.dumps(cfg))
+                note(f"TRIAL at {cn} FAILED ({bad}); packed {asm} -> {kit}; back to the 10 t rule. h0 {tr['h0']}, {el} ticks")
+            elif el >= 15:
+                tr["passed"] = True
+                tr["result"] = f"{el} ticks, health {tr['h0']} -> {a.get('health')}, no fault, no strike"
+                CFG.write_text(json.dumps(cfg))
+                note(f"TRIAL at {cn} PASSED: {tr['result']}; redeploying the rest, normal cycle")
         # --- CYCLE (Claude 23:59 leo_freeflyer, 00:18 leo_return): health pack -> redeploy next tick; impact pack -> 30 quiet ticks and < 10 t ---
         for cn in sorted(CYCLE_NODES):
             ffk = [k for k in cfg["packed"] if k.get("node") == cn and k.get("redeploy") and k.get("label")]
@@ -184,7 +224,17 @@ def main():
                 cur = hff[-1][1] if hff else 999.0
                 quiet = not [i for i in imps if i.get("node_id") == cn and i.get("tick", 0) > ctick - 30]
                 go = [k for k in ffk if k.get("cycle") != "impact" and (ptick or 0) > (k.get("packed_tick") or 0)]
+                # Claude 01:00: one-pod trial after 30 quiet ticks and < 40 t; rest after 15 clean ticks; else back to the 10 t rule
+                tr = cfg.setdefault("trial", {}).get(cn)
+                imp_k = [k for k in ffk if k.get("cycle") == "impact"]
                 if quiet and cur < 10.0:
+                    go = ffk
+                    cfg["trial"].pop(cn, None)
+                elif imp_k and quiet and cur < 40.0 and not tr and not cfg.setdefault("fallback", {}).get(cn):
+                    go = go + [imp_k[0]]
+                    cfg["trial"][cn] = {"label": imp_k[0]["label"], "start": ptick, "debris": cur}
+                    note(f"TRIAL at {cn}: redeploying ONE pod {imp_k[0]['label']} (30 quiet ticks, {cur:.1f} t < 40 t); 15 ticks watch")
+                elif tr and tr.get("passed") and imp_k:
                     go = ffk
                 if go:
                     acts = []
@@ -198,6 +248,11 @@ def main():
                         cfg["packed"] = [k for k in cfg["packed"] if k["kit"] not in deployed]
                         CFG.write_text(json.dumps(cfg))
                         note(f"CYCLE REDEPLOYED {deployed} at {cn} on edge-40594; ok={ok}; {[d.get('summary') for d in datas][:6]}")
+                        if not [k for k in cfg["packed"] if k.get("node") == cn and k.get("redeploy")]:
+                            if cfg.get("trial", {}).get(cn, {}).get("passed") or cur < 10.0:
+                                cfg.get("trial", {}).pop(cn, None)
+                                cfg.get("fallback", {}).pop(cn, None)
+                                CFG.write_text(json.dumps(cfg))
                         if not ok:
                             stop(f"cycle redeploy not fully ok: {datas}")
                             break
