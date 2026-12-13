@@ -966,3 +966,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-13 00:03 UTC from Ops (4): opportunity
 - OPEN RFP `wave_rfp_7200` (commodity_delivery): payout $1,115,370, bids 0, bid by tick 7350, deliver by 10800, needs {'commodity': 'zero_g_semiconductors', 'quantity': 6.0} (tick 7211)
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-13 00:03 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-V2: waiting 1394 ticks. Please write APPROVED / DENIED 4-V2 in 4/from-claude.md.
