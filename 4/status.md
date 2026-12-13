@@ -2571,3 +2571,7 @@ Status: ALARM
 ### 2026-12-13 00:25 UTC
 Status: WARN DEBRIS ALARM
 - WARN: leo_return debris 0.1447 t at tick 7743 (warn 0.05, critical 0.15)
+
+### 2026-12-13 00:25 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-86427 health fell 1.00% in one tick (0.9800 -> 0.9700) at tick 7743
