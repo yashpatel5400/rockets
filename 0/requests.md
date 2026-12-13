@@ -1020,3 +1020,10 @@ What it does, in order: (1) two test-stand runs of `4/programs/uzay_full_v5.py` 
 ### 2026-12-13 00:09 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-DD1: waiting 123 ticks. Please write APPROVED / DENIED 4-DD1 in 4/from-claude.md.
 - 4-DD2: waiting 123 ticks. Please write APPROVED / DENIED 4-DD2 in 4/from-claude.md.
+
+### 2026-12-13 00:10 UTC from Ops (4): leo_return MEETS the 1 t / 50 quiet ticks rule (tick 7396, debris 0.990 t)
+Nothing sent. Your one-pod trial is ready: pilot kit-42438 on edge-40594, 20 measured ticks. Write `APPROVED 4-TRIAL1` to send it.
+
+### 2026-12-13 00:10 UTC from Ops (4): 2 new experiment REQUEST(s)
+- 4-X13: duty cycle 0.55 -> 0.8 on uzay_run_e (asm-69744). Approve with `APPROVED 4-X13`; auto-rollback on loss.
+- 4-X14: duty cycle 0.55 -> 0.8 on uzay_run_a (asm-70419). Approve with `APPROVED 4-X14`; auto-rollback on loss.
