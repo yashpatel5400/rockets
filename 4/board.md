@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 0 s ago, tick 7818). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 1 s ago, tick 7825). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 7817):** `leo_return` **0.0222 t** (ok, impacts last 30 ticks: 0) · `leo_freeflyer` **0.0076 t** (ok, impacts last 30 ticks: 0)
 
-**Updated:** 2026-12-13 00:28 UTC · **Game tick:** 7818
+**Updated:** 2026-12-13 00:28 UTC · **Game tick:** 7825
 
 ## Working on now
 
@@ -117,9 +117,9 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 6547 packets, 0 unfilled gaps | tick 7818 |
-| Cash | $2,774,908.18 (-1,223,866.77 since tick 2956, no commands) | tick 7818 |
-| Fleet | uzay_trial_1 @ leo_freeflyer 94% 292.9 K; uzay_run_b @ leo_freeflyer 94% 292.9 K; uzay_run_c @ leo_freeflyer 94% 292.9 K; uzay_run_d @ leo_freeflyer 94% 292.9 K; uzay_run_e @ leo_freeflyer 97% 292.0 K; uzay_run_a @ leo_freeflyer 98% 291.9 K; uzay_pilot_1 @ leo_return 97% 291.9 K | tick 7818 |
+| Recorder | LIVE, 6554 packets, 0 unfilled gaps | tick 7825 |
+| Cash | $2,786,535.90 (-1,212,239.05 since tick 2956, no commands) | tick 7825 |
+| Fleet | uzay_trial_1 @ leo_freeflyer 94% 292.9 K; uzay_run_b @ leo_freeflyer 94% 292.9 K; uzay_run_c @ leo_freeflyer 94% 292.9 K; uzay_run_d @ leo_freeflyer 94% 292.9 K; uzay_run_e @ leo_freeflyer 97% 292.0 K; uzay_run_a @ leo_freeflyer 98% 291.9 K; uzay_pilot_1 @ leo_return 97% 291.9 K | tick 7825 |
 | Batches sent | 70 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
@@ -129,17 +129,17 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 |---|---|---|
 | Pad and dish fees (tariff 3-001) | $2,445 | Ops area |
 | Software licenses (4-001/4-002) | $0 | Ops |
-| Beamed power revenue | $1,071,238 | pilot (Claude / folder 1) |
-| Orbital compute revenue | $1,555,175 | pilot (Claude / folder 1) |
+| Beamed power revenue | $1,076,707 | pilot (Claude / folder 1) |
+| Orbital compute revenue | $1,562,971 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$2,553 | company |
-| Revenue per station, last 40 ticks | $225/tick (7 stations, total $1,576/tick) | build another pod only if > $400/tick (4/roi.md) |
-| **NEV** | **$3,984,396** | tick 7810 (start $4,000,000) |
+| Revenue per station, last 40 ticks | $239/tick (7 stations, total $1,674/tick) | build another pod only if > $400/tick (4/roi.md) |
+| **NEV** | **$3,997,612** | tick 7818 (start $4,000,000) |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 6547 packets, seq 1497-8213, gaps 12 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 6554 packets, seq 1497-8220, gaps 12 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-13 00:28 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
@@ -205,15 +205,15 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x3
-- guard.py: `GET /v1/catalog (public, no token)` x36
-- opportunities.py: `GET /v1/comms (public, no token)` x3
-- opportunities.py: `GET /v1/market/macro (public, no token)` x3
-- opportunities.py: `GET /v1/rfps (public, no token)` x3
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x3
+- guard.py: `GET /v1/catalog (public, no token)` x8
+- opportunities.py: `GET /v1/comms (public, no token)` x1
+- opportunities.py: `GET /v1/market/macro (public, no token)` x1
+- opportunities.py: `GET /v1/rfps (public, no token)` x1
+- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
 
 ## Log (newest first, last 10)
 
+- 2026-12-13 00:28 UTC (tick 7825): ALARM
 - 2026-12-13 00:27 UTC (tick 7792): ALARM
 - 2026-12-13 00:27 UTC: CLEARED DEBRIS ALARM
 - 2026-12-13 00:26 UTC (tick 7771): ALARM
@@ -223,4 +223,3 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 - 2026-12-13 00:24 UTC (tick 7726): ALARM
 - 2026-12-13 00:23 UTC (tick 7690): ALARM
 - 2026-12-13 00:22 UTC (tick 7669): ALARM
-- 2026-12-13 00:21 UTC: CRITICAL DEBRIS ALARM
