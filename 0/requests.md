@@ -1155,3 +1155,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - 8090 Inc (co-36912) NEV jumped +16.0% ($9,031,040 -> $10,475,682) between ticks 7770 and 7891.
 - New Atlantis (co-37003) NEV jumped +8.4% ($6,740,141 -> $7,305,574) between ticks 7770 and 7891.
 Details: `4/leaders.md`.
+
+### 2026-12-13 00:31 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-V1: waiting 2314 ticks. Please write APPROVED / DENIED 4-V1 in 4/from-claude.md.
