@@ -1322,3 +1322,6 @@ Details: `4/leaders.md`.
 - 8090 Inc (co-36912) NEV jumped +9.8% ($19,469,181 -> $21,383,207) between ticks 8498 and 8620.
 - New Atlantis (co-37003) NEV jumped +5.3% ($15,508,017 -> $16,337,610) between ticks 8498 and 8620.
 Details: `4/leaders.md`.
+
+### 2026-12-13 01:02 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-X21: waiting 121 ticks. Please write APPROVED / DENIED 4-X21 in 4/from-claude.md.
