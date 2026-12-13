@@ -3321,3 +3321,11 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-13 01:04 UTC
 Status: GUARD
 - CYCLE REDEPLOYED ['kit-126800'] at leo_freeflyer on edge-40594; ok=True; ["deployed kit kit-126800 as 'uzay_trial_1' (asm-127029) at leo_freeflyer", "bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-127029 (0-lag local control active)", 'updated policy on asm-127029']
+
+### 2026-12-13 01:05 UTC (tick 8704)
+Status: ALARM
+- ALARM: EVENT impact at tick 8704: {"category": "impact", "company_id": "co-38121", "message": "Conjunction avoided at leo_freeflyer: uzay_run_c (asm-126188) evaded 9.4 km/s pass (attitude dodge executed, 0% damage)", "severity": "info", "tick": 8704}
+
+### 2026-12-13 01:05 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-126187 health fell 1.00% in one tick (0.9500 -> 0.9400) at tick 8692
