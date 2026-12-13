@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 1 s ago, tick 8692). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 1 s ago, tick 8693). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 8679):** `leo_return` **1.4111 t** (CRITICAL, impacts last 30 ticks: 0) · `leo_freeflyer` **11.6971 t** (CRITICAL, impacts last 30 ticks: 0)
 
-**Updated:** 2026-12-13 01:04 UTC · **Game tick:** 8692
+**Updated:** 2026-12-13 01:04 UTC · **Game tick:** 8693
 
 ## Working on now
 
@@ -117,9 +117,9 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 7560 packets, 0 unfilled gaps | tick 8692 |
-| Cash | $3,581,788.59 (-416,986.36 since tick 2956, no commands) | tick 8692 |
-| Fleet | uzay_pilot_1 @ leo_return 96% 292.2 K; uzay_run_b @ leo_freeflyer 94% 292.7 K; uzay_run_c @ leo_freeflyer 94% 292.7 K; uzay_run_d @ leo_freeflyer 94% 292.7 K; uzay_run_e @ leo_freeflyer 94% 292.7 K; uzay_run_a @ leo_freeflyer 94% 292.7 K; uzay_trial_1 @ leo_freeflyer 100% 304.2 K | tick 8692 |
+| Recorder | LIVE, 7561 packets, 0 unfilled gaps | tick 8693 |
+| Cash | $3,583,429.51 (-415,345.44 since tick 2956, no commands) | tick 8693 |
+| Fleet | uzay_pilot_1 @ leo_return 96% 292.2 K; uzay_run_b @ leo_freeflyer 94% 292.8 K; uzay_run_c @ leo_freeflyer 94% 292.8 K; uzay_run_d @ leo_freeflyer 94% 292.8 K; uzay_run_e @ leo_freeflyer 94% 292.8 K; uzay_run_a @ leo_freeflyer 94% 292.8 K; uzay_trial_1 @ leo_freeflyer 100% 305.0 K | tick 8693 |
 | Batches sent | 99 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
@@ -132,17 +132,18 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | Beamed power revenue | $1,414,526 | pilot (Claude / folder 1) |
 | Orbital compute revenue | $2,022,718 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$2,553 | company |
-| Revenue per station, last 40 ticks | $200/tick (7 stations, total $1,402/tick) | build another pod only if > $400/tick (4/roi.md) |
+| Revenue per station, last 40 ticks | $200/tick (7 stations, total $1,401/tick) | build another pod only if > $400/tick (4/roi.md) |
 | **NEV** | **$4,622,515** | tick 8685 (start $4,000,000) |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 7560 packets, seq 1497-9226, gaps 12 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 7561 packets, seq 1497-9227, gaps 12 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-13 01:04 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
+| ventures | spot opportunities (bids we can fill, RFPs, paid P2P offers, DMs, price spikes) -> REQUEST 4-V<n> with exact batch -> send on APPROVED | running | see ventures.md |
 | improver | analyse money lines, propose cuts, keep 3 experiments (4-X<n>) open, roll back losers; see improve.md | running | sends only exact approved apply/rollback batches |
 | guard | pack away any station of ours on danger (4-003); redeploy (4-004) | running | armed |
 | license desk | accept license buys at our price (4-002) | running | armed |
@@ -210,12 +211,12 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 ## Log (newest first, last 10)
 
 - 2026-12-13 01:04 UTC: CRITICAL DEBRIS ALARM
+- 2026-12-13 01:04 UTC (tick 8692): ALARM
+- 2026-12-13 01:04 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 01:04 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 01:04 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 01:04 UTC: GUARD
 - 2026-12-13 01:04 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 01:04 UTC (tick 8687): ALARM
-- 2026-12-13 01:04 UTC: CRITICAL DEBRIS ALARM
-- 2026-12-13 01:04 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 01:04 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 01:04 UTC: CRITICAL DEBRIS ALARM
