@@ -1058,3 +1058,11 @@ Nothing sent. Your one-pod trial is ready: pilot kit-42438 on edge-40594, 20 mea
 
 ### 2026-12-13 00:16 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-V2: waiting 1696 ticks. Please write APPROVED / DENIED 4-V2 in 4/from-claude.md.
+
+### 2026-12-13 00:16 UTC from Ops (4): leader moves
+- infinity (co-44345) NEV jumped +23.1% ($14,147,726 -> $17,418,856) between ticks 7406 and 7527.
+- swarmy (co-36911) NEV jumped +158.3% ($4,769,316 -> $12,320,163) between ticks 7406 and 7527.
+- 8090 Inc (co-36912) NEV jumped +24.0% ($6,059,147 -> $7,514,758) between ticks 7406 and 7527.
+- New Atlantis (co-37003) NEV jumped +12.3% ($4,844,375 -> $5,440,991) between ticks 7406 and 7527.
+- uzay (co-38121) NEV jumped +5.9% ($3,350,320 -> $3,548,184) between ticks 7406 and 7527.
+Details: `4/leaders.md`.
