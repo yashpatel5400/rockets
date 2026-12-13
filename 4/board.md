@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 3 s ago, tick 7596). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 7597). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 7596):** `leo_return` **5.9806 t** (CRITICAL, impacts last 30 ticks: 1) · `leo_freeflyer` **0.0289 t** (ok, impacts last 30 ticks: 0)
 
-**Updated:** 2026-12-13 00:19 UTC · **Game tick:** 7596
+**Updated:** 2026-12-13 00:19 UTC · **Game tick:** 7597
 
 ## Working on now
 
@@ -117,9 +117,9 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 6321 packets, 0 unfilled gaps | tick 7596 |
-| Cash | $2,444,678.34 (-1,554,096.61 since tick 2956, no commands) | tick 7596 |
-| Fleet | uzay_trial_1 @ leo_freeflyer 95% 292.7 K; uzay_run_b @ leo_freeflyer 95% 292.7 K; uzay_run_c @ leo_freeflyer 94% 292.8 K; uzay_run_d @ leo_freeflyer 95% 292.7 K; uzay_run_e @ leo_freeflyer 97% 291.8 K; uzay_run_a @ leo_freeflyer 98% 291.7 K | tick 7596 |
+| Recorder | LIVE, 6322 packets, 0 unfilled gaps | tick 7597 |
+| Cash | $2,446,188.81 (-1,552,586.14 since tick 2956, no commands) | tick 7597 |
+| Fleet | uzay_trial_1 @ leo_freeflyer 95% 292.7 K; uzay_run_b @ leo_freeflyer 95% 292.7 K; uzay_run_c @ leo_freeflyer 94% 292.7 K; uzay_run_d @ leo_freeflyer 95% 292.7 K; uzay_run_e @ leo_freeflyer 97% 291.8 K; uzay_run_a @ leo_freeflyer 98% 291.7 K | tick 7597 |
 | Batches sent | 69 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
@@ -139,11 +139,10 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 6321 packets, seq 1497-7987, gaps 12 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 6322 packets, seq 1497-7988, gaps 12 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-13 00:19 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
-| ventures | spot opportunities (bids we can fill, RFPs, paid P2P offers, DMs, price spikes) -> REQUEST 4-V<n> with exact batch -> send on APPROVED | running | see ventures.md |
 | improver | analyse money lines, propose cuts, keep 3 experiments (4-X<n>) open, roll back losers; see improve.md | running | sends only exact approved apply/rollback batches |
 | guard | pack away any station of ours on danger (4-003); redeploy (4-004) | running | armed |
 | license desk | accept license buys at our price (4-002) | running | armed |
