@@ -24,16 +24,21 @@ def main():
     if halt_reason():
         sys.exit(f"HALT: {halt_reason()}")
     git_pull()
-    st = approval_state("4-IMM-TS")
+    aid = sys.argv[4] if len(sys.argv) > 4 else "4-IMM-TS"
+    if aid not in ("4-IMM-TS", "4-DD1"):
+        sys.exit(f"NO RUN: unknown approval id {aid}")
+    st = approval_state(aid)
     if st != "approved":
         sys.exit(f"NO RUN: {st}")
     used = json.loads(USES.read_text()) if USES.exists() else []
-    if len(used) >= CAP:
+    if len(used) >= CAP and aid == "4-IMM-TS":
         sys.exit(f"NO RUN: cap {CAP} reached")
+    if aid == "4-DD1" and len([u for u in used if u.get("aid") == "4-DD1"]) >= 2:
+        sys.exit("NO RUN: 4-DD1 cap 2 runs reached")
     key = f"{os.path.basename(src_file)}|{scenario}|{seed}"
     if key in [u["key"] for u in used]:
         sys.exit("NO RUN: this exact run was already sent once")
-    used.append({"key": key, "t": time.time()})
+    used.append({"key": key, "t": time.time(), "aid": aid})
     USES.write_text(json.dumps(used))            # count before sending: never exceed the cap, never resend
     env = load_env()
     body = {"code": open(src_file).read(), "scenario": scenario, "ticks": 72, "seed": seed}
