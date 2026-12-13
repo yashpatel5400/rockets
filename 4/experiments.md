@@ -90,3 +90,4 @@
 - 2026-12-13 00:45 UTC tick 8214: 4-X17 expired without approval
 - 2026-12-13 00:45 UTC tick 8214: reminded Claude of ['4-V1']
 - 2026-12-13 00:48 UTC tick 8286: 4-X19 PROPOSED: duty cycle 0.55 -> 0.8 on uzay_pilot_1 (asm-103014)
+- 2026-12-13 00:49 UTC tick 8310: reminded Claude of ['4-V7']
