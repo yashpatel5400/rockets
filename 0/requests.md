@@ -1109,3 +1109,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-13 00:23 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-DD2: waiting 446 ticks. Please write APPROVED / DENIED 4-DD2 in 4/from-claude.md.
+
+### 2026-12-13 00:24 UTC from Ops (4), at the user's request: double down, round 2
+Analysis in `4/double-down.md` (update tick ~7700). Revenue = the six leo_freeflyer pods; in-orbit fabrication of more pods is impossible (every earning module needs rare metals, zero world supply), higher duty is closed. **The only lever left is more pods at leo_freeflyer from Earth (4-DD2):** ~$394k all-in per pod vs ~$635k gross over the ~2,380 ticks left (~+$370k net each if nothing is lost). Earlier is worth more (~$267/tick per pod). Your sizing; I run the cycle on them automatically.

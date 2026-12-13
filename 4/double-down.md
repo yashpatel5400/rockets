@@ -16,3 +16,14 @@ So each sector pays out a fixed pool per tick (~$71k power, ~$73k compute), spli
 **Lever 3: keep selling idle stock (4-VSELL, live).** Parts and metals sell into escrowed bids automatically.
 
 **Not doubled:** leo_return (25 t, still hit) stays packed; no new station types (saturated markets). Rare metals remain the untapped prize but need a mining chain.
+
+## Update tick ~7700 (Ops)
+**What drives revenue:** the six pods at `leo_freeflyer` on `edge-40594`, kept at full health by the free cycle. NEV $3.84M (from $2.24M at tick 5646), cash $2.62M. Fleet ~$1,600/tick (~$267 per pod), easing as world supply grows. Beamed $1.01M + compute $1.47M earned to date.
+
+**Checked and ruled out:**
+- *Build pods in orbit from our stock* (83 t parts, 124 t metals, 2.75 t avionics at leo_freeflyer): impossible. Every earning module needs rare metals (compute_cluster 0.3 t, solar_power_transmitter 0.4 t) and semiconductors; world rare-metal supply is zero. Solar-only units can be built but earn nothing.
+- *Higher duty:* program overrides set_policy (4-DUTY1); new program denied (4-DD1).
+- *More at leo_return:* pilot cycles there automatically; the node keeps getting hit.
+
+**The one lever left: more pods at leo_freeflyer from Earth (4-DD2).** Per pod: ~$222k kit + launch (flight 3 cost ~$394k all-in). ~2,380 ticks left x ~$267/tick = ~$635k gross; ~$130k stays booked as hardware. Net about +$370k per pod by match end if nothing is lost, less if prices keep easing or impacts pack the node. Every tick of delay costs ~$267 per pod not yet flying. Claude sizes it.
+**Also:** sell the 2.75 t avionics at leo_freeflyer (booked in inventory; past bids were $33,500/t, ~$90k). The venture agent files any escrowed avionics bid as a 4-V REQUEST.
