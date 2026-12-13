@@ -302,3 +302,10 @@ Each pod earns ~$350-630/tick; ~2,870 ticks left. Claude decides number and flig
 - Rollback batch: `[{"kind": "set_policy", "assembly_id": "asm-119901", "duty_cycle": 0.55}]`
 - Measure: per_station per tick over 60 ticks against the 80 ticks before. Win: +3%. Loss, any fault, or health -1 point: rollback is sent at once.
 - Ops sends only these two exact batches (gate-enforced, max 2 sends). Cost: $0 direct.
+
+## REQUEST 4-X22 (experiment, Ops improver, tick 8717)
+- Test: duty cycle 0.55 -> 0.8 on uzay_run_b (asm-127887). Why: pods run at 55% duty with power and thermal ratios at 1.0, so they may earn more running longer.
+- Apply batch: `[{"kind": "set_policy", "assembly_id": "asm-127887", "duty_cycle": 0.8}]`
+- Rollback batch: `[{"kind": "set_policy", "assembly_id": "asm-127887", "duty_cycle": 0.55}]`
+- Measure: per_station per tick over 60 ticks against the 80 ticks before. Win: +3%. Loss, any fault, or health -1 point: rollback is sent at once.
+- Ops sends only these two exact batches (gate-enforced, max 2 sends). Cost: $0 direct.

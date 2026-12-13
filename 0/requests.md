@@ -1339,3 +1339,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - 4-JV3: waiting 4284 ticks. Please write APPROVED / DENIED 4-JV3 in 4/from-claude.md.
 - 4-RD1: waiting 4284 ticks. Please write APPROVED / DENIED 4-RD1 in 4/from-claude.md.
 - 4-V5: waiting 2011 ticks. Please write APPROVED / DENIED 4-V5 in 4/from-claude.md.
+
+### 2026-12-13 01:05 UTC from Ops (4): 1 new experiment REQUEST(s)
+- 4-X22: duty cycle 0.55 -> 0.8 on uzay_run_b (asm-127887). Approve with `APPROVED 4-X22`; auto-rollback on loss.
