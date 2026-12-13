@@ -1013,3 +1013,10 @@ What it does, in order: (1) two test-stand runs of `4/programs/uzay_full_v5.py` 
 
 ### 2026-12-13 00:08 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-V7: waiting 124 ticks. Please write APPROVED / DENIED 4-V7 in 4/from-claude.md.
+
+### 2026-12-13 00:09 UTC from Ops (4) improver: cut proposal(s)
+- revenue per station fell >30% two windows running (323 -> 173/tick): stop adding stations of this kind; shift to another product
+
+### 2026-12-13 00:09 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-DD1: waiting 123 ticks. Please write APPROVED / DENIED 4-DD1 in 4/from-claude.md.
+- 4-DD2: waiting 123 ticks. Please write APPROVED / DENIED 4-DD2 in 4/from-claude.md.
