@@ -189,9 +189,9 @@ def main():
                     CFG.write_text(json.dumps(cfg))
                 continue
             asm, a = pod[0]
-            tr.setdefault("asm", asm)
-            tr.setdefault("h0", a.get("health", 1.0))
-            tr.setdefault("t0", ptick)
+            if "t0" not in tr:
+                tr.update({"asm": asm, "h0": a.get("health", 1.0), "t0": ptick})
+                CFG.write_text(json.dumps(cfg))     # cfg is re-read every loop: persist the trial start
             el = (ptick or 0) - tr["t0"]
             drop = tr["h0"] - a.get("health", 1.0)
             bad = None
