@@ -2432,3 +2432,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-13 00:15 UTC
 Status: CLEARED DEBRIS ALARM
 - CLEARED: leo_freeflyer debris back to 0.0493 t at tick 7507
+
+### 2026-12-13 00:15 UTC (tick 7514)
+Status: ALARM
+- ALARM: EVENT impact at tick 7511: {"category": "impact", "company_id": "co-38121", "message": "Conjunction avoided at leo_freeflyer: uzay_run_a (asm-70419) evaded 8.6 km/s pass (attitude dodge executed, 0% damage)", "severity": "info", "tick": 7511}
