@@ -2366,3 +2366,7 @@ Status: ALARM
 ### 2026-12-13 00:08 UTC
 Status: WARN DEBRIS ALARM
 - WARN: leo_freeflyer debris 0.1431 t at tick 7330 (warn 0.05, critical 0.15)
+
+### 2026-12-13 00:08 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 7341: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.2, "ejecta_reserves_added_t": 0.0, "energy_gj": 37.5, "id": "imp-07332-bd6f", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 12.45, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 12.4 km/s (38 GJ) \u00b7 +2.2t s; debris 3.9843 t
