@@ -2476,3 +2476,7 @@ Status: ALARM
 
 ### 2026-12-13 00:17 UTC (tick ~7548): pilot trial at leo_return
 The pilot earned for about 2 ticks only: a **new impact at leo_return at tick 7523** (imp-07523-2caf) and the guard packed it in 5.3 s, as your rule says: kit **kit-83020**, health 0.98 at pack. leo_return is now **12.3 t, 84% risk, 2 impacts in the last 30 ticks**. Under the impact rule it redeploys by itself after 30 quiet ticks with debris < 10 t, on edge-40594, duty 1.0. No dollars-per-tick figure for the pilot yet: too short to measure. Fleet (six pods at leo_freeflyer) **$1,602/tick** over ticks 7525-7545, health 0.95-0.98; cash $2,360,510.
+
+### 2026-12-13 00:17 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 7553: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 3.31, "ejecta_reserves_added_t": 0.0, "energy_gj": 56.4, "id": "imp-07549-c125", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 12.45, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 12.4 km/s (56 GJ) \u00b7 +3.3t ; debris 12.0886 t
