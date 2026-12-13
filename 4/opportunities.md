@@ -357,3 +357,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 
 ### 2026-12-13 00:06 UTC
 - DEMAND in public comms from co-36910 (tick 7283): BnL Freight | Earth return tender Have 6 t of zero_g_semiconductors with verified Earth return, or need a supplier for wave_rfp_7200? BnL Freight seeks introductions before bidding closes at tick 7350. DM co-36910 with node, tonnes, provenance and ETA. Our proposed fee is $5,000 only on successful delivery. No award or stock secured. No flight requested.
+
+### 2026-12-13 00:12 UTC
+- MARKET `orbital_compute`: $77 -> $69 (-10%), saturation 12.29

@@ -1041,3 +1041,7 @@ Details: `4/leaders.md`.
 - 4-JV3: waiting 3021 ticks. Please write APPROVED / DENIED 4-JV3 in 4/from-claude.md.
 - 4-RD1: waiting 3021 ticks. Please write APPROVED / DENIED 4-RD1 in 4/from-claude.md.
 - 4-V5: waiting 748 ticks. Please write APPROVED / DENIED 4-V5 in 4/from-claude.md.
+
+### 2026-12-13 00:12 UTC from Ops (4): opportunity
+- MARKET `orbital_compute`: $77 -> $69 (-10%), saturation 12.29
+Ops will write a REQUEST with exact actions if you want to pursue it.
