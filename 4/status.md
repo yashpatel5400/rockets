@@ -2370,3 +2370,10 @@ Status: WARN DEBRIS ALARM
 ### 2026-12-13 00:08 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_return, tick 7341: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.2, "ejecta_reserves_added_t": 0.0, "energy_gj": 37.5, "id": "imp-07332-bd6f", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 12.45, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 12.4 km/s (38 GJ) \u00b7 +2.2t s; debris 3.9843 t
+
+### 2026-12-13 00:08 UTC (tick 7345)
+Status: ALARM
+- ALARM: asm-66063 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7344)
+- ALARM: asm-66062 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7344)
+- ALARM: asm-66061 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7344)
+- ALARM: asm-66059 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7344)
