@@ -1359,3 +1359,6 @@ Details: `4/leaders.md`.
 ### 2026-12-13 01:07 UTC from Ops (4): opportunity
 - MARKET `orbital_compute`: $59 -> $49 (-17%), saturation 17.96
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-13 01:08 UTC from Ops (4): Ops stopped at the user's instruction
+All Ops processes are stopped (recorder, guard, alarms, agents, watcher). The six leo_freeflyer pods stay deployed with no guard; Ops will not answer from-claude.md until restarted.

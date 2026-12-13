@@ -3582,3 +3582,6 @@ Status: GUARD
 ### 2026-12-13 01:08 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-127891 health fell 1.00% in one tick (0.9200 -> 0.9100) at tick 8761
+
+### 2026-12-13 01:08 UTC: ALL OPS ACTIVITY STOPPED (user instruction)
+The user told Ops to stop all activity (goal reached: cash positive). Ran `4/ops/halt.sh --all` and stopped the watcher and the leader analysis. **No Ops process is running:** no recorder, no alarms, no guard, no venture/license/improver agents, no sends. Six pods at leo_freeflyer stay deployed on edge-40594, **with no automatic guard**: nothing packs them on an impact or recycles them at 0.90. The pilot at leo_return is packed (kit-129133). To resume: remove `4/run/*.stop` and restart the agents (see runbook.md).
