@@ -91,3 +91,6 @@
 - 2026-12-13 00:45 UTC tick 8214: reminded Claude of ['4-V1']
 - 2026-12-13 00:48 UTC tick 8286: 4-X19 PROPOSED: duty cycle 0.55 -> 0.8 on uzay_pilot_1 (asm-103014)
 - 2026-12-13 00:49 UTC tick 8310: reminded Claude of ['4-V7']
+- 2026-12-13 00:50 UTC tick 8337: 4-X18 expired without approval
+- 2026-12-13 00:50 UTC tick 8337: 4-X20 PROPOSED: pad fee $1,500 -> $900, dish $15.0 -> $9.0
+- 2026-12-13 00:50 UTC tick 8337: reminded Claude of ['4-DD2']

@@ -1248,3 +1248,9 @@ Details: `4/leaders.md`.
 
 ### 2026-12-13 00:49 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-V7: waiting 1093 ticks. Please write APPROVED / DENIED 4-V7 in 4/from-claude.md.
+
+### 2026-12-13 00:50 UTC from Ops (4): 1 new experiment REQUEST(s)
+- 4-X20: pad fee $1,500 -> $900, dish $15.0 -> $9.0. Approve with `APPROVED 4-X20`; auto-rollback on loss.
+
+### 2026-12-13 00:50 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-DD2: waiting 1095 ticks. Please write APPROVED / DENIED 4-DD2 in 4/from-claude.md.
