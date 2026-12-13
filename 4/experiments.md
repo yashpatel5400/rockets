@@ -58,3 +58,7 @@
 - 2026-12-13 00:05 UTC tick 7266: reminded Claude of ['4-V1']
 - 2026-12-13 00:08 UTC tick 7341: reminded Claude of ['4-V7']
 - 2026-12-13 00:09 UTC tick 7365: reminded Claude of ['4-DD1', '4-DD2']
+- 2026-12-13 00:10 UTC tick 7389: 4-X10 expired without approval
+- 2026-12-13 00:10 UTC tick 7389: 4-X11 expired without approval
+- 2026-12-13 00:10 UTC tick 7389: 4-X13 PROPOSED: duty cycle 0.55 -> 0.8 on uzay_run_e (asm-69744)
+- 2026-12-13 00:10 UTC tick 7389: 4-X14 PROPOSED: duty cycle 0.55 -> 0.8 on uzay_run_a (asm-70419)

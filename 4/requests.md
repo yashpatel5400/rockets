@@ -239,3 +239,17 @@ Free cycle makes wear cheap, so run pods at duty 1.0 instead of edge-40594's 0.5
 
 ## REQUEST 4-DD2 (Ops, tick ~7215): more pods at leo_freeflyer (paid; Claude sizes)
 Each pod earns ~$350-630/tick; ~2,870 ticks left. Claude decides number and flight. Ops runs the cycle on them automatically.
+
+## REQUEST 4-X13 (experiment, Ops improver, tick 7389)
+- Test: duty cycle 0.55 -> 0.8 on uzay_run_e (asm-69744). Why: pods run at 55% duty with power and thermal ratios at 1.0, so they may earn more running longer.
+- Apply batch: `[{"kind": "set_policy", "assembly_id": "asm-69744", "duty_cycle": 0.8}]`
+- Rollback batch: `[{"kind": "set_policy", "assembly_id": "asm-69744", "duty_cycle": 0.55}]`
+- Measure: per_station per tick over 60 ticks against the 80 ticks before. Win: +3%. Loss, any fault, or health -1 point: rollback is sent at once.
+- Ops sends only these two exact batches (gate-enforced, max 2 sends). Cost: $0 direct.
+
+## REQUEST 4-X14 (experiment, Ops improver, tick 7389)
+- Test: duty cycle 0.55 -> 0.8 on uzay_run_a (asm-70419). Why: pods run at 55% duty with power and thermal ratios at 1.0, so they may earn more running longer.
+- Apply batch: `[{"kind": "set_policy", "assembly_id": "asm-70419", "duty_cycle": 0.8}]`
+- Rollback batch: `[{"kind": "set_policy", "assembly_id": "asm-70419", "duty_cycle": 0.55}]`
+- Measure: per_station per tick over 60 ticks against the 80 ticks before. Win: +3%. Loss, any fault, or health -1 point: rollback is sent at once.
+- Ops sends only these two exact batches (gate-enforced, max 2 sends). Cost: $0 direct.
