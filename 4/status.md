@@ -3461,3 +3461,11 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-13 01:06 UTC
 Status: GUARD
 - CYCLE REDEPLOYED ['kit-128784'] at leo_freeflyer on edge-40594; ok=True; ["deployed kit kit-128784 as 'uzay_trial_1' (asm-128938) at leo_freeflyer", "bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-128938 (0-lag local control active)", 'updated policy on asm-128938']
+
+### 2026-12-13 01:07 UTC (tick 8743)
+Status: ALARM
+- ALARM: asm-128938 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8741)
+
+### 2026-12-13 01:07 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-127889 health fell 1.00% in one tick (0.9800 -> 0.9700) at tick 8727
