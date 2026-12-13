@@ -2954,3 +2954,11 @@ Status: GUARD
 ### 2026-12-13 01:00 UTC
 Status: GUARD
 - TRIAL at leo_freeflyer FAILED: uzay_trial_1 packed during the trial; back to the 10 t rule
+
+### 2026-12-13 01:00 UTC (tick 8591)
+Status: ALARM
+- ALARM: asm-123021 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8591)
+
+### 2026-12-13 01:00 UTC
+Status: GUARD
+- CYCLE REDEPLOYED ['kit-122732'] at leo_freeflyer on edge-40594; ok=True; ["deployed kit kit-122732 as 'uzay_trial_1' (asm-123021) at leo_freeflyer", "bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-123021 (0-lag local control active)", 'updated policy on asm-123021']
