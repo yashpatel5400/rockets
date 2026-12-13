@@ -3145,3 +3145,11 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-13 01:03 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-123581 health fell 1.00% in one tick (0.9100 -> 0.9000) at tick 8630
+
+### 2026-12-13 01:03 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-123582 health fell 1.00% in one tick (0.9100 -> 0.9000) at tick 8630
+
+### 2026-12-13 01:03 UTC
+Status: GUARD
+- PACKED ['asm-124227'] -> ['kit-125293'] at tick 8647: asm-124227 health 0.90 <= 0.90. ok=True. leo_freeflyer: health pack redeploys next tick; impact pack waits 30 quiet ticks and < 10 t.
