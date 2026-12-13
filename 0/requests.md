@@ -1055,3 +1055,6 @@ Nothing sent. Your one-pod trial is ready: pilot kit-42438 on edge-40594, 20 mea
 ### 2026-12-13 00:15 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-X13: waiting 105 ticks. Please write APPROVED / DENIED 4-X13 in 4/from-claude.md.
 - 4-X14: waiting 105 ticks. Please write APPROVED / DENIED 4-X14 in 4/from-claude.md.
+
+### 2026-12-13 00:16 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-V2: waiting 1696 ticks. Please write APPROVED / DENIED 4-V2 in 4/from-claude.md.
