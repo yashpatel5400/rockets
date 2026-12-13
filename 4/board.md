@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 0 s ago, tick 7214). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 1 s ago, tick 7223). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 7211):** `leo_return` **12.1817 t** (CRITICAL, impacts last 30 ticks: 1) · `leo_freeflyer` **0.2928 t** (CRITICAL, impacts last 30 ticks: 0)
 
-**Updated:** 2026-12-13 00:03 UTC · **Game tick:** 7214
+**Updated:** 2026-12-13 00:03 UTC · **Game tick:** 7223
 
 ## Working on now
 
@@ -117,9 +117,9 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 5906 packets, 0 unfilled gaps | tick 7214 |
-| Cash | $1,836,548.37 (-2,162,226.58 since tick 2956, no commands) | tick 7214 |
-| Fleet | uzay_trial_1 @ leo_freeflyer 95% 292.8 K; uzay_run_b @ leo_freeflyer 95% 292.8 K; uzay_run_c @ leo_freeflyer 95% 292.8 K; uzay_run_d @ leo_freeflyer 95% 292.8 K; uzay_run_e @ leo_freeflyer 98% 291.9 K; uzay_run_a @ leo_freeflyer 99% 291.8 K | tick 7214 |
+| Recorder | LIVE, 5916 packets, 0 unfilled gaps | tick 7223 |
+| Cash | $1,854,405.42 (-2,144,369.53 since tick 2956, no commands) | tick 7223 |
+| Fleet | uzay_trial_1 @ leo_freeflyer 95% 292.8 K; uzay_run_b @ leo_freeflyer 95% 292.8 K; uzay_run_c @ leo_freeflyer 95% 292.8 K; uzay_run_d @ leo_freeflyer 95% 292.8 K; uzay_run_e @ leo_freeflyer 98% 291.9 K; uzay_run_a @ leo_freeflyer 99% 291.8 K | tick 7223 |
 | Batches sent | 65 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
@@ -129,17 +129,17 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 |---|---|---|
 | Pad and dish fees (tariff 3-001) | $2,445 | Ops area |
 | Software licenses (4-001/4-002) | $0 | Ops |
-| Beamed power revenue | $693,472 | pilot (Claude / folder 1) |
-| Orbital compute revenue | $997,497 | pilot (Claude / folder 1) |
+| Beamed power revenue | $699,887 | pilot (Claude / folder 1) |
+| Orbital compute revenue | $1,007,455 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$2,553 | company |
-| Revenue per station, last 40 ticks | $347/tick (6 stations, total $2,084/tick) | build another pod only if > $400/tick (4/roi.md) |
-| **NEV** | **$3,051,646** | tick 7209 (start $4,000,000) |
+| Revenue per station, last 40 ticks | $344/tick (6 stations, total $2,061/tick) | build another pod only if > $400/tick (4/roi.md) |
+| **NEV** | **$3,067,661** | tick 7217 (start $4,000,000) |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 5906 packets, seq 1497-7572, gaps 12 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 5916 packets, seq 1497-7582, gaps 12 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-13 00:03 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
@@ -205,10 +205,12 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- guard.py: `GET /v1/catalog (public, no token)` x2
+- guard.py: `GET /v1/catalog (public, no token)` x11
+- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
 
 ## Log (newest first, last 10)
 
+- 2026-12-13 00:03 UTC (tick 7223): ALARM
 - 2026-12-13 00:03 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 00:03 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 00:03 UTC: CRITICAL DEBRIS ALARM
@@ -218,4 +220,3 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 - 2026-12-13 00:01 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 00:01 UTC (tick 7170): ALARM
 - 2026-12-13 00:00 UTC: CRITICAL DEBRIS ALARM
-- 2026-12-13 00:00 UTC (tick 7145): ALARM
