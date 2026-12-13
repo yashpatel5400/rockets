@@ -2771,3 +2771,11 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-13 00:50 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_return, tick 8337: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.18, "ejecta_reserves_added_t": 0.0, "energy_gj": 25.4, "id": "imp-08337-ee58", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 10.3, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 10.3 km/s (25 GJ) \u00b7 +2.2t s; debris 12.7659 t
+
+### 2026-12-13 00:51 UTC (tick 8368)
+Status: ALARM
+- ALARM: asm-114371 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 8368)
+
+### 2026-12-13 00:51 UTC
+Status: GUARD
+- CYCLE REDEPLOYED ['kit-112080'] at leo_return on edge-40594; ok=True; ["deployed kit kit-112080 as 'uzay_pilot_1' (asm-114371) at leo_return", "bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-114371 (0-lag local control active)", 'updated policy on asm-114371']
