@@ -2665,3 +2665,14 @@ Status: ALARM
 ### 2026-12-13 00:37 UTC
 Status: GUARD
 - PACKED ['asm-97875'] -> ['kit-101798'] at tick 8041: new impact imp-08042-fb56 at leo_return. ok=True. leo_freeflyer: health pack redeploys next tick; impact pack waits 30 quiet ticks and < 10 t.
+
+### 2026-12-13 00:38 UTC (tick 8049)
+Status: ALARM
+- ALARM: asm-66063 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8044)
+- ALARM: asm-66062 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8044)
+- ALARM: asm-66061 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8044)
+- ALARM: asm-66059 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8044)
+
+### 2026-12-13 00:38 UTC (tick 8069)
+Status: ALARM
+- ALARM: asm-69744 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8068)
