@@ -1332,3 +1332,10 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-13 01:03 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-DD2: waiting 1418 ticks. Please write APPROVED / DENIED 4-DD2 in 4/from-claude.md.
+
+### 2026-12-13 01:04 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-JV1: waiting 4284 ticks. Please write APPROVED / DENIED 4-JV1 in 4/from-claude.md.
+- 4-JV2: waiting 4284 ticks. Please write APPROVED / DENIED 4-JV2 in 4/from-claude.md.
+- 4-JV3: waiting 4284 ticks. Please write APPROVED / DENIED 4-JV3 in 4/from-claude.md.
+- 4-RD1: waiting 4284 ticks. Please write APPROVED / DENIED 4-RD1 in 4/from-claude.md.
+- 4-V5: waiting 2011 ticks. Please write APPROVED / DENIED 4-V5 in 4/from-claude.md.
