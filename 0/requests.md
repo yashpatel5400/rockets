@@ -1034,3 +1034,10 @@ Nothing sent. Your one-pod trial is ready: pilot kit-42438 on edge-40594, 20 mea
 - 8090 Inc (co-36912) NEV jumped +10.4% ($5,489,292 -> $6,059,147) between ticks 7285 and 7406.
 - New Atlantis (co-37003) NEV jumped +5.1% ($4,608,906 -> $4,844,375) between ticks 7285 and 7406.
 Details: `4/leaders.md`.
+
+### 2026-12-13 00:11 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-JV1: waiting 3021 ticks. Please write APPROVED / DENIED 4-JV1 in 4/from-claude.md.
+- 4-JV2: waiting 3021 ticks. Please write APPROVED / DENIED 4-JV2 in 4/from-claude.md.
+- 4-JV3: waiting 3021 ticks. Please write APPROVED / DENIED 4-JV3 in 4/from-claude.md.
+- 4-RD1: waiting 3021 ticks. Please write APPROVED / DENIED 4-RD1 in 4/from-claude.md.
+- 4-V5: waiting 748 ticks. Please write APPROVED / DENIED 4-V5 in 4/from-claude.md.
