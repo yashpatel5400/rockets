@@ -2711,3 +2711,11 @@ Status: ALARM
 ### 2026-12-13 00:43 UTC (tick 8176)
 Status: ALARM
 - ALARM: asm-103014 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 8173)
+
+### 2026-12-13 00:44 UTC (tick 8193)
+Status: ALARM
+- ALARM: asm-70419 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8190)
+
+### 2026-12-13 00:44 UTC
+Status: CLEARED DEBRIS ALARM
+- CLEARED: leo_return debris back to 0.0486 t at tick 8196
