@@ -2480,3 +2480,7 @@ The pilot earned for about 2 ticks only: a **new impact at leo_return at tick 75
 ### 2026-12-13 00:17 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: new impact at leo_return, tick 7553: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 3.31, "ejecta_reserves_added_t": 0.0, "energy_gj": 56.4, "id": "imp-07549-c125", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 12.45, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 12.4 km/s (56 GJ) \u00b7 +3.3t ; debris 12.0886 t
+
+### 2026-12-13 00:18 UTC (tick 7569)
+Status: ALARM
+- ALARM: asm-69744 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7568)
