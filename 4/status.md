@@ -2613,3 +2613,7 @@ Status: ALARM
 ### 2026-12-13 00:31 UTC (tick 7891)
 Status: ALARM
 - ALARM: asm-70419 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7890)
+
+### 2026-12-13 00:32 UTC
+Status: GUARD
+- PACKED ['asm-86427'] -> ['kit-96772'] at tick 7910: new impact imp-07910-5657 at leo_return. ok=True. leo_freeflyer: health pack redeploys next tick; impact pack waits 30 quiet ticks and < 10 t.
