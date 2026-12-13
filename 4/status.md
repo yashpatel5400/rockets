@@ -3557,3 +3557,12 @@ Status: GUARD
 ### 2026-12-13 01:08 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-127888 health fell 1.00% in one tick (0.9200 -> 0.9100) at tick 8761
+
+### 2026-12-13 01:08 UTC (tick 8774)
+Status: ALARM
+- ALARM: EVENT impact at tick 8771: {"category": "impact", "company_id": "co-38121", "message": "Conjunction avoided at leo_freeflyer: uzay_trial_1 (asm-128938) evaded 7.7 km/s pass (attitude dodge executed, 0% damage)", "severity": "info", "tick": 8771}
+- ALARM: asm-130158 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8772)
+- ALARM: asm-130157 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8772)
+- ALARM: asm-130156 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8772)
+- ALARM: asm-130155 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8772)
+- ALARM: asm-130154 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8772)
