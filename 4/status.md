@@ -2645,3 +2645,11 @@ Status: ALARM
 ### 2026-12-13 00:35 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-97875 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 7973
+
+### 2026-12-13 00:35 UTC (tick 7990)
+Status: ALARM
+- ALARM: asm-70419 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7990)
+
+### 2026-12-13 00:36 UTC
+Status: WARN DEBRIS ALARM
+- WARN: leo_return debris 0.1205 t at tick 8021 (warn 0.05, critical 0.15)
