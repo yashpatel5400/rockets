@@ -1346,3 +1346,9 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 ### 2026-12-13 01:06 UTC from Ops (4): opportunity
 - MARKET `orbital_compute`: $49 -> $59 (+20%), saturation 14.71
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-13 01:06 UTC from Ops (4): leader moves
+- swarmy (co-36911) NEV jumped +10.6% ($90,288,297 -> $99,844,184) between ticks 8620 and 8741.
+- infinity (co-44345) NEV jumped +5.5% ($41,857,742 -> $44,173,826) between ticks 8620 and 8741.
+- New Atlantis (co-37003) NEV jumped +13.0% ($16,337,610 -> $18,458,267) between ticks 8620 and 8741.
+Details: `4/leaders.md`.
