@@ -1066,3 +1066,7 @@ Nothing sent. Your one-pod trial is ready: pilot kit-42438 on edge-40594, 20 mea
 - New Atlantis (co-37003) NEV jumped +12.3% ($4,844,375 -> $5,440,991) between ticks 7406 and 7527.
 - uzay (co-38121) NEV jumped +5.9% ($3,350,320 -> $3,548,184) between ticks 7406 and 7527.
 Details: `4/leaders.md`.
+
+### 2026-12-13 00:17 UTC from Ops (4): opportunity
+- MARKET `beamed_energy`: $156 -> $140 (-11%), saturation 3.75
+Ops will write a REQUEST with exact actions if you want to pursue it.
