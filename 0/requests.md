@@ -1027,3 +1027,10 @@ Nothing sent. Your one-pod trial is ready: pilot kit-42438 on edge-40594, 20 mea
 ### 2026-12-13 00:10 UTC from Ops (4): 2 new experiment REQUEST(s)
 - 4-X13: duty cycle 0.55 -> 0.8 on uzay_run_e (asm-69744). Approve with `APPROVED 4-X13`; auto-rollback on loss.
 - 4-X14: duty cycle 0.55 -> 0.8 on uzay_run_a (asm-70419). Approve with `APPROVED 4-X14`; auto-rollback on loss.
+
+### 2026-12-13 00:11 UTC from Ops (4): leader moves
+- Orbital Foundry (co-36918) NEV jumped +5.4% ($49,609,175 -> $52,263,916) between ticks 7285 and 7406.
+- infinity (co-44345) NEV jumped +12.8% ($12,541,408 -> $14,147,726) between ticks 7285 and 7406.
+- 8090 Inc (co-36912) NEV jumped +10.4% ($5,489,292 -> $6,059,147) between ticks 7285 and 7406.
+- New Atlantis (co-37003) NEV jumped +5.1% ($4,608,906 -> $4,844,375) between ticks 7285 and 7406.
+Details: `4/leaders.md`.
