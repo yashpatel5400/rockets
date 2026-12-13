@@ -673,3 +673,13 @@ Every batch sent, with its approval id. Newest at the bottom.
 
 ### 4-DUTY1 (2026-12-13 00:07 UTC): 20 set_policy sends on asm-69744; details in duty-test.md.
 **Result 2026-12-13 00:07 UTC:** sent 20/20. Stop: none (completed). Fleet $1,876/tick before vs $1,177/tick over the last 10 ticks. Program left to its own duty from here (no more set_policy).
+
+### 4-TRIAL1 use 1/3 (agent, 2026-12-13 00:15 UTC, tick 7517 -> 7518)
+- why: Claude 00:18: pilot trial at leo_return on edge-40594
+- idempotency_key: `uzay-4-TRIAL1-1-af3198669d0d0947`  HTTP: 200
+- actions: `[{"kind": "deploy_kit", "kit_id": "kit-42438", "label": "uzay_pilot_1"}, {"kind": "bind_site_autonomy", "assembly_id": "uzay_pilot_1", "program_id": "edge-40594"}, {"kind": "set_policy", "assembly_id": "uzay_pilot_1", "enabled": true, "duty_cycle": 1.0, "priority": 1}]`
+- cash before: 2313436.49  after: 2315542.26
+- reaction: POST at 00:15:55 UTC
+  - tick 7518 ok=True: deployed kit kit-42438 as 'uzay_pilot_1' (asm-82854) at leo_return
+  - tick 7518 ok=True: bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-82854 (0-lag local control active)
+  - tick 7518 ok=True: updated policy on asm-82854
