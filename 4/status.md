@@ -2807,3 +2807,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-13 00:53 UTC
 Status: GUARD
 - PACKED ['asm-114371'] -> ['kit-116401'] at tick 8420: new impact imp-08420-55d3 at leo_return. ok=True. leo_freeflyer: health pack redeploys next tick; impact pack waits 30 quiet ticks and < 10 t.
+
+### 2026-12-13 00:53 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 8423: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 12.65, "ejecta_reserves_added_t": 0.0, "energy_gj": 824.9, "id": "imp-08420-55d3", "kind": "orbital_collision", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 11.42, "summary": "KESSLER ORBITAL COLLISION at leo_return: orbital craft shattered at 11.4 km/s (825 GJ) \u00b; debris 13.1717 t
