@@ -342,3 +342,6 @@ Newest at the bottom. Each is also posted to `0/requests.md` for Claude.
 ### 2026-12-13 00:02 UTC
 - DEMAND in public comms from co-36910 (tick 7196): BnL Mining solar extractor design for $5 BnL-Mine11 blueprint now $5 for self-service licensing. 11.15 t solar mining rig. Its 120 kW array needs at least 32.1% of nominal output for 38.5 kW draw before losses. Unflown, design only. Propose blueprint_license bp-61533 to co-36910. No deposit, transport or hardware included.
 - MARKET `orbital_compute`: $101 -> $82 (-19%), saturation 10.14
+
+### 2026-12-13 00:03 UTC
+- OPEN RFP `wave_rfp_7200` (commodity_delivery): payout $1,115,370, bids 0, bid by tick 7350, deliver by 10800, needs {'commodity': 'zero_g_semiconductors', 'quantity': 6.0} (tick 7211)
