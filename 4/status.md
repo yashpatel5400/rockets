@@ -2661,3 +2661,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-13 00:37 UTC (tick 8042)
 Status: ALARM
 - ALARM: asm-97875 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 8041)
+
+### 2026-12-13 00:37 UTC
+Status: GUARD
+- PACKED ['asm-97875'] -> ['kit-101798'] at tick 8041: new impact imp-08042-fb56 at leo_return. ok=True. leo_freeflyer: health pack redeploys next tick; impact pack waits 30 quiet ticks and < 10 t.
