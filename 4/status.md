@@ -2400,3 +2400,7 @@ Status: ALARM
 - ALARM: asm-66062 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7444)
 - ALARM: asm-66061 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7444)
 - ALARM: asm-66059 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7444)
+
+### 2026-12-13 00:13 UTC
+Status: GUARD
+- leo_return meets the 1 t / 50 quiet ticks rule at tick 7455 (0.976 t); told Claude, nothing sent
