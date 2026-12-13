@@ -56,6 +56,9 @@ def catalog(node):
     return c.get("tick"), float(n.get("orbital_debris_t", 0.0)), imps
 
 
+CYCLE_NODES = {"leo_freeflyer", "leo_return"}
+
+
 def note(text):
     append(FOLDER / "status.md", f"\n### {utc()}\nStatus: GUARD\n- {text}\n")
     print(utc(), text, flush=True)
@@ -133,7 +136,7 @@ def main():
                 continue      # Claude's rockets/tankers are not stations: repack is refused for fuelled stages
             h = a.get("health", 1.0)
             why = list(node_danger.get(a.get("node_id"), []))
-            if a.get("node_id") == "leo_freeflyer" or a.get("label") == "uzay_trial_1":   # Claude 23:53 CHANGE GUARD: at leo_freeflyer pack ONLY on a new impact there or a one-tick drop > 0.5%; no debris threshold
+            if a.get("node_id") in CYCLE_NODES or a.get("label") == "uzay_trial_1":   # Claude 23:53 CHANGE GUARD: at leo_freeflyer pack ONLY on a new impact there or a one-tick drop > 0.5%; no debris threshold
                 why = [w for w in why if w.startswith("new impact")]   # Claude 23:59 cycle rule
                 if h <= 0.90:
                     why.append(f"{asm} health {h:.2f} <= 0.90")
@@ -161,7 +164,7 @@ def main():
             if datas:
                 kits = [c for c in created if c and str(c).startswith("kit-")]
                 for (asm, (a, _)), kit in zip([(k, v) for k, v in targets.items()], kits):
-                    ff = a.get("node_id") == "leo_freeflyer"
+                    ff = a.get("node_id") in CYCLE_NODES
                     imp = any(w.startswith("new impact") for w in targets[asm][1])
                     cfg["packed"].append({"kit": kit, "node": a.get("node_id"), "label": a.get("label"), "from": asm,
                                           "health_at_pack": a.get("health"), "packed_tick": ptick,
@@ -173,36 +176,37 @@ def main():
                 if not ok:
                     stop(f"pack batch not fully ok: {datas}")
                     continue
-        # --- CYCLE at leo_freeflyer (Claude 23:59): health pack -> redeploy next tick; impact pack -> 30 quiet ticks and < 10 t ---
-        ffk = [k for k in cfg["packed"] if k.get("node") == "leo_freeflyer" and k.get("redeploy") and k.get("label")]
-        if ffk and ctick is not None:
-            hff = hist.get("leo_freeflyer", [])
-            cur = hff[-1][1] if hff else 999.0
-            quiet = not [i for i in imps if i.get("node_id") == "leo_freeflyer" and i.get("tick", 0) > ctick - 30]
-            go = [k for k in ffk if k.get("cycle") != "impact" and (ptick or 0) > (k.get("packed_tick") or 0)]
-            if quiet and cur < 10.0:
-                go = ffk
-            if go:
-                acts = []
-                for k in go:
-                    acts += [{"kind": "deploy_kit", "kit_id": k["kit"], "label": k["label"]},
-                             {"kind": "bind_site_autonomy", "assembly_id": k["label"], "program_id": "edge-40594"},
-                             {"kind": "set_policy", "assembly_id": k["label"], "enabled": True, "duty_cycle": 1.0, "priority": 1}]
-                ok, datas, created = gate.send("4-004", acts, "leo_freeflyer cycle (Claude 23:59)", fast=True)
-                if datas:
-                    deployed = [k["kit"] for k, d in zip(go, datas[0::3]) if d.get("ok")]
-                    cfg["packed"] = [k for k in cfg["packed"] if k["kit"] not in deployed]
-                    CFG.write_text(json.dumps(cfg))
-                    note(f"CYCLE REDEPLOYED {deployed} at leo_freeflyer on edge-40594; ok={ok}; {[d.get('summary') for d in datas][:6]}")
-                    if not ok:
-                        stop(f"cycle redeploy not fully ok: {datas}")
-                        continue
+        # --- CYCLE (Claude 23:59 leo_freeflyer, 00:18 leo_return): health pack -> redeploy next tick; impact pack -> 30 quiet ticks and < 10 t ---
+        for cn in sorted(CYCLE_NODES):
+            ffk = [k for k in cfg["packed"] if k.get("node") == cn and k.get("redeploy") and k.get("label")]
+            if ffk and ctick is not None:
+                hff = hist.get(cn, [])
+                cur = hff[-1][1] if hff else 999.0
+                quiet = not [i for i in imps if i.get("node_id") == cn and i.get("tick", 0) > ctick - 30]
+                go = [k for k in ffk if k.get("cycle") != "impact" and (ptick or 0) > (k.get("packed_tick") or 0)]
+                if quiet and cur < 10.0:
+                    go = ffk
+                if go:
+                    acts = []
+                    for k in go:
+                        acts += [{"kind": "deploy_kit", "kit_id": k["kit"], "label": k["label"]},
+                                 {"kind": "bind_site_autonomy", "assembly_id": k["label"], "program_id": "edge-40594"},
+                                 {"kind": "set_policy", "assembly_id": k["label"], "enabled": True, "duty_cycle": 1.0, "priority": 1}]
+                    ok, datas, created = gate.send("4-004", acts, f"{cn} cycle", fast=True)
+                    if datas:
+                        deployed = [k["kit"] for k, d in zip(go, datas[0::3]) if d.get("ok")]
+                        cfg["packed"] = [k for k in cfg["packed"] if k["kit"] not in deployed]
+                        CFG.write_text(json.dumps(cfg))
+                        note(f"CYCLE REDEPLOYED {deployed} at {cn} on edge-40594; ok={ok}; {[d.get('summary') for d in datas][:6]}")
+                        if not ok:
+                            stop(f"cycle redeploy not fully ok: {datas}")
+                            break
         # --- REDEPLOY (only kits this guard packed) ---
         by_node = {}
         for k in cfg["packed"]:
             by_node.setdefault(k["node"], []).append(k)
         for n, kits in by_node.items():
-            if n == "leo_freeflyer":
+            if n in CYCLE_NODES:
                 continue     # handled by the cycle above
             h = hist.get(n, [])
             if not h or ctick is None:
