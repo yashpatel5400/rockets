@@ -2520,3 +2520,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-13 00:19 UTC (tick 7599)
 Status: ALARM
 - ALARM: EVENT impact at tick 7598: {"category": "impact", "company_id": "co-38121", "message": "Conjunction avoided at leo_freeflyer: uzay_run_b (asm-66061) evaded 8.6 km/s pass (attitude dodge executed, 0% damage)", "severity": "info", "tick": 7598}
+
+### 2026-12-13 00:19 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-66061 health fell 1.00% in one tick (0.9500 -> 0.9400) at tick 7603
