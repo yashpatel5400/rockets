@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 0 s ago, tick 8647). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 2 s ago, tick 8647). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 8640):** `leo_return` **3.7877 t** (CRITICAL, impacts last 30 ticks: 0) · `leo_freeflyer` **14.7913 t** (CRITICAL, impacts last 30 ticks: 0)
 
-**Updated:** 2026-12-13 01:02 UTC · **Game tick:** 8647
+**Updated:** 2026-12-13 01:03 UTC · **Game tick:** 8647
 
 ## Working on now
 
@@ -120,7 +120,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | Recorder | LIVE, 7479 packets, 0 unfilled gaps | tick 8647 |
 | Cash | $3,518,905.82 (-479,869.13 since tick 2956, no commands) | tick 8647 |
 | Fleet | uzay_trial_1 @ leo_freeflyer 90% 294.0 K; uzay_pilot_1 @ leo_return 98% 291.6 K; uzay_run_b @ leo_freeflyer 95% 292.3 K; uzay_run_c @ leo_freeflyer 95% 292.3 K; uzay_run_d @ leo_freeflyer 95% 292.3 K; uzay_run_e @ leo_freeflyer 95% 292.3 K; uzay_run_a @ leo_freeflyer 95% 292.3 K | tick 8647 |
-| Batches sent | 93 | now |
+| Batches sent | 94 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
 ## Earnings (from the newest free-quota snapshot)
@@ -141,7 +141,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 |---|---|---|---|
 | recorder | WS stream -> SQLite, HTTP backfill | running | 7479 packets, seq 1497-9145, gaps 12 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-13 01:02 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-13 01:03 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
 | improver | analyse money lines, propose cuts, keep 3 experiments (4-X<n>) open, roll back losers; see improve.md | running | sends only exact approved apply/rollback batches |
 | guard | pack away any station of ours on danger (4-003); redeploy (4-004) | running | armed |
@@ -149,7 +149,7 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | scrap seller | sell stage scrap at leo_return (4-005) | stopped | waiting for APPROVED 4-005 |
 | snapshot | 1 full snapshot per 8 ticks, inside the free quota | running | newest in 4/run/snapshot_full.json |
 | opportunities | RFPs, proposals to us, DMs, buy posts, price moves; every 30 s | running | see 4/opportunities.md |
-| executor | one approved batch per call, no loop | idle | 93 batches sent |
+| executor | one approved batch per call, no loop | idle | 94 batches sent |
 
 ## Requests (Ops' own, and approvals Ops executes)
 
@@ -205,10 +205,11 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- guard.py: `GET /v1/catalog (public, no token)` x1
+- guard.py: `POST /v1/company/actions` x1
 
 ## Log (newest first, last 10)
 
+- 2026-12-13 01:03 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 01:02 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 01:02 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 01:02 UTC: CRITICAL DEBRIS ALARM
@@ -218,4 +219,3 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 - 2026-12-13 01:02 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 01:02 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 01:02 UTC (tick 8636): ALARM
-- 2026-12-13 01:02 UTC: GUARD
