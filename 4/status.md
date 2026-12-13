@@ -3092,3 +3092,11 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-13 01:02 UTC
 Status: GUARD
 - PACKED ['asm-123580', 'asm-123581', 'asm-123582', 'asm-123583', 'asm-123584'] -> ['kit-124622', 'kit-124623', 'kit-124624', 'kit-124625', 'kit-124626'] at tick 8630: asm-123580 health 0.90 <= 0.90; asm-123581 health 0.90 <= 0.90; asm-123582 health 0.90 <= 0.90; asm-123583 health 0.90 <= 0.90; asm-123584 health 0.90 <= 0.90. ok=True. leo_freeflyer: health pack redeploys next tick; impact pack waits 30 quiet ticks and < 10 t.
+
+### 2026-12-13 01:02 UTC (tick 8632)
+Status: ALARM
+- ALARM: EVENT impact at tick 8630: {"category": "impact", "company_id": "co-38121", "message": "Conjunction avoided at leo_freeflyer: uzay_trial_1 (asm-124227) evaded 8.6 km/s pass (attitude dodge executed, 0% damage)", "severity": "info", "tick": 8630}
+
+### 2026-12-13 01:02 UTC
+Status: GUARD
+- CYCLE REDEPLOYED ['kit-124622', 'kit-124623', 'kit-124624', 'kit-124625', 'kit-124626'] at leo_freeflyer on edge-40594; ok=True; ["deployed kit kit-124622 as 'uzay_run_b' (asm-124789) at leo_freeflyer", "bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-124789 (0-lag local control active)", 'updated policy on asm-124789', "deployed kit kit-124623 as 'uzay_run_c' (asm-124790) at leo_freeflyer", "bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-124790 (0-lag local control active)", 'updated policy on asm-124790']
