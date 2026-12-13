@@ -1342,3 +1342,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-13 01:05 UTC from Ops (4): 1 new experiment REQUEST(s)
 - 4-X22: duty cycle 0.55 -> 0.8 on uzay_run_b (asm-127887). Approve with `APPROVED 4-X22`; auto-rollback on loss.
+
+### 2026-12-13 01:06 UTC from Ops (4): opportunity
+- MARKET `orbital_compute`: $49 -> $59 (+20%), saturation 14.71
+Ops will write a REQUEST with exact actions if you want to pursue it.
