@@ -3297,3 +3297,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-13 01:04 UTC
 Status: GUARD
 - PACKED ['asm-125453'] -> ['kit-126800'] at tick 8686: asm-125453 health 0.90 <= 0.90. ok=True. leo_freeflyer: health pack redeploys next tick; impact pack waits 30 quiet ticks and < 10 t.
+
+### 2026-12-13 01:04 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-126190 health fell 1.00% in one tick (0.9900 -> 0.9800) at tick 8676
