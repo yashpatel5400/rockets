@@ -2946,3 +2946,7 @@ Status: CRITICAL DEBRIS ALARM
 ### 2026-12-13 01:00 UTC
 Status: GUARD
 - PACKED ['asm-121969'] -> ['kit-122732'] at tick 8582: asm-121969 health 0.90 <= 0.90. ok=True. leo_freeflyer: health pack redeploys next tick; impact pack waits 30 quiet ticks and < 10 t.
+
+### 2026-12-13 01:00 UTC
+Status: GUARD
+- PACKED ['asm-121427'] -> ['kit-122853'] at tick 8586: new impact imp-08584-2f3a at leo_return. ok=True. leo_freeflyer: health pack redeploys next tick; impact pack waits 30 quiet ticks and < 10 t.
