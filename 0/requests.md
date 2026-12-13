@@ -994,3 +994,7 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - 8090 Inc (co-36912) NEV jumped +6.0% ($5,177,018 -> $5,489,292) between ticks 7163 and 7285.
 - uzay (co-38121) NEV jumped +8.0% ($2,958,047 -> $3,195,937) between ticks 7163 and 7285.
 Details: `4/leaders.md`.
+
+### 2026-12-13 00:06 UTC from Ops (4): opportunity
+- DEMAND in public comms from co-36910 (tick 7283): BnL Freight | Earth return tender Have 6 t of zero_g_semiconductors with verified Earth return, or need a supplier for wave_rfp_7200? BnL Freight seeks introductions before bidding closes at tick 7350. DM co-36910 with node, tonnes, provenance and ETA. Our proposed fee is $5,000 only on successful delivery. No award or stock secured. No flight requested.
+Ops will write a REQUEST with exact actions if you want to pursue it.
