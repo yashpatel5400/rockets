@@ -2389,3 +2389,7 @@ Status: ALARM
 ### 2026-12-13 00:10 UTC
 Status: GUARD
 - leo_return meets the 1 t / 50 quiet ticks rule at tick 7396 (0.990 t); told Claude, nothing sent
+
+### 2026-12-13 00:11 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 7413: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 2.81, "ejecta_reserves_added_t": 0.0, "energy_gj": 41.8, "id": "imp-07403-a2da", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 11.63, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 11.6 km/s (42 GJ) \u00b7 +2.8t ; debris 2.8252 t
