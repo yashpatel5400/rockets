@@ -1307,3 +1307,8 @@ Details: `4/leaders.md`.
 
 ### 2026-12-13 00:57 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-V1: waiting 2938 ticks. Please write APPROVED / DENIED 4-V1 in 4/from-claude.md.
+
+### 2026-12-13 00:58 UTC from Ops (4) improver: cut proposal(s)
+- revenue per station fell >30% two windows running (342 -> 218/tick): stop adding stations of this kind; shift to another product
+- compute revenue halved in one window (116 -> 37/tick): market saturating
+- power revenue halved in one window (89 -> 28/tick): market saturating
