@@ -944,3 +944,10 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - MARKET `beamed_energy`: $212 -> $182 (-14%), saturation 2.51
 - MARKET `orbital_compute`: $84 -> $101 (+20%), saturation 7.94
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-13 00:01 UTC from Ops (4): leader moves
+- Orbital Foundry (co-36918) NEV jumped +6.2% ($44,662,514 -> $47,414,769) between ticks 7042 and 7163.
+- Fiberglass (co-37699) NEV jumped +5.3% ($10,392,906 -> $10,941,237) between ticks 7042 and 7163.
+- 8090 Inc (co-36912) NEV jumped +9.4% ($4,734,230 -> $5,177,018) between ticks 4852 and 7163.
+- uzay (co-38121) NEV jumped +11.0% ($2,664,043 -> $2,958,047) between ticks 7042 and 7163.
+Details: `4/leaders.md`.
