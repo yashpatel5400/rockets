@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 1 s ago, tick 8491). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 0 s ago, tick 8509). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Debris (tick 8490):** `leo_return` **15.5181 t** (CRITICAL, impacts last 30 ticks: 2) · `leo_freeflyer` **36.4796 t** (CRITICAL, impacts last 30 ticks: 0)
+**Debris (tick 8501):** `leo_return` **11.746 t** (CRITICAL, impacts last 30 ticks: 2) · `leo_freeflyer` **34.1429 t** (CRITICAL, impacts last 30 ticks: 0)
 
-**Updated:** 2026-12-13 00:56 UTC · **Game tick:** 8491
+**Updated:** 2026-12-13 00:57 UTC · **Game tick:** 8509
 
 ## Working on now
 
@@ -117,9 +117,9 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 7254 packets, 0 unfilled gaps | tick 8491 |
-| Cash | $3,437,333.75 (-561,441.20 since tick 2956, no commands) | tick 8491 |
-| Fleet | none | tick 8491 |
+| Recorder | LIVE, 7272 packets, 0 unfilled gaps | tick 8509 |
+| Cash | $3,437,333.75 (-561,441.20 since tick 2956, no commands) | tick 8509 |
+| Fleet | none | tick 8509 |
 | Batches sent | 80 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
@@ -132,17 +132,18 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | Beamed power revenue | $1,355,461 | pilot (Claude / folder 1) |
 | Orbital compute revenue | $1,946,650 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$2,553 | company |
-| Revenue per station, last 40 ticks | $134/tick (1 stations, total $134/tick) | build another pod only if > $400/tick (4/roi.md) |
-| **NEV** | **$4,573,984** | tick 8490 (start $4,000,000) |
+| Revenue per station, last 40 ticks | $28/tick (1 stations, total $28/tick) | build another pod only if > $400/tick (4/roi.md) |
+| **NEV** | **$4,573,984** | tick 8506 (start $4,000,000) |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 7254 packets, seq 1497-8920, gaps 12 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 7272 packets, seq 1497-8938, gaps 12 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-13 00:56 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-13 00:57 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
+| ventures | spot opportunities (bids we can fill, RFPs, paid P2P offers, DMs, price spikes) -> REQUEST 4-V<n> with exact batch -> send on APPROVED | running | see ventures.md |
 | improver | analyse money lines, propose cuts, keep 3 experiments (4-X<n>) open, roll back losers; see improve.md | running | sends only exact approved apply/rollback batches |
 | guard | pack away any station of ours on danger (4-003); redeploy (4-004) | running | armed |
 | license desk | accept license buys at our price (4-002) | running | armed |
@@ -206,10 +207,15 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 ## Game-facing activity (since last update)
 
 - debris.py: `GET /v1/catalog (public, no token)` x1
-- guard.py: `GET /v1/catalog (public, no token)` x13
-- opportunities.py: `GET /v1/comms (public, no token)` x1
-- opportunities.py: `GET /v1/market/macro (public, no token)` x1
-- opportunities.py: `GET /v1/rfps (public, no token)` x1
+- guard.py: `GET /v1/catalog (public, no token)` x20
+- leaders.py: `GET /v1/comms (public, no token)` x1
+- leaders.py: `GET /v1/leaderboard (public, no token)` x1
+- leaders.py: `GET /v1/market/orderbook (public, no token)` x1
+- leaders.py: `GET /v1/p2p/listings (public, no token)` x1
+- leaders.py: `GET /v1/rfps (public, no token)` x1
+- opportunities.py: `GET /v1/comms (public, no token)` x2
+- opportunities.py: `GET /v1/market/macro (public, no token)` x2
+- opportunities.py: `GET /v1/rfps (public, no token)` x2
 - snapshot.py: `GET /v1/company/telemetry?compact=0` x2
 
 ## Log (newest first, last 10)
