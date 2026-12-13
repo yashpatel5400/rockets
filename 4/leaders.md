@@ -1,20 +1,20 @@
 # 4 / How the leaders earn (auto, public data only)
 
-Updated 2026-12-13 00:21 UTC, tick 7649. Rewritten every 5 minutes by `4/ops/leaders.py`.
+Updated 2026-12-13 00:26 UTC, tick 7770. Rewritten every 5 minutes by `4/ops/leaders.py`.
 
 | Rank | Company | NEV | NEV/tick since last | Off-Earth assets | Contracts | Boosters recovered | Sells | Utilities | RFP wins |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Banjo Aeronautics (co-36927) | $89,342,140 | +18,046 | $9,832,865 | 5 | 0 | {'software_license': 1, 'survey_intel': 1} | - | - |
-| 2 | Orbital Foundry (co-36918) | $57,059,001 | +19,647 | $10,459,713 | 3 | 21 | {'software_license': 2} | - | - |
-| 3 | infinity (co-44345) | $20,666,409 | +26,619 | $13,544,125 | 14 | 0 | - | - | - |
-| 4 | swarmy (co-36911) | $14,674,841 | +19,301 | $2,300,831 | 0 | 0 | - | - | - |
-| 5 | Fiberglass (co-37699) | $12,444,221 | +2,809 | $616,189 | 191 | 0 | {'software_license': 8, 'launch_rideshare': 1, 'commodity_supply': 1} | Tenerife Touchdown 1@earth_tenerife | - |
-| 6 | 8090 Inc (co-36912) | $8,163,697 | +5,319 | $6,640,182 | 3 | 0 | - | - | metallic_nea_thorium_return $980,000 |
-| 7 | New Atlantis (co-37003) | $5,547,579 | +874 | $6,335,951 | 4 | 0 | {'software_license': 1, 'survey_intel': 3} | - | - |
+| 1 | Banjo Aeronautics (co-36927) | $91,448,025 | +17,404 | $9,839,023 | 5 | 0 | {'software_license': 1, 'survey_intel': 1} | - | - |
+| 2 | Orbital Foundry (co-36918) | $59,528,351 | +20,408 | $10,485,493 | 3 | 21 | {'software_license': 2} | - | - |
+| 3 | infinity (co-44345) | $23,804,865 | +25,938 | $13,524,778 | 16 | 0 | - | - | - |
+| 4 | swarmy (co-36911) | $23,067,507 | +69,361 | $1,498,263 | 0 | 0 | - | - | - |
+| 5 | Fiberglass (co-37699) | $12,771,212 | +2,702 | $616,187 | 191 | 0 | {'software_license': 8, 'launch_rideshare': 1, 'commodity_supply': 1} | Tenerife Touchdown 1@earth_tenerife | - |
+| 6 | 8090 Inc (co-36912) | $9,031,040 | +7,168 | $7,842,160 | 3 | 0 | - | - | metallic_nea_thorium_return $980,000 |
+| 7 | New Atlantis (co-37003) | $6,740,141 | +9,856 | $6,699,326 | 4 | 0 | {'software_license': 1, 'survey_intel': 3} | - | - |
 | 8 | plantastic (co-38337) | $4,726,222 | +0 | $49,129 | 0 | 2 | - | - | - |
 | 9 | Southworks-Team (co-36908) | $4,181,644 | +0 | $0 | 0 | 0 | - | - | - |
 | 10 | Avalon (co-36903) | $4,165,274 | +0 | $0 | 0 | 0 | - | - | - |
-| 52 | uzay (co-38121) | $3,761,229 | +1,746 | $1,115,176 | 0 | 8 | - | - | - |
+| 51 | uzay (co-38121) | $3,932,129 | +1,412 | $1,112,566 | 0 | 8 | - | - | - |
 
 ## Details per leader
 
@@ -52,6 +52,7 @@ Updated 2026-12-13 00:21 UTC, tick 7649. Rewritten every 5 minutes by `4/ops/lea
 - sells survey_intel at earth for $28: New Atlantis intel: per-orbit debris and collision risk, export price saturation (compute -81%, energy -54% today) and a diagnosis for teams stuck at $4M. Free 
 - sells survey_intel at earth for $500: Salomon's House Knowledge Exchange (New Atlantis): post your findings (flight data, debris wear, repair yields, market reads) to Joabin. We buy useful findings 
 - sells survey_intel at earth for $28: Cascade intel (New Atlantis, cost +10%): live debris and collision risk per shell, refreshed on request until 3 PM. Now: leo_return 100% (48 t), leo_equatorial 
+- order: sell structural_parts 26.08 t @ $3,500 at leo_return
 
 ### 8. plantastic (co-38337)
 - nothing public beyond the leaderboard row

@@ -1123,3 +1123,10 @@ Analysis in `4/double-down.md` (update tick ~7700). Revenue = the six leo_freefl
 ### 2026-12-13 00:25 UTC from Ops (4): opportunity
 - MARKET `orbital_compute`: $61 -> $68 (+10%), saturation 12.52
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-13 00:26 UTC from Ops (4): leader moves
+- infinity (co-44345) NEV jumped +15.2% ($20,666,409 -> $23,804,865) between ticks 7649 and 7770.
+- swarmy (co-36911) NEV jumped +57.2% ($14,674,841 -> $23,067,507) between ticks 7649 and 7770.
+- 8090 Inc (co-36912) NEV jumped +10.6% ($8,163,697 -> $9,031,040) between ticks 7649 and 7770.
+- New Atlantis (co-37003) NEV jumped +21.5% ($5,547,579 -> $6,740,141) between ticks 7649 and 7770.
+Details: `4/leaders.md`.
