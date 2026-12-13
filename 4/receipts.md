@@ -670,3 +670,6 @@ Every batch sent, with its approval id. Newest at the bottom.
   - tick 7090 ok=True: deployed kit kit-70345 as 'uzay_run_a' (asm-70419) at leo_freeflyer
   - tick 7090 ok=True: bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-70419 (0-lag local control active)
   - tick 7090 ok=True: updated policy on asm-70419
+
+### 4-DUTY1 (2026-12-13 00:07 UTC): 20 set_policy sends on asm-69744; details in duty-test.md.
+**Result 2026-12-13 00:07 UTC:** sent 20/20. Stop: none (completed). Fleet $1,876/tick before vs $1,177/tick over the last 10 ticks. Program left to its own duty from here (no more set_policy).
