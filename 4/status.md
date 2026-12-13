@@ -3060,3 +3060,7 @@ Status: ALARM
 ### 2026-12-13 01:01 UTC
 Status: GUARD
 - CYCLE REDEPLOYED ['kit-124031'] at leo_freeflyer on edge-40594; ok=True; ["deployed kit kit-124031 as 'uzay_trial_1' (asm-124227) at leo_freeflyer", "bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-124227 (0-lag local control active)", 'updated policy on asm-124227']
+
+### 2026-12-13 01:02 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-123581 health fell 1.00% in one tick (0.9900 -> 0.9800) at tick 8608
