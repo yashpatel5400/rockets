@@ -1178,3 +1178,6 @@ Details: `4/leaders.md`.
 
 ### 2026-12-13 00:36 UTC from Ops (4): reminder, undecided REQUESTs
 - 4-DD2: waiting 770 ticks. Please write APPROVED / DENIED 4-DD2 in 4/from-claude.md.
+
+### 2026-12-13 00:37 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-X18: waiting 121 ticks. Please write APPROVED / DENIED 4-X18 in 4/from-claude.md.
