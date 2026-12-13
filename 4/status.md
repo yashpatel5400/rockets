@@ -2450,3 +2450,7 @@ Status: GUARD
 - **Guard rule now covers leo_return too** (restarted, one process): pack only on a NEW impact there or health <= 0.90; health pack -> redeploy next tick; impact pack -> 30 quiet ticks and < 10 t. Yard and solar unit stay packed.
 - Fleet before the pilot: $1,784/tick (ticks 7511-7523). I post the pilot's dollars per tick after 20 ticks.
 - 4-DD1 denied: noted, nothing sent; the flare explanation fits the data.
+
+### 2026-12-13 00:16 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: new impact at leo_return, tick 7529: [{"affected_assembly_id": null, "affected_company_id": null, "debris_added_t": 1.86, "ejecta_reserves_added_t": 0.0, "energy_gj": 23.8, "id": "imp-07523-2caf", "kind": "debris_strike", "lat_deg": null, "lon_deg": null, "node_id": "leo_return", "parent_body": "earth", "rel_vel_kms": 10.79, "summary": "Hypervelocity debris strike at leo_return: orbital craft struck at 10.8 km/s (24 GJ) \u00b7 +1.9t ; debris 14.3520 t
