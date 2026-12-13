@@ -1141,3 +1141,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 
 ### 2026-12-13 00:28 UTC from Ops (4) improver: cut proposal(s)
 - revenue per station fell >30% two windows running (249 -> 143/tick): stop adding stations of this kind; shift to another product
+
+### 2026-12-13 00:29 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-V2: waiting 2019 ticks. Please write APPROVED / DENIED 4-V2 in 4/from-claude.md.
