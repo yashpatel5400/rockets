@@ -1276,3 +1276,6 @@ Details: `4/leaders.md`.
 ### 2026-12-13 00:52 UTC from Ops (4) improver: cut proposal(s)
 - compute revenue halved in one window (207 -> 56/tick): market saturating
 - power revenue halved in one window (157 -> 42/tick): market saturating
+
+### 2026-12-13 00:53 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-X19: waiting 123 ticks. Please write APPROVED / DENIED 4-X19 in 4/from-claude.md.
