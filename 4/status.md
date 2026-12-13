@@ -2567,3 +2567,7 @@ Status: ALARM
 ### 2026-12-13 00:24 UTC (tick 7726)
 Status: ALARM
 - ALARM: asm-86427 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 7725)
+
+### 2026-12-13 00:25 UTC
+Status: WARN DEBRIS ALARM
+- WARN: leo_return debris 0.1447 t at tick 7743 (warn 0.05, critical 0.15)
