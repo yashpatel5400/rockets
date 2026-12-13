@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 1 s ago, tick 8378). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 1 s ago, tick 8388). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
 **Debris (tick 8378):** `leo_return` **4.5211 t** (CRITICAL, impacts last 30 ticks: 0) · `leo_freeflyer` **14.0357 t** (CRITICAL, impacts last 30 ticks: 0)
 
-**Updated:** 2026-12-13 00:51 UTC · **Game tick:** 8378
+**Updated:** 2026-12-13 00:52 UTC · **Game tick:** 8388
 
 ## Working on now
 
@@ -117,9 +117,9 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 7134 packets, 0 unfilled gaps | tick 8378 |
-| Cash | $3,414,964.22 (-583,810.73 since tick 2956, no commands) | tick 8378 |
-| Fleet | uzay_pilot_1 @ leo_return 99% 305.6 K | tick 8378 |
+| Recorder | LIVE, 7144 packets, 0 unfilled gaps | tick 8388 |
+| Cash | $3,419,053.79 (-579,721.16 since tick 2956, no commands) | tick 8388 |
+| Fleet | uzay_pilot_1 @ leo_return 98% 306.0 K | tick 8388 |
 | Batches sent | 77 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
@@ -129,20 +129,21 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 |---|---|---|
 | Pad and dish fees (tariff 3-001) | $2,445 | Ops area |
 | Software licenses (4-001/4-002) | $0 | Ops |
-| Beamed power revenue | $1,345,600 | pilot (Claude / folder 1) |
-| Orbital compute revenue | $1,933,733 | pilot (Claude / folder 1) |
+| Beamed power revenue | $1,347,004 | pilot (Claude / folder 1) |
+| Orbital compute revenue | $1,935,596 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$2,553 | company |
-| Revenue per station, last 40 ticks | $112/tick (1 stations, total $112/tick) | build another pod only if > $400/tick (4/roi.md) |
-| **NEV** | **$4,571,106** | tick 8377 (start $4,000,000) |
+| Revenue per station, last 40 ticks | $215/tick (1 stations, total $215/tick) | build another pod only if > $400/tick (4/roi.md) |
+| **NEV** | **$4,573,279** | tick 8385 (start $4,000,000) |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 7134 packets, seq 1497-8800, gaps 12 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 7144 packets, seq 1497-8810, gaps 12 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
-| board | rewrite this page every 5 min | running | 2026-12-13 00:51 UTC |
+| board | rewrite this page every 5 min | running | 2026-12-13 00:52 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
+| ventures | spot opportunities (bids we can fill, RFPs, paid P2P offers, DMs, price spikes) -> REQUEST 4-V<n> with exact batch -> send on APPROVED | running | see ventures.md |
 | improver | analyse money lines, propose cuts, keep 3 experiments (4-X<n>) open, roll back losers; see improve.md | running | sends only exact approved apply/rollback batches |
 | guard | pack away any station of ours on danger (4-003); redeploy (4-004) | running | armed |
 | license desk | accept license buys at our price (4-002) | running | armed |
@@ -205,13 +206,10 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- debris.py: `GET /v1/catalog (public, no token)` x1
-- guard.py: `GET /v1/catalog (public, no token)` x8
-- leaders.py: `GET /v1/comms (public, no token)` x1
-- leaders.py: `GET /v1/leaderboard (public, no token)` x1
-- leaders.py: `GET /v1/market/orderbook (public, no token)` x1
-- leaders.py: `GET /v1/p2p/listings (public, no token)` x1
-- leaders.py: `GET /v1/rfps (public, no token)` x1
+- guard.py: `GET /v1/catalog (public, no token)` x11
+- opportunities.py: `GET /v1/comms (public, no token)` x1
+- opportunities.py: `GET /v1/market/macro (public, no token)` x1
+- opportunities.py: `GET /v1/rfps (public, no token)` x1
 - snapshot.py: `GET /v1/company/telemetry?compact=0` x1
 
 ## Log (newest first, last 10)
