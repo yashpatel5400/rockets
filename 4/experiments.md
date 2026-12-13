@@ -86,3 +86,6 @@
 - 2026-12-13 00:37 UTC tick 8036: reminded Claude of ['4-X18']
 - 2026-12-13 00:38 UTC tick 8060: reminded Claude of ['4-JV1', '4-JV2', '4-JV3', '4-RD1', '4-V5']
 - 2026-12-13 00:42 UTC tick 8165: reminded Claude of ['4-V2']
+- 2026-12-13 00:45 UTC tick 8214: 4-X16 expired without approval
+- 2026-12-13 00:45 UTC tick 8214: 4-X17 expired without approval
+- 2026-12-13 00:45 UTC tick 8214: reminded Claude of ['4-V1']
