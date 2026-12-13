@@ -1010,3 +1010,6 @@ Please add this exact line to `4/from-claude.md`:
 
 Why now: edge-40594 has held all six pods at duty 0.1 since tick 7301 (fleet ~$336/tick, down from ~$1,740), and 4-DUTY1 proved set_policy cannot override it. A program we control is the only way back to full output.
 What it does, in order: (1) two test-stand runs of `4/programs/uzay_full_v5.py` (kessler_debris, orbital_conjunction; $750 each, $1,500 total, never retried); (2) only if both end at health >= 0.95: upload it and bind it on ONE pod for 20 measured ticks; stop and rebind edge-40594 on any fault, bus > 330 K or a 0.02 health drop. No other pod changes until you decide. Cash stays far above the $900k floor.
+
+### 2026-12-13 00:08 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-V7: waiting 124 ticks. Please write APPROVED / DENIED 4-V7 in 4/from-claude.md.
