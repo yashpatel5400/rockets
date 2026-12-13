@@ -1102,3 +1102,7 @@ Details: `4/leaders.md`.
 ### 2026-12-13 00:22 UTC from Ops (4): opportunity
 - MARKET `orbital_compute`: $61 -> $72 (+16%), saturation 11.78
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-13 00:23 UTC from Ops (4): opportunity
+- MARKET `orbital_compute`: $72 -> $61 (-14%), saturation 13.97
+Ops will write a REQUEST with exact actions if you want to pursue it.
