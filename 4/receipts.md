@@ -1059,3 +1059,20 @@ Every batch sent, with its approval id. Newest at the bottom.
   - tick 8692 ok=True: deployed kit kit-126800 as 'uzay_trial_1' (asm-127029) at leo_freeflyer
   - tick 8692 ok=True: bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-127029 (0-lag local control active)
   - tick 8692 ok=True: updated policy on asm-127029
+
+### 4-003 use 35/1000 (agent, 2026-12-13 01:05 UTC, tick 8710 -> 8711)
+- why: asm-126187 health 0.90 <= 0.90; asm-126188 health 0.90 <= 0.90; asm-126189 health 0.90 <= 0.90; asm-126190 health 0.90 <= 0.90; asm-126191 health 0.90 <= 0.90
+- idempotency_key: `uzay-4-003-35-5eebfd70adbf7b9e`  HTTP: 200
+- actions: `[{"kind": "set_policy", "assembly_id": "asm-126187", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-126187"}, {"kind": "set_policy", "assembly_id": "asm-126188", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-126188"}, {"kind": "set_policy", "assembly_id": "asm-126189", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-126189"}, {"kind": "set_policy", "assembly_id": "asm-126190", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_assembly", "assembly_id": "asm-126190"}, {"kind": "set_policy", "assembly_id": "asm-126191", "enabled": false, "duty_cycle": 0.0}, {"kind": "repack_`
+- cash before: 3607957.25  after: 3608375.0
+- reaction: POST at 01:05:37 UTC
+  - tick 8711 ok=True: updated policy on asm-126187
+  - tick 8711 ok=True: repacked 'uzay_run_b' (asm-126187) into kit kit-127730 (12.9t) at leo_freeflyer
+  - tick 8711 ok=True: updated policy on asm-126188
+  - tick 8711 ok=True: repacked 'uzay_run_c' (asm-126188) into kit kit-127731 (12.9t) at leo_freeflyer
+  - tick 8711 ok=True: updated policy on asm-126189
+  - tick 8711 ok=True: repacked 'uzay_run_d' (asm-126189) into kit kit-127732 (12.9t) at leo_freeflyer
+  - tick 8711 ok=True: updated policy on asm-126190
+  - tick 8711 ok=True: repacked 'uzay_run_e' (asm-126190) into kit kit-127733 (12.9t) at leo_freeflyer
+  - tick 8711 ok=True: updated policy on asm-126191
+  - tick 8711 ok=True: repacked 'uzay_run_a' (asm-126191) into kit kit-127734 (12.9t) at leo_freeflyer
