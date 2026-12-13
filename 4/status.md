@@ -3031,3 +3031,11 @@ Note: at this debris level each pod reaches 0.90 about every 20 ticks and costs 
 ### 2026-12-13 01:01 UTC
 Status: CRITICAL DEBRIS ALARM
 - CRITICAL: asm-123581 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 8606
+
+### 2026-12-13 01:01 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-123582 health fell 1.00% in one tick (1.0000 -> 0.9900) at tick 8606
+
+### 2026-12-13 01:01 UTC
+Status: GUARD
+- PACKED ['asm-123021'] -> ['kit-124031'] at tick 8614: asm-123021 health 0.90 <= 0.90. ok=True. leo_freeflyer: health pack redeploys next tick; impact pack waits 30 quiet ticks and < 10 t.
