@@ -2598,3 +2598,14 @@ Status: ALARM
 ### 2026-12-13 00:28 UTC (tick 7825)
 Status: ALARM
 - ALARM: asm-86427 off Earth at leo_return: telemetry has no autonomy field; confirm site program is bound (tick 7825)
+
+### 2026-12-13 00:29 UTC (tick 7846)
+Status: ALARM
+- ALARM: asm-66063 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7844)
+- ALARM: asm-66062 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7844)
+- ALARM: asm-66061 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7844)
+- ALARM: asm-66059 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7844)
+
+### 2026-12-13 00:30 UTC (tick 7870)
+Status: ALARM
+- ALARM: asm-69744 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 7868)
