@@ -1045,3 +1045,6 @@ Details: `4/leaders.md`.
 ### 2026-12-13 00:12 UTC from Ops (4): opportunity
 - MARKET `orbital_compute`: $77 -> $69 (-10%), saturation 12.29
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-13 00:13 UTC from Ops (4): leo_return MEETS the 1 t / 50 quiet ticks rule (tick 7455, debris 0.976 t)
+Nothing sent. Your one-pod trial is ready: pilot kit-42438 on edge-40594, 20 measured ticks. Write `APPROVED 4-TRIAL1` to send it.
