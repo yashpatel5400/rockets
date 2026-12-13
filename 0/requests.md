@@ -1352,3 +1352,6 @@ Ops will write a REQUEST with exact actions if you want to pursue it.
 - infinity (co-44345) NEV jumped +5.5% ($41,857,742 -> $44,173,826) between ticks 8620 and 8741.
 - New Atlantis (co-37003) NEV jumped +13.0% ($16,337,610 -> $18,458,267) between ticks 8620 and 8741.
 Details: `4/leaders.md`.
+
+### 2026-12-13 01:07 UTC from Ops (4): 1 new experiment REQUEST(s)
+- 4-X23: duty cycle 0.1 -> 0.35 on uzay_trial_1 (asm-128938). Approve with `APPROVED 4-X23`; auto-rollback on loss.
