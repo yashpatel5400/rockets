@@ -956,3 +956,6 @@ Details: `4/leaders.md`.
 - DEMAND in public comms from co-36910 (tick 7196): BnL Mining solar extractor design for $5 BnL-Mine11 blueprint now $5 for self-service licensing. 11.15 t solar mining rig. Its 120 kW array needs at least 32.1% of nominal output for 38.5 kW draw before losses. Unflown, design only. Propose blueprint_license bp-61533 to co-36910. No deposit, transport or hardware included.
 - MARKET `orbital_compute`: $101 -> $82 (-19%), saturation 10.14
 Ops will write a REQUEST with exact actions if you want to pursue it.
+
+### 2026-12-13 00:02 UTC from Ops (4): reminder, undecided REQUESTs
+- 4-X12: waiting 121 ticks. Please write APPROVED / DENIED 4-X12 in 4/from-claude.md.
