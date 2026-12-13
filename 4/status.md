@@ -3100,3 +3100,16 @@ Status: ALARM
 ### 2026-12-13 01:02 UTC
 Status: GUARD
 - CYCLE REDEPLOYED ['kit-124622', 'kit-124623', 'kit-124624', 'kit-124625', 'kit-124626'] at leo_freeflyer on edge-40594; ok=True; ["deployed kit kit-124622 as 'uzay_run_b' (asm-124789) at leo_freeflyer", "bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-124789 (0-lag local control active)", 'updated policy on asm-124789', "deployed kit kit-124623 as 'uzay_run_c' (asm-124790) at leo_freeflyer", "bound Edge Site Autonomy 'uzay_fdir_uav' (edge-40594) to asm-124790 (0-lag local control active)", 'updated policy on asm-124790']
+
+### 2026-12-13 01:02 UTC (tick 8636)
+Status: ALARM
+- ALARM: asm-124793 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8634)
+- ALARM: asm-124792 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8634)
+- ALARM: asm-124791 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8634)
+- ALARM: asm-124790 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8634)
+- ALARM: asm-124789 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8634)
+- ALARM: EVENT impact at tick 8635: {"category": "impact", "company_id": "co-38121", "message": "Conjunction avoided at leo_freeflyer: uzay_run_e (asm-124792) evaded 10.6 km/s pass (attitude dodge executed, 0% damage)", "severity": "info", "tick": 8635}
+
+### 2026-12-13 01:02 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-124227 health fell 1.00% in one tick (0.9800 -> 0.9700) at tick 8626
