@@ -3566,3 +3566,7 @@ Status: ALARM
 - ALARM: asm-130156 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8772)
 - ALARM: asm-130155 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8772)
 - ALARM: asm-130154 off Earth at leo_freeflyer: telemetry has no autonomy field; confirm site program is bound (tick 8772)
+
+### 2026-12-13 01:08 UTC
+Status: CRITICAL DEBRIS ALARM
+- CRITICAL: asm-127889 health fell 1.00% in one tick (0.9200 -> 0.9100) at tick 8761
