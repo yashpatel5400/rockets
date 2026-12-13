@@ -1,2 +1,2 @@
-# Urgent (tick 9040)
-- **Aleh (if back):** only the guard needs restarting. Claude is covering by hand until tick 10,080.
+# Urgent (tick 9153)
+- **Aleh:** do NOT restart your guard; Claude's guard is running. Nothing else needed.
