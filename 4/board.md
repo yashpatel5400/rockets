@@ -2,11 +2,11 @@
 
 > Snapshot, rewritten at every push and at least every 5 minutes. Running log: `4/status.md`.
 
-**Recorder: LIVE** (last packet 1 s ago, tick 7199). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
+**Recorder: LIVE** (last packet 1 s ago, tick 7200). Runs in Ops' cloud container; stop: `4/ops/halt.sh --recorder`.
 
-**Debris (tick 7189):** `leo_return` **21.262 t** (CRITICAL, impacts last 30 ticks: 2) · `leo_freeflyer` **0.3342 t** (CRITICAL, impacts last 30 ticks: 0)
+**Debris (tick 7200):** `leo_return` **16.0937 t** (CRITICAL, impacts last 30 ticks: 2) · `leo_freeflyer` **0.3128 t** (CRITICAL, impacts last 30 ticks: 0)
 
-**Updated:** 2026-12-13 00:02 UTC · **Game tick:** 7199
+**Updated:** 2026-12-13 00:02 UTC · **Game tick:** 7200
 
 ## Working on now
 
@@ -117,9 +117,9 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 | Number | Value | As of |
 |---|---|---|
-| Recorder | LIVE, 5891 packets, 0 unfilled gaps | tick 7199 |
-| Cash | $1,805,450.87 (-2,193,324.08 since tick 2956, no commands) | tick 7199 |
-| Fleet | uzay_trial_1 @ leo_freeflyer 96% 292.8 K; uzay_run_b @ leo_freeflyer 96% 292.8 K; uzay_run_c @ leo_freeflyer 96% 292.8 K; uzay_run_d @ leo_freeflyer 96% 292.8 K; uzay_run_e @ leo_freeflyer 98% 291.9 K; uzay_run_a @ leo_freeflyer 99% 291.7 K | tick 7199 |
+| Recorder | LIVE, 5892 packets, 0 unfilled gaps | tick 7200 |
+| Cash | $1,807,721.41 (-2,191,053.54 since tick 2956, no commands) | tick 7200 |
+| Fleet | uzay_trial_1 @ leo_freeflyer 96% 292.8 K; uzay_run_b @ leo_freeflyer 96% 292.8 K; uzay_run_c @ leo_freeflyer 96% 292.8 K; uzay_run_d @ leo_freeflyer 96% 292.8 K; uzay_run_e @ leo_freeflyer 98% 291.9 K; uzay_run_a @ leo_freeflyer 99% 291.7 K | tick 7200 |
 | Batches sent | 65 | now |
 | Open alarms | none on our stations; leo_return still CRITICAL (kit-39985 packed there) | now |
 
@@ -132,14 +132,14 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 | Beamed power revenue | $680,549 | pilot (Claude / folder 1) |
 | Orbital compute revenue | $977,269 | pilot (Claude / folder 1) |
 | Ground-station downlink cost | -$2,553 | company |
-| Revenue per station, last 40 ticks | $350/tick (6 stations, total $2,102/tick) | build another pod only if > $400/tick (4/roi.md) |
+| Revenue per station, last 40 ticks | $350/tick (6 stations, total $2,101/tick) | build another pod only if > $400/tick (4/roi.md) |
 | **NEV** | **$3,019,262** | tick 7193 (start $4,000,000) |
 
 ## Swarms
 
 | Swarm | Task | State | Last result |
 |---|---|---|---|
-| recorder | WS stream -> SQLite, HTTP backfill | running | 5891 packets, seq 1497-7557, gaps 12 (0 unfilled) |
+| recorder | WS stream -> SQLite, HTTP backfill | running | 5892 packets, seq 1497-7558, gaps 12 (0 unfilled) |
 | alarms | scan stream every 10 s -> 4/status.md | running | no alarms on real data; synthetic test fired all 7 types |
 | board | rewrite this page every 5 min | running | 2026-12-13 00:02 UTC |
 | debris | leo_return + leo_freeflyer debris and impacts, public catalog every ~25 s | running | see top of page |
@@ -205,14 +205,11 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 
 ## Game-facing activity (since last update)
 
-- guard.py: `GET /v1/catalog (public, no token)` x12
-- opportunities.py: `GET /v1/comms (public, no token)` x1
-- opportunities.py: `GET /v1/market/macro (public, no token)` x1
-- opportunities.py: `GET /v1/rfps (public, no token)` x1
-- snapshot.py: `GET /v1/company/telemetry?compact=0` x1
+- debris.py: `GET /v1/catalog (public, no token)` x1
 
 ## Log (newest first, last 10)
 
+- 2026-12-13 00:02 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 00:02 UTC (tick 7191): ALARM
 - 2026-12-13 00:02 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 00:01 UTC: CRITICAL DEBRIS ALARM
@@ -222,4 +219,3 @@ Station guard ARMED (4-003) for every station of ours; first is asm-40642 at leo
 - 2026-12-13 00:00 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-13 00:00 UTC: CRITICAL DEBRIS ALARM
 - 2026-12-12 23:59 UTC: CRITICAL DEBRIS ALARM
-- 2026-12-12 23:59 UTC (tick ~7115): recycle test result + true kit list: 
